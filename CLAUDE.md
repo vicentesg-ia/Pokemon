@@ -21,7 +21,8 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 | 6. Audio | `audio` | Voz ES (Mario) y EN (Christian), música y efectos | ElevenLabs |
 | 7. Montaje | `montaje` | MP4 ES y EN, subtítulos y descripciones | Remotion |
 | 8. Revisión | agente `revisor` | Informe de calidad | Subagente con ojos nuevos |
-| 9. Publicación | — | La hace Vicente | YouTube |
+| 9. Publicación | — | La hace Vicente, según `canal/CALENDARIO.md` | YouTube |
+| Revisión periódica | `analisis-canal` | Informe en `canal/analisis/` y propuestas de mejora | Datos que exporta Vicente de YouTube Studio |
 
 **Reglas del proceso:**
 - **No pases de fase sin la aprobación explícita de Vicente.** Al acabar cada fase, enséñale el resultado (texto en el chat; imágenes y audio con `SendUserFile`) y espera.
@@ -45,6 +46,7 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 - En ES, **no cites títulos de episodios del doblaje latino** sin confirmarlos.
 
 ## Pendientes que hay que recordar a Vicente
+- **Análisis de los canales:** cada 2 semanas hasta febrero de 2027 y luego una vez al mes (skill `analisis-canal`). Una tarea programada lo lanza los días 6 y 20. Si Vicente abre un chat y ha pasado la fecha sin revisión, recuérdaselo.
 - **Audio, opción A → B:** ahora la voz se genera con 1 toma por escena. Cuando el canal tenga tracción, recuérdale pasar a varias tomas y elegir la mejor.
 
 ## Entorno

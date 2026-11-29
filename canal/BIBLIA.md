@@ -169,6 +169,11 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 - 2 vídeos por semana en cada canal: **inglés domingo y miércoles a las 20:00**, **español lunes y jueves a las 23:00** (hora de España).
 - Detalle, motivos, reserva de vídeos y fechas: `canal/CALENDARIO.md`.
 
+## 13 ter. Análisis y mejora continua
+
+- Cada 2 semanas durante los 2 primeros meses y después una vez al mes: Vicente exporta los datos de YouTube Studio, se analizan (CTR, retención, tráfico, audiencia, comentarios) y se decide qué cambiar.
+- Skill `analisis-canal`. Informes y decisiones en `canal/analisis/`.
+
 ## 14. Riesgos a vigilar
 
 - **Política de contenido "no auténtico" de YouTube**: hay que evitar los vídeos repetitivos o de poco valor. El valor lo aportan un buen guion, un estilo propio y una revisión de calidad.

@@ -12,6 +12,7 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 - El español sale un día después que el inglés. Si aparece un fallo, da tiempo a corregirlo.
 - Las horas son unas 2-3 h antes del pico de audiencia de cada zona.
 - **Revisar a las 4-6 semanas** en Studio → Estadísticas → Audiencia → "Cuándo están conectados tus espectadores", y ajustar.
+- **Prueba pendiente para el español: 22:00 en vez de 23:00** (= 15:00 México). Así también lo pilla España a una hora razonable. Se decidirá con los datos de esa revisión.
 
 **Reserva:**
 - Hay que tener siempre unas **2 semanas de vídeos producidos por adelantado** (4 vídeos) para que el calendario no se rompa.
@@ -26,7 +27,7 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 
 | Nº | Pokémon | 🇺🇸 Trainer Chronicles (20:00 España) | 🇪🇸 Crónicas del Entrenador (23:00 España) | Estado |
 |---|---|---|---|---|
-| 001 | Bulbasaur | Dom 6-12-2026 | Lun 7-12-2026 | ✅ Listo para programar |
+| 001 | Bulbasaur | Dom 6-12-2026 | Lun 7-12-2026 | 📅 Programado en los dos canales |
 | 002 | Ivysaur | Mié 9-12-2026 | Jue 10-12-2026 | ⬜ Por producir |
 | 003 | Venusaur | Dom 13-12-2026 | Lun 14-12-2026 | ⬜ |
 | 004 | Charmander | Mié 16-12-2026 | Jue 17-12-2026 | ⬜ |
