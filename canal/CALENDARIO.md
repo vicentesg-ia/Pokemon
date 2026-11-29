@@ -12,6 +12,7 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 - El español sale un día después que el inglés. Si aparece un fallo, da tiempo a corregirlo.
 - Las horas son unas 2-3 h antes del pico de audiencia de cada zona.
 - **Revisar a las 4-6 semanas** en Studio → Estadísticas → Audiencia → "Cuándo están conectados tus espectadores", y ajustar.
+- **Prueba pendiente para el español: 22:00 en vez de 23:00** (= 15:00 México). Así también lo pilla España a una hora razonable. Se decidirá con los datos de esa revisión.
 
 **Reserva:**
 - Hay que tener siempre unas **2 semanas de vídeos producidos por adelantado** (4 vídeos) para que el calendario no se rompa.
