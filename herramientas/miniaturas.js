@@ -1,11 +1,12 @@
 const { chromium } = require('playwright');
 const path = require('path');
-const dir = process.argv[2];
-const T = {
-  r1: { img:'base/r1.png', style:'real', es:['POR UNA','FOTO','809.943 $'], en:['FOR A','PHOTO','$809,943'] },
-  r2: { img:'base/r2.png', style:'real', es:['¿PLANTA','O ANIMAL?',''], en:['PLANT','OR ANIMAL?',''] },
-  m3: { img:'base/m3.png', style:'crayon', es:['LA FOTO DE','','800.000 $'], en:['A $800K','','PHOTO'] },
-};
+// Uso: node herramientas/miniaturas.js <miniaturas.json> <carpeta_salida>
+// miniaturas.json: {"r1": {"img": "r1.jpg", "style": "real"|"crayon", "es": [línea1, línea2, precio], "en": [...]}, ...}
+// Las rutas de "img" son relativas al JSON. Salida: <clave>_es.jpg y <clave>_en.jpg en la carpeta de salida.
+const fs = require('fs');
+const spec = process.argv[2];
+const dir = process.argv[3];
+const T = JSON.parse(fs.readFileSync(spec, 'utf8'));
 const css = `
 @import url('https://fonts.googleapis.com/css2?family=Anton&family=Cabin+Sketch:wght@700&display=swap');
 *{margin:0;box-sizing:border-box} body{width:1280px;height:720px;overflow:hidden;background:#000}
@@ -21,7 +22,7 @@ const css = `
 (async()=>{
   const b = await chromium.launch(); const p = await b.newPage({viewport:{width:1280,height:720}});
   for (const [k,t] of Object.entries(T)) for (const lang of ['es','en']) {
-    const [a,bb,c]=t[lang]; const url='data:image/jpeg;base64,'+require('fs').readFileSync(path.join('/tmp/claude-0/-home-user-Pokemon/d5606184-3832-5759-8a85-d4e1ad05f298/scratchpad',k+'.jpg')).toString('base64');
+    const [a,bb,c]=t[lang]; const url='data:image/jpeg;base64,'+fs.readFileSync(path.resolve(path.dirname(spec), t.img)).toString('base64');
     const body = t.style==='real'
       ? `<div class="bg" style="background-image:url('${url}')"></div><div class="shade"></div><div class="real"><div class="a">${a}</div><div class="b">${bb}</div>${c?`<div class="c">${c}</div>`:''}</div>`
       : `<div class="bg" style="background-image:url('${url}')"></div><div class="crayon"><div class="a">${a}</div><div class="b">${bb}</div><div class="c">${c}</div></div>`;
