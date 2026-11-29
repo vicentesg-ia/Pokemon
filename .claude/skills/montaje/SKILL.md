@@ -29,6 +29,7 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
 | `carta` | 1 o 2 fotos **reales** de cartas, con giro 3D, brillo y contador de precio | `cartas`, `precio` {es, en, moneda_es, nota_es, exacto}, `precio_izq`, `etiqueta`, `brillo` |
 | `record` | Carta y línea de tiempo de 3 ventas (personalizable en `EscenaRecord`) | `carta` |
 
+- **Ritmo:** ninguna ilustración más de ~12 s en pantalla (desde #002). Las escenas largas llevan 2 planos `ilu` con movimientos de cámara distintos.
 - Si una escena tiene varios planos, se reparten por `peso` (los planos con `dur` usan su duración exacta).
 - `rotulo`: `tipo` (`ficha`, `dato`, `precio`, `titular`), `at` en segundos (o relativo 0-1 con `relativo: true`) y líneas `es`/`en`.
 - `sfx`: `src`, `at` (negativo = contado desde el final de la escena) y `vol`.

@@ -60,6 +60,10 @@ Cada bloque lleva un título con el tiempo aproximado, y dentro van las **escena
 Tipos de visual:
 - `ILU`: ilustración crayón nueva con el Pokémon (fase 4).
 - `ILU-FONDO`: fondo reutilizable de la biblioteca, sin Pokémon o con un elemento sencillo.
+- **Ritmo de imágenes (desde #002):** unas **6 ilustraciones más que en #001**, en torno a 23-25 en un vídeo de 9-10 min.
+  - Cada imagen debe estar en pantalla unos **10-12 s como máximo**. Las escenas de más de ~15 s llevan 2 ilustraciones (dos `ILU` en la misma escena, p. ej. plano general y detalle).
+  - Lo pidió Vicente tras #001: más cambios de imagen, ritmo de documental de YouTube.
+  - Coste: unos +9 créditos de Higgsfield por vídeo.
 - `CLIP`: clip realista de MAGI-2 (fase 5). Como mucho 1-2 momentos por vídeo.
 - `CARTA`: foto real de la carta, con la animación de cartas de Remotion. **Nunca se genera con IA.**
 - `GRAFICO`: rótulo o gráfico animado en Remotion (ficha, comparativa de precios…).

@@ -15,6 +15,7 @@ Requisitos: `guion.md` aprobado. Lee `canal/ESTILO_VISUAL.md` (estilo C, plantil
 - Formato **16:9**. Las imágenes se mueven con zoom y recorridos en Remotion, así que deja aire alrededor del sujeto.
 
 ## Proceso
+0. **Cuántas:** unas 23-25 ilustraciones por vídeo, unas 6 más que en #001 (17). Ninguna debe estar más de ~12 s en pantalla. Si una escena del guion dura más de ~15 s y solo tiene una `ILU`, añade una segunda (otro encuadre o un detalle) y apúntalo en el `plan.json` como un segundo plano `ilu` de esa escena.
 1. **Lista de escenas:** del guion, toma las `ILU` e `ILU-FONDO`. Antes de generar un fondo, mira `assets/fondos/CATALOGO.md`: si ya existe, reutilízalo.
 2. **Prompts:** escríbelos en `videos/<NNN>/ilustraciones/prompts.json` con la plantilla de `ESTILO_VISUAL.md` (escena, luz, sombra, huellas, "no text, no people").
 3. **Generación:** `generate_image_batch` con `nano_banana_2`, 16:9 y `resolution: "2k"`. Como `image_references` usa las 2 referencias de estilo (`541a117f-83ca-49de-8208-989a96fb548d` y `48d22fb7-d90d-427c-883d-4184b1bc87e3`). Lanza tandas de hasta 12.

@@ -125,6 +125,11 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
   - Prototipo de referencia: https://claude.ai/artifact/B87iwT4WryZBAqD4sy9wGE
 - **Transiciones:** cortes directos en los tramos rápidos (clips realistas, montaje de ritmo) y transiciones suaves (fundidos, barridos lentos) entre bloques de la narración. Lo decide el montaje según la escena.
 - **Movimiento:** zooms, recorridos de cámara, parallax y partículas sobre las ilustraciones (ver `ESTILO_VISUAL.md`).
+- **Ritmo de imágenes (desde #002):** unas 6 ilustraciones más que en #001, en torno a 23-25 por vídeo.
+  - Ninguna imagen debe estar más de ~10-12 s en pantalla; las escenas largas llevan 2 ilustraciones.
+  - Más cambios de imagen enganchan más (ritmo de documental de YouTube).
+  - Coste: unos +9 créditos de Higgsfield por vídeo.
+  - #001 se queda como está.
 
 ### Sección de cartas
 - La carta aparece en grande con un pequeño giro 3D y brillo holográfico, el precio sube como un contador y lleva una etiqueta del tipo "PSA 10 · Récord en subasta". Se irá puliendo.
