@@ -27,7 +27,7 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 
 | Nº | Pokémon | 🇺🇸 Trainer Chronicles (20:00 España) | 🇪🇸 Crónicas del Entrenador (23:00 España) | Estado |
 |---|---|---|---|---|
-| 001 | Bulbasaur | Dom 6-12-2026 | Lun 7-12-2026 | ✅ Listo para programar |
+| 001 | Bulbasaur | Dom 6-12-2026 | Lun 7-12-2026 | 📅 Programado en los dos canales |
 | 002 | Ivysaur | Mié 9-12-2026 | Jue 10-12-2026 | ⬜ Por producir |
 | 003 | Venusaur | Dom 13-12-2026 | Lun 14-12-2026 | ⬜ |
 | 004 | Charmander | Mié 16-12-2026 | Jue 17-12-2026 | ⬜ |

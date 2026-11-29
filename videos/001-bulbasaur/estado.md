@@ -10,7 +10,7 @@
 | 6. Audio | ✅ Aprobado | 2026-11-27 | Voz ES (Mario) 9,1 min + EN 9,0 min, 2 músicas, 12 efectos |
 | 7. Montaje | ✅ Renderizado | 2026-11-27 | ES 9:18 · EN 9:14 · 1080p · -16 LUFS |
 | 8. Revisión | ✅ Aprobado por Vicente | 2026-11-27 | Revisor: 9 puntos corregidos y re-render (carta ilimitada, música, volumen EN…) |
-| 9. Publicado | | | |
+| 9. Publicado | 📅 Programado | 2026-11-29 | EN: dom 6-12-2026 20:00 · ES: lun 7-12-2026 23:00 (hora de España) |
 
 ## Créditos gastados
 | Fase | Higgsfield | ElevenLabs |
