@@ -45,7 +45,6 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 
 ## Pendientes que hay que recordar a Vicente
 - **Audio, opción A → B:** ahora la voz se genera con 1 toma por escena. Cuando el canal tenga tracción, recuérdale pasar a varias tomas y elegir la mejor.
-- Logo del canal y comprobación de los nombres en YouTube (ver "Pendiente de definir" en la biblia).
 
 ## Entorno
 - Es un contenedor en la nube.
