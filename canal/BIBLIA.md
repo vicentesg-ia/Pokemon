@@ -154,12 +154,15 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 
 ## 13. Nombre de los canales
 
-- **Español:** Crónicas del Entrenador · identificador propuesto `@CronicasDelEntrenador`
-- **Inglés:** Trainer Chronicles · identificador propuesto `@TrainerChronicles`
+- **Español:** Crónicas del Entrenador · identificador **`@CronicasDelEntrenador`** (libre, confirmado el 2026-11-29)
+- **Inglés:** Trainer Chronicles · identificador **`@TrainerChronicles`** (libre, confirmado el 2026-11-29)
 - Cada vídeo es la "crónica" de un Pokémon. Se puede usar como serie: "Crónica #001: Bulbasaur".
-- **Logo:** el nombre escrito a mano en crayón sobre la tapa de un cuaderno gastado. Une la épica del nombre con el estilo visual. *(Diseño pendiente.)*
+- **Logo:** el nombre escrito a mano en crayón sobre la tapa de un cuaderno gastado. Une la épica del nombre con el estilo visual.
+  - Archivos en `canal/identidad/`, generados con `herramientas/identidad-canal.js` y las fuentes de crayón de los vídeos.
+  - Foto de perfil (800×800): diseñada para el recorte circular de YouTube (papel, aro de crayón y huellas), con el nombre o con las iniciales (CE / TC). Vicente usa la versión con huellas (probó siluetas de Pokémon y no le convencieron).
+  - Sin marca de agua en los vídeos: Vicente decidió no ponerla (aporta poco).
+  - Banner (2560×1440): paisaje de crayón con el nombre y el lema "Una crónica por cada Pokémon" / "One chronicle for every Pokémon".
 - **Nunca** poner "Poké" delante ni imitar la tipografía o los colores del logo oficial (existió una serie oficial llamada "Pokémon Chronicles").
-- La disponibilidad está comprobada a grandes rasgos; se confirmará al crear los canales.
 
 ## 14. Riesgos a vigilar
 
