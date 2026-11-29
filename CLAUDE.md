@@ -27,6 +27,7 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 - **No pases de fase sin la aprobación explícita de Vicente.** Al acabar cada fase, enséñale el resultado (texto en el chat; imágenes y audio con `SendUserFile`) y espera.
 - Actualiza `videos/<NNN>/estado.md` (fase, fecha, notas y créditos gastados) y el estado en `videos/PLAN.md`: ⬜ → 🔎 → ✍️ → 🎨 → 👀 → ✅.
 - Tras el render, lanza **siempre** el agente `revisor` y corrige lo grave antes de enviar el vídeo.
+- **Publicación:** sigue `canal/CALENDARIO.md`. Inglés: domingo y miércoles a las 20:00 (España); español: lunes y jueves a las 23:00. Al aprobar un vídeo, dale a Vicente sus dos fechas y actualiza el calendario.
 - Los renders largos van en segundo plano. **Avisa a Vicente con una notificación push** cuando el vídeo esté listo.
 
 ## Reglas que no se negocian

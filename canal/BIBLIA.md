@@ -164,6 +164,11 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
   - Banner (2560×1440): paisaje de crayón con el nombre y el lema "Una crónica por cada Pokémon" / "One chronicle for every Pokémon".
 - **Nunca** poner "Poké" delante ni imitar la tipografía o los colores del logo oficial (existió una serie oficial llamada "Pokémon Chronicles").
 
+## 13 bis. Calendario de publicación
+
+- 2 vídeos por semana en cada canal: **inglés domingo y miércoles a las 20:00**, **español lunes y jueves a las 23:00** (hora de España).
+- Detalle, motivos, reserva de vídeos y fechas: `canal/CALENDARIO.md`.
+
 ## 14. Riesgos a vigilar
 
 - **Política de contenido "no auténtico" de YouTube**: hay que evitar los vídeos repetitivos o de poco valor. El valor lo aportan un buen guion, un estilo propio y una revisión de calidad.
