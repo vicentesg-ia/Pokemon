@@ -1,0 +1,59 @@
+# Crónicas del Entrenador / Trainer Chronicles
+
+Sistema de producción de dos canales de YouTube con los mismos vídeos:
+- **Crónicas del Entrenador**, en español latino neutro;
+- **Trainer Chronicles**, en inglés americano.
+
+Hay **un vídeo por Pokémon, en orden de Pokédex**, de 5 a 15 minutos. El usuario es **Vicente**: háblale en español, paso a paso, y pídele aprobación en cada fase.
+
+**Lee siempre primero `canal/BIBLIA.md`.** Ahí están todas las decisiones del canal. El estilo visual está en `canal/ESTILO_VISUAL.md`.
+
+## Cómo se trabaja
+Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon en `videos/PLAN.md` y sigue las fases en orden, con una skill por fase:
+
+| Fase | Skill | Qué sale | Herramienta |
+|---|---|---|---|
+| 1. Ficha | `investigacion` | `videos/<NNN>-<nombre>/ficha.md` | WebSearch, PokeAPI, PriceCharting, pokemontcg.io |
+| 2. Guion | `guion` | `guion.md` (ES + EN); **se pega entero en el chat** | — |
+| 3. Títulos y miniaturas | `titulos-miniaturas` | 3 + 3 opciones; Vicente elige | Higgsfield |
+| 4. Ilustraciones | `ilustraciones` | Unas 23-25 de crayón (estilo C) | Higgsfield (Nano Banana 2) |
+| 5. Clips realistas | `clips-realistas` | 3 clips largos con acción completa | Higgsfield (MAGI-2) |
+| 6. Audio | `audio` | Voz ES (Mario) y EN (Christian), música y efectos | ElevenLabs |
+| 7. Montaje | `montaje` | MP4 ES y EN, subtítulos y descripciones | Remotion |
+| 8. Revisión | agente `revisor` | Informe de calidad | Subagente con ojos nuevos |
+| 9. Publicación | — | La hace Vicente | YouTube |
+
+**Reglas del proceso:**
+- **No pases de fase sin la aprobación explícita de Vicente.** Al acabar cada fase, enséñale el resultado (texto en el chat; imágenes y audio con `SendUserFile`) y espera.
+- Actualiza `videos/<NNN>/estado.md` (fase, fecha, notas y créditos gastados) y el estado en `videos/PLAN.md`: ⬜ → 🔎 → ✍️ → 🎨 → 👀 → ✅.
+- Tras el render, lanza **siempre** el agente `revisor` y corrige lo grave antes de enviar el vídeo.
+- Los renders largos van en segundo plano. **Avisa a Vicente con una notificación push** cuando el vídeo esté listo.
+
+## Reglas que no se negocian
+- **Créditos:** no compres créditos ni cambies de plan en Higgsfield ni en ElevenLabs. Estima antes de generar. Si no llegan, avisa.
+- **Sin personas** en ilustraciones ni clips (ni niños, ni entrenadores, ni manos): solo Pokémon, paisajes, objetos, sombras, huellas y luz.
+- **Cartas: siempre fotos reales** de internet, nunca generadas con IA. Comprueba la edición (1ª edición o ilimitada) antes de usar una foto.
+- **Precios:**
+  - ES en euros con el símbolo pegado ("700.000€"); los récords en dólares, con la conversión ("809.943$ ≈ 700.000€");
+  - EN en dólares ("$809,943");
+  - las miniaturas y los títulos en ES, siempre en euros.
+- **Títulos:** `<Nombre>: <gancho> · Nº <NNN>` (EN: `· No. <NNN>`), nunca con "#".
+- **Humor sutil**, de fan adulto: sin chistes de meme.
+- **Música original**, nunca la oficial de Pokémon (Content ID).
+- **Datos dudosos** (marcados ⚠️ en la ficha): no se presentan como seguros.
+- En ES, **no cites títulos de episodios del doblaje latino** sin confirmarlos.
+
+## Pendientes que hay que recordar a Vicente
+- **Audio, opción A → B:** ahora la voz se genera con 1 toma por escena. Cuando el canal tenga tracción, recuérdale pasar a varias tomas y elegir la mejor.
+- Logo del canal y comprobación de los nombres en YouTube (ver "Pendiente de definir" en la biblia).
+
+## Entorno
+- Es un contenedor en la nube.
+  - Remotion usa el Chromium de Playwright (`remotion/remotion.config.ts`).
+  - Las dependencias se instalan con el script de preparación del entorno; si faltan, `cd remotion && npm ci`.
+- Bulbapedia, WikiDex, Cardmarket, PSA y 130point bloquean las descargas automáticas. Las alternativas están en la skill `investigacion`. Para las ventas de 130point, pide a Vicente una captura.
+- Los resultados de Higgsfield se descargan de `d8j0ntlcm91z4.cloudfront.net`.
+- Los enlaces de audio de ElevenLabs caducan a las 3 horas: descarga enseguida.
+- `videos/*/render/` y `remotion/public/<video>/` no se suben a git porque pesan mucho.
+- Las bibliotecas reutilizables están en `assets/fondos/` y `assets/audio/`. Míralas antes de generar nada.
+- Trabaja en la rama que indique la sesión. Cuando el vídeo esté aprobado, propón un PR a `main`.

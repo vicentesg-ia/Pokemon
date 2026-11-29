@@ -31,7 +31,8 @@ Requisito: `guion.md` aprobado. Lee BIBLIA §12 y `canal/ESTILO_VISUAL.md`.
    - Pide **hueco vacío a la izquierda** para el texto y "No text, no letters".
 2. **Descarga** las imágenes (cloudfront), redúcelas a 1920×1072 JPG en el scratchpad y **revísalas tú** con Read antes de seguir.
 3. **Texto**: edita la tabla `T` de `herramientas/miniaturas.js` (textos ES/EN, estilo `real` o `crayon`) y ejecuta
-   `node herramientas/miniaturas.js <carpeta-miniaturas>`. Las imágenes deben estar incrustadas como data URI; la ruta del scratchpad está en el script.
+   `node herramientas/miniaturas.js <miniaturas.json> <carpeta-miniaturas>`. El JSON (en el scratchpad) define cada miniatura: `{"r1": {"img": "r1.jpg", "style": "real", "es": ["LÍNEA 1", "LÍNEA 2", "PRECIO"], "en": [...]}}`, con `img` relativa al JSON. El script incrusta las imágenes como data URI.
+   Para la composición M4 (carta real + flecha + Pokémon), usa `node herramientas/miniatura-carta.js <fondo.jpg> <carta> <carpeta> <prefijo> "<precio_es>" "<precio_en>"`.
    - Estilo `real`: Anton blanco con contorno negro y la cifra en amarillo.
    - Estilo `crayon`: Cabin Sketch con trazo grueso, verde oscuro y rojo.
 4. **Revisa las 6 imágenes** (hoja de contactos) y corrige solapes antes de enseñarlas. Lección de #001: el texto no puede tapar al Pokémon ni el dibujo.
