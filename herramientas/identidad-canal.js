@@ -34,17 +34,28 @@ const filtros = `<svg width="0" height="0" style="position:absolute">
 <feComposite in="SourceGraphic" in2="holes" operator="in" result="tex"/>
 <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="1" seed="2" result="w"/><feDisplacementMap in="tex" in2="w" scale="2.5"/></filter></svg>`;
 
-// Perfil: YouTube lo recorta en círculo, así que el nombre va en un papel en el centro, lejos de los bordes.
-const perfilNombre = (c, bg) => `<div class="bg" style="background-image:url('${bg}')"></div>
-<div class="papel" style="left:50%;top:50%;translate:-50% -50%;transform:rotate(-4deg);padding:26px 34px 30px;text-align:center">
- <div class="crayon" style="font-size:${c.l2 ? 104 : 112}px">${c.l1}</div>
- ${c.l2 ? `<div class="mano" style="font-size:58px;line-height:1">${c.l2}</div>` : '<div style="height:10px"></div>'}
- <div class="crayon" style="font-size:${c.l2 ? 92 : 104}px;color:${C.verdeOscuro}">${c.l3}</div>
+// Perfil: YouTube lo recorta en círculo. El papel del cuaderno (ampliado) llena todo el cuadro,
+// un aro de crayón marca el borde del círculo y el texto ocupa el centro.
+const huella = (x, y, r) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(1.35)" fill="${C.verdeOscuro}" filter="url(#rough)" opacity=".85">
+ <ellipse cx="0" cy="6" rx="9" ry="11"/><ellipse cx="-11" cy="-11" rx="4" ry="7" transform="rotate(-25 -11 -11)"/>
+ <ellipse cx="0" cy="-15" rx="4" ry="7"/><ellipse cx="11" cy="-11" rx="4" ry="7" transform="rotate(25 11 -11)"/></g>`;
+const fondoCirculo = (bg) => `<div class="bg" style="background-image:url('${bg}');background-size:230%"></div>
+<svg width="800" height="800" style="position:absolute;inset:0">
+ <circle cx="400" cy="400" r="372" fill="none" stroke="${C.verdeOscuro}" stroke-width="16" filter="url(#rough)" opacity=".9"/>
+ <circle cx="400" cy="400" r="350" fill="none" stroke="${C.rojo}" stroke-width="5" stroke-dasharray="26 12" filter="url(#rough)" opacity=".8"/>
+ ${[[230, 620, 125], [312, 668, 108], [400, 688, 90], [488, 668, 72], [570, 620, 55]].map(([x, y, r]) => huella(x, y, r)).join('')}
+</svg>`;
+
+const perfilNombre = (c, bg) => `${fondoCirculo(bg)}
+<div style="position:absolute;left:0;right:0;top:${c.l2 ? 175 : 205}px;display:flex;flex-direction:column;align-items:center;transform:rotate(-4deg)">
+ <div class="crayon" style="font-size:${c.l2 ? 138 : 168}px">${c.l1}</div>
+ ${c.l2 ? `<div class="mano" style="font-size:72px;line-height:1">${c.l2}</div>` : '<div style="height:14px"></div>'}
+ <div class="crayon" style="font-size:${c.l2 ? 118 : 132}px;color:${C.verdeOscuro}">${c.l3}</div>
 </div>`;
 
-const perfilMono = (c, bg) => `<div class="bg" style="background-image:url('${bg}')"></div>
-<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;transform:rotate(-5deg)">
- <span class="crayon" style="font-size:400px">${c.mono[0]}</span><span class="crayon" style="font-size:400px;color:${C.verdeOscuro};margin-left:-10px">${c.mono[1]}</span>
+const perfilMono = (c, bg) => `${fondoCirculo(bg)}
+<div style="position:absolute;left:0;right:0;top:150px;display:flex;justify-content:center;transform:rotate(-5deg)">
+ <span class="crayon" style="font-size:380px">${c.mono[0]}</span><span class="crayon" style="font-size:380px;color:${C.verdeOscuro};margin-left:-10px">${c.mono[1]}</span>
 </div>`;
 
 // Banner: todo lo importante dentro de la zona segura central de 1546×423 (lo que se ve en el móvil).
