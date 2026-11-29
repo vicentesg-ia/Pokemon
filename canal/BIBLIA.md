@@ -109,6 +109,7 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 
 - **Música de fondo ambiental** por defecto: acompaña sin distraer.
 - **Música épica en las escenas top**: clips realistas, evoluciones, momentos espectaculares y récords de cartas.
+- **Volumen de la épica: 0,125** (en `remotion/src/Video.tsx`). En #001 sonaba a 0,16 y quedaba demasiado fuerte; Vicente pidió bajarla un par de puntos para los siguientes vídeos.
 - **Guiño a Pokémon:** composiciones **originales** que recuerden al ambiente de aventura (orquesta de fantasía, toques chiptune). **Nunca música oficial**: Content ID la detecta.
 - **Efectos de sonido: sí.** Pasos, viento, agua, hojas, ambiente y transiciones ("whoosh"). Sirven para dar vida a las ilustraciones animadas.
 - La música va por debajo de la voz: la voz siempre es lo que más se oye.

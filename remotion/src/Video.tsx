@@ -8,7 +8,8 @@ type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: nu
 type Escena = {id: string; musica: string; bloque?: boolean; shots: Shot[]; rotulo?: {tipo: string; at: number; relativo?: boolean; lado?: string; es: string[]; en: string[]}; sfx?: {src: string; at: number; relativo?: boolean; vol: number}[]; voz: Record<Lang, {src: string; dur: number}>};
 export type Plan = {raiz: string; fps: number; padding: number; escenas: Escena[]};
 
-const VOL = {voz: 1, ambiental: 0.09, epica: 0.16};
+// épica bajada de 0,16 a 0,125 (unos -2 dB) tras #001: Vicente la notó demasiado fuerte
+const VOL = {voz: 1, ambiental: 0.09, epica: 0.125};
 
 export const duracionEscena = (e: Escena, lang: Lang, plan: Plan) => Math.round((e.voz[lang].dur + plan.padding) * plan.fps);
 export const duracionTotal = (plan: Plan, lang: Lang) => plan.escenas.reduce((a, e) => a + duracionEscena(e, lang, plan), 0);

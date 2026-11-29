@@ -9,7 +9,7 @@
 | 5. Clips realistas | ✅ Aprobados | 2026-11-27 | 5 clips cortos + Rayo Solar de 10 s |
 | 6. Audio | ✅ Aprobado | 2026-11-27 | Voz ES (Mario) 9,1 min + EN 9,0 min, 2 músicas, 12 efectos |
 | 7. Montaje | ✅ Renderizado | 2026-11-27 | ES 9:18 · EN 9:14 · 1080p · -16 LUFS |
-| 8. Revisión | 👀 Pendiente de Vicente | 2026-11-27 | Revisor: 9 puntos corregidos y re-render (carta ilimitada, música, volumen EN…) |
+| 8. Revisión | ✅ Aprobado por Vicente | 2026-11-27 | Revisor: 9 puntos corregidos y re-render (carta ilimitada, música, volumen EN…) |
 | 9. Publicado | | | |
 
 ## Créditos gastados
@@ -22,4 +22,5 @@
 | 6. Audio | — | ~28.200 (incluye 9.000 de la voz de Jose descartada) |
 
 ## Notas
+- Aprobado el 2026-11-29. Única nota: la música épica sonaba demasiado fuerte; se baja unos 2 dB para los próximos vídeos (este se queda como está).
 - Primer vídeo del canal: sirve también para probar y afinar todas las skills.
