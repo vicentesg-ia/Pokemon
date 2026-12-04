@@ -60,4 +60,7 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
      - Los números de los Pokémon en los rótulos van como "Nº 002" / "No. 002", nunca con "#".
 6. `python3 herramientas/subtitulos.py <video>` y escribe `publicacion/descripcion-ES.txt` y `-EN.txt` con capítulos (inicio de cada bloque), fuentes, aviso de contenido generado con IA y aviso de canal de fans.
 7. Revisa los MP4: duración, audio (ffprobe) y fotogramas sueltos. Después pasa a la fase 8 (agente `revisor`).
-8. Envía a Vicente el vídeo (o una versión comprimida si pesa mucho) y actualiza `estado.md` y `PLAN.md`.
+8. Envía a Vicente el vídeo y actualiza `estado.md` y `PLAN.md`.
+   - **Para revisar:** copia ligera en 720p (`-vf scale=1280:720 -crf 28`, unos 35 MB).
+   - **Para subir a YouTube (cuando lo apruebe):** se envía como **archivo adjunto en el chat** (`SendUserFile` con `display: "attach"`). El render original pesa unos 530-540 MB y **el límite de adjuntos es de 400 MB** (en #001 era de 500 MB). Recomprime en 1080p a tasa fija para que quepa siempre:
+     `ffmpeg -i <video>.mp4 -c:v libx264 -preset medium -b:v 4800k -maxrate 6000k -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart <video>-1080p.mp4` (unos 340 MB para 9,5 min; tarda unos 10 min por idioma, en segundo plano). YouTube recomprime todo lo que se sube, así que no se nota.
