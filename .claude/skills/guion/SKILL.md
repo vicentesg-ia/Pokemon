@@ -21,7 +21,26 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
    - EN: dólares, tal como vienen de la fuente.
    - ES: dólares convertidos a euros con el tipo de cambio del día, redondeados y con "unos". En las ventas récord se dicen las dos cifras.
    - Al principio del bloque de cartas va un rótulo con la **fecha de los precios**.
-5. **Terminología oficial de cada idioma:** movimientos, lugares, personajes (Ciudad Celeste / Cerulean City, Excavar / Dig). En ES no se citan títulos de episodios del anime si no están confirmados en el doblaje latino.
+5. **La promesa elegida en la ficha manda.** El guion existe para cumplir lo que prometen el título y la miniatura (BIBLIA §4, "Retención").
+6. **Terminología oficial de cada idioma:** movimientos, lugares, personajes (Ciudad Celeste / Cerulean City, Excavar / Dig). En ES no se citan títulos de episodios del anime si no están confirmados en el doblaje latino.
+
+## Reglas de retención (desde #002, BIBLIA §4)
+Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo que pasó Vicente).
+
+1. **Primeros 30 segundos = gancho + mapa del vídeo.**
+   - Arranca con el dato o la escena de la promesa.
+   - En 1-2 frases di qué va a ver el espectador y que lo más fuerte llega al final, por ejemplo: "hoy vamos a ver por qué lo diseñaron al revés, qué pasó con el de Ash… y al final, la historia completa de esa foto".
+   - Nada de presentaciones.
+2. **La primera promesa se cumple pronto.** En el **primer minuto** el espectador recibe una parte real de lo que prometen el título y la miniatura (el qué); el resto (el cómo, el porqué, el récord) se guarda para después.
+3. **Bucle abierto a mitad del vídeo.** Entre el 40 % y el 60 % del vídeo, una frase que recuerde lo que falta ("y lo de la foto, aún no lo he contado entero…"), para mantener el interés hasta el bloque de cartas.
+4. **Cada minuto necesita una razón para seguir:** un **giro**, una **sorpresa**, una **historia** o un **dato útil**. Si un minuto no tiene ninguno, se reescribe o se recorta.
+5. **Giros:** al menos uno por bloque, con un "pero…" o un "sin embargo…" que cambie lo que el espectador creía.
+6. **Claridad:** todo término de coleccionista o de juego (PSA 10, 1ª edición, shadowless, reverse holo, VGC, competitivo…) se explica en una frase corta **la primera vez** que sale. Mucha gente no colecciona cartas.
+7. **Sin resumen final.** Prohibido "en resumen", "para terminar", "en conclusión", "y eso es todo" o similares: le dicen al espectador que puede irse.
+8. **El cierre crea una necesidad nueva.**
+   - El adelanto del siguiente Pokémon es una **pregunta abierta concreta** que solo se resuelve en su vídeo ("…y su evolución esconde una carta que casi nadie sabe que existe"), no "el próximo es Ivysaur".
+   - Después, la llamada a suscribirse, en una frase.
+9. **Lo mejor, al final, pero anunciado.** La carta o la venta más espectacular se queda para el final del bloque de cartas, y se ha anunciado en el gancho.
 
 ## Reglas de estilo (narrador, BIBLIA §8)
 - **Visuales sin personas:** nada de niños ni jugadores; las escenas se centran en Pokémon (BIBLIA §5).
@@ -52,7 +71,7 @@ Cada bloque lleva un título con el tiempo aproximado, y dentro van las **escena
 - **Rótulo:** ES "…" / EN "…" (solo si hay un dato clave)
 - **Sonido:** música (ambiental / épica / tensión) y efectos (pasos, viento, whoosh…)
 
-**ES:** texto que dice Jose.
+**ES:** texto que dice Mario.
 
 **EN:** texto que dice Christian.
 ```
@@ -68,7 +87,17 @@ Tipos de visual:
 - `CARTA`: foto real de la carta, con la animación de cartas de Remotion. **Nunca se genera con IA.**
 - `GRAFICO`: rótulo o gráfico animado en Remotion (ficha, comparativa de precios…).
 
-Al final del guion va un **resumen de producción**:
+Al final del guion van:
+
+**Mapa minuto a minuto** (obligatorio):
+| Minuto | Escenas | Razón para seguir (giro / sorpresa / historia / dato útil) | Promesa o bucle abierto |
+|---|---|---|---|
+| 0:00-0:30 | 1.1-1.2 | … | Gancho + mapa del vídeo |
+| 0:30-1:30 | … | … | Primera parte de la promesa cumplida |
+| … | … | … | … |
+Si alguna fila queda vacía, reescribe ese tramo antes de enseñar el guion.
+
+Un **resumen de producción**:
 - lista de ilustraciones nuevas, indicando cuáles se pueden reutilizar;
 - lista de clips realistas;
 - lista de cartas, con la URL de la imagen real (de la ficha);
@@ -76,5 +105,5 @@ Al final del guion va un **resumen de producción**:
 
 ## Al terminar
 1. Guarda el guion, actualiza `estado.md` y haz commit y push.
-2. **Pega el guion completo en la conversación** (ES y EN, con todas las escenas), además de dejarlo en GitHub: Vicente lo revisa en el propio chat. Antes del guion, pon un resumen corto: duración, coste estimado de producción y los puntos en los que necesitas su opinión.
+2. **Pega el guion completo en la conversación** (ES y EN, con todas las escenas), además de dejarlo en GitHub: Vicente lo revisa en el propio chat. Antes del guion, pon un resumen corto: duración, la promesa que cumple, coste estimado de producción y los puntos en los que necesitas su opinión. Pega también el mapa minuto a minuto.
 3. **Para y espera la aprobación.** Cuando la dé, marca `Estado: ✅ aprobado` y ofrece pasar a títulos y miniaturas.

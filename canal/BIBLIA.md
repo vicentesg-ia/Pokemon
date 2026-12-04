@@ -41,6 +41,17 @@ Los últimos minutos se dedican a sus **cartas más famosas y más caras** del m
 | 6 | Las cartas | Cartas más icónicas y más caras, precios actuales | 20% |
 | 7 | Cierre | Conclusión + adelanto del siguiente Pokémon + llamada a suscribirse | 5% |
 
+### Packaging primero y retención (desde #002)
+- **Packaging primero:** la promesa (título + concepto de miniatura) se elige al terminar la ficha, antes del guion. El guion se escribe para cumplirla.
+- **Primeros 30 s:** gancho + mapa del vídeo (qué va a ver y que lo mejor llega al final).
+- **Primer minuto:** se cumple ya una parte real de la promesa.
+- **A mitad del vídeo:** un bucle abierto que recuerda lo que falta.
+- **Cada minuto** tiene una razón para seguir: giro, sorpresa, historia o dato útil. El guion lleva un mapa minuto a minuto.
+- **Al menos un giro por bloque** ("pero…", "sin embargo…").
+- **Términos técnicos explicados** la primera vez (PSA 10, 1ª edición…).
+- **Sin resumen final.** El cierre crea una necesidad nueva con una pregunta abierta sobre el siguiente Pokémon.
+- Origen: lecciones de un creador de vídeos largos que pasó Vicente (bloques de packaging y retención).
+
 **Regla:** los pesos son orientativos. En cada Pokémon hay que valorar qué bloque tiene más interés y repartir el tiempo según eso. Un Pokémon muy popular puede dedicar mucho más a "por qué el fandom lo adora". Otro con poca historia puede saltarse o reducir bloques.
 
 ## 5. Estilo visual
@@ -146,6 +157,12 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
   - **1 mixta**, con Pokémon realista y elementos o texto en crayón, o mitad crayón y mitad realista.
 - **Texto:** de 2 a 4 palabras muy grandes que provoquen curiosidad ("¿POR QUÉ ES TAN CARO?", "EL ORIGEN SECRETO").
 - Cada miniatura se hace **en los dos idiomas**: misma imagen, texto traducido o adaptado.
+
+### Título + miniatura = una sola promesa (desde #002)
+- **Se complementan, nunca se solapan:** el texto de la miniatura no repite el título. En #001 los dos decían "700.000€": es el error que hay que evitar.
+- **Curiosidad y contraste, no descripción.** La promesa tiene que ser honesta y cumplirse en el vídeo.
+- **Pocos elementos** y comprobación a 320×180 (tamaño en el móvil).
+- **"Probar y comparar":** se suben 2-3 miniaturas por vídeo a la prueba A/B de YouTube y se apunta cuál gana en cada revisión periódica.
 
 ### Títulos
 - **Formato fijo: `<Nombre>: <gancho> · Nº <NNN>`** (EN: `· No. <NNN>`). El nombre del Pokémon va siempre primero y el número de Pokédex al final con "Nº", **nunca con "#"**, para que YouTube no lo convierta en un hashtag que saque al espectador del vídeo. Ejemplo: "Bulbasaur: una foto suya se vendió por 700.000€ · Nº 001".

@@ -22,7 +22,15 @@ Lee también `canal/BIBLIA.md` y `canal/ESTILO_VISUAL.md`.
    - no hay texto de IA mal escrito en las imágenes;
    - el Pokémon es fiel a su diseño.
 6. **Audio**: los niveles con `ffmpeg -af volumedetect` por tramos (la voz por encima de la música) y que no haya silencios largos inesperados.
-7. **Publicación**: los `.srt` cubren todo el vídeo y no se solapan; la descripción tiene capítulos que empiezan en 0:00, fuentes y el aviso de contenido con IA.
+7. **Packaging y retención** (reglas de las skills `guion` y `titulos-miniaturas`):
+   - el texto de la miniatura elegida no repite el título;
+   - el gancho y el mapa del vídeo están en los primeros 30 s;
+   - parte de la promesa se cumple en el primer minuto;
+   - hay un bucle abierto a mitad del vídeo;
+   - el mapa minuto a minuto del guion no tiene tramos vacíos;
+   - los términos técnicos se explican la primera vez;
+   - el cierre no tiene frases de resumen ("en resumen", "para terminar") y termina con una pregunta abierta sobre el siguiente Pokémon.
+8. **Publicación**: los `.srt` cubren todo el vídeo y no se solapan; la descripción tiene capítulos que empiezan en 0:00, fuentes y el aviso de contenido con IA.
 
 ## Formato del informe
 - **Veredicto**: ✅ Listo para publicar / ⚠️ Publicable con cambios menores / ❌ Necesita cambios.

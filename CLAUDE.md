@@ -13,8 +13,8 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 
 | Fase | Skill | Qué sale | Herramienta |
 |---|---|---|---|
-| 1. Ficha | `investigacion` | `videos/<NNN>-<nombre>/ficha.md` | WebSearch, PokeAPI, PriceCharting, pokemontcg.io |
-| 2. Guion | `guion` | `guion.md` (ES + EN); **se pega entero en el chat** | — |
+| 1. Ficha | `investigacion` | `videos/<NNN>-<nombre>/ficha.md` + 3 ideas de promesa (título + miniatura); Vicente elige una | WebSearch, PokeAPI, PriceCharting, pokemontcg.io |
+| 2. Guion | `guion` | `guion.md` (ES + EN) que cumple la promesa, con mapa minuto a minuto; **se pega entero en el chat** | — |
 | 3. Títulos y miniaturas | `titulos-miniaturas` | 3 + 3 opciones; Vicente elige | Higgsfield |
 | 4. Ilustraciones | `ilustraciones` | Unas 23-25 de crayón (estilo C) | Higgsfield (Nano Banana 2) |
 | 5. Clips realistas | `clips-realistas` | 3 clips largos con acción completa | Higgsfield (MAGI-2) |

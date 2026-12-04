@@ -31,6 +31,7 @@ Mira en `canal/CALENDARIO.md` qué vídeos se han publicado desde la última rev
    - Estadísticas → **Audiencia**: "Cuándo están conectados tus espectadores" y "Principales países";
    - Estadísticas → **Contenido**: "Cómo encuentran tus vídeos los espectadores" (fuentes de tráfico).
 4. **Comentarios:** que copie o capture los más interesantes (preguntas, críticas, peticiones de Pokémon).
+5. **Probar y comparar:** captura del resultado de la prueba de miniaturas de cada vídeo nuevo (Studio → el vídeo → la miniatura → "Probar y comparar").
 
 Dile que vaya mandando según lo tenga. No hace falta todo para empezar.
 
@@ -63,7 +64,10 @@ Presenta a Vicente en el chat:
    - qué cambiar: guion, miniatura, título, ritmo, duración, horario o temas;
    - en qué skill o documento;
    - cuánto cuesta en créditos o en trabajo.
-5. **Pruebas A/B posibles**, por ejemplo: dos estilos de miniatura alternos, o la función "Probar y comparar" de YouTube para miniaturas.
+5. **Pruebas A/B:**
+   - Pide a Vicente el resultado de "Probar y comparar" de cada vídeo: qué miniatura ganó y con qué porcentaje de tiempo de visualización.
+   - Apúntalo y busca patrones: carta frente a Pokémon solo, texto con cifra frente a pregunta, realista frente a mixta.
+   - Cuando un patrón se repita en 3 o más vídeos, propón convertirlo en regla de la skill `titulos-miniaturas`.
 
 **Vicente decide.** No cambies nada sin su aprobación.
 

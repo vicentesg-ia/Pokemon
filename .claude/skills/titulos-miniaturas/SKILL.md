@@ -6,6 +6,7 @@ description: Fase 3 de producción del canal Crónicas del Entrenador / Trainer 
 # Fase 3: títulos y miniaturas
 
 Requisito: `guion.md` aprobado. Lee BIBLIA §12 y `canal/ESTILO_VISUAL.md`.
+**Parte de la promesa elegida en la ficha** (sección "Ideas de promesa"): aquí se afina y se generan las imágenes, pero la idea ya está decidida.
 
 ## Títulos
 - **Formato obligatorio: `<Nombre>: <gancho> · Nº <NNN>`** (EN `· No. <NNN>`), con el nombre como primera palabra. **Nunca "#"**, para que no se convierta en hashtag (BIBLIA §12).
@@ -13,6 +14,21 @@ Requisito: `guion.md` aprobado. Lee BIBLIA §12 y `canal/ESTILO_VISUAL.md`.
 - Ganchos que funcionan: la cifra más llamativa (precio récord), el misterio del Pokémon y la historia emocional.
 - Hasta unos 70 caracteres. Sin clickbait falso: todo lo que promete el título tiene que estar en el vídeo.
 - **No** usar "Pokémon" como marca del canal, pero sí se puede nombrar al Pokémon y a la franquicia en el título.
+
+## Reglas de packaging (desde #002)
+Basadas en las lecciones que pasó Vicente. El packaging es una **promesa**, no una descripción.
+
+1. **Título y miniatura se complementan, nunca se solapan.**
+   - El texto de la miniatura **no repite** ninguna cifra ni idea del título: añade lo que falta.
+   - Juntos cuentan la historia. Ejemplo:
+     - ❌ título "Bulbasaur: una foto suya se vendió por 700.000€" + miniatura "700.000€" (el error de #001);
+     - ✅ título "Bulbasaur: la foto más cara de la historia de Pokémon" + miniatura con la carta y "700.000€".
+2. **Curiosidad, no descripción.** "Bulbasaur: historia y cartas" describe. "Bulbasaur: el nº 1 que casi nadie elige" crea una tensión que el cerebro quiere resolver.
+3. **Contraste.** Lo que rompe lo esperado engancha: algo barato que vale una fortuna, algo famoso que nadie elige, un dato que contradice lo que todo el mundo cree.
+   - Con moderación: no más de 1 de cada 3 títulos con "nadie", "secreto" o "la verdad".
+4. **Promesa alcanzable.** Todo lo que se promete se cumple en el vídeo, y la primera parte en el primer minuto (skill `guion`).
+5. **Pocos elementos:** Pokémon + 1 objeto (carta o elemento clave) + flecha o señal + 2-4 palabras. Nada más.
+6. **Comprobación en móvil:** cada miniatura se mira también a **320×180**, el tamaño real en el móvil. Si el texto no se lee de un vistazo o el Pokémon no se reconoce, se simplifica.
 
 ## Miniaturas
 - **3 opciones:** 2 **realistas** y 1 **mixta** (mitad dibujo en crayón y mitad realista, con texto en crayón).
@@ -36,5 +52,11 @@ Requisito: `guion.md` aprobado. Lee BIBLIA §12 y `canal/ESTILO_VISUAL.md`.
    - Estilo `real`: Anton blanco con contorno negro y la cifra en amarillo.
    - Estilo `crayon`: Cabin Sketch con trazo grueso, verde oscuro y rojo.
 4. **Revisa las 6 imágenes** (hoja de contactos) y corrige solapes antes de enseñarlas. Lección de #001: el texto no puede tapar al Pokémon ni el dibujo.
+   - Haz también una **hoja a 320×180** (`ffmpeg ... -vf scale=320:180`) y mírala con Read. Si algo no se lee, simplifica.
+   - Comprueba cada pareja título-miniatura con la regla 1 (sin solapes).
 5. Guarda los JPG en `videos/<NNN>/miniaturas/` (no subas los PNG base, que pesan mucho: apunta los job_id) y escribe `titulos-miniaturas.md`.
-6. Presenta los títulos en una tabla y **envía las miniaturas como archivos** al chat. Vicente elige. Apunta la elección y marca la fase como ✅.
+6. Presenta los títulos en una tabla, con la miniatura con la que hace pareja cada uno, y **envía las miniaturas como archivos** al chat. Vicente elige el título y la miniatura principal. Apunta la elección y marca la fase como ✅.
+7. **Probar y comparar:** además de la principal, Vicente sube a YouTube **2-3 miniaturas** en "Probar y comparar" (Studio → el vídeo → Miniatura → "Probar y comparar"). YouTube las enseña a distintas personas y se queda con la que más tiempo de visualización consigue.
+   - Las variantes tienen que encajar todas con el título elegido (sin solapes).
+   - Dale los archivos y recuérdaselo en la guía de subida.
+   - El resultado se apunta en la revisión periódica (skill `analisis-canal`).
