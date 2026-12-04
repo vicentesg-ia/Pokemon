@@ -5,10 +5,10 @@
 | 1. Ficha | ✅ Aprobada | 2026-12-04 | Título P2 + miniatura P1. Ventas confirmadas con 130point |
 | 2. Guion | ✅ Aprobado | 2026-12-04 | ES ~10 min, EN ~9,5 min · 1 € ≈ 1,09 $ (repasar antes de la voz) |
 | 3. Títulos y miniaturas | ✅ Elegidos | 2026-12-04 | T3 ("13.800€ más cara en 5 días") + M2 con "×55" |
-| 4. Ilustraciones | 👀 Pendiente de aprobación | 2026-12-04 | 23 ilustraciones 2k; 4 regeneradas; calendario de 6.8a retocado a mano |
+| 4. Ilustraciones | ✅ Aprobadas | 2026-12-04 | 23 ilustraciones 2k; 4 regeneradas; calendario de 6.8a retocado a mano |
 | 5. Clips realistas | ✅ Aprobados | 2026-12-04 | 3 clips de una toma (10 + 15 + 10 s). Vicente: el 4.2 es flojo y lento; en los próximos vídeos, un combate contra un rival |
-| 6. Audio | 👀 Pendiente de aprobación | 2026-12-04 | Mario ES 9,3 min · Christian EN 9,4 min · música reutilizada · 11 efectos nuevos |
-| 7. Montaje | | | |
+| 6. Audio | ✅ Aprobado | 2026-12-04 | PSA corregido en 6.2 y 6.8 ("pe ese á,") · Mario ES 9,3 min · Christian EN 9,4 min · música reutilizada · 11 efectos nuevos |
+| 7. Montaje | ⏳ Renderizando | 2026-12-04 | ES 9:34 · EN 9:39 · 5 gráficos nuevos y escena de récord configurable |
 | 8. Revisión | | | |
 | 9. Publicado | | | EN: mié 9-12-2026 20:00 · ES: jue 10-12-2026 23:00 (hora de España) |
 
