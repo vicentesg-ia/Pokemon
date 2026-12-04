@@ -1,6 +1,6 @@
 # Guion · #002 Ivysaur
 
-> **Estado: pendiente de aprobación** · Escrito el 2026-12-04
+> **Estado: ✅ aprobado por Vicente el 2026-12-04** (cambio: bucle abierto de 5.3 con "+15.000 $ en 5 días") · Escrito el 2026-12-04
 > Tipo de cambio usado: **1 € ≈ 1,09 $** ([Banque de France](https://www.banque-france.fr/en/statistics/rates-and-prices/exchange-rates-daily-parities-2026-12-01), 01-12-2026: 1,0907). ⚠️ Repasar antes de grabar la voz.
 > Duración estimada: **ES ~10 min** (~1.520 palabras) · **EN ~9,5 min** (~1.410 palabras). La música, las pausas y los clips añaden ~30 s.
 > **Promesa:** "Ivysaur: su carta subió un 5.000% en 3 años · Nº 002" + miniatura con la carta real en su funda PSA y el Ivysaur aplastado en crayón saliendo de ella ("×55").
