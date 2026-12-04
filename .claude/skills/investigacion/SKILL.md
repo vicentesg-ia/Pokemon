@@ -67,6 +67,10 @@ Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o 
 Con los datos, propón:
 - **Ángulo del vídeo:** la idea central que hace interesante a este Pokémon, en una frase.
 - **Gancho inicial:** 2-3 opciones para los primeros 30 segundos.
+- **3 ideas de promesa (packaging primero):** antes del guion se decide qué promete el vídeo. Cada idea es **título + concepto de miniatura** que se complementan sin repetirse (ver la skill `titulos-miniaturas`).
+  - Ejemplo: título "Bulbasaur: la foto más cara de la historia de Pokémon" y en la miniatura la carta real con "700.000€".
+  - Tienen que generar curiosidad y no describir, y la promesa se tiene que poder cumplir con los datos de la ficha.
+  - Vicente elige una. El guion se escribe para cumplirla, y la fase 3 parte de ella (allí se generan las imágenes y se afinan los textos).
 - **Reparto de bloques:** ajusta los pesos de la estructura base (BIBLIA §4) a este Pokémon y justifícalo en una línea.
 - **Duración estimada:** entre 5 y 15 minutos o más, según cuánto dé de sí.
 - **Momentos para clips realistas:** 1-2 candidatos (un clip de 5-10 s y otro de 10-15 s).
@@ -85,6 +89,13 @@ Con los datos, propón:
 ## Ganchos propuestos
 1. …
 2. …
+
+## Ideas de promesa (título + miniatura)
+| # | Título ES / EN | Miniatura (imagen + texto ES / EN) | Qué promete y dónde se cumple en el vídeo |
+|---|---|---|---|
+| P1 | … | … | … |
+| P2 | … | … | … |
+| P3 | … | … | … |
 
 ## Datos básicos
 | Campo | Valor | Fuente |
@@ -117,8 +128,8 @@ Duración estimada: <min>
 ## Al terminar
 
 1. Guarda `ficha.md`, actualiza `estado.md` ("Ficha lista, pendiente de aprobación") y haz commit y push.
-2. Presenta a Vicente **un resumen corto en el chat**: ángulo, ganchos, 3-4 datos estrella, cartas top con precio, duración y dudas. Incluye el enlace a la ficha. No pegues la ficha entera.
-3. **Para y espera la aprobación.** Aplica sus correcciones a la ficha. Cuando la apruebe, márcala como `Estado: aprobada` en la cabecera y en `estado.md`, y ofrece pasar al guion.
+2. Presenta a Vicente **un resumen corto en el chat**: ángulo, ganchos, **las 3 ideas de promesa (para que elija una)**, 3-4 datos estrella, cartas top con precio, duración y dudas. Incluye el enlace a la ficha. No pegues la ficha entera.
+3. **Para y espera la aprobación.** Aplica sus correcciones a la ficha. Cuando la apruebe, márcala como `Estado: aprobada` en la cabecera y en `estado.md`, **apunta la promesa elegida** en la ficha y ofrece pasar al guion.
 
 ## Plantilla de `estado.md`
 
