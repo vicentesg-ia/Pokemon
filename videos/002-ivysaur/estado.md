@@ -2,7 +2,7 @@
 
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
-| 1. Ficha | ⏳ Lista, pendiente de aprobación | 2026-12-04 | 3 promesas (recomendada P1: "existió antes que Bulbasaur"). Pendiente captura de 130point |
+| 1. Ficha | ⏳ Promesa elegida, pendiente de aprobación final | 2026-12-04 | Título P2 + miniatura P1. Ventas confirmadas con 130point |
 | 2. Guion | | | |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |

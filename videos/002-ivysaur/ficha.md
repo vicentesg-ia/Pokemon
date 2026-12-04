@@ -2,6 +2,8 @@
 
 > **Estado: pendiente de aprobación** · Investigado el 2026-12-04
 >
+> **Promesa elegida por Vicente (04-12-2026): título de P2 + miniatura de P1.** Las cartas son el hilo conductor; la historia del Pokémon y el fandom explican por qué la carta vale lo que vale.
+>
 > ⚠️ Bulbapedia, WikiDex, Cardmarket y PSA siguen bloqueando el acceso automático. Los datos de juego salen de PokeAPI; el resto, de búsquedas web (que resumen Bulbapedia, Serebii, SmashWiki…) y de PriceCharting. Lo que depende de una sola fuente no oficial va marcado con ⚠️.
 
 ## Ángulo del vídeo
@@ -104,30 +106,39 @@ No he encontrado ninguna promo japonesa "de concurso" de Ivysaur del nivel del S
 **Dato curioso:** la Legendary Collection reverse holo de Ivysaur (26.392 $ en PSA 10) vale hoy **más que la de Bulbasaur** (16.727 $ en #001). El "olvidado" gana a su preevolución.
 
 ### Ventas récord y subida de 2026
+> ✅ **Confirmadas con 130point** (captura de Vicente, 04-12-2026, guardada en `cartas/130point-lc47-psa10-2026-12-04.webp`): 21 ventas de la LC #47 reverse holo PSA 10.
+
 | Carta | Grado | Precio | Dónde | Fecha | Fuente |
 |---|---|---|---|---|---|
-| ⭐ Legendary Collection #47 reverse holo | PSA 10 | **39.999 $** | eBay | 24-09-2026 | PriceCharting (ventas de eBay) ⚠️ |
-| Legendary Collection #47 reverse holo | PSA 10 | **30.400 $** | eBay | 05-10-2026 | PriceCharting ⚠️ |
-| Legendary Collection #47 reverse holo | PSA 10 | 25.000 $ | eBay | 19-09-2026 | PriceCharting ⚠️ |
-| Legendary Collection #47 reverse holo | PSA 10 | 2.829 $ | **Goldin** | 12-01-2026 | PriceCharting ✅ casa de subastas |
-| Legendary Collection #47 reverse holo | PSA 10 | 1.290 $ | **Fanatics Collect** | 06-2025 | [Fanatics](https://www.fanaticscollect.com/weekly/e52beee0-3db8-11f0-a786-06f215cd87b9) ✅ |
+| ⭐ Legendary Collection #47 reverse holo | PSA 10 | **39.999 $** (precio fijo) — **récord** | eBay | 24-09-2026 | 130point ✅ |
+| Legendary Collection #47 reverse holo | PSA 10 | **30.400 $** (subasta, **66 pujas**) | eBay | 05-10-2026 | 130point ✅ |
+| Legendary Collection #47 reverse holo | PSA 10 | 27.600 $ (subasta, 24 pujas) | **Fanatics Collect** | 19-10-2026 | 130point ✅ |
+| Legendary Collection #47 reverse holo | PSA 10 | 25.000 $ (oferta aceptada; anunciada a 50.000 $) | eBay | 19-09-2026 | 130point ✅ |
+| Legendary Collection #47 reverse holo | PSA 10 | 24.600 $ ×2 · 20.400 $ · 10.200 $ (subastas) | Fanatics Collect | 2026 (fecha cortada en la captura) | 130point ✅ |
+| Legendary Collection #47 reverse holo | PSA 10 | 2.829 $ | Goldin | 12-01-2026 | PriceCharting |
+| Legendary Collection #47 reverse holo | PSA 10 | 1.290 $ | Fanatics Collect | 06-2025 | [Fanatics](https://www.fanaticscollect.com/weekly/e52beee0-3db8-11f0-a786-06f215cd87b9) |
 | Legendary Collection #47 reverse holo | PSA 10 | 550-565 $ | eBay | 2023 | PriceCharting, [PSA](https://www.psacard.com/auctionprices/tcg-cards/1999-pokemon-game/ivysaur/544065) |
-| Topps Chrome Tekno #2 | PSA 10 | **7.850 $** (precio fijo) | **Fanatics Collect** | 15-11-2026 | PriceCharting ✅ (en 10-2025 se vendió por 731 $ en Goldin) |
-| EX Crystal Guardians #34 reverse holo | PSA 10 | 6.200 $ | eBay | 27-10-2026 | PriceCharting ⚠️ (en 12-2024 se vendió por 275 $) |
+| Topps Chrome Tekno #2 | PSA 10 | **7.850 $** (precio fijo) | Fanatics Collect | 15-11-2026 | PriceCharting (en 10-2025, 731 $ en Goldin) |
+| EX Crystal Guardians #34 reverse holo | PSA 10 | 6.200 $ | eBay | 27-10-2026 | PriceCharting ⚠️ (en 12-2024, 275 $) |
 | Base Set #30 1ª edición | PSA 10 | 2.750 $ | eBay | 29-11-2026 | PriceCharting |
 
-⚠️ **Lo que hay que verificar:** las ventas de 25.000-39.999 $ son de eBay y solo las he visto en PriceCharting. En eBay a veces sale como "vendida" una oferta aceptada por debajo del precio anunciado, o compras que luego no se pagan. Según las reglas (#001), una venta solo se da por buena si sale en PSA Auction Prices, en una casa de subastas o en dos fuentes independientes. **Vicente: ¿puedes buscar "Ivysaur Legendary Collection reverse PSA 10" en 130point y mandarme una captura?** Si no se confirma, el récord "seguro" es el de Goldin (2.829 $, enero de 2026) y la historia sigue funcionando con el Tekno de Fanatics (731 $ → 7.850 $).
+**Cifras para el guion** (1 € ≈ 1,15 $, se fija el día del guion):
+- De **550 $ (marzo de 2023)** a **30.400 $ en subasta con 66 pujas (octubre de 2026)**: ×55, **+5.400 %** en tres años y medio. Es la base del título: la subasta con muchas pujas es más sólida que un precio fijo.
+- Récord: **39.999 $ ≈ 34.800 €** (×73). 30.400 $ ≈ 26.400 €.
+- Solo en 2026: de 2.829 $ en enero a 30.400 $ en octubre (×10 en nueve meses).
+- ⚠️ Posible reventa: en la captura, la de 25.000 $ (19-09) y la de 39.999 $ (24-09) parecen tener el mismo número de certificado PSA (41896728), es decir, alguien la habría comprado y revendido con 15.000 $ de beneficio en cinco días. Los números se leen muy pequeños: **no lo contamos** salvo que Vicente lo confirme abriendo las dos ventas.
+- **Contexto honesto:** la subida es de todas las reverse holo de Legendary Collection (Fanatics vendió tres PSA 10 del set por 1,34 millones — [ComicBook.com](https://comicbook.com/collectibles/news/3-psa-10-legendary-collection-pokemon-card-bangers-pull-in-nearly-1-4-million-at-auction/)). Ivysaur no se ha revalorizado solo: va en la ola del set. El guion lo explica (por qué ese brillo "fuegos artificiales" es tan escaso en PSA 10).
 
 ## Estructura propuesta
 | Bloque | Peso | Por qué |
 |---|---|---|
-| 1. Gancho | 5% | "El del medio fue el primero" (enlace con #001) |
-| 2. Presentación | 8% | ↓ Ficha rápida; mucho se comparte con Bulbasaur. Comparar estadísticas (318 → 405) |
-| 3. Diseño y origen | 22% | ↑ El corazón de la promesa P1: Capsule Monsters, el beta plano, Fushigidane → Fushigisou → Fushigibana, rana y rafflesia |
-| 4. Juegos, anime y películas | 25% | Nivel 16-32 como "la adolescencia" de la partida; el Jardín Misterioso; Shauna; Smash Bros. |
-| 5. Por qué el fandom lo adora | 12% | ↓ Poco material oficial: el síndrome del hermano del medio y su fama en Smash |
-| 6. Las cartas | 23% | ↑ La subida de 2026: de 550 $ a decenas de miles, el Tekno ×10, más cara que la de Bulbasaur |
-| 7. Cierre | 5% | Adelanto: Venusaur (y su forma Mega/Gigamax) |
+| 1. Gancho | 5% | La carta: 550 $ en 2023, 30.400 $ en 2026. "¿Cómo puede valer tanto el Pokémon del que nadie habla?" + mapa del vídeo |
+| 2. Presentación | 7% | Ficha rápida; comparar con Bulbasaur (318 → 405) |
+| 3. Diseño y origen | 20% | El del medio que llegó primero: Capsule Monsters, beta plano, Fushigidane → Fushigisou → Fushigibana. Es la miniatura |
+| 4. Juegos, anime y películas | 20% | Nivel 16-32, el Jardín Misterioso, Shauna, Smash Bros. |
+| 5. Fandom | 10% | Hermano del medio y fama en Smash. **Bucle abierto a mitad:** "y ahora, la carta" |
+| 6. Las cartas | 33% | ↑↑ El bloque principal: qué es una reverse holo "fuegos artificiales", por qué casi no hay PSA 10, la ola del set, las subastas de 2026 y el récord de 39.999 $; además 1ª edición, Tekno, y "más cara que la de Bulbasaur" |
+| 7. Cierre | 5% | Adelanto: Venusaur |
 
 **Duración estimada: 8-10 minutos.** Tiene menos material que Bulbasaur; mejor un vídeo apretado de ~9 min que estirarlo.
 
