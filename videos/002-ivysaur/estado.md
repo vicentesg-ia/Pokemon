@@ -3,7 +3,7 @@
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
 | 1. Ficha | ✅ Aprobada | 2026-12-04 | Título P2 + miniatura P1. Ventas confirmadas con 130point |
-| 2. Guion | | | |
+| 2. Guion | ⏳ Pendiente de aprobación | 2026-12-04 | ES ~10 min, EN ~9,5 min · 1 € ≈ 1,09 $ (repasar antes de la voz) |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
