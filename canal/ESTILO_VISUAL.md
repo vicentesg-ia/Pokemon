@@ -72,7 +72,7 @@ Es un vídeo vertical de unos 100 segundos sobre la línea evolutiva Squirtle �
 - **1 o 2 momentos por vídeo:** uno de 5 a 10 segundos y otro de 10 a 15 segundos.
 - Un clip realista sirve muy bien como **gancho de apertura** para retener al espectador.
 - Formato **16:9** (nuestros vídeos son horizontales), sin audio generado: el sonido lo pone ElevenLabs.
-- **Imitar el montaje rápido:** de cada clip generado de 5 segundos se sacan 2 o 3 planos cortos en Remotion. Un momento de 15 segundos necesita unos 3 a 5 clips generados.
+- **Una sola toma por clip:** MAGI-2 genera clips de 10 o 15 s en una sola generación; cada clip se pide entero con su duración (nunca en trozos de 5 s). En Remotion se puede cortar en 2-3 planos, pero la acción es continua.
 
 ## Costes en Higgsfield (consultados el 27-11-2026, clip de 5 s, 16:9, sin audio)
 
@@ -90,10 +90,10 @@ Se probó el mismo fotograma con MAGI-2 (1080p, 12,5 créditos) y con Seedance 2
 
 ### Flujo de cada clip
 1. **Fotograma inicial realista** con Nano Banana 2 (16:9, 2k, unos 1,5 créditos). Así se controla cómo se ve el Pokémon antes de animarlo.
-2. **Animación con MAGI-2** usando ese fotograma como `start_image`: 5 s, 16:9, `generate_audio: false`, 12,5 créditos.
+2. **Animación con MAGI-2** usando ese fotograma como `start_image`: el clip entero de una vez (10 o 15 s), 16:9, `generate_audio: false`, 2,5 créditos/s.
 3. **Montaje en Remotion:** de cada clip se sacan planos cortos de 0,5 a 3 s, como en la referencia.
 
-Coste aproximado de los momentos realistas de un vídeo (4-6 clips): **unos 55-85 créditos**.
+Coste aproximado de los momentos realistas de un vídeo (3 clips de 10-15 s): **unos 90-100 créditos**.
 
 ### Plantilla de prompt del fotograma realista
 ```
