@@ -23,7 +23,7 @@ Referencia completa: `videos/001-bulbasaur/audio/` (README, `textos.json`, `dura
 - Es una lista de `{"escena": "1.1", "nombre": "...", "es": "...", "en": "..."}`, una entrada por escena del guion, con el texto **ES/EN literal del guion**.
 - **ES**:
   - números y años **escritos en palabras** ("mil novecientos noventa y nueve", "setecientos mil euros");
-  - "PSA" se escribe "pe ese a";
+  - "PSA" se escribe "pe ese a". ⚠️ **Si detrás va una vocal o una palabra que no sea un número** ("pe ese a es…", "pe ese a lleva…"), la "a" se pierde y se pega a la siguiente: escribe **"pe ese á,"** (con tilde y coma). Error de #002 (escenas 6.2 y 6.8), que costó regenerarlas. Antes de generar, busca "pe ese a " y revisa la palabra siguiente;
   - los símbolos se leen en palabras: "809.943$" → "ochocientos nueve mil novecientos cuarenta y tres dólares".
   - Hazlo a mano: `num2words` no se instala en este entorno.
 - **EN**: las cifras pueden ir en dígitos, salvo los precios grandes, que van escritos en palabras para que los lea bien ("eight hundred nine thousand…").

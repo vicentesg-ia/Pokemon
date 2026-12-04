@@ -4,7 +4,7 @@ import {FiltrosCrayon, FuentesCrayon} from './estilo';
 import {Blanco, Clip, EscenaCarta, FondoCartas, EscenaRecord, Grafico, Ilustracion, Lang, Rotulo} from './componentes';
 
 // ---------- Tipos del plan (videos/<NNN>/montaje/plan.json + duraciones) ----------
-type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean};
+type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number};
 type Escena = {id: string; musica: string; bloque?: boolean; shots: Shot[]; rotulo?: {tipo: string; at: number; relativo?: boolean; lado?: string; es: string[]; en: string[]}; sfx?: {src: string; at: number; relativo?: boolean; vol: number}[]; voz: Record<Lang, {src: string; dur: number}>};
 export type Plan = {raiz: string; fps: number; padding: number; escenas: Escena[]};
 
@@ -39,12 +39,12 @@ const repartirShots = (shots: Shot[], total: number, fps: number) => {
 
 const RenderShot: React.FC<{s: Shot; lang: Lang}> = ({s, lang}) => {
 	if (s.tipo === 'ilu') return <Ilustracion src={`${RAIZ.v}/${s.src}`} mov={s.mov} particulas={s.particulas} />;
-	if (s.tipo === 'clip') return <Clip src={`${RAIZ.v}/${s.src}`} desde={s.desde} />;
+	if (s.tipo === 'clip') return <Clip src={`${RAIZ.v}/${s.src}`} desde={s.desde} vel={s.vel} />;
 	if (s.tipo === 'blanco') return <Blanco />;
 	if (s.tipo === 'grafico') return <ZoomLento><Grafico nombre={s.grafico!} lang={lang} /></ZoomLento>;
 	if (s.tipo === 'fondo-cartas') return <FondoCartas />;
 	if (s.tipo === 'carta') return <EscenaCarta lang={lang} cartas={s.cartas!.map((c) => `${RAIZ.v}/${c}`)} precio={s.precio} precioIzq={s.precio_izq} etiqueta={s.etiqueta} brillo={s.brillo} />;
-	if (s.tipo === 'record') return <EscenaRecord lang={lang} carta={`${RAIZ.v}/${s.carta}`} />;
+	if (s.tipo === 'record') return <EscenaRecord lang={lang} carta={`${RAIZ.v}/${s.carta}`} ventas={s.ventas} marcas={s.marcas} alto={s.alto} />;
 	return null;
 };
 
@@ -111,7 +111,7 @@ export const VideoCronica: React.FC<{plan: Plan; lang: Lang}> = ({plan, lang}) =
 				<Sequence key={`epica${i}`} from={Math.max(0, x.from - 10)} durationInFrames={x.dur + 25}>
 					<Audio
 						src={staticFile(`${plan.raiz}/musica/epica.mp3`)}
-						startFrom={i === 0 ? 0 : 20 * fps}
+						startFrom={i === 0 || x.dur > 36 * fps ? 0 : 20 * fps} // epica.mp3 dura ~58 s audibles: los tramos largos empiezan desde 0 (lección #002)
 						volume={(f) => VOL.epica * interpolate(f, [0, 15, x.dur + 5, x.dur + 25], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
 					/>
 				</Sequence>

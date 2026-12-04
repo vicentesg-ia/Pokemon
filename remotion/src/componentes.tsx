@@ -54,11 +54,11 @@ const Particulas: React.FC = () => {
 };
 
 // ---------- Clip realista ----------
-export const Clip: React.FC<{src: string; desde?: number}> = ({src, desde = 0}) => {
+export const Clip: React.FC<{src: string; desde?: number; vel?: number}> = ({src, desde = 0, vel = 1}) => {
 	const {fps} = useVideoConfig();
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
-			<OffthreadVideo src={staticFile(src)} startFrom={Math.round(desde * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+			<OffthreadVideo src={staticFile(src)} startFrom={Math.round(desde * fps)} playbackRate={vel} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
 		</AbsoluteFill>
 	);
 };
@@ -114,7 +114,7 @@ export const Rotulo: React.FC<{tipo: string; lineas: string[]; inicio: number; l
 	}
 	if (tipo === 'titular') {
 		return (
-			<div style={{...base, left: '50%', top: 90, translate: '-50% 0', padding: '18px 54px 26px', transform: 'rotate(-1.5deg)', textAlign: 'center'}}>
+			<div style={{...base, left: '50%', ...(lado === 'abajo' ? {bottom: 80} : {top: 90}), translate: '-50% 0', padding: '18px 54px 26px', transform: 'rotate(-1.5deg)', textAlign: 'center'}}>
 				{lineas.map((l, i) => (
 					<div key={i} style={{fontFamily: i === lineas.length - 1 ? FUENTE_CRAYON : FUENTE_MANO, fontWeight: 700, fontSize: i === lineas.length - 1 ? 104 : 46, color: i === lineas.length - 1 ? C.tinta : C.rojo, lineHeight: 1.05}}>{l}</div>
 				))}
@@ -176,7 +176,7 @@ export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: n
 				))}
 			</AbsoluteFill>
 			{visible ? (
-				<div style={{position: 'absolute', right: dos ? 'auto' : 170, left: dos ? '50%' : 'auto', top: dos ? 'auto' : 330, bottom: dos ? 60 : 'auto', translate: dos ? '-50% 0' : '0 0', background: C.papel, padding: '20px 50px 26px', filter: 'url(#rough)', transform: 'rotate(2deg)', clipPath, boxShadow: '10px 14px 0 rgba(0,0,0,0.35)', textAlign: 'center'}}>
+				<div style={{position: 'absolute', right: dos ? 'auto' : 170, left: dos ? '67%' : 'auto', top: dos ? 'auto' : 330, bottom: dos ? 60 : 'auto', translate: dos ? '-50% 0' : '0 0', background: C.papel, padding: '20px 50px 26px', filter: 'url(#rough)', transform: 'rotate(2deg)', clipPath, boxShadow: '10px 14px 0 rgba(0,0,0,0.35)', textAlign: 'center'}}>
 					<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: dos ? 96 : 150, color: C.rojo, lineHeight: 1, filter: 'url(#wax)'}}>{precio.exacto ? '' : '≈ '}{fmtPrecio(valor, lang, precio.moneda_es)}</div>
 					{lang === 'es' && precio.nota_es ? <div style={{fontFamily: FUENTE_MANO, fontSize: 52, color: C.tinta}}>{precio.nota_es}</div> : null}
 				</div>
@@ -189,21 +189,22 @@ export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: n
 };
 
 // ---------- Escena del récord (6.7): línea de tiempo de 3 ventas ----------
-export const EscenaRecord: React.FC<{lang: Lang; carta: string}> = ({lang, carta}) => {
+type VentaDef = {a: string; p: string; n?: string};
+export const EscenaRecord: React.FC<{lang: Lang; carta: string; ventas?: Record<Lang, VentaDef[]>; marcas?: number[]; alto?: number}> = ({lang, carta, ventas: vs, marcas: ms, alto}) => {
 	const {durationInFrames} = useVideoConfig();
-	const ventas: {a: string; p: string; n?: string}[] = lang === 'es'
+	const ventas: VentaDef[] = vs ? vs[lang] : lang === 'es'
 		? [{a: '2023 · PSA 9', p: '80.520$', n: '≈ 70.000€'}, {a: '2025 · PSA 9', p: '200.000$', n: '≈ 175.000€'}, {a: '2026 · PSA 8', p: '809.943$', n: '≈ 700.000€'}]
 		: [{a: '2023 · PSA 9', p: '$80,520'}, {a: '2025 · PSA 9', p: '$200,000'}, {a: '2026 · PSA 8', p: '$809,943'}];
-	const marcas = [0.08, 0.33, 0.72].map((x) => Math.round(x * durationInFrames));
+	const marcas = (ms ?? [0.08, 0.33, 0.72]).map((x) => Math.round(x * durationInFrames));
 	return (
 		<AbsoluteFill>
 			<FondoCartas />
 			<div style={{position: 'absolute', left: 170, top: 120}}>
-				<CartaImg src={carta} alto={840} delay={0} inclinacion={-5} />
+				<CartaImg src={carta} alto={alto ?? 840} delay={0} inclinacion={-5} />
 			</div>
 			<div style={{position: 'absolute', left: 820, top: 170, display: 'flex', flexDirection: 'column', gap: 44}}>
 				{ventas.map((v, i) => (
-					<Venta key={i} inicio={marcas[i]} anio={v.a} precio={v.p} nota={v.n} grande={i === 2} />
+					<Venta key={i} inicio={marcas[i]} anio={v.a} precio={v.p} nota={v.n} grande={i === ventas.length - 1} />
 				))}
 			</div>
 		</AbsoluteFill>
@@ -303,6 +304,124 @@ export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) 
 						</Trazo>
 					</div>
 				</AbsoluteFill>
+			</Papel>
+		);
+	}
+	if (nombre === 'stats002') {
+		const t = (x: number) => Math.round(x * d);
+		const barra = (n: string, v: number, ini: number, color: string) => {
+			const p = interpolate(useCurrentFrame(), [ini, ini + 25], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+			return (
+				<div style={{display: 'flex', alignItems: 'center', gap: 30}}>
+					<div style={{...grande, fontSize: 80, width: 420, textAlign: 'right', whiteSpace: 'nowrap'}}>{n}</div>
+					<div style={{width: 1000 * (v / 405) * p, height: 110, background: color, filter: 'url(#rough)', opacity: 0.9}} />
+					<div style={{...grande, fontSize: 96, color: C.rojo, opacity: p}}>{Math.round(v * p)}</div>
+				</div>
+			);
+		};
+		return (
+			<Papel>
+				<AbsoluteFill style={{alignItems: 'flex-start', justifyContent: 'center', flexDirection: 'column', gap: 60, paddingLeft: 120}}>
+					<Trazo inicio={t(0.03)} style={{...mano, fontSize: 64}}>{lang === 'es' ? 'Estadísticas base totales' : 'Base stat total'}</Trazo>
+					{barra('Bulbasaur', 318, t(0.12), '#7fae8a')}
+					{barra('Ivysaur', 405, t(0.35), C.verde)}
+				</AbsoluteFill>
+			</Papel>
+		);
+	}
+	if (nombre === 'capsule002') {
+		const t = (x: number) => Math.round(x * d);
+		return (
+			<Papel>
+				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 50}}>
+					<Trazo inicio={t(0.03)} style={{...mano, fontSize: 70}}>Capsule Monsters</Trazo>
+					<div style={{display: 'flex', alignItems: 'center', gap: 60}}>
+						<Trazo inicio={t(0.45)} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', position: 'relative'}}>
+							<div style={{...grande, fontSize: 130, color: C.verde, whiteSpace: 'nowrap'}}>Ivysaur</div>
+							<div style={{...mano, fontSize: 56, color: C.rojo}}>{lang === 'es' ? '¡el primero!' : 'the first one!'}</div>
+							<div style={{position: 'absolute', inset: '-30px -50px', border: `8px solid ${C.rojo}`, borderRadius: '50%', filter: 'url(#rough)'}} />
+						</Trazo>
+						<Trazo inicio={t(0.12)} style={{display: 'flex', alignItems: 'center', gap: 40, opacity: 0.55}}>
+							<div style={{...grande, fontSize: 90, whiteSpace: 'nowrap'}}>Bulbasaur</div>
+							<div style={{...grande, fontSize: 90}}>·</div>
+							<div style={{...grande, fontSize: 90, whiteSpace: 'nowrap'}}>Venusaur</div>
+						</Trazo>
+					</div>
+					<Trazo inicio={t(0.62)} style={{...mano, fontSize: 56, color: C.tinta}}>{lang === 'es' ? 'según los investigadores de la historia de Pokémon' : 'according to Pokémon history researchers'}</Trazo>
+				</AbsoluteFill>
+			</Papel>
+		);
+	}
+	if (nombre === 'nombre002') {
+		const t = (x: number) => Math.round(x * d);
+		const filas = lang === 'es'
+			? [['Fushigidane', 'semilla'], ['Fushigisou', 'hierba'], ['Fushigibana', 'flor']]
+			: [['Fushigidane', 'seed'], ['Fushigisou', 'grass'], ['Fushigibana', 'flower']];
+		return (
+			<Papel>
+				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 26}}>
+					{filas.map(([n, s2], i) => (
+						<Trazo key={n} inicio={t(0.05 + i * 0.14)} style={{display: 'flex', alignItems: 'baseline', gap: 40}}>
+							<div style={{...grande, fontSize: i === 1 ? 140 : 100, color: i === 1 ? C.verde : C.tinta, whiteSpace: 'nowrap'}}>{n}</div>
+							<div style={{...mano, fontSize: 64}}>· {s2}</div>
+						</Trazo>
+					))}
+					<Trazo inicio={t(lang === 'es' ? 0.62 : 0.6)} style={{...grande, fontSize: 110, color: C.rojo, marginTop: 20}}>ivy + saur</Trazo>
+					<Trazo inicio={t(0.82)} style={{...mano, fontSize: 56, color: C.tinta}}>{lang === 'es' ? 'el único de la 1ª generación que empieza por I' : 'the only Gen 1 Pokémon starting with I'}</Trazo>
+				</AbsoluteFill>
+			</Papel>
+		);
+	}
+	if (nombre === 'tekno002') {
+		const t = (x: number) => Math.round(x * d);
+		const f = useCurrentFrame();
+		const p1 = interpolate(f, [t(0.05), t(0.05) + 20], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+		const p2 = interpolate(f, [t(0.3), t(0.3) + 30], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
+		const col = (h: number, p: number, arriba: string, abajo: string, nota: string | null, color: string) => (
+			<div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14}}>
+				<div style={{...grande, fontSize: 84, color: C.rojo, opacity: p, whiteSpace: 'nowrap'}}>{arriba}</div>
+				{nota ? <div style={{...mano, fontSize: 44, color: C.tinta, opacity: p}}>{nota}</div> : null}
+				<div style={{width: 260, height: h * p, background: color, filter: 'url(#rough)', opacity: 0.9}} />
+				<div style={{...mano, fontSize: 52, color: C.tinta, whiteSpace: 'nowrap'}}>{abajo}</div>
+			</div>
+		);
+		return (
+			<Papel>
+				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-end', flexDirection: 'row', gap: 180, paddingBottom: 120, paddingLeft: 0}}>
+					<div style={{display: 'flex', alignItems: 'flex-end', gap: 180, margin: '0 auto'}}>
+						{col(56, p1, lang === 'es' ? '731$' : '$731', lang === 'es' ? 'oct. 2025' : 'Oct 2025', lang === 'es' ? '≈ 670€' : null, '#7fae8a')}
+						{col(560, p2, lang === 'es' ? '7.850$' : '$7,850', lang === 'es' ? 'nov. 2026' : 'Nov 2026', lang === 'es' ? '≈ 7.200€' : null, C.verde)}
+					</div>
+				</AbsoluteFill>
+				<Trazo inicio={t(0.55)} style={{position: 'absolute', top: 160, left: 260, ...grande, fontSize: 160, color: C.rojo}}>×10</Trazo>
+			</Papel>
+		);
+	}
+	if (nombre === 'linea002') {
+		const t = (x: number) => Math.round(x * d);
+		const f = useCurrentFrame();
+		const pts = lang === 'es'
+			? [['2023', '550$', '≈ 500€'], ['ene. 2026', '2.829$', '≈ 2.600€ · Goldin'], ['oct. 2026', '30.400$', '≈ 27.900€ · 66 pujas'], ['oct. 2026', '27.600$', '≈ 25.300€ · Fanatics']]
+			: [['2023', '$550', ''], ['Jan 2026', '$2,829', 'Goldin'], ['Oct 2026', '$30,400', '66 bids'], ['Oct 2026', '$27,600', 'Fanatics']];
+		const xs = [220, 700, 1250, 1640];
+		const ys = [860, 800, 300, 360];
+		const p = interpolate(f, [t(0.05), t(0.75)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+		const largo = 3000;
+		const path = `M ${xs[0]} ${ys[0]} L ${xs[1]} ${ys[1]} L ${xs[2]} ${ys[2]} L ${xs[3]} ${ys[3]}`;
+		const umbral = [0.0, 0.2, 0.62, 0.95];
+		return (
+			<Papel>
+				<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+					<path d={path} stroke={C.rojo} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" filter="url(#rough)" strokeDasharray={largo} strokeDashoffset={largo * (1 - p)} />
+				</svg>
+				{pts.map(([a, pr, n], i) => (p >= umbral[i] ? (
+					<div key={i} style={{position: 'absolute', left: xs[i] - 170, top: ys[i] - (i >= 2 ? 250 : 210), width: 340, textAlign: 'center'}}>
+						<div style={{...mano, fontSize: 40, color: C.tinta}}>{a}</div>
+						<div style={{...grande, fontSize: i === 2 ? 100 : 72, color: i === 2 ? C.rojo : C.tinta, whiteSpace: 'nowrap'}}>{pr}</div>
+						{n ? <div style={{...mano, fontSize: 36, color: C.tinta, whiteSpace: 'nowrap'}}>{n}</div> : null}
+					</div>
+				) : null))}
+				<Trazo inicio={t(0.8)} style={{position: 'absolute', right: 140, bottom: 140, ...grande, fontSize: 110, color: C.verde, whiteSpace: 'nowrap'}}>{lang === 'es' ? '×55 en 3 años y medio' : '×55 in 3½ years'}</Trazo>
 			</Papel>
 		);
 	}

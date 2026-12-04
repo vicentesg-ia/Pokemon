@@ -1,0 +1,1306 @@
+{
+ "video": "002-ivysaur",
+ "fps": 30,
+ "padding": 0.45,
+ "notas": "Plan de montaje para Remotion (ver skill montaje). Escena = voz + padding.",
+ "escenas": [
+  {
+   "id": "1.1",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "clip",
+     "src": "clips/1.1.mp4",
+     "desde": 0,
+     "vel": 0.8
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/bosque.mp3",
+     "at": 0,
+     "vol": 0.35
+    },
+    {
+     "src": "sfx/resoplido.mp3",
+     "at": 3.5,
+     "vol": 0.7
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/1.1.mp3",
+     "dur": 10.527347
+    },
+    "en": {
+     "src": "en/1.1.mp3",
+     "dur": 11.964082
+    }
+   }
+  },
+  {
+   "id": "1.2",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/lc47-reverse.jpg"
+     ],
+     "brillo": true,
+     "precio": {
+      "es": 30400,
+      "en": 30400,
+      "moneda_es": "$",
+      "nota_es": "≈ 27.900€",
+      "exacto": true
+     },
+     "etiqueta": {
+      "es": "Legendary Collection #47 · reverse holo · PSA 10",
+      "en": "Legendary Collection #47 · reverse holo · PSA 10"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": 11.0,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": 12.4,
+     "vol": 0.9
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/1.2.mp3",
+     "dur": 20.27102
+    },
+    "en": {
+     "src": "en/1.2.mp3",
+     "dur": 18.364082
+    }
+   }
+  },
+  {
+   "id": "1.3",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/1.3.jpg",
+     "mov": "in"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/pagina.mp3",
+     "at": 0.3,
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/reloj.mp3",
+     "at": -4.5,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/1.3.mp3",
+     "dur": 14.524082
+    },
+    "en": {
+     "src": "en/1.3.mp3",
+     "dur": 15.804082
+    }
+   }
+  },
+  {
+   "id": "2.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/2.1.jpg",
+     "mov": "in",
+     "peso": 0.55
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/2.1.jpg",
+     "mov": "right",
+     "peso": 0.45
+    }
+   ],
+   "bloque": true,
+   "rotulo": {
+    "tipo": "ficha",
+    "at": 0.6,
+    "es": [
+     "Nº 002",
+     "Ivysaur",
+     "Planta · Veneno",
+     "Pokémon Semilla · 1 m · 13 kg"
+    ],
+    "en": [
+     "No. 002",
+     "Ivysaur",
+     "Grass · Poison",
+     "Seed Pokémon · 3'3\" · 29 lbs"
+    ]
+   },
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.6,
+     "vol": 0.6
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/2.1.mp3",
+     "dur": 21.237551
+    },
+    "en": {
+     "src": "en/2.1.mp3",
+     "dur": 21.96898
+    }
+   }
+  },
+  {
+   "id": "2.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/2.2.jpg",
+     "mov": "left",
+     "peso": 0.4
+    },
+    {
+     "tipo": "grafico",
+     "grafico": "stats002",
+     "peso": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/resoplido.mp3",
+     "at": 1.0,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 8.8,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/2.2.mp3",
+     "dur": 21.394286
+    },
+    "en": {
+     "src": "en/2.2.mp3",
+     "dur": 21.080816
+    }
+   }
+  },
+  {
+   "id": "2.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/2.3.jpg",
+     "mov": "in",
+     "particulas": true
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/abejas.mp3",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/2.3.mp3",
+     "dur": 13.165714
+    },
+    "en": {
+     "src": "en/2.3.mp3",
+     "dur": 12.930612
+    }
+   }
+  },
+  {
+   "id": "3.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/3.1.jpg",
+     "mov": "left"
+    }
+   ],
+   "bloque": true,
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/pagina.mp3",
+     "at": 1.0,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/3.1.mp3",
+     "dur": 17.084082
+    },
+    "en": {
+     "src": "en/3.1.mp3",
+     "dur": 16.927347
+    }
+   }
+  },
+  {
+   "id": "3.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "capsule002"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 6.0,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/redoble.mp3",
+     "at": 5.5,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/3.2.mp3",
+     "dur": 13.714286
+    },
+    "en": {
+     "src": "en/3.2.mp3",
+     "dur": 14.994286
+    }
+   }
+  },
+  {
+   "id": "3.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/3.3.jpg",
+     "mov": "in"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/lapiz.mp3",
+     "at": 0.5,
+     "vol": 0.6
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/3.3.mp3",
+     "dur": 11.650612
+    },
+    "en": {
+     "src": "en/3.3.mp3",
+     "dur": 12.355918
+    }
+   }
+  },
+  {
+   "id": "3.4",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/3.4.jpg",
+     "mov": "out"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/pasos.mp3",
+     "at": 0.3,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/3.4.mp3",
+     "dur": 11.467755
+    },
+    "en": {
+     "src": "en/3.4.mp3",
+     "dur": 11.075918
+    }
+   }
+  },
+  {
+   "id": "3.5",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "nombre002"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/pagina.mp3",
+     "at": 0.2,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 1.4,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 16.5,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/3.5.mp3",
+     "dur": 26.357551
+    },
+    "en": {
+     "src": "en/3.5.mp3",
+     "dur": 24.267755
+    }
+   }
+  },
+  {
+   "id": "3.6",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/3.6a.jpg",
+     "mov": "right",
+     "peso": 0.55
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/3.6b.jpg",
+     "mov": "in",
+     "peso": 0.45
+    }
+   ],
+   "rotulo": {
+    "tipo": "dato",
+    "at": 1.2,
+    "es": [
+     "Inspiración:",
+     "rana + rafflesia"
+    ],
+    "en": [
+     "Inspiration:",
+     "frog + rafflesia"
+    ]
+   },
+   "sfx": [
+    {
+     "src": "sfx/rana.mp3",
+     "at": 1.5,
+     "vol": 0.7
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/3.6.mp3",
+     "dur": 17.632653
+    },
+    "en": {
+     "src": "en/3.6.mp3",
+     "dur": 18.207347
+    }
+   }
+  },
+  {
+   "id": "4.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.1a.jpg",
+     "mov": "right",
+     "peso": 0.5
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.1b.jpg",
+     "mov": "in",
+     "peso": 0.5
+    }
+   ],
+   "bloque": true,
+   "rotulo": {
+    "tipo": "dato",
+    "at": 1.0,
+    "es": [
+     "Nivel 16 → 32"
+    ],
+    "en": [
+     "Level 16 → 32"
+    ]
+   },
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/pasos.mp3",
+     "at": 0.4,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/4.1.mp3",
+     "dur": 16.039184
+    },
+    "en": {
+     "src": "en/4.1.mp3",
+     "dur": 17.005714
+    }
+   }
+  },
+  {
+   "id": "4.2",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "clip",
+     "src": "clips/4.2.mp4",
+     "desde": 0,
+     "vel": 0.92
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/grillos.mp3",
+     "at": 0,
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/evolucion-corte.mp3",
+     "at": 6.0,
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/latigo.mp3",
+     "at": -2.5,
+     "vol": 0.8
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/4.2.mp3",
+     "dur": 14.759184
+    },
+    "en": {
+     "src": "en/4.2.mp3",
+     "dur": 15.725714
+    }
+   }
+  },
+  {
+   "id": "4.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.3a.jpg",
+     "mov": "out",
+     "peso": 0.5
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.3b.jpg",
+     "mov": "in",
+     "peso": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/grillos.mp3",
+     "at": 0,
+     "vol": 0.3
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/4.3.mp3",
+     "dur": 17.319184
+    },
+    "en": {
+     "src": "en/4.3.mp3",
+     "dur": 18.050612
+    }
+   }
+  },
+  {
+   "id": "4.4",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.4.jpg",
+     "mov": "in",
+     "peso": 0.5
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.4.jpg",
+     "mov": "left",
+     "peso": 0.5
+    }
+   ],
+   "rotulo": {
+    "tipo": "titular",
+    "at": 0.62,
+    "es": [
+     "261 episodios"
+    ],
+    "en": [
+     "261 episodes"
+    ],
+    "relativo": true
+   },
+   "sfx": [
+    {
+     "src": "sfx/aplausos.mp3",
+     "at": 0.3,
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.62,
+     "relativo": true,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/4.4.mp3",
+     "dur": 17.397551
+    },
+    "en": {
+     "src": "en/4.4.mp3",
+     "dur": 18.12898
+    }
+   }
+  },
+  {
+   "id": "4.5",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.5a.jpg",
+     "mov": "in",
+     "peso": 0.55
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.5b.jpg",
+     "mov": "right",
+     "peso": 0.45
+    }
+   ],
+   "rotulo": {
+    "tipo": "dato",
+    "at": 6.5,
+    "es": [
+     "Super Smash Bros.",
+     "Brawl 2008 · Ultimate 2018"
+    ],
+    "en": [
+     "Super Smash Bros.",
+     "Brawl 2008 · Ultimate 2018"
+    ]
+   },
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/latigo.mp3",
+     "at": -8.5,
+     "vol": 0.7
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/4.5.mp3",
+     "dur": 21.629388
+    },
+    "en": {
+     "src": "en/4.5.mp3",
+     "dur": 22.125714
+    }
+   }
+  },
+  {
+   "id": "5.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/5.1.jpg",
+     "mov": "out",
+     "peso": 0.55
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/5.1.jpg",
+     "mov": "in",
+     "peso": 0.45
+    }
+   ],
+   "bloque": true,
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/5.1.mp3",
+     "dur": 18.912653
+    },
+    "en": {
+     "src": "en/5.1.mp3",
+     "dur": 18.599184
+    }
+   }
+  },
+  {
+   "id": "5.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/5.2.jpg",
+     "mov": "up"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/latigo.mp3",
+     "at": 4.5,
+     "vol": 0.7
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/5.2.mp3",
+     "dur": 12.120816
+    },
+    "en": {
+     "src": "en/5.2.mp3",
+     "dur": 12.512653
+    }
+   }
+  },
+  {
+   "id": "5.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/5.3.jpg",
+     "mov": "in",
+     "particulas": true
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.6,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/grillos.mp3",
+     "at": 0,
+     "vol": 0.25
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/5.3.mp3",
+     "dur": 13.714286
+    },
+    "en": {
+     "src": "en/5.3.mp3",
+     "dur": 14.837551
+    }
+   }
+  },
+  {
+   "id": "6.1",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "clip",
+     "src": "clips/6.1.mp4",
+     "desde": 0,
+     "dur": 7.4
+    },
+    {
+     "tipo": "blanco",
+     "dur": 0.6
+    },
+    {
+     "tipo": "fondo-cartas"
+    }
+   ],
+   "bloque": true,
+   "rotulo": {
+    "tipo": "dato",
+    "at": 0.8,
+    "es": [
+     "Precios a",
+     "4 de diciembre de 2026"
+    ],
+    "en": [
+     "Prices as of",
+     "December 4, 2026"
+    ]
+   },
+   "sfx": [
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 5.5,
+     "vol": 0.8
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.1.mp3",
+     "dur": 7.627755
+    },
+    "en": {
+     "src": "en/6.1.mp3",
+     "dur": 8.045714
+    }
+   }
+  },
+  {
+   "id": "6.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/jp-1996-no-rarity-2.jpg"
+     ],
+     "precio": {
+      "es": 2000,
+      "en": 2225,
+      "moneda_es": "€"
+     },
+     "etiqueta": {
+      "es": "Japón 1996 · \"No Rarity\" · PSA 10",
+      "en": "Japan 1996 · \"No Rarity\" · PSA 10"
+     },
+     "peso": 1
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": 0.55,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.2.mp3",
+     "dur": 23.24898
+    },
+    "en": {
+     "src": "en/6.2.mp3",
+     "dur": 20.506122
+    }
+   }
+  },
+  {
+   "id": "6.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/base-30-1a-edicion.jpg"
+     ],
+     "precio": {
+      "es": 2500,
+      "en": 2750,
+      "moneda_es": "€"
+     },
+     "etiqueta": {
+      "es": "Base Set #30 · 1ª edición · PSA 10",
+      "en": "Base Set #30 · 1st Edition · PSA 10"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": 0.55,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.3.mp3",
+     "dur": 22.360816
+    },
+    "en": {
+     "src": "en/6.3.mp3",
+     "dur": 20.349388
+    }
+   }
+  },
+  {
+   "id": "6.4",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/topps-tekno-2.jpg"
+     ],
+     "brillo": true,
+     "peso": 0.5,
+     "precio": {
+      "es": 7850,
+      "en": 7850,
+      "moneda_es": "$",
+      "nota_es": "≈ 7.200€",
+      "exacto": true
+     },
+     "etiqueta": {
+      "es": "Topps Chrome 2000 · Tekno #2 · PSA 10",
+      "en": "Topps Chrome 2000 · Tekno #2 · PSA 10"
+     }
+    },
+    {
+     "tipo": "grafico",
+     "grafico": "tekno002",
+     "peso": 0.5
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": 0.28,
+     "relativo": true,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": 0.8,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.4.mp3",
+     "dur": 23.327347
+    },
+    "en": {
+     "src": "en/6.4.mp3",
+     "dur": 23.24898
+    }
+   }
+  },
+  {
+   "id": "6.5",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/6.5a.jpg",
+     "mov": "in",
+     "peso": 0.3,
+     "particulas": true
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/6.5b.jpg",
+     "mov": "right",
+     "peso": 0.3
+    },
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/lc47-reverse.jpg"
+     ],
+     "brillo": true,
+     "peso": 0.4,
+     "precio": {
+      "es": 30400,
+      "en": 30400,
+      "moneda_es": "$",
+      "nota_es": "≈ 27.900€",
+      "exacto": true
+     },
+     "etiqueta": {
+      "es": "Legendary Collection 2002 · #47 · reverse holo · PSA 10",
+      "en": "Legendary Collection 2002 · #47 · reverse holo · PSA 10"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/fuegos-artificiales.mp3",
+     "at": 0,
+     "vol": 0.45
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.62,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.5.mp3",
+     "dur": 23.405714
+    },
+    "en": {
+     "src": "en/6.5.mp3",
+     "dur": 22.282449
+    }
+   }
+  },
+  {
+   "id": "6.6",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "linea002"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 1.0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": 0.45,
+     "vol": 0.6,
+     "relativo": true
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": 0.75,
+     "vol": 0.4,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.6.mp3",
+     "dur": 38.687347
+    },
+    "en": {
+     "src": "en/6.6.mp3",
+     "dur": 39.967347
+    }
+   }
+  },
+  {
+   "id": "6.7",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/bulbasaur-lc68-reverse.jpg",
+      "cartas/lc47-reverse.jpg"
+     ],
+     "precio": {
+      "es": 24000,
+      "en": 26392,
+      "moneda_es": "€"
+     },
+     "precio_izq": {
+      "es": "≈ 15.300€",
+      "en": "≈ $16,727"
+     },
+     "etiqueta": {
+      "es": "PSA 10 · Bulbasaur #68 vs Ivysaur #47",
+      "en": "PSA 10 · Bulbasaur #68 vs Ivysaur #47"
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/balanza.mp3",
+     "at": 0.55,
+     "vol": 0.8,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.7.mp3",
+     "dur": 17.005714
+    },
+    "en": {
+     "src": "en/6.7.mp3",
+     "dur": 18.364082
+    }
+   }
+  },
+  {
+   "id": "6.8",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/6.8a.jpg",
+     "mov": "in",
+     "peso": 0.2
+    },
+    {
+     "tipo": "record",
+     "carta": "cartas/lc47-psa10-41896728-slab.png",
+     "peso": 0.8,
+     "marcas": [
+      0.08,
+      0.2,
+      0.56
+     ],
+     "ventas": {
+      "es": [
+       {
+        "a": "Certificado PSA",
+        "p": "41896728"
+       },
+       {
+        "a": "18 sep. 2026 · eBay",
+        "p": "25.000$",
+        "n": "≈ 23.000€"
+       },
+       {
+        "a": "23 sep. 2026 · la misma carta",
+        "p": "39.999$",
+        "n": "≈ 36.700€"
+       }
+      ],
+      "en": [
+       {
+        "a": "PSA cert",
+        "p": "41896728"
+       },
+       {
+        "a": "Sep 18, 2026 · eBay",
+        "p": "$25,000"
+       },
+       {
+        "a": "Sep 23, 2026 · same card",
+        "p": "$39,999"
+       }
+      ]
+     },
+     "alto": 640
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/reloj.mp3",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": 0.27,
+     "relativo": true,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": 0.36,
+     "relativo": true,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/redoble.mp3",
+     "at": 0.57,
+     "relativo": true,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": 0.65,
+     "relativo": true,
+     "vol": 1.0
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.8.mp3",
+     "dur": 45.635918
+    },
+    "en": {
+     "src": "en/6.8.mp3",
+     "dur": 44.669388
+    }
+   }
+  },
+  {
+   "id": "7.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/7.1.jpg",
+     "mov": "out",
+     "particulas": true
+    }
+   ],
+   "bloque": true,
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0,
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": -4,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/7.1.mp3",
+     "dur": 12.826122
+    },
+    "en": {
+     "src": "en/7.1.mp3",
+     "dur": 14.524082
+    }
+   }
+  },
+  {
+   "id": "7.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/7.2.jpg",
+     "mov": "in"
+    }
+   ],
+   "rotulo": {
+    "tipo": "titular",
+    "at": 1.0,
+    "es": [
+     "Próxima crónica:",
+     "Nº 003 Venusaur"
+    ],
+    "en": [
+     "Next chronicle:",
+     "No. 003 Venusaur"
+    ],
+    "lado": "abajo"
+   },
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 1.0,
+     "vol": 0.6
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/7.2.mp3",
+     "dur": 15.490612
+    },
+    "en": {
+     "src": "en/7.2.mp3",
+     "dur": 16.274286
+    }
+   }
+  }
+ ],
+ "raiz": "002-ivysaur"
+}

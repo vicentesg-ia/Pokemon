@@ -20,5 +20,15 @@ La skill `audio` copia lo que haga falta a `videos/<NNN>/audio/`.
 | `sfx/pagina.mp3` | Gráficos de cuaderno | Turning a page of an old paper notebook, soft crisp paper rustle |
 | `sfx/redoble.mp3` | Rankings y votaciones | Short snare drum roll building up, ending with a cymbal crash |
 | `sfx/bosque.mp3` | Ambiente de bosque | Peaceful forest morning ambience, songbirds chirping, gentle breeze in leaves, distant creek |
+| `sfx/lapiz.mp3` | Bocetos, diseño | Graphite pencil sketching on paper, light quick strokes, close-mic, short |
+| `sfx/shimmer.mp3` | Brillos, cartas holo, magia | Magical sparkling shimmer, bright glittering chime swell, short |
+| `sfx/reloj.mp3` | Tensión, fechas, cuenta atrás | Old mechanical clock ticking steadily in a quiet room, tense, close-mic, loopable |
+| `sfx/aplausos.mp3` | Concursos, escenarios | Distant audience applause in a small theater, warm and muffled, a few cheers |
+| `sfx/grillos.mp3` | Noche, silencio incómodo | Quiet night ambience in a garden, crickets chirping, soft distant breeze |
+| `sfx/balanza.mp3` | Comparaciones | Old brass balance scale tipping and settling with a single metallic clonk |
+| `sfx/rebobinado.mp3` | Volver atrás en el tiempo | Short cartoonish tape rewind sound, quick reverse whir, playful |
+| `sfx/fuegos-artificiales.mp3` | Celebraciones, holo "fireworks" | Distant fireworks crackling and popping over a quiet lake at night |
+| `sfx/latigo.mp3` | Látigo Cepa (Bulbasaur, Ivysaur, Venusaur…) | de #001 |
+| `sfx/evolucion-corte.mp3` | Evoluciones | de #001 |
 
 Los efectos propios de cada Pokémon (ataques, gritos de animales reales, etc.) se generan en cada vídeo y se quedan en su carpeta. Si alguno sirve para otros, se añade aquí.
