@@ -126,7 +126,8 @@ No he encontrado ninguna promo japonesa "de concurso" de Ivysaur del nivel del S
 - De **550 $ (marzo de 2023)** a **30.400 $ en subasta con 66 pujas (octubre de 2026)**: ×55, **+5.400 %** en tres años y medio. Es la base del título: la subasta con muchas pujas es más sólida que un precio fijo.
 - Récord: **39.999 $ ≈ 34.800 €** (×73). 30.400 $ ≈ 26.400 €.
 - Solo en 2026: de 2.829 $ en enero a 30.400 $ en octubre (×10 en nueve meses).
-- ⚠️ Posible reventa: en la captura, la de 25.000 $ (19-09) y la de 39.999 $ (24-09) parecen tener el mismo número de certificado PSA (41896728), es decir, alguien la habría comprado y revendido con 15.000 $ de beneficio en cinco días. Los números se leen muy pequeños: **no lo contamos** salvo que Vicente lo confirme abriendo las dos ventas.
+- ✅ **La misma carta, dos veces en cinco días** (capturas de eBay de Vicente en `cartas/ebay-lc47-psa10-41896728-*.png`): certificado PSA **41896728**. Se vendió por **25.000 $** (oferta aceptada sobre 50.000 $) el 18-09-2026 y por **39.999 $** el 23-09-2026 (hora de EE. UU.): **+14.999 $ en cinco días**. Vicente quiere contarlo.
+  - ⚠️ **Cómo contarlo:** las dos fichas usan exactamente la misma foto. Eso encaja con una reventa rápida, pero también con que la primera venta no se cerrara (en eBay pasa a veces) y el vendedor la volviera a poner. Lo que es seguro es que **la misma carta aparece vendida dos veces, con 15.000 $ de diferencia, en cinco días**. El guion lo dice así, sin afirmar que alguien ganó 15.000 $.
 - **Contexto honesto:** la subida es de todas las reverse holo de Legendary Collection (Fanatics vendió tres PSA 10 del set por 1,34 millones — [ComicBook.com](https://comicbook.com/collectibles/news/3-psa-10-legendary-collection-pokemon-card-bangers-pull-in-nearly-1-4-million-at-auction/)). Ivysaur no se ha revalorizado solo: va en la ola del set. El guion lo explica (por qué ese brillo "fuegos artificiales" es tan escaso en PSA 10).
 
 ## Estructura propuesta
