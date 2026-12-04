@@ -1,6 +1,6 @@
 # Ficha · #002 Ivysaur (Ivysaur)
 
-> **Estado: pendiente de aprobación** · Investigado el 2026-12-04
+> **Estado: ✅ aprobada por Vicente el 2026-12-04** · Investigado el 2026-12-04
 >
 > **Promesa elegida por Vicente (04-12-2026): título de P2 + miniatura de P1.** Las cartas son el hilo conductor; la historia del Pokémon y el fandom explican por qué la carta vale lo que vale.
 >
@@ -163,6 +163,12 @@ No he encontrado ninguna promo japonesa "de concurso" de Ivysaur del nivel del S
 3. ⚠️ **Ventas de eBay de 25.000-39.999 $** (necesito captura de 130point).
 4. ⚠️ Nombres españoles de los movimientos de Smash y nombre de Shauna en el doblaje latino.
 5. Encuesta 2020: no aparece; propongo no mencionarla.
+
+## Decisiones de Vicente (2026-12-04)
+1. **Promesa:** título de P2 ("su carta subió un 5.000% en 3 años") + miniatura basada en P1, con la carta real en su funda PSA y el Ivysaur aplastado en crayón saliendo de ella; texto "×55". Se afina en la fase 3.
+2. **Las cartas son el hilo conductor** del vídeo; la historia y el fandom explican por qué vale lo que vale.
+3. **Venta doble del certificado 41896728:** se cuenta como "la misma carta aparece vendida dos veces en cinco días", sin afirmar que alguien ganó 15.000 $.
+4. **"Ivysaur fue el primero de su línea":** se presenta como "según los investigadores de la historia de Pokémon", sin decir el año 1990 (propuesta de Claude; Vicente dio luz verde a la ficha sin objetarla).
 
 ## Fuentes consultadas
 - PokeAPI, CSV en GitHub: estadísticas, especie, entradas de la Pokédex en español y evolución.
