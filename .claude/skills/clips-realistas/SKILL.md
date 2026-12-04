@@ -23,9 +23,9 @@ Requisitos: guion aprobado. Lee `canal/ESTILO_VISUAL.md` (sección de clips real
    - Plantilla de `ESTILO_VISUAL.md`: documental de naturaleza, lente, profundidad de campo corta, luz con dirección, interacción física. Siempre "No text, no people".
 2. **Revisa los fotogramas tú** (descárgalos y míralos con Read): fidelidad del Pokémon (forma, manchas, ojos rojos o anaranjados, bulbo), realismo y que no haya texto. Repite los que fallen **antes** de animar.
 3. **Animación** con `generate_video_batch`:
-   - `model: "magi_2"`, `duration: 5`, `aspect_ratio: "16:9"`, `generate_audio: false`, `medias: [{value: <job_id del fotograma>, role: "start_image"}]`.
+   - `model: "magi_2"`, `duration`: **la del clip entero (10 o 15 s) en una sola generación**; nunca trocees un clip en varios de 5 s, `aspect_ratio: "16:9"`, `generate_audio: false`, `medias: [{value: <job_id del fotograma>, role: "start_image"}]`.
    - Prompt: "Nature documentary shot. <acción física concreta>. <movimiento secundario>. <luz>. <movimiento de cámara>, shallow depth of field, realistic natural motion."
-   - Unos 12,5 créditos por clip. Los vídeos tardan **varios minutos**: haz `jobs_wait` varias veces y, si tarda más de unos 3 minutos, programa una comprobación con `send_later` en lugar de quedarte esperando.
+   - 2,5 créditos por segundo (10 s = 25; 15 s = 37,5). Los vídeos tardan **varios minutos**: haz `jobs_wait` varias veces y, si tarda más de unos 3 minutos, programa una comprobación con `send_later` en lugar de quedarte esperando.
 4. **Descarga** los MP4 a `videos/<NNN>/clips/<escena>-<n>.mp4` y extrae 3 fotogramas de cada uno con ffmpeg para **revisarlos**: deformaciones, Pokémon que cambia de cara, artefactos. Si un clip falla, repítelo una vez como mucho; si vuelve a fallar, avisa.
 5. Actualiza el README (job_ids, estado), `estado.md` (créditos) y haz commit y push. Los MP4 pesan poco, así que se suben.
 6. Muestra los clips a Vicente con `show_generation_by_ids` y una hoja de fotogramas, y espera su aprobación.

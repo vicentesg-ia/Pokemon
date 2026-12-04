@@ -369,13 +369,13 @@
 **Gráficos en Remotion (sin créditos):** 2.2 barra de estadísticas, 3.2 siluetas, 3.5 nombres, 6.4 barras del Tekno, 6.6 línea de precio, 6.7 balanza.
 
 ### Clips realistas (fase 5): 3 momentos con acción completa
-| Escena | Acción | Duración en pantalla | Clips de 5 s |
-|---|---|---|---|
-| 1.1 | Amanecer: intenta ponerse de pie y no puede | ~10 s | 2 |
-| 4.2 | Ceremonia nocturna: decenas de evoluciones y Látigo Cepa | ~15 s | 3 |
-| 6.1 | El capullo se abre al sol y suelta polen dorado | ~8 s | 2 |
+| Escena | Acción | Duración del clip (una sola toma) |
+|---|---|---|
+| 1.1 | Amanecer: intenta ponerse de pie y no puede | 10 s |
+| 4.2 | Ceremonia nocturna: decenas de evoluciones y Látigo Cepa | 15 s |
+| 6.1 | El capullo se abre al sol y suelta polen dorado | 10 s |
 
-**Total: 7 clips** (unos 88 créditos) + 3 fotogramas iniciales (unos 5). **Higgsfield total del vídeo: unos 128 créditos.**
+**Total: 3 clips largos** de MAGI-2 en una sola toma cada uno (35 s × 2,5 = 87,5 créditos) + 3 fotogramas iniciales (6). **Higgsfield total del vídeo: unos 156 créditos.**
 
 ### Cartas: fotos reales (fase 7)
 | Escena | Carta | Imagen |
