@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1. Ficha | ✅ Aprobada | 2026-12-04 | Título P2 + miniatura P1. Ventas confirmadas con 130point |
 | 2. Guion | ✅ Aprobado | 2026-12-04 | ES ~10 min, EN ~9,5 min · 1 € ≈ 1,09 $ (repasar antes de la voz) |
-| 3. Títulos y miniaturas | ⏳ Pendiente de elección | 2026-12-04 | 3 títulos + 4 miniaturas (recomendado T1 + M1) |
+| 3. Títulos y miniaturas | ✅ Elegidos | 2026-12-04 | T3 ("13.800€ más cara en 5 días") + M2 con "×55" |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
 | 6. Audio | | | |

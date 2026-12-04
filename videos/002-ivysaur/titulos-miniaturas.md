@@ -1,6 +1,11 @@
 # Títulos y miniaturas · #002 Ivysaur
 
-> **Estado: pendiente de elección** · 2026-12-04
+> **Estado: ✅ elegidos por Vicente: título T3 + miniatura M2 con "×55"** · 2026-12-04
+>
+> **Título final ES:** Ivysaur: la misma carta, 13.800€ más cara en 5 días · Nº 002
+> **Título final EN:** Ivysaur: Same Card, $15,000 More in 5 Days · No. 002
+> **Miniatura:** `miniaturas/carta-x55_es.jpg` / `miniaturas/carta-x55_en.jpg` (carta real del certificado 41896728 + Ivysaur realista + "×55")
+> **Probar y comparar (A/B):** `carta_es.jpg` (36.700€) y `mixta-main_es.jpg` (500€ → 27.900€), con sus versiones EN.
 > Promesa de la ficha: título de P2 ("su carta subió un 5.000% en 3 años") + miniatura de P1 con la carta real y el Ivysaur aplastado en crayón.
 
 ## Títulos (formato `<Nombre>: <gancho> · Nº <NNN>`)
@@ -21,6 +26,7 @@
 | ⭐ M1 | Mixta: carta real PSA 10 + Ivysaur aplastado en crayón saliendo de ella + precios en papel de crayón | ~~500€~~ → 27.900€ | ~~$550~~ → $30,400 | `miniaturas/mixta-main_es.jpg`, `_en.jpg` | Fondo `187b8989…` (desenfocado) + crayón `233f3f3a…` + foto real |
 | M1-b | La misma, solo con "×55" | ×55 | ×55 | `miniaturas/mixta-x55_es.jpg`, `_en.jpg` | Igual |
 | M2 | Realista: carta real a la izquierda, Ivysaur realista a la derecha, flecha y precio récord | 36.700€ | $39,999 | `miniaturas/carta_es.jpg`, `_en.jpg` | `187b8989-5e59-4b2f-92fe-cf0c64230732` |
+| ⭐ M2-×55 | La M2 con "×55" en vez del precio (elegida por Vicente) | ×55 | ×55 | `miniaturas/carta-x55_es.jpg`, `_en.jpg` | `187b8989…` + foto real |
 | M3 | Realista: Ivysaur con un capullo enorme al amanecer | EL PRIMERO | HE CAME FIRST | `miniaturas/r2_es.jpg`, `_en.jpg` | `093bf502-c0ba-4fea-99c7-cedd2c73aad8` ⚠️ ojos marrones (el oficial los tiene rojos) |
 
 - **Foto de la carta:** la del certificado 41896728, recortada de la captura de eBay de Vicente (`cartas/lc47-psa10-41896728-slab.png`, 209×345 px, ampliada ×2). Baja resolución, pero se lee bien a tamaño de miniatura.
