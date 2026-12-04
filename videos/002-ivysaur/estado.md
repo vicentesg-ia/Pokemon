@@ -19,7 +19,7 @@
 | 3. Miniaturas | 8 | — |
 | 4. Ilustraciones | 54 | — |
 | 5. Clips | 97,5 | — |
-| 6. Audio | — | ~17.600 |
+| 6. Audio | — | ~18.750 (incluye repetir 6.2 y 6.8) |
 
 ## Notas
 - Calendario muy justo: la ficha se hace el 04-12 y el vídeo EN sale el 09-12.

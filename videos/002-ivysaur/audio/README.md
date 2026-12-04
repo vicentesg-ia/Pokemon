@@ -22,4 +22,4 @@ Lienzo de ElevenLabs: flow `QY2nVzJO9xGrAO3HayLb` (los session_id están en `ses
 - Nuevos (eleven_text_to_sound_v3): resoplido (1.1), abejas (2.3), lapiz (3.1, 3.3), rebobinado (3.2), pasos (4.1), grillos (4.3), aplausos (4.4), shimmer (5.3), fuegos-artificiales (6.5), balanza (6.7), reloj (6.8). Los genéricos se han copiado a `assets/audio/sfx/`.
 
 ## Créditos de ElevenLabs
-Voz ES ~8.400 + EN ~9.000 + efectos 11 × 17 ≈ 190 → **~17.600** (de 131.000/mes; quedan ~65.500).
+Voz ES ~8.400 + EN ~9.000 + repetir 6.2 y 6.8 por "pe ese a" ~1.150 + efectos 11 × 17 ≈ 190 → **~18.750** (de 131.000/mes; quedan ~65.500).
