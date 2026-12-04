@@ -11,7 +11,8 @@
     {
      "tipo": "clip",
      "src": "clips/1.1.mp4",
-     "desde": 0
+     "desde": 0,
+     "vel": 0.8
     }
    ],
    "sfx": [
@@ -116,13 +117,13 @@
      "Nº 002",
      "Ivysaur",
      "Planta · Veneno",
-     "Pokémon Semilla"
+     "Pokémon Semilla · 1 m · 13 kg"
     ],
     "en": [
      "No. 002",
      "Ivysaur",
      "Grass · Poison",
-     "Seed Pokémon"
+     "Seed Pokémon · 3'3\" · 29 lbs"
     ]
    },
    "sfx": [
@@ -385,7 +386,8 @@
     {
      "tipo": "clip",
      "src": "clips/4.2.mp4",
-     "desde": 0
+     "desde": 0,
+     "vel": 0.92
     }
    ],
    "sfx": [
@@ -604,7 +606,7 @@
    "bloque": true,
    "rotulo": {
     "tipo": "dato",
-    "at": -2.2,
+    "at": 0.8,
     "es": [
      "Precios a",
      "4 de diciembre de 2026"
@@ -639,7 +641,8 @@
      "etiqueta": {
       "es": "Japón 1996 · \"No Rarity\" · PSA 10",
       "en": "Japan 1996 · \"No Rarity\" · PSA 10"
-     }
+     },
+     "peso": 1
     }
    ],
    "sfx": [
@@ -762,13 +765,15 @@
      "brillo": true,
      "peso": 0.4,
      "precio": {
-      "es": 27900,
+      "es": 30400,
       "en": 30400,
-      "moneda_es": "€"
+      "moneda_es": "$",
+      "nota_es": "≈ 27.900€",
+      "exacto": true
      },
      "etiqueta": {
-      "es": "Legendary Collection 2002 · #47 · reverse holo",
-      "en": "Legendary Collection 2002 · #47 · reverse holo"
+      "es": "Legendary Collection 2002 · #47 · reverse holo · PSA 10",
+      "en": "Legendary Collection 2002 · #47 · reverse holo · PSA 10"
      }
     }
    ],
@@ -985,7 +990,8 @@
     "en": [
      "Next chronicle:",
      "No. 003 Venusaur"
-    ]
+    ],
+    "lado": "abajo"
    },
    "sfx": [
     {

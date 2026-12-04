@@ -54,11 +54,11 @@ const Particulas: React.FC = () => {
 };
 
 // ---------- Clip realista ----------
-export const Clip: React.FC<{src: string; desde?: number}> = ({src, desde = 0}) => {
+export const Clip: React.FC<{src: string; desde?: number; vel?: number}> = ({src, desde = 0, vel = 1}) => {
 	const {fps} = useVideoConfig();
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
-			<OffthreadVideo src={staticFile(src)} startFrom={Math.round(desde * fps)} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
+			<OffthreadVideo src={staticFile(src)} startFrom={Math.round(desde * fps)} playbackRate={vel} muted style={{width: '100%', height: '100%', objectFit: 'cover'}} />
 		</AbsoluteFill>
 	);
 };
@@ -114,7 +114,7 @@ export const Rotulo: React.FC<{tipo: string; lineas: string[]; inicio: number; l
 	}
 	if (tipo === 'titular') {
 		return (
-			<div style={{...base, left: '50%', top: 90, translate: '-50% 0', padding: '18px 54px 26px', transform: 'rotate(-1.5deg)', textAlign: 'center'}}>
+			<div style={{...base, left: '50%', ...(lado === 'abajo' ? {bottom: 80} : {top: 90}), translate: '-50% 0', padding: '18px 54px 26px', transform: 'rotate(-1.5deg)', textAlign: 'center'}}>
 				{lineas.map((l, i) => (
 					<div key={i} style={{fontFamily: i === lineas.length - 1 ? FUENTE_CRAYON : FUENTE_MANO, fontWeight: 700, fontSize: i === lineas.length - 1 ? 104 : 46, color: i === lineas.length - 1 ? C.tinta : C.rojo, lineHeight: 1.05}}>{l}</div>
 				))}
@@ -401,7 +401,7 @@ export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) 
 		const t = (x: number) => Math.round(x * d);
 		const f = useCurrentFrame();
 		const pts = lang === 'es'
-			? [['2023', '550$', '≈ 500€'], ['ene. 2026', '2.829$', 'Goldin'], ['oct. 2026', '30.400$', '≈ 27.900€ · 66 pujas'], ['oct. 2026', '27.600$', 'Fanatics']]
+			? [['2023', '550$', '≈ 500€'], ['ene. 2026', '2.829$', '≈ 2.600€ · Goldin'], ['oct. 2026', '30.400$', '≈ 27.900€ · 66 pujas'], ['oct. 2026', '27.600$', '≈ 25.300€ · Fanatics']]
 			: [['2023', '$550', ''], ['Jan 2026', '$2,829', 'Goldin'], ['Oct 2026', '$30,400', '66 bids'], ['Oct 2026', '$27,600', 'Fanatics']];
 		const xs = [220, 700, 1250, 1640];
 		const ys = [860, 800, 300, 360];
