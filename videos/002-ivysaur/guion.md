@@ -209,9 +209,9 @@
 - **Cámara:** zoom lento hacia la carta.
 - **Sonido:** música de tensión suave; un brillo ("shimmer").
 
-**ES:** Y aquí vuelve la pregunta del principio. Si casi nadie se acuerda de él, ¿cómo puede una carta suya valer 30.400 dólares? Y lo de la carta que se vendió dos veces en cinco días todavía no te lo he contado.
+**ES:** Y aquí vuelve la pregunta del principio. Si casi nadie se acuerda de él, ¿cómo puede una carta suya valer 30.400 dólares? Y todavía no te he contado cómo una carta suya subió 15.000 dólares en cinco días.
 
-**EN:** Which brings us back to the question from the start. If hardly anyone remembers him, how can one of his cards be worth $30,400? And I still haven't told you about the card that sold twice in five days.
+**EN:** Which brings us back to the question from the start. If hardly anyone remembers him, how can one of his cards be worth $30,400? And I still haven't told you how one of his cards jumped fifteen thousand dollars in five days.
 
 ---
 
