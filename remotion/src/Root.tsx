@@ -2,9 +2,10 @@ import React from 'react';
 import {Composition} from 'remotion';
 import {VideoCronica, Plan, duracionTotal} from './Video';
 import plan001 from './data/001-bulbasaur.json';
+import plan002 from './data/002-ivysaur.json';
 
 // Un vídeo = dos composiciones (ES y EN) con las mismas imágenes y distinta voz/rótulos.
-const videos: Record<string, Plan> = {'001': plan001 as unknown as Plan};
+const videos: Record<string, Plan> = {'001': plan001 as unknown as Plan, '002': plan002 as unknown as Plan};
 
 export const RemotionRoot: React.FC = () => (
 	<>
