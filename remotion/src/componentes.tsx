@@ -157,9 +157,9 @@ const CartaImg: React.FC<{src: string; alto: number; delay: number; brillo?: boo
 	);
 };
 
-export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean}; precioIzq?: {es: string; en: string}; etiqueta: {es: string; en: string}; brillo?: boolean}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo}) => {
+export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean}; precioIzq?: {es: string; en: string}; etiqueta: {es: string; en: string}; brillo?: boolean; precioAt?: number}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo, precioAt = 0.55}) => {
 	const {durationInFrames} = useVideoConfig();
-	const inicioPrecio = Math.round(durationInFrames * 0.55);
+	const inicioPrecio = Math.round(durationInFrames * precioAt);
 	const valor = usePrecio(precio[lang], inicioPrecio, 40);
 	const {clipPath, visible} = useDibujo(inicioPrecio - 4);
 	const etq = useDibujo(10);
@@ -422,6 +422,138 @@ export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) 
 					</div>
 				) : null))}
 				<Trazo inicio={t(0.8)} style={{position: 'absolute', right: 140, bottom: 140, ...grande, fontSize: 110, color: C.verde, whiteSpace: 'nowrap'}}>{lang === 'es' ? '×55 en 3 años y medio' : '×55 in 3½ years'}</Trazo>
+			</Papel>
+		);
+	}
+	// ---------- #003 Venusaur ----------
+	if (nombre === 'nombre003') {
+		const t = (x: number) => Math.round(x * d);
+		const filas = lang === 'es'
+			? [['Fushigidane', 'semilla', 'Bulbasaur'], ['Fushigisou', 'hierba', 'Ivysaur'], ['Fushigibana', 'flor', 'Venusaur']]
+			: [['Fushigidane', 'seed', 'Bulbasaur'], ['Fushigisou', 'herb', 'Ivysaur'], ['Fushigibana', 'flower', 'Venusaur']];
+		return (
+			<Papel>
+				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 34}}>
+					{filas.map(([n, s2, p], i) => (
+						<Trazo key={n} inicio={t(0.12 + i * 0.2)} style={{display: 'flex', alignItems: 'baseline', gap: 36}}>
+							<div style={{...mano, fontSize: 48, color: C.tinta, width: 260, textAlign: 'right', whiteSpace: 'nowrap'}}>{p}</div>
+							<div style={{...grande, fontSize: i === 2 ? 150 : 104, color: i === 2 ? C.verde : C.tinta, whiteSpace: 'nowrap'}}>{n}</div>
+							<div style={{...mano, fontSize: 64, whiteSpace: 'nowrap'}}>· {s2}</div>
+						</Trazo>
+					))}
+					<Trazo inicio={t(0.68)} style={{...grande, fontSize: 96, color: C.rojo, marginTop: 30, whiteSpace: 'nowrap'}}>{lang === 'es' ? 'Fushigibana = flor misteriosa' : 'Fushigibana = mysterious flower'}</Trazo>
+				</AbsoluteFill>
+			</Papel>
+		);
+	}
+	if (nombre === 'ranking003') {
+		const t = (x: number) => Math.round(x * d);
+		const fila = (puesto: string, n: string, color: string, ini: number) => (
+			<Trazo inicio={ini} style={{display: 'flex', alignItems: 'center', gap: 50, position: 'relative', padding: '10px 60px'}}>
+				<div style={{...grande, fontSize: 130, color, whiteSpace: 'nowrap'}}>{puesto}</div>
+				<div style={{...grande, fontSize: 130, whiteSpace: 'nowrap'}}>{n}</div>
+				<div style={{position: 'absolute', inset: '-10px -20px', border: `8px solid ${color}`, borderRadius: '50%', filter: 'url(#rough)'}} />
+			</Trazo>
+		);
+		return (
+			<Papel>
+				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 40}}>
+					<Trazo inicio={t(0.05)} style={{...mano, fontSize: 64, whiteSpace: 'nowrap'}}>{lang === 'es' ? 'Pokémon del Año 2020 · Kanto' : 'Pokémon of the Year 2020 · Kanto'}</Trazo>
+					{fila(lang === 'es' ? '3º' : '#3', 'Bulbasaur', C.verde, t(0.28))}
+					<Trazo inicio={t(0.38)} style={{...grande, fontSize: 90, color: C.tinta, opacity: 0.5, lineHeight: 0.6}}>·<br />·<br />·</Trazo>
+					{fila(lang === 'es' ? '28º' : '#28', 'Venusaur', C.rojo, t(0.45))}
+				</AbsoluteFill>
+			</Papel>
+		);
+	}
+	if (nombre === 'linea003' || nombre === 'caida003') {
+		const t = (x: number) => Math.round(x * d);
+		const f = useCurrentFrame();
+		const sube = nombre === 'linea003';
+		const pts: string[][] = sube
+			? (lang === 'es' ? [['feb. 2025', '12.600$', '≈ 11.600€'], ['feb. 2026', '75.640$', '≈ 69.400€ · Goldin']] : [['Feb 2025', '$12,600', ''], ['Feb 2026', '$75,640', 'Goldin']])
+			: (lang === 'es' ? [['2024', '310$', '≈ 280€'], ['oct. 2026', '19.999$', '≈ 18.300€'], ['hoy', '~6.900$', '≈ 6.300€']] : [['2024', '$310', ''], ['Oct 2026', '$19,999', ''], ['Today', '~$6,900', '']]);
+		const xs = sube ? [420, 1500] : [260, 900, 1420];
+		const ys = sube ? [800, 330] : [860, 400, 680];
+		const umbral = sube ? [0.0, 0.95] : [0.0, 0.5, 0.97];
+		const p = interpolate(f, sube ? [t(0.1), t(0.5)] : [t(0.08), t(0.6)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+		const path = 'M ' + xs.map((x, i) => `${x} ${ys[i]}`).join(' L ');
+		const largo = 3000;
+		const destacado = sube ? 1 : 2;
+		return (
+			<Papel>
+				<Trazo inicio={t(0.02)} style={{position: 'absolute', left: 100, top: 60, ...mano, fontSize: 54, color: C.tinta, whiteSpace: 'nowrap'}}>{sube ? (lang === 'es' ? 'Base Set · 1ª edición · PSA 10' : 'Base Set · 1st Edition · PSA 10') : 'Crystal Guardians · reverse holo · PSA 10'}</Trazo>
+				<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+					<path d={path} stroke={sube ? C.verde : C.rojo} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" filter="url(#rough)" strokeDasharray={largo} strokeDashoffset={largo * (1 - p)} />
+				</svg>
+				{pts.map(([a, pr, n], i) => (p >= umbral[i] ? (
+					<div key={i} style={{position: 'absolute', left: xs[i] - 200, top: !sube && i === 2 ? ys[i] + 40 : ys[i] - 230, width: 400, textAlign: 'center'}}>
+						<div style={{...mano, fontSize: 42, color: C.tinta}}>{a}</div>
+						<div style={{...grande, fontSize: i === destacado ? 110 : 76, color: i === destacado ? C.rojo : C.tinta, whiteSpace: 'nowrap'}}>{pr}</div>
+						{n ? <div style={{...mano, fontSize: 38, color: C.tinta, whiteSpace: 'nowrap'}}>{n}</div> : null}
+					</div>
+				) : null))}
+				{sube ? <Trazo inicio={t(0.62)} style={{position: 'absolute', left: 180, top: 260, ...grande, fontSize: 130, color: C.rojo, whiteSpace: 'nowrap'}}>{lang === 'es' ? '×6 en un año' : '×6 in one year'}</Trazo>
+					: <Trazo inicio={t(0.62)} style={{position: 'absolute', right: 140, top: 200, ...grande, fontSize: 120, color: C.rojo, whiteSpace: 'nowrap'}}>↓ −65%</Trazo>}
+			</Papel>
+		);
+	}
+	if (nombre === 'cuadricula003') {
+		const t = (x: number) => Math.round(x * d);
+		const f = useCurrentFrame();
+		const cols = 95;
+		const filas = 58; // 95 × 58 = 5.510
+		const w = 16;
+		const h = 13;
+		const x0 = (1920 - cols * w) / 2;
+		const y0 = 210;
+		const oro = new Array(9).fill(0).map((_, i) => Math.floor(random(`oro${i}`) * cols * filas));
+		const rects: React.ReactNode[] = [];
+		for (let k = 0; k < cols * filas; k++) {
+			const c = k % cols;
+			const r = Math.floor(k / cols);
+			rects.push(<rect key={k} x={x0 + c * w + 2} y={y0 + r * h + 2} width={w - 4} height={h - 4} fill="#b9b2a0" opacity={0.55} />);
+		}
+		return (
+			<Papel>
+				<Trazo inicio={t(0.02)} style={{position: 'absolute', left: 0, right: 0, top: 60, textAlign: 'center', ...grande, fontSize: 84, whiteSpace: 'nowrap'}}>{lang === 'es' ? 'Más de 5.510 certificadas' : '5,510+ graded'}</Trazo>
+				<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+					{rects}
+					{oro.map((k, i) => {
+						const ini = t(0.5 + i * 0.035);
+						const o = interpolate(f, [ini, ini + 6], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+						const c = k % cols;
+						const r = Math.floor(k / cols);
+						return <rect key={`o${i}`} x={x0 + c * w - 6} y={y0 + r * h - 6} width={w + 12} height={h + 12} fill={C.oro} opacity={o} stroke="#fff6c8" strokeWidth={2} style={{filter: 'drop-shadow(0 0 10px #f2b51c)'}} />;
+					})}
+				</svg>
+				<Trazo inicio={t(0.82)} style={{position: 'absolute', right: 110, bottom: 50, background: C.papel, padding: '6px 34px 12px', filter: 'url(#rough)', boxShadow: '8px 10px 0 rgba(0,0,0,0.3)', ...grande, fontSize: 96, color: C.rojo, whiteSpace: 'nowrap'}}>{lang === 'es' ? 'Solo 9 en PSA 10' : 'Only 9 PSA 10s'}</Trazo>
+			</Papel>
+		);
+	}
+	if (nombre === 'podio003') {
+		const t = (x: number) => Math.round(x * d);
+		const col = (h: number, n: string, pr: string, nota: string | null, puesto: string, ini: number, color: string) => (
+			<Trazo inicio={ini} style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+				<div style={{...grande, fontSize: 70, color, whiteSpace: 'nowrap'}}>{n}</div>
+				<div style={{...grande, fontSize: 62, color: C.rojo, whiteSpace: 'nowrap'}}>{pr}</div>
+				{nota ? <div style={{...mano, fontSize: 40, color: C.tinta, whiteSpace: 'nowrap'}}>{nota}</div> : null}
+				<div style={{width: 380, height: h, marginTop: 14, background: color, opacity: 0.85, filter: 'url(#rough)', display: 'flex', alignItems: 'flex-start', justifyContent: 'center', paddingTop: 10}}>
+					<span style={{...grande, fontSize: 100, color: C.papel}}>{puesto}</span>
+				</div>
+			</Trazo>
+		);
+		const es = lang === 'es';
+		return (
+			<Papel>
+				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-end', flexDirection: 'column', gap: 30, paddingBottom: 60}}>
+					<div style={{display: 'flex', alignItems: 'flex-end', gap: 40}}>
+						{col(300, 'Venusaur', es ? '427.000$' : '$427,000', es ? '≈ 392.000€' : null, es ? '2º' : '2nd', t(0.42), C.verde)}
+						{col(420, 'Bulbasaur', es ? '809.943$' : '$809,943', es ? '≈ 700.000€' : null, es ? '1º' : '1st', t(0.62), '#5e9e6e')}
+						{col(190, 'Ivysaur', es ? '39.999$' : '$39,999', es ? '≈ 36.700€' : null, es ? '3º' : '3rd', t(0.22), '#7fae8a')}
+					</div>
+				</AbsoluteFill>
+				<Trazo inicio={t(0.03)} style={{position: 'absolute', left: 0, right: 0, top: 50, textAlign: 'center', ...mano, fontSize: 60, whiteSpace: 'nowrap'}}>{es ? 'El récord de cada uno' : 'Each one’s record'}</Trazo>
 			</Papel>
 		);
 	}
