@@ -7,7 +7,7 @@
 | 3. Títulos y miniaturas | ✅ Elegidos | 2026-12-06 | Título T1 (Game Boy) · A/B con las 3 miniaturas: M3 mixta (principal), M1 carta y M2 noche |
 | 4. Ilustraciones | 👀 Pendiente de Vicente | 2026-12-06 | 21 nuevas + 4 reutilizadas = 25 · 3 repetidas en la revisión propia (1.3, 6.6, 7.2) y 4.4b repetida a petición de Vicente (continuidad con 4.4) · 3 fondos nuevos en `assets/fondos/` |
 | 5. Clips realistas | 👀 Pendiente de Vicente | 2026-12-06 | 3 clips MAGI-2 a la primera: 1.1 Rayo Solar (10 s), 4.2 ⭐ Charizard KO (15 s), 4.3 Gigamax (10 s) |
-| 6. Audio | | | |
+| 6. Audio | 👀 Pendiente de Vicente | 2026-12-06 | 68 locuciones (ES 13,1 min · EN 13,2 min), música reutilizada, 6 efectos nuevos |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
 | 9. Publicado | | | Previsto: EN dom 13-12-2026 20:00 · ES lun 14-12-2026 23:00 (hora de España) |
@@ -19,6 +19,7 @@
 | 3. Miniaturas | 8 | — |
 | 4. Ilustraciones | 50 (25 × 2) | — |
 | 5. Clips | 93,5 (fotogramas 6 + clips 87,5) | — |
+| 6. Audio | — | ~24.750 |
 
 ## Notas
 - Saldo de Higgsfield tras los clips: 13,1 créditos.
