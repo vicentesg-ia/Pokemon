@@ -29,7 +29,7 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 |---|---|---|---|---|
 | 001 | Bulbasaur | Dom 6-12-2026 | Lun 7-12-2026 | 📅 Programado en los dos canales |
 | 002 | Ivysaur | Mié 9-12-2026 | Jue 10-12-2026 | ✅ Aprobado (4-12-2026) · pendiente de programar |
-| 003 | Venusaur | Dom 13-12-2026 | Lun 14-12-2026 | ⬜ |
+| 003 | Venusaur | Dom 13-12-2026 | Lun 14-12-2026 | 🔎 Ficha (06-12-2026) |
 | 004 | Charmander | Mié 16-12-2026 | Jue 17-12-2026 | ⬜ |
 | 005 | Charmeleon | Dom 20-12-2026 | Lun 21-12-2026 | ⬜ |
 

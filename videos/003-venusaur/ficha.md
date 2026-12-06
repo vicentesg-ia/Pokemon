@@ -1,0 +1,166 @@
+# Ficha · #003 Venusaur (Venusaur)
+
+> **Estado: pendiente de aprobación** · Investigado el 2026-12-06
+>
+> ⚠️ Bulbapedia, WikiDex, Cardmarket, PSA y Goldin siguen sin dejarse leer automáticamente. Los datos de juego salen de PokeAPI; el resto, de búsquedas web (que resumen Bulbapedia, SmashWiki, Goldin, Figoca…) y de PriceCharting. Lo que depende de una sola fuente no oficial va marcado con ⚠️.
+>
+> Conversión orientativa: **1 € ≈ 1,09 $** (Xe, 29-11-2026; el euro está en mínimos de 20 meses). Se fija el día del guion.
+
+## Ángulo del vídeo
+**El gigante que cierra la trilogía… y su tesoro escondido en una Game Boy.** Venusaur es el Pokémon de la portada de *Pokémon Verde*, la versión que Occidente nunca recibió; es el "jefe final" de la línea de Bulbasaur y, aun así, el fandom lo vota muy por debajo de su preevolución. Pero su carta más cara no es la del Base Set: es una promo **creada para un videojuego de Game Boy Color**, que solo se podía conseguir comprando una guía de Nintendo Power. En octubre de 2026 una copia PSA 10 se vendió en Goldin por **427.000 $**.
+
+## Ganchos propuestos (0:00–0:30)
+1. ⭐ **La carta que nació en una Game Boy (recomendado):** "Esta carta no salió en ningún sobre. La inventaron para un videojuego de Game Boy, donde era tan rara que en la versión americana, por un error del juego, era imposible de conseguir. En papel, solo venía dentro de una guía de trucos. En octubre de 2026 alguien pagó por ella 427.000 dólares."
+2. **Cierre de la trilogía:** "En el vídeo de Bulbasaur te conté que Venusaur existió antes que él. En el de Ivysaur, que Ivysaur fue antes que los dos. Hoy cerramos la familia con el gigante… y con la carta más cara de los tres. Con diferencia."
+3. **La portada perdida:** "En 1996, en Japón, salieron Pokémon Rojo y Pokémon Verde. En la portada de Verde estaba este. Pero a América y Europa nunca llegó: aquí tuvimos Rojo y Azul. Venusaur tuvo que esperar ocho años para tener su portada en Occidente."
+
+## Ideas de promesa (título + miniatura)
+| # | Título ES / EN | Miniatura (imagen + texto ES / EN) | Qué promete y dónde se cumple en el vídeo |
+|---|---|---|---|
+| P1 ⭐ | **Venusaur: su carta más cara nació en una Game Boy · Nº 003** / **Venusaur: Its Most Expensive Card Was Born in a Game Boy · No. 003** | La foto real de la promo #13 en su funda PSA 10, saliendo de la pantalla de una consola portátil genérica dibujada en crayón (sin logos de Nintendo ni forma calcada de Game Boy). Texto: "392.000€" / "$427,000" | El origen insólito de la carta y su precio. Se adelanta en el gancho (minuto 1: qué carta es y cuánto costó) y se cumple del todo en el bloque de cartas: el juego de GBC, la "carta fantasma", el error de la versión americana, la guía de Nintendo Power y la subasta. |
+| P2 | **Venusaur: la portada que Occidente nunca vio · Nº 003** / **Venusaur: The Cover the West Never Saw · No. 003** | Venusaur realista en primer plano, detrás una "caja de juego" de crayón borrosa (sin logos oficiales). Texto: "SOLO EN JAPÓN" / "JAPAN ONLY" | Pokémon Verde (1996) y por qué en Occidente salió Rojo/Azul; su llegada con Verde Hoja (2004). Se cumple en Presentación y Juegos. Las cartas quedan como recompensa final. |
+| P3 | **Venusaur: su 1ª edición se multiplicó por 8 en 20 meses · Nº 003** / **Venusaur: Its 1st Edition Went Up 8x in 20 Months · No. 003** | Foto real del Venusaur 1ª edición PSA 10 con una flecha hacia arriba. Texto ES: "×8" / EN: "$12,600 → $110,000" | La subida del Base Set 1ª edición. Depende de confirmar la venta de 110.000 $ en eBay ⚠️. Se cumple en el bloque de cartas. |
+
+**Recomendación: P1.** Es la historia más sorprendente de los tres vídeos de la familia, tiene una cifra enorme y verificable en una casa de subastas, y no repite la fórmula "su carta subió ×N" que ya usamos en Ivysaur. P2 es buena para variar si preferimos que el vídeo no gire otra vez en torno a las cartas.
+
+## Datos básicos
+| Campo | Valor | Fuente |
+|---|---|---|
+| Nº Pokédex nacional | 003 | PokeAPI |
+| Tipo | Planta / Veneno | PokeAPI |
+| Categoría | Pokémon Semilla (Seed Pokémon), igual que Bulbasaur e Ivysaur | PokeAPI |
+| Altura / peso | **2,0 m / 100,0 kg** (Ivysaur: 1,0 m / 13 kg; casi 8 veces más pesado) | PokeAPI |
+| Estadísticas base | PS 80 · Ataque 82 · Defensa 83 · At. Esp. 100 · Def. Esp. 100 · Velocidad 80 (**total 525**) | PokeAPI |
+| Evolución | Bulbasaur → Ivysaur (nivel 16) → Venusaur (nivel 32) | PokeAPI |
+| Debut | Pokémon Rojo y Verde (Japón, 27-02-1996) | PokeAPI, [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Pokemon_Green_Version) |
+| Proporción de sexos | 87,5 % macho / 12,5 % hembra | [Serebii](https://serebii.net/pokedex-swsh/venusaur), PokeAPI |
+| Diferencias por sexo | Desde la 4ª generación la hembra tiene una semilla en el centro de la flor ⚠️ (Bulbapedia, lista de diferencias por sexo; una sola fuente leída de forma indirecta) | [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Pokemon_with_gender_differences) |
+| Mega-Venusaur | 2,4 m / 155,5 kg · Habilidad **Sebo** (Thick Fat): reduce a la mitad el daño de Fuego y Hielo. Le brotan dos flores rosas más (frente y cadera) | PokeAPI, [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Mega_Venusaur), [Marriland](https://marriland.com/pokedex/mega-venusaur/) |
+| Venusaur Gigamax | Más de 24 m. Único con el movimiento **Gigalianas** (G-Max Vine Lash). Su Pokédex dice que sus lianas pueden derribar un edificio de 10 plantas | PokeAPI, [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Pok%C3%A9mon)) ⚠️ nombre ES "Gigalianas" a confirmar |
+
+**Entradas de la Pokédex (español oficial)** — PokeAPI:
+- *Rojo/Azul:* "La planta florece cuando absorbe energía solar. Ésta le obliga a ponerse en busca de la luz solar." *(Es el texto de la carta del Base Set, en inglés: "This plant blooms when it is absorbing solar energy…".)*
+- *Plata:* "Puede convertir la luz del sol en energía. Por esa razón, es más poderoso en verano."
+- *Rubí/Zafiro:* "…su flor adquiere unos colores muy vivos si está bien nutrido y le da mucho el sol. El aroma delicado de la flor tiene un efecto relajante en el ánimo de las personas."
+- *Diamante/Perla:* "Después de un día de lluvia, la flor de su lomo tiene un aroma más potente y atrae a otros Pokémon."
+
+👉 Idea narrativa: si Ivysaur era "el Pokémon a punto de florecer", Venusaur es **la flor abierta**: toda su Pokédex habla de sol, energía y un perfume que calma. Es un gigante tranquilo. Encaja con la Velocidad del competitivo (Clorofila: con sol, va el doble de rápido).
+
+## Diseño y origen
+- **Fushigibana:** *fushigi* (misterioso) + *hana* (flor), juego de palabras con *fushigi na hana*, "flor misteriosa". Cierra la serie Fushigi**dane** (semilla) → Fushigi**sou** (hierba) → Fushigi**bana** (flor) — [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Fushigibana), [PokéJungle](https://pokejungle.net/2018/03/22/japanese-through-pokemon-the-mysterious-seed/).
+- **Venusaur:** *Venus* (por la venus atrapamoscas o por la diosa) + *saur*. En español se mantiene el nombre inglés — Bulbapedia. ⚠️ La parte de "atrapamoscas o diosa" es interpretación habitual, no oficial: contarlo como "probablemente".
+- **Diseño al revés:** Ken Sugimori contó que Atsuko Nishida diseñó a los iniciales de Kanto "partiendo de su forma final" — [Wikipedia](https://en.wikipedia.org/wiki/Bulbasaur), [Bulbagarden](https://bulbagarden.net/threads/on-the-origin-of-species-bulbasaur-ivysaur-and-venusaur.284943/). Ya lo dijimos en #001.
+  - ⚠️ **Contradicción conocida:** otras fuentes (y nuestro vídeo #002) dicen que Ivysaur fue el primero. Bulbapedia, en sus diseños descartados, recoge un Venusaur primitivo que llevaba **el nombre japonés de Ivysaur (Fushigisou)** — [Bulbapedia: diseños no usados](https://bulbapedia.bulbagarden.net/wiki/Unreleased_Pok%C3%A9mon). Eso podría reconciliar las dos versiones: el "Ivysaur original" de Capsule Monsters era, en la práctica, un Venusaur. Propuesta: contarlo como un misterio de los investigadores de la historia de Pokémon, sin afirmar nada.
+- **Base animal:** Sugimori confirmó que la línea se inspira en una **rana**, aunque el nombre diga "saurio" — [Wikipedia](https://en.wikipedia.org/wiki/Bulbasaur).
+- **Ilustración de la carta del Base Set:** Mitsuhiro Arita. La promo #13, Ken Sugimori — pokemontcg.io.
+
+## Juegos
+- ⭐ **Mascota de Pokémon Verde (Japón, 1996) y de Verde Hoja (2004).** En Japón salieron Rojo (Charizard) y Verde (Venusaur); Azul (Blastoise) vino después. En Occidente se lanzaron **Rojo y Azul** en 1998-1999, así que Venusaur no tuvo portada fuera de Japón hasta **Verde Hoja** — [Bulbapedia: Rojo y Verde](https://bulbapedia.bulbagarden.net/wiki/Pokemon_Green_Version), [Bulbapedia: mascotas](https://bulbapedia.bulbagarden.net/wiki/Box_mascot).
+- **Mega-Evolución (X/Y, 2013) y vuelta en Leyendas: Z-A (2025).** Sebo le quita su peor debilidad (Fuego) — [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Mega_Venusaur). Entrada de Leyendas: Z-A en PokeAPI (la misma que Púrpura).
+- **Gigamax (Espada/Escudo, 2019).**
+- **Competitivo:** su momento de gloria fue el **VGC 2021-2022** (Espada/Escudo). Con **Clorofila** y el sol de Torkoal, era el atacante de casi todos los equipos de sol, y en versión Gigamax, con Gigalianas, uno de los mejores Pokémon no legendarios del formato según los análisis de Smogon — [Smogon VGC 21](https://www.smogon.com/forums/threads/venusaur.3696284), [Smogon Gmax](https://www.smogon.com/forums/threads/venusaur-gmax.3683023), [Serebii](https://serebii.net/potw-swsh/003.shtml). ⚠️ Son análisis de fans y uso, no un título oficial: decir "uno de los más temidos", sin rankings.
+- **Super Smash Bros.:** sale de las Poké Balls en Melee (usa Terremoto) y vive en el escenario Ciudad Azafrán: sale del edificio Silph y lanza Hoja Afilada — [SmashWiki](https://www.ssbwiki.com/Venusaur). Contraste con #002: Ivysaur es luchador; Venusaur, solo un "invitado".
+
+## Anime y películas
+- **El Jardín Misterioso (EP051):** el Venusaur que dirige la ceremonia de evolución y se enfrenta al Bulbasaur de Ash cuando se niega a evolucionar — [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/EP051). Ya lo contamos en #001 y #002: aquí solo una mención desde el punto de vista de Venusaur (el "anciano" del jardín).
+- **Mewtwo contraataca (1998):** el Venusaur de Corey se enfrenta al **Venusaur clonado** de Mewtwo y pierde casi al instante: el clon desvía su Hoja Afilada con Látigo Cepa y lo lanza por los aires. Se repite en la versión CGI *Mewtwo Strikes Back—Evolution* (2019) — [Bulbapedia: Corey](https://bulbapedia.bulbagarden.net/wiki/Corey), [Bulbapedia: M01](https://bulbapedia.bulbagarden.net/wiki/M1). ⚠️ Nombre de Corey en el doblaje latino sin confirmar: en ES decir "un entrenador".
+- **El Venusaur de May (Aura en el doblaje latino ⚠️):** su Bulbasaur aparece ya como Venusaur; Bulbapedia dice que es el único inicial de un protagonista que evolucionó **dos veces fuera de cámara** — [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/May%27s_Venusaur). Enlaza con la idea de #002 ("las evoluciones de esta familia pasan fuera de plano").
+- **Mega-Venusaur contra el Mega-Charizard X de Alain** (Especial Megaevolución IV, 2015): el Lanzallamas de Charizard apenas le hace daño gracias a Sebo — [Bulbapedia XYS04](https://bulbapedia.bulbagarden.net/wiki/XYS04), [WikiDex SME04](https://www.wikidex.net/wiki/SME04). Buen material para el clip de combate contra un rival.
+- Doblaje latino: **no citamos títulos de episodios** (regla de la biblia).
+
+## Por qué lo adora el fandom (o por qué no tanto)
+- **La paradoja de la familia:** en la encuesta oficial **Pokémon of the Year 2020** (Google + The Pokémon Company), Venusaur quedó **28º de Kanto** (10.454 votos), mientras que Bulbasaur fue **3º** — [Bulbapedia: POTY](https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_of_the_Year), [KoopaTV](https://www.koopatv.org/2020/02/2020-pokemon-of-year-results-and-zarude.html). El bebé gusta más que el gigante. Charizard, su rival de portada, ganó Kanto.
+- **El "inicial del jugador listo":** en Rojo/Azul, quien elige Bulbasaur tiene ventaja en los dos primeros gimnasios. ⚠️ Comentario de experiencia de juego, sin fuente: usarlo como opinión del narrador.
+- **El gigante tranquilo:** un "tanque" de diseño redondo y pesado, con la Pokédex más amable de la línea (aroma relajante). Material para humor sutil.
+- **Merch:** tiene su Mega y su Gigamax en cartas y peluches; en el TCG actual, Mega-Venusaur ex (2025).
+
+## Cartas
+
+> Precios consultados el **2026-12-06**. Los "valores PSA 10" son guías de PriceCharting; cuando hay ventas concretas recientes se indican aparte. Los euros de Cardmarket salen de pokemontcg.io (sin graduar).
+>
+> **Explicación para el guion:** *PSA 10* = la nota máxima ("Gem Mint") de la empresa de certificación PSA, que encapsula la carta en una funda de plástico. *Población* = cuántas copias han recibido esa nota.
+
+### Más icónicas
+| Carta | Set / año | Por qué es icónica | Imagen | Fuente |
+|---|---|---|---|---|
+| ⭐ Venusaur #13 (promo) | Wizards Black Star Promo, 2000 | **Nació en un videojuego**: se creó para *Pokémon Trading Card Game* de Game Boy Color, donde era una "carta fantasma" que solo salía con la función *Card Pop!*; en la versión americana, por un error, **no se podía conseguir así**. En papel, venía solo dentro de la guía oficial de Nintendo Power del juego (marzo de 2000). Antes hubo una versión japonesa en la guía oficial japonesa (1999), con el brillo solo en el cielo. Ilustración de Ken Sugimori; poder "Solar Power" | [img](https://images.pokemontcg.io/basep/13_hires.png) ✅ comprobada (promo #13, Sugimori). Para la funda PSA 10, foto de Goldin | [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Wizards_Promo_13)), [Goldin](https://goldin.co/item/2000-pokemon-black-star-promo-holo-13-venusaur-psa-gem-mt-10xmab5), [PrismGuard](https://prismguardpro.com/blogs/card-protection-guide/wotc-pokemon-black-star-promos-1120-contests-variants-early-rarities) |
+| Venusaur #15 (1ª edición) | Base Set, 1999 | El Venusaur de toda la vida. Ilustración de Mitsuhiro Arita; poder "Energy Trans" y Rayo Solar (60). Una de las tres holos de los iniciales del set (con Charizard y Blastoise) | [img](https://images.pokemontcg.io/base1/15_hires.png) ✅ comprobada: es **1ª edición y sin sombra** | [PriceCharting](https://www.pricecharting.com/game/pokemon-base-set/venusaur-1st-edition-15) |
+| Venusaur #18 reverse holo | Legendary Collection, 2002 | El brillo "fuegos artificiales", el mismo de la carta récord de Ivysaur | ⚠️ La imagen de pokemontcg.io es la versión normal; para la reverse holo hay que usar foto de una venta | [PriceCharting](https://www.pricecharting.com/game/pokemon-legendary-collection/venusaur-reverse-holo-18) |
+| Venusaur ex #198 (Special Illustration Rare) | Pokémon 151, 2023 | Ilustración moderna (Yoriyuki Ikegami, el mismo artista del Ivysaur #167) | [img](https://images.pokemontcg.io/sv3pt5/198_hires.png) | [PriceCharting](https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/venusaur-ex-198) |
+| Mega-Venusaur ex #177 (Special Illustration Rare) | Mega Evolution, 2025 | La más reciente | [img](https://images.pokemontcg.io/me1/177_hires.png) | [PriceCharting](https://www.pricecharting.com/game/pokemon-mega-evolution/mega-venusaur-ex-177) |
+
+### Más caras (valores a 2026-12-06)
+| Carta | Sin graduar (USD) | PSA 9 (USD) | **PSA 10 (USD)** | EUR Cardmarket (sin graduar) | Fuente |
+|---|---|---|---|---|---|
+| Promo #13 (2000) | 187 $ | 3.808 $ | **246.440 $** (última venta) | 118,95 € | [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-13) |
+| Base Set #15 1ª edición (1999) | 989 $ | 7.053 $ | **63.961 $** (guía) | ⚠️ 841,63 € (tendencia de Cardmarket, no distingue edición) | [PriceCharting](https://www.pricecharting.com/game/pokemon-base-set/venusaur-1st-edition-15) |
+| Legendary Collection #18 reverse holo (2002) | 364 $ | 2.851 $ | **45.150 $** (guía) | 287,46 € (tendencia reverse holo) | [PriceCharting](https://www.pricecharting.com/game/pokemon-legendary-collection/venusaur-reverse-holo-18) |
+| Base Set #15 sin sombra (1999) | 177 $ | 1.685 $ | **8.999 $** (guía) | — | [PriceCharting](https://www.pricecharting.com/game/pokemon-base-set/venusaur-shadowless-15) |
+| Base Set #15 ilimitada (1999) | 73 $ | 470 $ | **3.800 $** (guía) | — | [PriceCharting](https://www.pricecharting.com/game/pokemon-base-set/venusaur-15) |
+| Venusaur ex #198 SIR (2023) | 82 $ | 98 $ | 334 $ | 79,88 € | [PriceCharting](https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/venusaur-ex-198) |
+| Mega-Venusaur ex #177 SIR (2025) | 97 $ | 103 $ | 166 $ | — | [PriceCharting](https://www.pricecharting.com/game/pokemon-mega-evolution/mega-venusaur-ex-177) |
+
+### Ventas récord
+> ⚠️ **Pendiente de confirmar con 130point** (captura de Vicente). La de 427.000 $ aparece en la ficha de Goldin (vía buscador) y en PriceCharting; por la regla de la skill ya cuenta como casa de subastas, pero la cifra es tan grande que conviene verla.
+
+| Carta | Grado | Precio | Dónde | Fecha | Fuente |
+|---|---|---|---|---|---|
+| ⭐ Promo #13 | PSA 10 (población **9** de más de **5.510** certificadas) | **427.000 $ ≈ 392.000 €** (puja ganadora de 350.000 $ + comisión del comprador; **33 pujas**) — **récord de Venusaur** | Goldin | 26-10-2026 | [Goldin](https://goldin.co/item/2000-pokemon-black-star-promo-holo-13-venusaur-psa-gem-mt-10xmab5), [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-13) |
+| Promo #13 | PSA 10 | 275.000 $ ≈ 252.000 € (precio fijo) | Fanatics Collect | 12-10-2026 | PriceCharting ⚠️ |
+| Promo #13 | PSA 10 | 246.440 $ ≈ 226.000 € | Goldin | 30-11-2026 | PriceCharting ⚠️ |
+| Base Set #15 1ª edición | PSA 10 | **110.000 $ ≈ 101.000 €** | eBay | 18-10-2026 | PriceCharting ⚠️ (una sola fuente; Card Ladder da un máximo de 108.000 $ y una venta de 87.000 $ el 12-11-2026 — [Card Ladder](https://www.cardladder.com/ladder/card/1999-pokemon-game-venusaur-1-st-edition-holo-15-psa-10)) |
+| Base Set #15 1ª edición | PSA 10 | 75.640 $ ≈ 69.400 € | Goldin | 16-02-2026 | [Figoca](https://figoca.com/news/1999-1st-edition-venusaur-psa-10-sells-for-75k), [Polkastarter](https://polkastarter.com/blog/most-valuable-venusaur-cards) ✅ dos fuentes |
+| Base Set #15 1ª edición | PSA 10 | 39.040 $ · 35.380 $ | Goldin | 05/08-2026 | [Figoca](https://figoca.com/news/1999-1st-edition-holo-venusaur-psa-10-sells-for-39k), PriceCharting |
+| Base Set #15 1ª edición | PSA 10 | 12.600 $ | eBay | 24-02-2025 | PriceCharting |
+| Legendary Collection #18 reverse holo | PSA 10 | **60.300 $ ≈ 55.300 €** | eBay | 12-10-2026 | PriceCharting ⚠️ (en 11-2025, 4.495 $: **×13 en 11 meses**) |
+
+**Cifras para el guion** (1 € ≈ 1,09 $):
+- La promo #13 en PSA 10: **427.000 $ ≈ 392.000 €**. Sin graduar vale unos **187 $** (119 € en Cardmarket): la nota multiplica el precio por más de 2.000. Solo 9 de más de 5.510 copias tienen un 10.
+- ⚠️ Las otras webs de precios daban a la promo #13 en PSA 10 un valor de unos **6.600 $** (PokeValues, PokeInvest) hasta hace poco. Si la subida es tan brusca, el guion debe decirlo con honestidad: es una venta de una copia muy escasa en un mercado vintage disparado en otoño de 2026 (lo mismo que vimos con Ivysaur).
+- **Comparativa de la familia** (PSA 10): Bulbasaur 1ª ed. vs Ivysaur LC reverse (39.999 $) vs Venusaur promo (427.000 $). Venusaur gana con diferencia: buen cierre de trilogía.
+- Contraste: la Venusaur ilimitada del Base Set vale unos **73 $ sin graduar**.
+
+## Estructura propuesta
+| Bloque | Peso | Por qué |
+|---|---|---|
+| 1. Gancho | 5% | La carta que nació en una Game Boy: 427.000 $. Mapa del vídeo: "antes, por qué el gigante de la familia es el menos querido" |
+| 2. Presentación | 8% | Ficha rápida; 100 kg (×8 Ivysaur), 525 puntos; Pokémon Verde: la portada que no llegó a Occidente |
+| 3. Diseño y origen | 12% | Fushigibana, la flor misteriosa; el misterio de quién fue primero (cierra la trilogía) |
+| 4. Juegos, anime y películas | 22% | Mega (Sebo), Gigamax, Smash; Mewtwo contraataca; May; Mega-Venusaur contra Alain |
+| 5. Fandom | 15% | El 28º de Kanto; el reinado del sol en VGC 2021-22. **Bucle abierto a mitad:** "¿y la carta de la Game Boy?" |
+| 6. Las cartas | 33% | ↑↑ La promo #13 (juego de GBC, error americano, guía de Nintendo Power, población 9, Goldin); 1ª edición (×8 en 20 meses ⚠️); Legendary Collection; comparativa de la familia |
+| 7. Cierre | 5% | Adelanto: Charmander (empieza la segunda familia; el rival de portada de Venusaur) |
+
+**Duración estimada: 10-12 minutos.** Da más que Ivysaur: mega, gigamax, película, competitivo y la mejor historia de cartas de la familia.
+
+## Momentos para clips realistas (MAGI-2)
+1. **Apertura (10 s):** Venusaur en una pradera al amanecer; la flor se abre al sol, se carga de luz y dispara un **Rayo Solar** (el ataque de su carta del Base Set).
+2. ⭐ **Combate contra un rival (15 s)** — lo que pidió Vicente tras #002: un Charizard lanza un Lanzallamas; Venusaur aguanta el fuego casi sin inmutarse (Sebo) y responde con Látigo Cepa. Recreación propia, sin copiar el plano del anime. *(Charizard sale como rival, no como protagonista: sirve además de adelanto.)*
+3. **Clímax (10 s):** Venusaur Gigamax entre ruinas o colinas, con lianas gigantes que barren el paisaje bajo un cielo de tormenta roja (energía Dinamax).
+
+## Escenas y hábitats para ilustraciones
+- Pradera soleada al mediodía (Venusaur tomando el sol, abejas y polen) *(mirar `assets/fondos/` antes de generar)*
+- Jardín escondido de noche: el Venusaur "anciano" con Ivysaur y Bulbasaur alrededor *(reutilizable de #002)*
+- Tres cajas de juego genéricas en crayón sobre una mesa (rojo, verde, azul) con siluetas de Charizard, Venusaur y Blastoise, sin logos
+- Consola portátil genérica en crayón con una carta saliendo de la pantalla (miniatura P1 y bloque de cartas)
+- Un sobre de revista/guía abierto con la carta dentro (sin logos de Nintendo Power)
+- Venusaur frente a su clon en un estadio en penumbra (Mewtwo contraataca, sin Mewtwo ni personas)
+- Mega-Venusaur entre llamas que no le afectan
+- Venusaur hembra y macho, uno junto a otro (la semilla de la flor) ⚠️
+- Mapa de Japón vs. mapa de Occidente con la portada que "no viajó"
+- Silueta de Charmander con su llama en la oscuridad (cierre)
+
+## Dudas y datos sin confirmar
+1. ⚠️ **Venta de 427.000 $ de la promo #13** (Goldin, 26-10-2026): aparece en la ficha de Goldin y en PriceCharting. Las otras webs de precios la valoraban en ~6.600 $. ¿Me pasas una captura de 130point (busca "Venusaur 13 promo PSA 10")?
+2. ⚠️ **Venta de 110.000 $ del Base Set 1ª edición PSA 10** (eBay, 18-10-2026) y la de 60.300 $ de la Legendary Collection: solo PriceCharting. Captura de 130point si queremos usar P3 o citarlas.
+3. ⚠️ **"¿Quién fue primero?"**: Venusaur (#001) o Ivysaur (#002). Propuesta: contarlo como misterio y mencionar el Venusaur primitivo con nombre de Ivysaur, sin afirmar nada.
+4. ⚠️ Nombres en el doblaje latino: Corey (Mewtwo contraataca) y May (¿Aura?); nombre español de G-Max Vine Lash ("Gigalianas"); diferencia de sexo de la flor.
+5. El error de *Card Pop!* en la versión americana del juego de GBC viene de Bulbapedia (una fuente, pero es la de referencia para el TCG). ¿Lo contamos? Es la parte más curiosa del gancho.
+
+## Fuentes consultadas
+- PokeAPI, CSV en GitHub: estadísticas, especie, formas (Mega, Gigamax), entradas de la Pokédex en español y evolución.
+- [Bulbapedia: Venusaur](https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Pok%C3%A9mon)) · [Fushigibana](https://bulbapedia.bulbagarden.net/wiki/Fushigibana) · [Mega Venusaur](https://bulbapedia.bulbagarden.net/wiki/Mega_Venusaur) · [Pokémon Verde](https://bulbapedia.bulbagarden.net/wiki/Pokemon_Green_Version) · [Mascotas](https://bulbapedia.bulbagarden.net/wiki/Box_mascot) · [Diseños no usados](https://bulbapedia.bulbagarden.net/wiki/Unreleased_Pok%C3%A9mon) · [Venusaur (Wizards Promo 13)](https://bulbapedia.bulbagarden.net/wiki/Venusaur_(Wizards_Promo_13)) · [Corey](https://bulbapedia.bulbagarden.net/wiki/Corey) · [May's Venusaur](https://bulbapedia.bulbagarden.net/wiki/May%27s_Venusaur) · [XYS04](https://bulbapedia.bulbagarden.net/wiki/XYS04) · [Pokémon of the Year](https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_of_the_Year) (todas vía búsqueda)
+- [Wikipedia: Bulbasaur](https://en.wikipedia.org/wiki/Bulbasaur) · [PokéJungle](https://pokejungle.net/2018/03/22/japanese-through-pokemon-the-mysterious-seed/) · [Bulbagarden: On the Origin of Species](https://bulbagarden.net/threads/on-the-origin-of-species-bulbasaur-ivysaur-and-venusaur.284943/) · [WikiDex SME04](https://www.wikidex.net/wiki/SME04) · [Serebii](https://serebii.net/pokedex-swsh/venusaur) · [Marriland](https://marriland.com/pokedex/mega-venusaur/)
+- [SmashWiki](https://www.ssbwiki.com/Venusaur) · [Smogon VGC 21](https://www.smogon.com/forums/threads/venusaur.3696284) · [Smogon Gmax](https://www.smogon.com/forums/threads/venusaur-gmax.3683023) · [KoopaTV](https://www.koopatv.org/2020/02/2020-pokemon-of-year-results-and-zarude.html)
+- [PriceCharting](https://www.pricecharting.com) (guías y ventas de eBay, Goldin y Fanatics) · [pokemontcg.io](https://pokemontcg.io) (TCGplayer y Cardmarket) · [Goldin](https://goldin.co/item/2000-pokemon-black-star-promo-holo-13-venusaur-psa-gem-mt-10xmab5) · [Figoca](https://figoca.com/news/1999-1st-edition-venusaur-psa-10-sells-for-75k) · [Polkastarter](https://polkastarter.com/blog/most-valuable-venusaur-cards) · [Card Ladder](https://www.cardladder.com/ladder/card/1999-pokemon-game-venusaur-1-st-edition-holo-15-psa-10) · [PrismGuard](https://prismguardpro.com/blogs/card-protection-guide/wotc-pokemon-black-star-promos-1120-contests-variants-early-rarities) · [Xe (tipo de cambio)](https://www.xe.com/currencycharts/?from=EUR&to=USD)
+- Imágenes de referencia descargadas en `cartas/ref-*.png` (pokemontcg.io, 06-12-2026).
