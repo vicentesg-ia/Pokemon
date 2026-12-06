@@ -13,7 +13,7 @@
 
 ## Ganchos propuestos (0:00–0:30)
 1. ⭐ **La carta que nació en una Game Boy (recomendado):** "Esta carta no salió en ningún sobre. La inventaron para un videojuego de Game Boy, donde era tan rara que en la versión americana, por un error del juego, era imposible de conseguir. En papel, solo venía dentro de una guía de trucos. En octubre de 2026 alguien pagó por ella 427.000 dólares."
-2. **Cierre de la trilogía:** "En el vídeo de Bulbasaur te conté que Venusaur existió antes que él. En el de Ivysaur, que Ivysaur fue antes que los dos. Hoy cerramos la familia con el gigante… y con la carta más cara de los tres. Con diferencia."
+2. **Cierre de la trilogía:** "En el vídeo de Bulbasaur te conté que Venusaur existió antes que él. En el de Ivysaur, que Ivysaur fue antes que los dos. Hoy cerramos la familia con el gigante… y con una carta que vale diez veces más que la de Ivysaur."
 3. **La portada perdida:** "En 1996, en Japón, salieron Pokémon Rojo y Pokémon Verde. En la portada de Verde estaba este. Pero a América y Europa nunca llegó: aquí tuvimos Rojo y Azul. Venusaur tuvo que esperar ocho años para tener su portada en Occidente."
 
 ## Ideas de promesa (título + miniatura)
@@ -23,7 +23,7 @@
 | P2 | **Venusaur: la portada que Occidente nunca vio · Nº 003** / **Venusaur: The Cover the West Never Saw · No. 003** | Venusaur realista en primer plano, detrás una "caja de juego" de crayón borrosa (sin logos oficiales). Texto: "SOLO EN JAPÓN" / "JAPAN ONLY" | Pokémon Verde (1996) y por qué en Occidente salió Rojo/Azul; su llegada con Verde Hoja (2004). Se cumple en Presentación y Juegos. Las cartas quedan como recompensa final. |
 | P3 | **Venusaur: su 1ª edición se multiplicó por 8 en 20 meses · Nº 003** / **Venusaur: Its 1st Edition Went Up 8x in 20 Months · No. 003** | Foto real del Venusaur 1ª edición PSA 10 con una flecha hacia arriba. Texto ES: "×8" / EN: "$12,600 → $110,000" | La subida del Base Set 1ª edición. Depende de confirmar la venta de 110.000 $ en eBay ⚠️. Se cumple en el bloque de cartas. |
 
-**Recomendación: P1.** Es la historia más sorprendente de los tres vídeos de la familia, tiene una cifra enorme y verificable en una casa de subastas, y no repite la fórmula "su carta subió ×N" que ya usamos en Ivysaur. P2 es buena para variar si preferimos que el vídeo no gire otra vez en torno a las cartas.
+**Recomendación: P1.** Es la historia más sorprendente de la familia, tiene una cifra enorme y verificable en una casa de subastas, y no repite la fórmula "su carta subió ×N" que ya usamos en Ivysaur. P2 es buena para variar si preferimos que el vídeo no gire otra vez en torno a las cartas.
 
 ## Datos básicos
 | Campo | Valor | Fuente |
@@ -123,8 +123,26 @@
 - La promo #13 en PSA 10: **427.000 $ ≈ 392.000 €**.
 - ⭐ **La misma copia: 19.200 $ (2024) → 246.440 $ (2026), ×12,8.** En euros: 17.600 € → 226.000 €. Encaja como giro del bloque de cartas: "y lo más loco no es la de 427.000…". Sin graduar vale unos **187 $** (119 € en Cardmarket): la nota multiplica el precio por más de 2.000. Solo 9 de más de 5.510 copias tienen un 10.
 - ⚠️ Las otras webs de precios daban a la promo #13 en PSA 10 un valor de unos **6.600 $** (PokeValues, PokeInvest) hasta hace poco. Si la subida es tan brusca, el guion debe decirlo con honestidad: es una venta de una copia muy escasa en un mercado vintage disparado en otoño de 2026 (lo mismo que vimos con Ivysaur).
-- **Comparativa de la familia** (PSA 10): Bulbasaur 1ª ed. vs Ivysaur LC reverse (39.999 $) vs Venusaur promo (427.000 $). Venusaur gana con diferencia: buen cierre de trilogía.
+- **Comparativa de la familia (récords de cada uno):** Bulbasaur, la carta-foto de Snap, **809.943 $** (#001) > Venusaur, promo #13, **427.000 $** > Ivysaur, LC reverse holo, **39.999 $** (#002). ⚠️ Corregido al escribir el guion: Venusaur es el **segundo** de la familia, no el primero. La paradoja encaja con el fandom: el bebé también gana en cartas.
 - Contraste: la Venusaur ilimitada del Base Set vale unos **73 $ sin graduar**.
+
+### Segunda línea: cartas de 2000 a 2016 que también se han disparado (añadido el 06-12-2026, a petición de Vicente)
+> Fuente: ventas en PSA 10 que recoge PriceCharting (eBay, Goldin, Fanatics), consultadas el 2026-12-06. ⚠️ Una sola fuente agregadora: se cuentan como "ventas recientes de unos X", no como récords exactos. Las cifras más llamativas se pueden confirmar con 130point si Vicente quiere.
+
+| Carta | Año | Por qué tiene historia | PSA 10: antes → ahora | Fuente |
+|---|---|---|---|---|
+| ⭐ **Venusaur #1, Pokémon Rumble** | 2009 | **La otra carta de videojuego:** venía en una caja de 16 cartas lanzada junto al juego *Pokémon Rumble* de WiiWare, con un tablero alternativo. Pasó casi desapercibida | **946 $ (02-2024) → 25.000-26.000 $ (08/09-2026)**, ×27 | [PriceCharting](https://www.pricecharting.com/game/pokemon-rumble/venusaur-1), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Rumble_(TCG)), [Serebii](https://serebii.net/card/pokemonrumble) |
+| Erika's Venusaur, 1ª edición | 2000 (Gym Challenge) | El Venusaur de la líder de gimnasio de Ciudad Azulona | 2.519 $ (08-2023) → **20.000 $** (09-2026); hoy ~15.000 $ | [PriceCharting](https://www.pricecharting.com/game/pokemon-gym-challenge/erika%27s-venusaur-1st-edition-4) |
+| Venusaur holo y reverse holo, Expedition | 2002 | Primera serie "e-Card" (con tira para lector de tarjetas e-Reader de Game Boy Advance: otra conexión con los videojuegos) | holo: 485 $ (05-2024) → **18.000 $** (10-2026); reverse: **19.508 $** (10-2026) | [PriceCharting](https://www.pricecharting.com/game/pokemon-expedition/venusaur-30), [reverse](https://www.pricecharting.com/game/pokemon-expedition/venusaur-reverse-holo-30) |
+| Venusaur reverse holo, Crystal Guardians | 2006 | La misma rareza que la de Ivysaur del vídeo anterior | 310 $ (04-2024) → **19.999 $** (10-2026); hoy ~6.900 $ (ya está bajando) | [PriceCharting](https://www.pricecharting.com/game/pokemon-crystal-guardians/venusaur-reverse-holo-28) |
+| Venusaur-EX XY123, arte completo | 2016 (colección Rojo y Azul) | Homenaje a los juegos originales por el 20º aniversario | 900 $ (04-2023) → **15.500 $** (11-2026) | [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-ex-xy123) |
+| Venusaur ex, FireRed & LeafGreen | 2004 | **La carta de Verde Hoja**, el juego en el que por fin fue portada en Occidente | 4.000 $ (08-2025) → **9.000-10.500 $** (09/11-2026) | [PriceCharting](https://www.pricecharting.com/game/pokemon-fire-red-&-leaf-green/venusaur-ex-112) |
+| Venusaur, Base Set 2 | 2000 | Reedición del Base Set | 920 $ (06-2023) → **10.100 $** (10-2026) | [PriceCharting](https://www.pricecharting.com/game/pokemon-base-set-2/venusaur-18) |
+| Venusaur holo, POP Series 2 | 2005 | Sobre promocional de torneos; población PSA 10 baja (46) | 435 $ (06-2021) → **9.500 $** (03-12-2026) | [PriceCharting](https://www.pricecharting.com/game/pokemon-pop-series-2/venusaur-holo-6) |
+| Venusaur "GB" japonesa (la versión japonesa de la promo #13) | 1999 | Venía con la guía oficial japonesa del juego de Game Boy; brillo solo en el cielo | 325 $ (02-2024) → ~2.000-2.700 $ | [PriceCharting](https://www.pricecharting.com/game/pokemon-japanese-promo/venusaur-gb-game-boy-3) |
+
+👉 **Hilo para el guion:** las cartas de Venusaur con más historia están unidas a **videojuegos**: la promo de Game Boy Color (427.000 $), la de *Pokémon Rumble* (26.000 $), la e-Card de Expedition y la de Verde Hoja. "Venusaur, el Pokémon de las cartas que salieron de una consola."
+⚠️ **Contexto honesto:** casi todas estas subidas son del verano-otoño de 2026, en plena ola del vintage, y algunas ya bajan (Crystal Guardians: de 19.999 $ a ~6.900 $). El guion lo dice: no es un consejo de inversión.
 
 ## Estructura propuesta
 | Bloque | Peso | Por qué |
@@ -134,7 +152,7 @@
 | 3. Diseño y origen | 12% | Fushigibana, la flor misteriosa; el misterio de quién fue primero (cierra la trilogía) |
 | 4. Juegos, anime y películas | 22% | Mega (Sebo), Gigamax, Smash; Mewtwo contraataca; May; Mega-Venusaur contra Alain |
 | 5. Fandom | 15% | El 28º de Kanto; el reinado del sol en VGC 2021-22. **Bucle abierto a mitad:** "¿y la carta de la Game Boy?" |
-| 6. Las cartas | 33% | ↑↑ La promo #13 (juego de GBC, error americano, guía de Nintendo Power, población 9, Goldin); 1ª edición (×8 en 20 meses ⚠️); Legendary Collection; comparativa de la familia |
+| 6. Las cartas | 35-38% (ampliado a petición de Vicente) | ↑↑ La promo #13 (juego de GBC, error americano, guía de Nintendo Power, población 9, Goldin); 1ª edición (×8 en 20 meses ⚠️); Legendary Collection; comparativa de la familia |
 | 7. Cierre | 5% | Adelanto: Charmander (empieza la segunda familia; el rival de portada de Venusaur) |
 
 **Duración estimada: 10-12 minutos.** Da más que Ivysaur: mega, gigamax, película, competitivo y la mejor historia de cartas de la familia.
