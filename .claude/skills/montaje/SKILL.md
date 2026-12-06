@@ -40,7 +40,8 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
 1. Escribe `videos/<NNN>/montaje/plan.json` a partir del guion (copia el de `001-bulbasaur` como plantilla).
 2. Ejecuta `python3 herramientas/preparar-montaje.py <video>` y registra el vídeo en `Root.tsx`.
 3. Ejecuta `npx tsc --noEmit -p remotion` y `npx remotion compositions src/index.ts` (desde `remotion/`).
-4. **Revisión con fotogramas antes del render:**
+3b. **Comprobación automática del plan (desde #003):** `python3 herramientas/comprobar-plan.py <video>`. Corrige cada aviso: una cifra en pantalla que la voz no dice, un precio ES en dólares sin "≈ X€" o una conversión que no cuadra. Los gráficos llevan las cifras en `componentes.tsx`: compáralos uno a uno con la voz. Un gráfico reutilizado de otro vídeo se copia con nombre nuevo (`<grafico><NNN>`) si su texto no encaja.
+4. **Revisión con fotogramas antes del render** (de **todos** los gráficos, rótulos y precios, no solo de una muestra):
    - `npx remotion bundle src/index.ts --out-dir <scratch>/bundle`;
    - `npx remotion still <scratch>/bundle V<NNN>-ES <scratch>/<id>.jpg --frame=<n> --scale=0.5` en unas 12 escenas clave;
    - una hoja de contactos con Read. Corrige textos cortados, solapes y precios. Lección de #001: los textos largos de los gráficos se salen; usa `whiteSpace: nowrap` y tamaños prudentes.

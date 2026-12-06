@@ -20,6 +20,7 @@ Requisitos: guion aprobado. Lee `canal/ESTILO_VISUAL.md` (sección de clips real
 - Escribe el plan en `videos/<NNN>/clips/README.md`: escena → clip → descripción del fotograma → secuencia de acción → duración.
 
 ## Proceso
+0. **Antes de generar (desde #003):** lee la voz ES y EN de la escena de cada clip y comprueba que la acción del prompt es **exactamente** la que se narra: misma forma (Mega, Gigamax…), mismo rival, mismo ataque. Si el guion narra algo que el clip no puede mostrar, corrige el guion (con aprobación de Vicente) antes de gastar.
 1. **Fotogramas iniciales** (Nano Banana 2, 16:9, 2k, unos 1,5 créditos cada uno), con la referencia realista aprobada `4bbabd0d-c598-4b72-a197-10ecc69469c1` como `image_references`.
    - Plantilla de `ESTILO_VISUAL.md`: documental de naturaleza, lente, profundidad de campo corta, luz con dirección, interacción física. Siempre "No text, no people".
 2. **Revisa los fotogramas tú** (descárgalos y míralos con Read): fidelidad del Pokémon (forma, manchas, ojos rojos o anaranjados, bulbo), realismo y que no haya texto. Repite los que fallen **antes** de animar.

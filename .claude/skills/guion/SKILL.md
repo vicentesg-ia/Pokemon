@@ -104,6 +104,13 @@ Un **resumen de producción**:
 - palabras y duración por idioma.
 
 ## Al terminar
+0. **Revisión antes de enseñarlo (obligatoria desde #003):**
+   - ejecuta `python3 herramientas/comprobar-guion.py <video>` y corrige todos los avisos (o justifica por escrito en `estado.md` los que no sean fallo);
+   - lanza el agente `revisor-guion` con la carpeta del vídeo y corrige todo lo que marque;
+   - comprueba tú, escena a escena, que cada `CLIP`/`ILU` muestra exactamente lo que dice la voz (forma, rival, lugar) y que cada `Rótulo` dice la misma cifra que la voz, en ES con su "≈ X€";
+   - **en un "antes y después" de precios, las dos cifras van en la misma moneda** (ES: dólares con la conversión al final, o euros en las dos);
+   - nada de fechas relativas ("hace una semana"): el vídeo se publica días después;
+   - nada de absolutos ("en el mundo", "solo existen") si la ficha no lo dice tal cual.
 1. Guarda el guion, actualiza `estado.md` y haz commit y push.
 2. **Pega el guion completo en la conversación** (ES y EN, con todas las escenas), además de dejarlo en GitHub: Vicente lo revisa en el propio chat. Antes del guion, pon un resumen corto: duración, la promesa que cumple, coste estimado de producción y los puntos en los que necesitas su opinión. Pega también el mapa minuto a minuto.
 3. **Para y espera la aprobación.** Cuando la dé, marca `Estado: ✅ aprobado` y ofrece pasar a títulos y miniaturas.

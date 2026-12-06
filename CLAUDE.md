@@ -15,6 +15,7 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 |---|---|---|---|
 | 1. Ficha | `investigacion` | `videos/<NNN>-<nombre>/ficha.md` + 3 ideas de promesa (título + miniatura); Vicente elige una | WebSearch, PokeAPI, PriceCharting, pokemontcg.io |
 | 2. Guion | `guion` | `guion.md` (ES + EN) que cumple la promesa, con mapa minuto a minuto; **se pega entero en el chat** | — |
+| 2b. Revisión del guion | agente `revisor-guion` + `herramientas/comprobar-guion.py` | Guion sin fallos **antes de gastar un crédito** | Subagente con ojos nuevos |
 | 3. Títulos y miniaturas | `titulos-miniaturas` | 3 + 3 opciones; Vicente elige | Higgsfield |
 | 4. Ilustraciones | `ilustraciones` | Unas 23-25 de crayón (estilo C) | Higgsfield (Nano Banana 2) |
 | 5. Clips realistas | `clips-realistas` | 3 clips largos con acción completa | Higgsfield (MAGI-2) |
@@ -27,6 +28,11 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 **Reglas del proceso:**
 - **No pases de fase sin la aprobación explícita de Vicente.** Al acabar cada fase, enséñale el resultado (texto en el chat; imágenes y audio con `SendUserFile`) y espera.
 - Actualiza `videos/<NNN>/estado.md` (fase, fecha, notas y créditos gastados) y el estado en `videos/PLAN.md`: ⬜ → 🔎 → ✍️ → 🎨 → 👀 → ✅.
+- **Revisar antes de gastar (lección de #003).** Cada corrección después de generar cuesta créditos. Por eso:
+  - el guion pasa `herramientas/comprobar-guion.py` y el agente `revisor-guion` **antes de enseñárselo a Vicente** y otra vez antes de las fases 4, 5 y 6 si cambia;
+  - cada clip e ilustración se compara con la voz de su escena antes de generarlo (misma forma, mismo rival, mismo lugar);
+  - antes del render, `herramientas/comprobar-plan.py` y fotogramas de **todos** los gráficos y rótulos.
+  - Objetivo: el `revisor` final no debe encontrar nada que obligue a regenerar.
 - Tras el render, lanza **siempre** el agente `revisor` y corrige lo grave antes de enviar el vídeo.
 - **Publicación:** sigue `canal/CALENDARIO.md`. Inglés: domingo y miércoles a las 20:00 (España); español: lunes y jueves a las 23:00. Al aprobar un vídeo, dale a Vicente sus dos fechas y actualiza el calendario.
 - Los renders largos van en segundo plano. **Avisa a Vicente con una notificación push** cuando el vídeo esté listo.

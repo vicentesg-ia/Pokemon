@@ -18,6 +18,7 @@ Referencia completa: `videos/001-bulbasaur/audio/` (README, `textos.json`, `dura
 - **1 toma por escena** (`generations_count: 1`), la opción A. ⏰ Cuando el canal tenga tracción, **recuérdale a Vicente pasar a la opción B** (varias tomas y elegir la mejor).
 
 ## Proceso
+0. **Antes de generar la voz (desde #003):** con `textos.json` escrito, ejecuta `python3 herramientas/comprobar-guion.py <video>` y no generes hasta que no queden avisos de pronunciación, fechas relativas, absolutos o conversiones. Regrabar una escena cuesta lo mismo que grabarla.
 
 ### 1. Textos para la voz → `videos/<NNN>/audio/textos.json`
 - Es una lista de `{"escena": "1.1", "nombre": "...", "es": "...", "en": "..."}`, una entrada por escena del guion, con el texto **ES/EN literal del guion**.
