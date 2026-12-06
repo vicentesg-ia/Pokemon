@@ -158,7 +158,7 @@ const CartaImg: React.FC<{src: string; alto: number; delay: number; brillo?: boo
 	);
 };
 
-export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean}; precioIzq?: {es: string; en: string; nota_es?: string}; etiqueta: {es: string; en: string}; brillo?: boolean; precioAt?: number}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo, precioAt = 0.55}) => {
+export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean; desde?: number}; precioIzq?: {es: string; en: string; nota_es?: string}; etiqueta: {es: string; en: string}; brillo?: boolean; precioAt?: number}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo, precioAt = 0.55}) => {
 	const {durationInFrames} = useVideoConfig();
 	const inicioPrecio = Math.round(durationInFrames * precioAt);
 	const valor = usePrecio(precio[lang], inicioPrecio, 40);
@@ -178,7 +178,8 @@ export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: n
 			</AbsoluteFill>
 			{visible ? (
 				<div style={{position: 'absolute', right: dos ? 'auto' : 170, left: dos ? '67%' : 'auto', top: dos ? 'auto' : 330, bottom: dos ? 60 : 'auto', translate: dos ? '-50% 0' : '0 0', background: C.papel, padding: '20px 50px 26px', filter: 'url(#rough)', transform: 'rotate(2deg)', clipPath, boxShadow: '10px 14px 0 rgba(0,0,0,0.35)', textAlign: 'center'}}>
-					<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: dos ? 96 : 150, color: C.rojo, lineHeight: 1, filter: 'url(#wax)'}}>{precio.exacto ? '' : '≈ '}{fmtPrecio(valor, lang, precio.moneda_es)}</div>
+					{precio.desde ? <div style={{fontFamily: FUENTE_MANO, fontSize: 56, color: C.tinta}}>{lang === 'es' ? `de ${fmtPrecio(precio.desde, lang, precio.moneda_es)} a` : `from ${fmtPrecio(precio.desde, lang, precio.moneda_es)} to`}</div> : null}
+					<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: dos ? 96 : 150, color: C.rojo, lineHeight: 1, filter: 'url(#wax)'}}>{precio.exacto || precio.desde ? '' : '≈ '}{fmtPrecio(valor, lang, precio.moneda_es)}</div>
 					{lang === 'es' && precio.nota_es ? <div style={{fontFamily: FUENTE_MANO, fontSize: 52, color: C.tinta}}>{precio.nota_es}</div> : null}
 				</div>
 			) : null}

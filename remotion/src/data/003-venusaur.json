@@ -557,7 +557,7 @@
     ],
     "en": [
      "Gigantamax Venusaur",
-     "79+ ft"
+     "78+ ft"
     ]
    },
    "voz": {
@@ -818,8 +818,8 @@
       "exacto": false
      },
      "etiqueta": {
-      "es": "Base Set (1999) · 1ª edición · precios a 6-12-2026",
-      "en": "Base Set (1999) · 1st Edition · prices as of Dec 6, 2026"
+      "es": "Base Set (1999) · 1ª edición · sin graduar · precios a 6-12-2026",
+      "en": "Base Set (1999) · 1st Edition · ungraded · prices as of Dec 6, 2026"
      },
      "precio_at": 0.72
     }
@@ -973,7 +973,7 @@
       "es": 20000,
       "en": 20000,
       "moneda_es": "$",
-      "exacto": true,
+      "exacto": false,
       "nota_es": "≈ 18.300€"
      },
      "etiqueta": {
@@ -992,7 +992,7 @@
       "es": 18000,
       "en": 18000,
       "moneda_es": "$",
-      "exacto": true,
+      "exacto": false,
       "nota_es": "≈ 16.500€"
      },
      "etiqueta": {
@@ -1011,7 +1011,7 @@
       "es": 19999,
       "en": 19999,
       "moneda_es": "$",
-      "exacto": true,
+      "exacto": false,
       "nota_es": "≈ 18.300€"
      },
      "etiqueta": {
@@ -1030,7 +1030,7 @@
       "es": 15500,
       "en": 15500,
       "moneda_es": "$",
-      "exacto": true,
+      "exacto": false,
       "nota_es": "≈ 14.200€"
      },
      "etiqueta": {
@@ -1121,7 +1121,8 @@
       "en": 10500,
       "moneda_es": "$",
       "exacto": false,
-      "nota_es": "≈ 9.600€"
+      "nota_es": "≈ 8.300-9.600€",
+      "desde": 9000
      },
      "etiqueta": {
       "es": "Venusaur ex · Verde Hoja (2004) · PSA 10",
@@ -1170,7 +1171,7 @@
       "es": 26000,
       "en": 26000,
       "moneda_es": "$",
-      "exacto": true,
+      "exacto": false,
       "nota_es": "≈ 23.900€"
      },
      "etiqueta": {
