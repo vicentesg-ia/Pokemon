@@ -6,7 +6,7 @@
 | 2. Guion | ✅ Aprobado | 2026-12-06 | ES ~13,5 min · EN ~13,5 min · cartas ampliadas (~42 %) · 1 € ≈ 1,09 $ |
 | 3. Títulos y miniaturas | ✅ Elegidos | 2026-12-06 | Título T1 (Game Boy) · A/B con las 3 miniaturas: M3 mixta (principal), M1 carta y M2 noche |
 | 4. Ilustraciones | ✅ Aprobadas | 2026-12-06 | 21 nuevas + 4 reutilizadas = 25 · 3 repetidas en la revisión propia (1.3, 6.6, 7.2) y 4.4b repetida a petición de Vicente (continuidad con 4.4) · 3 fondos nuevos en `assets/fondos/` |
-| 5. Clips realistas | ✅ Aprobados | 2026-12-06 | 3 clips MAGI-2 a la primera: 1.1 Rayo Solar (10 s), 4.2 ⭐ Charizard KO (15 s), 4.3 Gigamax (10 s) |
+| 5. Clips realistas | ✅ Aprobados | 2026-12-06 | 3 clips MAGI-2: 1.1 Rayo Solar (10 s), 4.2 ⭐ Mega-Venusaur vs Mega-Charizard X KO (15 s, rehecho el 06-12 con las formas Mega y cara a cara, 41,5 créditos), 4.3 Gigamax (10 s) |
 | 6. Audio | ✅ Aprobado | 2026-12-06 | 68 locuciones (ES Mario 13,1 min · EN Dan 13,1 min; EN rehecho con Dan a petición de Vicente), música reutilizada, 6 efectos nuevos |
 | 7. Montaje | ⏳ Renderizando | 2026-12-06 | 34 escenas, 13,4 min (ES y EN) · 8 cartas reales nuevas (pokemontcg.io y PriceCharting) · 6 gráficos nuevos (nombre, ranking, línea, caída, cuadrícula de 5.510, podio) · subtítulos y descripciones listos |
 | 8. Revisión | | | |
