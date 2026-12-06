@@ -2,7 +2,7 @@
 
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
-| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-06 | Falta elegir promesa y confirmar ventas con 130point |
+| 1. Ficha | ✅ Aprobada | 2026-12-06 | Promesa P1 (la carta de la Game Boy). Ventas de la promo #13 confirmadas con 130point; la copia 87681369 pasó de 19.200 $ a 246.440 $ |
 | 2. Guion | | | |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |

@@ -1,6 +1,8 @@
 # Ficha · #003 Venusaur (Venusaur)
 
-> **Estado: pendiente de aprobación** · Investigado el 2026-12-06
+> **Estado: ✅ aprobada por Vicente el 2026-12-06** · Investigado el 2026-12-06
+>
+> **Promesa elegida: P1** ("su carta más cara nació en una Game Boy"). Las ventas de la promo #13 están confirmadas con 130point, y Vicente detectó que la copia de 246.440 $ es la misma que se vendió por 19.200 $ en 2024 (ver Ventas récord).
 >
 > ⚠️ Bulbapedia, WikiDex, Cardmarket, PSA y Goldin siguen sin dejarse leer automáticamente. Los datos de juego salen de PokeAPI; el resto, de búsquedas web (que resumen Bulbapedia, SmashWiki, Goldin, Figoca…) y de PriceCharting. Lo que depende de una sola fuente no oficial va marcado con ⚠️.
 >
@@ -101,13 +103,16 @@
 | Mega-Venusaur ex #177 SIR (2025) | 97 $ | 103 $ | 166 $ | — | [PriceCharting](https://www.pricecharting.com/game/pokemon-mega-evolution/mega-venusaur-ex-177) |
 
 ### Ventas récord
-> ⚠️ **Pendiente de confirmar con 130point** (captura de Vicente). La de 427.000 $ aparece en la ficha de Goldin (vía buscador) y en PriceCharting; por la regla de la skill ya cuenta como casa de subastas, pero la cifra es tan grande que conviene verla.
+> ✅ **Promo #13 confirmada con 130point** (captura de Vicente, 06-12-2026, en `cartas/130point-promo13-psa10-2026-12-06.png`): 6 resultados, 3 de ellos de la promo #13 en PSA 10.
+>
+> ⭐ **La misma carta, dos veces (lo vio Vicente):** el certificado PSA **87681369** se vendió por **19.200 $** en Fanatics Collect (subasta, 49 pujas, 30-09-2024) y por **246.440 $** en Goldin (subasta, 41 pujas, 30-11-2026). **×12,8 en poco más de dos años.** La de 427.000 $ es otra copia (certificado 82989439). *(Números de certificado leídos en la captura; coinciden en las dos fotos.)* Aquí no hay duda de venta no cerrada como en Ivysaur: son dos subastas con muchas pujas en dos casas distintas.
 
 | Carta | Grado | Precio | Dónde | Fecha | Fuente |
 |---|---|---|---|---|---|
-| ⭐ Promo #13 | PSA 10 (población **9** de más de **5.510** certificadas) | **427.000 $ ≈ 392.000 €** (puja ganadora de 350.000 $ + comisión del comprador; **33 pujas**) — **récord de Venusaur** | Goldin | 26-10-2026 | [Goldin](https://goldin.co/item/2000-pokemon-black-star-promo-holo-13-venusaur-psa-gem-mt-10xmab5), [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-13) |
-| Promo #13 | PSA 10 | 275.000 $ ≈ 252.000 € (precio fijo) | Fanatics Collect | 12-10-2026 | PriceCharting ⚠️ |
-| Promo #13 | PSA 10 | 246.440 $ ≈ 226.000 € | Goldin | 30-11-2026 | PriceCharting ⚠️ |
+| ⭐ Promo #13 (cert. 82989439) | PSA 10 (población **9** de más de **5.510** certificadas) | **427.000 $ ≈ 392.000 €** (puja ganadora de 350.000 $ + comisión del comprador; **33 pujas**) — **récord de Venusaur** | Goldin | 26-10-2026 | 130point ✅, [Goldin](https://goldin.co/item/2000-pokemon-black-star-promo-holo-13-venusaur-psa-gem-mt-10xmab5), [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-13) |
+| Promo #13 | PSA 10 | 275.000 $ (precio fijo) | Fanatics Collect | 12-10-2026 | PriceCharting ⚠️ No sale entre las ventas visibles de la captura de 130point: **no se usa** |
+| Promo #13 (cert. 87681369) | PSA 10 | **246.440 $ ≈ 226.000 €** (subasta, 41 pujas) | Goldin | 30-11-2026 | 130point ✅ |
+| Promo #13 (cert. 87681369, **la misma**) | PSA 10 | **19.200 $ ≈ 17.600 €** (subasta, 49 pujas) | Fanatics Collect | 30-09-2024 | 130point ✅ |
 | Base Set #15 1ª edición | PSA 10 | **110.000 $ ≈ 101.000 €** | eBay | 18-10-2026 | PriceCharting ⚠️ (una sola fuente; Card Ladder da un máximo de 108.000 $ y una venta de 87.000 $ el 12-11-2026 — [Card Ladder](https://www.cardladder.com/ladder/card/1999-pokemon-game-venusaur-1-st-edition-holo-15-psa-10)) |
 | Base Set #15 1ª edición | PSA 10 | 75.640 $ ≈ 69.400 € | Goldin | 16-02-2026 | [Figoca](https://figoca.com/news/1999-1st-edition-venusaur-psa-10-sells-for-75k), [Polkastarter](https://polkastarter.com/blog/most-valuable-venusaur-cards) ✅ dos fuentes |
 | Base Set #15 1ª edición | PSA 10 | 39.040 $ · 35.380 $ | Goldin | 05/08-2026 | [Figoca](https://figoca.com/news/1999-1st-edition-holo-venusaur-psa-10-sells-for-39k), PriceCharting |
@@ -115,7 +120,8 @@
 | Legendary Collection #18 reverse holo | PSA 10 | **60.300 $ ≈ 55.300 €** | eBay | 12-10-2026 | PriceCharting ⚠️ (en 11-2025, 4.495 $: **×13 en 11 meses**) |
 
 **Cifras para el guion** (1 € ≈ 1,09 $):
-- La promo #13 en PSA 10: **427.000 $ ≈ 392.000 €**. Sin graduar vale unos **187 $** (119 € en Cardmarket): la nota multiplica el precio por más de 2.000. Solo 9 de más de 5.510 copias tienen un 10.
+- La promo #13 en PSA 10: **427.000 $ ≈ 392.000 €**.
+- ⭐ **La misma copia: 19.200 $ (2024) → 246.440 $ (2026), ×12,8.** En euros: 17.600 € → 226.000 €. Encaja como giro del bloque de cartas: "y lo más loco no es la de 427.000…". Sin graduar vale unos **187 $** (119 € en Cardmarket): la nota multiplica el precio por más de 2.000. Solo 9 de más de 5.510 copias tienen un 10.
 - ⚠️ Las otras webs de precios daban a la promo #13 en PSA 10 un valor de unos **6.600 $** (PokeValues, PokeInvest) hasta hace poco. Si la subida es tan brusca, el guion debe decirlo con honestidad: es una venta de una copia muy escasa en un mercado vintage disparado en otoño de 2026 (lo mismo que vimos con Ivysaur).
 - **Comparativa de la familia** (PSA 10): Bulbasaur 1ª ed. vs Ivysaur LC reverse (39.999 $) vs Venusaur promo (427.000 $). Venusaur gana con diferencia: buen cierre de trilogía.
 - Contraste: la Venusaur ilimitada del Base Set vale unos **73 $ sin graduar**.
@@ -156,6 +162,11 @@
 3. ⚠️ **"¿Quién fue primero?"**: Venusaur (#001) o Ivysaur (#002). Propuesta: contarlo como misterio y mencionar el Venusaur primitivo con nombre de Ivysaur, sin afirmar nada.
 4. ⚠️ Nombres en el doblaje latino: Corey (Mewtwo contraataca) y May (¿Aura?); nombre español de G-Max Vine Lash ("Gigalianas"); diferencia de sexo de la flor.
 5. El error de *Card Pop!* en la versión americana del juego de GBC viene de Bulbapedia (una fuente, pero es la de referencia para el TCG). ¿Lo contamos? Es la parte más curiosa del gancho.
+
+## Decisiones de Vicente (2026-12-06)
+1. **Promesa: P1** — título "Venusaur: su carta más cara nació en una Game Boy · Nº 003" y miniatura con la promo #13 real en su funda PSA saliendo de una consola genérica en crayón, texto "392.000€" / "$427,000". Se afina en la fase 3.
+2. **Ventas confirmadas con 130point**, y la reventa del certificado 87681369 (19.200 $ → 246.440 $) entra en el guion.
+3. Dudas sin respuesta expresa; se aplican las propuestas de Claude: "quién fue primero" se cuenta como misterio de los investigadores; Corey se nombra como "un entrenador" en ES; no se usan la venta de 275.000 $ ni la de 110.000 $ (sin confirmar).
 
 ## Fuentes consultadas
 - PokeAPI, CSV en GitHub: estadísticas, especie, formas (Mega, Gigamax), entradas de la Pokédex en español y evolución.
