@@ -117,7 +117,10 @@
 | Base Set #15 1ª edición | PSA 10 | 75.640 $ ≈ 69.400 € | Goldin | 16-02-2026 | [Figoca](https://figoca.com/news/1999-1st-edition-venusaur-psa-10-sells-for-75k), [Polkastarter](https://polkastarter.com/blog/most-valuable-venusaur-cards) ✅ dos fuentes |
 | Base Set #15 1ª edición | PSA 10 | 39.040 $ · 35.380 $ | Goldin | 05/08-2026 | [Figoca](https://figoca.com/news/1999-1st-edition-holo-venusaur-psa-10-sells-for-39k), PriceCharting |
 | Base Set #15 1ª edición | PSA 10 | 12.600 $ | eBay | 24-02-2025 | PriceCharting |
-| Legendary Collection #18 reverse holo | PSA 10 | **60.300 $ ≈ 55.300 €** | eBay | 12-10-2026 | PriceCharting ⚠️ (en 11-2025, 4.495 $: **×13 en 11 meses**) |
+| Legendary Collection #18 reverse holo (cert. 27444379) | PSA 10 | **72.000 $ ≈ 66.000 €** (subasta, 30 pujas) | Fanatics Collect | 28-09-2026 | 130point ✅ (captura de Vicente, `cartas/130point-lc18-reverse-psa10-2026-12-06.webp`) |
+| Legendary Collection #18 reverse holo (cert. 28530524) | PSA 10 | **72.000 $** (subasta, 39 pujas) | Fanatics Collect | 12-10-2026 | 130point ✅ |
+| Legendary Collection #18 reverse holo (cert. 63946242) | PSA 10 | 60.300 $ (subasta, 31 pujas) | eBay | 12-10-2026 | 130point ✅ |
+| Legendary Collection #18 reverse holo (cert. 44250854) | PSA 10 | 52.800 $ ≈ 48.400 € (subasta, 21 pujas) | Fanatics Collect | 19-10-2026 | 130point ✅ · En 11-2025, 4.495 $: **×16 en 10 meses** |
 
 **Cifras para el guion** (1 € ≈ 1,09 $):
 - La promo #13 en PSA 10: **427.000 $ ≈ 392.000 €**.
@@ -176,7 +179,7 @@
 
 ## Dudas y datos sin confirmar
 1. ⚠️ **Venta de 427.000 $ de la promo #13** (Goldin, 26-10-2026): aparece en la ficha de Goldin y en PriceCharting. Las otras webs de precios la valoraban en ~6.600 $. ¿Me pasas una captura de 130point (busca "Venusaur 13 promo PSA 10")?
-2. ⚠️ **Venta de 110.000 $ del Base Set 1ª edición PSA 10** (eBay, 18-10-2026) y la de 60.300 $ de la Legendary Collection: solo PriceCharting. Captura de 130point si queremos usar P3 o citarlas.
+2. ⚠️ **Venta de 110.000 $ del Base Set 1ª edición PSA 10** (eBay, 18-10-2026) (la de la Legendary Collection ya está confirmada: 4 subastas de 52.800 a 72.000 $ con 130point): solo PriceCharting. Captura de 130point si queremos usar P3 o citarlas.
 3. ⚠️ **"¿Quién fue primero?"**: Venusaur (#001) o Ivysaur (#002). Propuesta: contarlo como misterio y mencionar el Venusaur primitivo con nombre de Ivysaur, sin afirmar nada.
 4. ⚠️ Nombres en el doblaje latino: Corey (Mewtwo contraataca) y May (¿Aura?); nombre español de G-Max Vine Lash ("Gigalianas"); diferencia de sexo de la flor.
 5. El error de *Card Pop!* en la versión americana del juego de GBC viene de Bulbapedia (una fuente, pero es la de referencia para el TCG). ¿Lo contamos? Es la parte más curiosa del gancho.

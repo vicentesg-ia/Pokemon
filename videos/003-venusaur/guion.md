@@ -6,7 +6,7 @@
 > **Promesa:** "Venusaur: su carta más cara nació en una Game Boy · Nº 003" + miniatura con la promo #13 real en su funda PSA 10 saliendo de una consola genérica de crayón ("392.000€" / "$427,000").
 > **Deuda con el vídeo anterior:** el cierre de #002 preguntó "¿por qué el final de la historia se escribió antes que el principio?". Se responde en el bloque 3.
 
-**Conversiones (1 € ≈ 1,09 $):** 73 $ ≈ 67 € · 989 $ ≈ 900 € · 4.495 $ ≈ 4.100 € · 6.900 $ ≈ 6.300 € · 9.000 $ ≈ 8.300 € · 12.600 $ ≈ 11.600 € · 15.500 $ ≈ 14.200 € · 18.000 $ ≈ 16.500 € · 19.200 $ ≈ 17.600 € · 19.999 $ ≈ 18.300 € · 20.000 $ ≈ 18.300 € · 26.000 $ ≈ 23.900 € · 39.999 $ ≈ 36.700 € · 60.300 $ ≈ 55.300 € · 75.640 $ ≈ 69.400 € · 246.440 $ ≈ 226.000 € · 427.000 $ ≈ 392.000 € · 809.943 $ ≈ 700.000 € (dato de #001).
+**Conversiones (1 € ≈ 1,09 $):** 73 $ ≈ 67 € · 989 $ ≈ 900 € · 4.495 $ ≈ 4.100 € · 6.900 $ ≈ 6.300 € · 9.000 $ ≈ 8.300 € · 12.600 $ ≈ 11.600 € · 15.500 $ ≈ 14.200 € · 18.000 $ ≈ 16.500 € · 19.200 $ ≈ 17.600 € · 19.999 $ ≈ 18.300 € · 20.000 $ ≈ 18.300 € · 26.000 $ ≈ 23.900 € · 39.999 $ ≈ 36.700 € · 52.800 $ ≈ 48.400 € · 72.000 $ ≈ 66.000 € · 75.640 $ ≈ 69.400 € · 246.440 $ ≈ 226.000 € · 427.000 $ ≈ 392.000 € · 809.943 $ ≈ 700.000 € (dato de #001).
 
 ---
 
@@ -233,14 +233,14 @@
 **EN:** In February 2025, one sold for twelve thousand six hundred dollars. In February 2026, another went at Goldin for seventy-five thousand six hundred forty. Six times more in a single year. And that, mind you, isn't Venusaur's most expensive card. Not even close.
 
 ### 6.3 · Fuegos artificiales
-- **Visual:** `CARTA`: Legendary Collection #18 reverse holo (foto real de una venta; la de pokemontcg.io es la versión normal). Detrás, `ILU-FONDO`: ♻️ fuegos artificiales de crayón sobre un lago (6.5a de #002).
+- **Visual:** `CARTA`: Legendary Collection #18 reverse holo PSA 10, certificado 27444379 (foto grande de Vicente, `cartas/lc18-reverse-psa10-cert27444379.png`, venta de Fanatics del 28-09-2026). Al final, las 4 fundas de la captura de 130point en fila. Detrás, `ILU-FONDO`: ♻️ fuegos artificiales de crayón sobre un lago (6.5a de #002).
 - **Cámara:** giro 3D; brillo en todo el fondo de la carta.
-- **Rótulo:** ES "Legendary Collection (2002) · PSA 10 · 4.495$ → 60.300$" / EN "Legendary Collection (2002) · PSA 10 · $4,495 → $60,300"
+- **Rótulo:** ES "Legendary Collection (2002) · PSA 10" → "Nov 2025: 4.495$ (≈4.100€)" → "Sep-oct 2026: 52.800$-72.000$ (≈48.400-66.000€)" / EN "Legendary Collection (2002) · PSA 10" → "Nov 2025: $4,495" → "Sep-Oct 2026: $52,800-$72,000"
 - **Sonido:** `sfx/fuegos-artificiales.mp3`.
 
-**ES:** Esta es la misma ilustración, reeditada en 2002 en Legendary Collection, con el brillo de "fuegos artificiales" del que te hablé en el vídeo de Ivysaur. Una reverse holo, es decir, una carta en la que brilla todo menos el dibujo. En noviembre de 2025, una en PSA 10 se vendía por unos 4.100 euros. En octubre de 2026, según los registros de ventas, una se fue hasta los 60.300 dólares. Unos 55.300 euros. Trece veces más en once meses.
+**ES:** Esta es la misma ilustración, reeditada en 2002 en Legendary Collection, con el brillo de "fuegos artificiales" del que te hablé en el vídeo de Ivysaur. Una reverse holo, es decir, una carta en la que brilla todo menos el dibujo. En noviembre de 2025, una en PSA 10 se vendía por unos 4.100 euros. Y entre septiembre y octubre de 2026, en solo tres semanas, cuatro copias salieron a subasta. Todas por encima de los 52.000 dólares. Las dos más caras, por 72.000. Unos 66.000 euros. Dieciséis veces más en diez meses. La reedición de 2002 casi alcanza ya a la primera edición de 1999.
 
-**EN:** This is the same artwork, reprinted in 2002 in Legendary Collection, with that "fireworks" shine I told you about in the Ivysaur video. A reverse holo, meaning the whole card shines except the artwork. In November 2025, a PSA 10 copy sold for about forty-five hundred dollars. In October 2026, according to sales records, one went for sixty thousand three hundred dollars. Thirteen times more in eleven months.
+**EN:** This is the same artwork, reprinted in 2002 in Legendary Collection, with that "fireworks" shine I told you about in the Ivysaur video. A reverse holo, meaning the whole card shines except the artwork. In November 2025, a PSA 10 copy sold for about forty-five hundred dollars. And between September and October 2026, in just three weeks, four copies went up for auction. Every one of them over fifty-two thousand dollars. The top two, seventy-two thousand each. Sixteen times more in ten months. The 2002 reprint is now nipping at the heels of the 1999 First Edition.
 
 ### 6.4 · La segunda fila
 - **Visual:** `CARTA` en sucesión rápida, cada una 2-3 s con su precio: Erika's Venusaur 1ª edición (Gym Challenge), Venusaur de Expedition, Venusaur reverse holo de Crystal Guardians, Venusaur-EX XY123 de arte completo. Fotos reales (pokemontcg.io o ventas).
@@ -431,7 +431,7 @@ Son menos de las 23-25 de la regla porque el bloque de cartas es más largo y es
 |---|---|---|
 | 1.2 / 6.11 | Promo #13 PSA 10, certificado 82989439 | Foto de Goldin ([ficha](https://goldin.co/item/2000-pokemon-black-star-promo-holo-13-venusaur-psa-gem-mt-10xmab5)) o recorte de la captura de 130point |
 | 6.1 | Base Set #15, 1ª edición | https://images.pokemontcg.io/base1/15_hires.png ✅ comprobada (1ª edición, sin sombra) |
-| 6.3 | Legendary Collection #18 reverse holo | Foto de una venta (pendiente); la de pokemontcg.io es la versión normal |
+| 6.3 | Legendary Collection #18 reverse holo PSA 10 | ✅ `cartas/lc18-reverse-psa10-cert27444379.png` (foto de Vicente) + captura de 130point `cartas/130point-lc18-reverse-psa10-2026-12-06.webp` |
 | 6.4 | Erika's Venusaur 1ª ed. · Expedition #30 · Crystal Guardians #28 reverse · Venusaur-EX XY123 | pokemontcg.io (`gym2-4`, `ecard1-30`, `ex14-28`, `xyp-XY123`); comprobar la edición de la de Erika y usar foto de venta para la reverse |
 | 6.5 | Venusaur ex FireRed & LeafGreen #112 | https://images.pokemontcg.io/ex6/112_hires.png |
 | 6.6 | Venusaur #1 Pokémon Rumble | https://images.pokemontcg.io/ru1/1_hires.png |
