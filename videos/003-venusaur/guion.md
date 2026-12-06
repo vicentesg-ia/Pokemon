@@ -1,6 +1,6 @@
 # Guion · #003 Venusaur
 
-> **Estado: pendiente de aprobación** · Escrito el 2026-12-06
+> **Estado: ✅ aprobado por Vicente el 2026-12-06** (13,5 min; LC #18 actualizada con 130point: 72.000 $) · Escrito el 2026-12-06
 > Tipo de cambio usado: **1 € ≈ 1,09 $** ([Xe](https://www.xe.com/currencycharts/?from=EUR&to=USD), 29-11-2026: 1,0948). ⚠️ Repasar antes de grabar la voz.
 > Duración estimada: **ES ~13,5 min** (~2.090 palabras) · **EN ~13,5 min** (~2.020 palabras; Christian habla algo más despacio que Mario). Calculado con el ritmo real de #002 (Mario ~159 palabras/min, Christian ~146). El bloque de cartas ocupa ~42 % (ampliado a petición de Vicente).
 > **Promesa:** "Venusaur: su carta más cara nació en una Game Boy · Nº 003" + miniatura con la promo #13 real en su funda PSA 10 saliendo de una consola genérica de crayón ("392.000€" / "$427,000").
