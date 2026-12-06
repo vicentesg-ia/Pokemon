@@ -1,6 +1,10 @@
 # Títulos y miniaturas · #003 Venusaur
 
-> **Estado: pendiente de elección** · 2026-12-06
+> **Estado: ✅ decidido por Vicente el 2026-12-06: probar varias portadas con "Probar y comparar"**
+>
+> **Título final ES:** Venusaur: su carta más cara nació en una Game Boy · Nº 003 (T1, la promesa; Vicente no pidió otro)
+> **Título final EN:** Venusaur: His Most Expensive Card Was Born in a Game Boy · No. 003
+> **Probar y comparar (A/B):** M3 `mixta_*.jpg` (principal) + M1 `carta_*.jpg` + M2 `noche_*.jpg`. Las tres encajan con T1. El resultado se apunta en la revisión periódica.
 > Promesa de la ficha (P1): "su carta más cara nació en una Game Boy" + la promo #13 real en su funda PSA saliendo de una consola de crayón.
 
 ## Títulos (formato `<Nombre>: <gancho> · Nº <NNN>`)

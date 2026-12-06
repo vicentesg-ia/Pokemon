@@ -4,7 +4,7 @@
 |---|---|---|---|
 | 1. Ficha | ✅ Aprobada | 2026-12-06 | Promesa P1 (la carta de la Game Boy). Ventas de la promo #13 confirmadas con 130point; la copia 87681369 pasó de 19.200 $ a 246.440 $ |
 | 2. Guion | ✅ Aprobado | 2026-12-06 | ES ~13,5 min · EN ~13,5 min · cartas ampliadas (~42 %) · 1 € ≈ 1,09 $ |
-| 3. Títulos y miniaturas | ⏳ Pendiente de elección | 2026-12-06 | 3 títulos + 3 miniaturas (M3 mixta = la promesa) |
+| 3. Títulos y miniaturas | ✅ Elegidos | 2026-12-06 | Título T1 (Game Boy) · A/B con las 3 miniaturas: M3 mixta (principal), M1 carta y M2 noche |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
 | 6. Audio | | | |
