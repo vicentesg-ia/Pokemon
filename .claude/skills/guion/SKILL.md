@@ -73,7 +73,7 @@ Cada bloque lleva un título con el tiempo aproximado, y dentro van las **escena
 
 **ES:** texto que dice Mario.
 
-**EN:** texto que dice Christian.
+**EN:** texto que dice Dan.
 ```
 
 Tipos de visual:

@@ -51,7 +51,7 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
    - `videos/*/render/` no se sube a git (pesa mucho).
    - Lecciones de #001 (revisor):
      - **No uses `<Audio loop>`**: al renderizar por tramos dejaba huecos de música en cada vuelta. `preparar-montaje.py` crea `musica/ambiental-larga.mp3` (15 min) y `Video.tsx` la usa sin bucle.
-     - **Las voces se igualan** en `preparar-montaje.py` (ganancia fija por idioma hasta -18 LUFS). Christian salía unos 6 dB más bajo que Mario.
+     - **Las voces se igualan** en `preparar-montaje.py` (ganancia fija por idioma hasta -18 LUFS). La voz EN sale más baja que Mario (Christian unos 6 dB; Dan unos 4 dB).
      - El render normaliza la mezcla final a -16 LUFS.
      - Los gráficos llevan un zoom lento (`ZoomLento`) para no quedarse quietos.
      - Los destellos en blanco duran como mucho 0,6 s (`"dur": 0.6`); después va `fondo-cartas` u otro plano.

@@ -18,7 +18,7 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 | 3. Títulos y miniaturas | `titulos-miniaturas` | 3 + 3 opciones; Vicente elige | Higgsfield |
 | 4. Ilustraciones | `ilustraciones` | Unas 23-25 de crayón (estilo C) | Higgsfield (Nano Banana 2) |
 | 5. Clips realistas | `clips-realistas` | 3 clips largos con acción completa | Higgsfield (MAGI-2) |
-| 6. Audio | `audio` | Voz ES (Mario) y EN (Christian), música y efectos | ElevenLabs |
+| 6. Audio | `audio` | Voz ES (Mario) y EN (Dan), música y efectos | ElevenLabs |
 | 7. Montaje | `montaje` | MP4 ES y EN, subtítulos y descripciones | Remotion |
 | 8. Revisión | agente `revisor` | Informe de calidad | Subagente con ojos nuevos |
 | 9. Publicación | — | La hace Vicente, según `canal/CALENDARIO.md` | YouTube |

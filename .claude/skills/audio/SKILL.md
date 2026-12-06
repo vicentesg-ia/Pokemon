@@ -1,6 +1,6 @@
 ---
 name: audio
-description: Fase 6 de producción del canal Crónicas del Entrenador / Trainer Chronicles. Genera en ElevenLabs la narración ES (Mario) y EN (Christian) escena a escena, la música y los efectos de sonido de un vídeo, los descarga y calcula las duraciones para el montaje. Úsala cuando ilustraciones y clips estén aprobados y el usuario pida la voz, el audio, la locución, la música o los efectos.
+description: Fase 6 de producción del canal Crónicas del Entrenador / Trainer Chronicles. Genera en ElevenLabs la narración ES (Mario) y EN (Dan) escena a escena, la música y los efectos de sonido de un vídeo, los descarga y calcula las duraciones para el montaje. Úsala cuando ilustraciones y clips estén aprobados y el usuario pida la voz, el audio, la locución, la música o los efectos.
 ---
 
 # Fase 6: audio (ElevenLabs)
@@ -12,9 +12,9 @@ Referencia completa: `videos/001-bulbasaur/audio/` (README, `textos.json`, `dura
 | | Voz | voice_id | Modelo |
 |---|---|---|---|
 | ES (latino neutro) | **Mario** – Animated and chatty | `tomkxGQGz4b1kE0EM722` | `eleven_v4` |
-| EN (americano) | **Christian** – Warm Documentary Narrator | `KMLpM4tgKxYUlv81Ue0p` | `eleven_v4` |
+| EN (americano) | **Dan** – Friendly, Relaxed & Real | `XA3P1cj7XJexe6Zq0ATX` | `eleven_v4` |
 
-- **Christian se usa en su registro natural**, sin etiquetas de energía. Jose (`C12mZePhNoo0RoTXhSFV`) está descartado.
+- **Dan se usa en su registro natural**, sin etiquetas de energía (elegido en #003). Descartados: Christian (`KMLpM4tgKxYUlv81Ue0p`, "sosainas" según Vicente, usado en #001-#002) y Jose (`C12mZePhNoo0RoTXhSFV`).
 - **1 toma por escena** (`generations_count: 1`), la opción A. ⏰ Cuando el canal tenga tracción, **recuérdale a Vicente pasar a la opción B** (varias tomas y elegir la mejor).
 
 ## Proceso
