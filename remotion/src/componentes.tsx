@@ -109,12 +109,13 @@ export const Rotulo: React.FC<{tipo: string; lineas: string[]; inicio: number; l
 			<div style={{...base, ...(lado === 'izq' ? {left: 80} : {right: 80}), top: 80, padding: '20px 40px', transform: `rotate(${lado === 'izq' ? -2.5 : 2.5}deg)`, textAlign: 'center'}}>
 				<div style={{fontFamily: FUENTE_MANO, fontSize: 40}}>{lineas[0]}</div>
 				<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 96, color: C.rojo, filter: 'url(#wax)'}}>{lineas[1]}</div>
+				{lineas[2] ? <div style={{fontFamily: FUENTE_MANO, fontSize: 40}}>{lineas[2]}</div> : null}
 			</div>
 		);
 	}
 	if (tipo === 'titular') {
 		return (
-			<div style={{...base, left: '50%', ...(lado === 'abajo' ? {bottom: 80} : {top: 90}), translate: '-50% 0', padding: '18px 54px 26px', transform: 'rotate(-1.5deg)', textAlign: 'center'}}>
+			<div style={{...base, ...(lado === 'izq' ? {left: 90, top: 90} : {left: '50%', translate: '-50% 0', ...(lado === 'abajo' ? {bottom: 80} : {top: 90})}), padding: '18px 54px 26px', transform: 'rotate(-1.5deg)', textAlign: 'center'}}>
 				{lineas.map((l, i) => (
 					<div key={i} style={{fontFamily: i === lineas.length - 1 ? FUENTE_CRAYON : FUENTE_MANO, fontWeight: 700, fontSize: i === lineas.length - 1 ? 104 : 46, color: i === lineas.length - 1 ? C.tinta : C.rojo, lineHeight: 1.05}}>{l}</div>
 				))}
@@ -157,7 +158,7 @@ const CartaImg: React.FC<{src: string; alto: number; delay: number; brillo?: boo
 	);
 };
 
-export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean}; precioIzq?: {es: string; en: string}; etiqueta: {es: string; en: string}; brillo?: boolean; precioAt?: number}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo, precioAt = 0.55}) => {
+export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean}; precioIzq?: {es: string; en: string; nota_es?: string}; etiqueta: {es: string; en: string}; brillo?: boolean; precioAt?: number}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo, precioAt = 0.55}) => {
 	const {durationInFrames} = useVideoConfig();
 	const inicioPrecio = Math.round(durationInFrames * precioAt);
 	const valor = usePrecio(precio[lang], inicioPrecio, 40);
@@ -171,7 +172,7 @@ export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: n
 				{cartas.map((c, i) => (
 					<div key={c} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 30}}>
 						<CartaImg src={c} alto={dos ? 700 : 820} delay={i * 30} brillo={brillo || (dos && i === 1)} inclinacion={dos ? (i === 0 ? -4 : 4) : -6} />
-						{dos && i === 0 && precioIzq ? <div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 64, color: C.tinta, background: C.papel, padding: '6px 30px 10px', filter: 'url(#rough)', transform: 'rotate(-2deg)', boxShadow: '8px 10px 0 rgba(0,0,0,0.35)'}}>{precioIzq[lang]}</div> : null}
+						{dos && i === 0 && precioIzq ? <div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 64, color: C.tinta, background: C.papel, padding: '6px 30px 10px', filter: 'url(#rough)', transform: 'rotate(-2deg)', boxShadow: '8px 10px 0 rgba(0,0,0,0.35)', textAlign: 'center'}}>{precioIzq[lang]}{lang === 'es' && precioIzq.nota_es ? <div style={{fontFamily: FUENTE_MANO, fontWeight: 400, fontSize: 40}}>{precioIzq.nota_es}</div> : null}</div> : null}
 					</div>
 				))}
 			</AbsoluteFill>
@@ -246,12 +247,12 @@ export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) 
 			</Papel>
 		);
 	}
-	if (nombre === 'alreves') {
+	if (nombre === 'alreves' || nombre === 'alreves003') {
 		const pasos = lang === 'es' ? [['Venusaur', 'primero'], ['Bulbasaur', 'al final']] : [['Venusaur', 'first'], ['Bulbasaur', 'last']];
 		return (
 			<Papel>
 				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 40}}>
-					<Trazo inicio={s(0.3)} style={{...mano, fontSize: 64}}>{lang === 'es' ? 'Diseñado al revés, según Nishida' : 'Designed backwards, according to Nishida'}</Trazo>
+					<Trazo inicio={s(0.3)} style={{...mano, fontSize: 64}}>{nombre === 'alreves003' ? (lang === 'es' ? 'Diseñado al revés, según Sugimori' : 'Designed backwards, according to Sugimori') : (lang === 'es' ? 'Diseñado al revés, según Nishida' : 'Designed backwards, according to Nishida')}</Trazo>
 					<div style={{display: 'flex', alignItems: 'center', gap: 50}}>
 						{pasos.map(([p, nota], i) => (
 							<React.Fragment key={p}>
@@ -452,7 +453,7 @@ export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) 
 			<Trazo inicio={ini} style={{display: 'flex', alignItems: 'center', gap: 50, position: 'relative', padding: '10px 60px'}}>
 				<div style={{...grande, fontSize: 130, color, whiteSpace: 'nowrap'}}>{puesto}</div>
 				<div style={{...grande, fontSize: 130, whiteSpace: 'nowrap'}}>{n}</div>
-				<div style={{position: 'absolute', inset: '-10px -20px', border: `8px solid ${color}`, borderRadius: '50%', filter: 'url(#rough)'}} />
+				<div style={{position: 'absolute', inset: '-14px -60px', border: `8px solid ${color}`, borderRadius: '50%', filter: 'url(#rough)'}} />
 			</Trazo>
 		);
 		return (

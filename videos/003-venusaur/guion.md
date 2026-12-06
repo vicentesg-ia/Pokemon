@@ -308,9 +308,9 @@
 - **Rótulo:** ES "Más de 5.510 certificadas · Solo 9 en PSA 10" / EN "5,510+ graded · Only 9 PSA 10s"
 - **Sonido:** `sfx/shimmer.mp3` en cada una de las nueve; `sfx/reloj.mp3` de fondo.
 
-**ES:** Por eso pasa esto. Según la casa de subastas, PSA ha certificado más de 5.510 copias de esta carta. ¿Cuántas tienen la nota perfecta? Nueve. Solo nueve en el mundo.
+**ES:** Por eso pasa esto. Según la casa de subastas, PSA ha certificado más de 5.510 copias de esta carta. ¿Cuántas tienen la nota perfecta? Nueve. Solo nueve con un 10 de PSA.
 
-**EN:** That's why this happens. According to the auction house, PSA has graded more than fifty-five hundred copies of this card. How many got a perfect grade? Nine. Only nine in the world.
+**EN:** That's why this happens. According to the auction house, PSA has graded more than fifty-five hundred copies of this card. How many got a perfect grade? Nine. Only nine with a PSA 10.
 
 ### 6.11 · La subasta
 - **Visual:** `ILU-FONDO`: ♻️ `assets/fondos/subasta-mazo-calendario-noche.jpg`. Después, `CARTA`: la promo #13 PSA 10 de Goldin (certificado 82989439), con giro 3D y brillo.
@@ -328,9 +328,9 @@
 - **Rótulo:** ES "Certificado PSA 87681369" → "Sep 2024: 19.200$ (≈17.600€)" → "Nov 2026: 246.440$ (≈226.000€)" / EN "PSA cert 87681369" → "Sep 2024: $19,200" → "Nov 2026: $246,440"
 - **Sonido:** `sfx/reloj.mp3`; `sfx/contador.mp3` en cada cifra; `sfx/impacto.mp3` en la segunda.
 
-**ES:** Pero lo más loco no es esa. Cada carta graduada por PSA lleva un número de certificado único, como una matrícula. En septiembre de 2024, la promo con el certificado 87681369 se subastó en Fanatics Collect por 19.200 dólares. Unos 17.600 euros. El 30 de noviembre de 2026, hace apenas una semana, la misma carta, con el mismo número, se subastó en Goldin. Cuarenta y una pujas. 246.440 dólares. Unos 226.000 euros. La misma cartulina. Casi trece veces más en poco más de dos años.
+**ES:** Pero lo más loco no es esa. Cada carta graduada por PSA lleva un número de certificado único, como una matrícula. En septiembre de 2024, la promo con el certificado 87681369 se subastó en Fanatics Collect por 19.200 dólares. Unos 17.600 euros. El 30 de noviembre de 2026, la misma carta, con el mismo número, se subastó en Goldin. Cuarenta y una pujas. 246.440 dólares. Unos 226.000 euros. La misma cartulina. Casi trece veces más en poco más de dos años.
 
-**EN:** But that's not the craziest part. Every PSA-graded card has a unique certification number, like a license plate. In September 2024, the promo with cert number 87681369 sold at auction on Fanatics Collect for nineteen thousand two hundred dollars. On November 30, 2026, barely a week ago, the very same card, same number, went up at Goldin. Forty-one bids. Two hundred forty-six thousand four hundred forty dollars. The same piece of cardboard. Almost thirteen times more in just over two years.
+**EN:** But that's not the craziest part. Every PSA-graded card has a unique certification number, like a license plate. In September 2024, the promo with cert number 87681369 sold at auction on Fanatics Collect for nineteen thousand two hundred dollars. On November 30, 2026, the very same card, same number, went up at Goldin. Forty-one bids. Two hundred forty-six thousand four hundred forty dollars. The same piece of cardboard. Almost thirteen times more in just over two years.
 
 ### 6.13 · La familia
 - **Visual:** `GRAFICO`: podio de crayón con tres escalones: Bulbasaur en lo más alto (809.943$), Venusaur en el segundo (427.000$) e Ivysaur en el tercero (39.999$), con sus siluetas.

@@ -238,7 +238,7 @@
     },
     {
      "tipo": "grafico",
-     "grafico": "alreves",
+     "grafico": "alreves003",
      "peso": 0.55
     }
    ],
@@ -729,7 +729,8 @@
     "at": 0.42,
     "es": [
      "nov. 2025",
-     "4.495$"
+     "4.495$",
+     "≈ 4.100€"
     ],
     "en": [
      "Nov 2025",
@@ -965,7 +966,8 @@
     "at": 0.62,
     "es": [
      "feb. 2024",
-     "946$"
+     "946$",
+     "≈ 870€"
     ],
     "en": [
      "Feb 2024",
@@ -1051,7 +1053,7 @@
      ],
      "brillo": true,
      "precio": {
-      "es": 170,
+      "es": 120,
       "en": 187,
       "moneda_es": "€",
       "exacto": false
@@ -1227,7 +1229,8 @@
      "precio_at": 0.55,
      "precio_izq": {
       "es": "19.200$",
-      "en": "$19,200"
+      "en": "$19,200",
+      "nota_es": "≈ 17.600€"
      }
     }
    ],
@@ -1336,7 +1339,8 @@
      "Next chronicle",
      "No. 004 Charmander"
     ],
-    "relativo": true
+    "relativo": true,
+    "lado": "izq"
    }
   }
  ]
