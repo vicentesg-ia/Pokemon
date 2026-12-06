@@ -14,7 +14,7 @@
 | 3.4 | Venusaur en un estanque al atardecer mirando una rana | `3.4.jpg` | `3690b91e-b11b-4383-a221-51c37bd08bb8` | ✅  |
 | 4.1 | Mega Venusaur en un valle rocoso | `4.1.jpg` | `c6c2bf11-f342-44bb-881b-2c8ce193d79a` | ✅  |
 | 4.4 | Venusaur contra su clon en un estadio bajo la tormenta | `4.4.jpg` | `97b2fe7e-bef8-4414-8835-9f7449cefe3d` | ✅  |
-| 4.4b | El clon lanza por los aires a Venusaur con los látigos cepa | `4.4b.jpg` | `3dffe894-0e1b-4720-b619-6ae3b18042aa` | ✅  |
+| 4.4b | El clon lanza por los aires a Venusaur con los látigos cepa | `4.4b.jpg` | `81777b28-0319-4a06-992b-717799d03803` | ✅ Regenerada a petición de Vicente (el clon salía morado y cambiado de lado; se hizo con 4.4 como referencia para que haya continuidad) |
 | 4.5 | Venusaur descansando en un invernadero | `4.5.jpg` | `a16256a5-f70a-4b05-83d5-f3c0537417dd` | ✅  |
 | 4.6 | Venusaur asoma por la puerta de un edificio de oficinas y lanza Hoja Afilada | `4.6.jpg` | `de71ce1b-8103-4754-a24e-8b585cc3bb9c` | ✅  |
 | 5.2 | Venusaur y Torkoal en una arena bajo el sol | `5.2.jpg` | `622fea6d-30d3-471e-8ac4-0549803cda06` | ✅  |
@@ -34,4 +34,4 @@
 | 6.11 | `assets/fondos/subasta-mazo-calendario-noche.jpg` |
 | 6.3 | `videos/002-ivysaur/ilustraciones/6.5a.jpg` (fuegos artificiales) |
 
-Créditos: 24 imágenes × 2 = 48 Higgsfield (21 + 3 reintentos).
+Créditos: 25 imágenes × 2 = 50 Higgsfield (21 + 4 reintentos).

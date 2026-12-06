@@ -5,7 +5,7 @@
 | 1. Ficha | ✅ Aprobada | 2026-12-06 | Promesa P1 (la carta de la Game Boy). Ventas de la promo #13 confirmadas con 130point; la copia 87681369 pasó de 19.200 $ a 246.440 $ |
 | 2. Guion | ✅ Aprobado | 2026-12-06 | ES ~13,5 min · EN ~13,5 min · cartas ampliadas (~42 %) · 1 € ≈ 1,09 $ |
 | 3. Títulos y miniaturas | ✅ Elegidos | 2026-12-06 | Título T1 (Game Boy) · A/B con las 3 miniaturas: M3 mixta (principal), M1 carta y M2 noche |
-| 4. Ilustraciones | 👀 Pendiente de Vicente | 2026-12-06 | 21 nuevas + 4 reutilizadas = 25 · 3 repetidas en la revisión propia (1.3, 6.6, 7.2) · 3 fondos nuevos en `assets/fondos/` |
+| 4. Ilustraciones | 👀 Pendiente de Vicente | 2026-12-06 | 21 nuevas + 4 reutilizadas = 25 · 3 repetidas en la revisión propia (1.3, 6.6, 7.2) y 4.4b repetida a petición de Vicente (continuidad con 4.4) · 3 fondos nuevos en `assets/fondos/` |
 | 5. Clips realistas | | | |
 | 6. Audio | | | |
 | 7. Montaje | | | |
@@ -17,9 +17,9 @@
 |---|---|---|
 | 1. Ficha | 0 | 0 |
 | 3. Miniaturas | 8 | — |
-| 4. Ilustraciones | 48 (24 × 2) | — |
+| 4. Ilustraciones | 50 (25 × 2) | — |
 
 ## Notas
-- Saldo de Higgsfield tras las ilustraciones: 108,6 créditos. Los 3 clips necesitan unos 94, así que quedan unos 15 para repeticiones.
+- Saldo de Higgsfield tras las ilustraciones: 106,6 créditos. Los 3 clips necesitan unos 94, así que quedan unos 13 para repeticiones.
 - Calendario muy justo otra vez: la ficha se hace el 06-12 y el vídeo EN sale el 13-12. No hay reserva de 2 semanas.
 - Vicente pidió tras #002 que uno de los clips sea un combate contra un rival: propuesto Venusaur contra Charizard.
