@@ -132,10 +132,10 @@ export const Rotulo: React.FC<{tipo: string; lineas: string[]; inicio: number; l
 };
 
 // ---------- Contador de precio ----------
-const usePrecio = (objetivo: number, inicio: number, dur: number) => {
+const usePrecio = (objetivo: number, inicio: number, dur: number, desde = 0) => {
 	const f = useCurrentFrame();
 	const p = interpolate(f, [inicio, inicio + dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
-	return objetivo * p;
+	return desde + (objetivo - desde) * p;
 };
 
 export const FondoCartas: React.FC = () => (
@@ -161,7 +161,7 @@ const CartaImg: React.FC<{src: string; alto: number; delay: number; brillo?: boo
 export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean; desde?: number}; precioIzq?: {es: string; en: string; nota_es?: string}; etiqueta: {es: string; en: string}; brillo?: boolean; precioAt?: number}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo, precioAt = 0.55}) => {
 	const {durationInFrames} = useVideoConfig();
 	const inicioPrecio = Math.round(durationInFrames * precioAt);
-	const valor = usePrecio(precio[lang], inicioPrecio, 40);
+	const valor = usePrecio(precio[lang], inicioPrecio, 40, precio.desde ?? 0);
 	const {clipPath, visible} = useDibujo(inicioPrecio - 4);
 	const etq = useDibujo(10);
 	const dos = cartas.length === 2;
