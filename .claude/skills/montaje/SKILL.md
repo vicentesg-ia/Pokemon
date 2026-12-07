@@ -64,4 +64,5 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
 8. Envía a Vicente el vídeo y actualiza `estado.md` y `PLAN.md`.
    - **Para revisar:** copia ligera en 720p (`-vf scale=1280:720 -crf 28`, unos 35 MB).
    - **Para subir a YouTube (cuando lo apruebe):** se envía como **archivo adjunto en el chat** (`SendUserFile` con `display: "attach"`). El render original pesa unos 530-540 MB y **el límite de adjuntos es de 400 MB** (en #001 era de 500 MB). Recomprime en 1080p a tasa fija para que quepa siempre:
-     `ffmpeg -i <video>.mp4 -c:v libx264 -preset medium -b:v 4800k -maxrate 6000k -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart <video>-1080p.mp4` (unos 340 MB para 9,5 min; tarda unos 10 min por idioma, en segundo plano). YouTube recomprime todo lo que se sube, así que no se nota.
+     `ffmpeg -i <video>.mp4 -c:v libx264 -preset medium -b:v 4800k -maxrate 6000k -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart <video>-1080p.mp4` (unos 340 MB para 9,5 min; tarda unos 10 min por idioma, en segundo plano).
+     **La tasa depende de la duración** (lección de #003: 13,4 min a 4800k dieron 497 MB y no cabían). Calcula `-b:v` ≈ `370 × 8000 / segundos − 200` kbps (13,4 min → 3400k; 9,5 min → 4800k) y `-maxrate` ≈ 1,3 × esa tasa. YouTube recomprime todo lo que se sube, así que no se nota.
