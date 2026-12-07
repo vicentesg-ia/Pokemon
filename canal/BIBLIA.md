@@ -90,6 +90,7 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
   - Siempre se incluyen las **cartas más caras** y las **ventas récord en subastas** (PSA 10, cartas graduadas), porque es lo que más llama la atención.
   - Los precios se indican con su fecha de consulta: son datos que cambian.
   - **Canal ES, precios en dólares:** cuando la fuente da el precio en USD (ventas récord, PriceCharting, TCGplayer), se **convierte a euros** con el tipo de cambio del día del guion. Se redondea y se presenta como aproximado ("809.943 $, unos 700.000 €"). En las ventas récord se puede dar la cifra original en dólares y la conversión.
+  - **Canal ES, la voz siempre dice euros (Vicente, tras #003).** Toda cifra que se dice en dólares va seguida de su conversión ("…veinte mil dólares, unos dieciocho mil trescientos euros"). En un **antes y después**, se comparan **euros con euros**: "de unos dos mil trescientos euros a unos dieciocho mil trescientos euros", nunca "de 2.300 euros a 20.000 dólares". En #003 (escenas 6.4, 6.5 y 6.6) se comparaban euros con dólares y Vicente lo marcó como fallo.
   - **Formato de cifras en ES (rótulos, miniaturas, títulos):** el símbolo va **pegado** al número: "809.943$", "700.000€". En EN, el formato americano: "$809,943".
   - **Miniaturas y títulos ES: siempre en euros** ("700.000€"). Los dólares solo aparecen en ES dentro de la narración y los rótulos de ventas récord, junto a su conversión.
   - **Fuente de ventas reales:** 130point.com (reúne eBay, Goldin, Fanatics, Heritage…).
@@ -114,7 +115,7 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 - **No es la misma persona** en los dos idiomas. Se elige la mejor voz para cada uno.
 - Modelo: `eleven_v4`.
 - **Voz elegida ES: Mario – Animated and chatty** (`voice_id: tomkxGQGz4b1kE0EM722`), latino. La eligió Vicente tras escuchar el primer vídeo; sustituye a Jose (`C12mZePhNoo0RoTXhSFV`). Es más joven y animada que el criterio inicial de "voz madura".
-- **Voz elegida EN:** Christian – Warm Documentary Narrator (`voice_id: KMLpM4tgKxYUlv81Ue0p`). Se usa en su registro natural, sin etiquetas de energía añadidas.
+- **Voz elegida EN:** Dan – Friendly, Relaxed & Real (`voice_id: XA3P1cj7XJexe6Zq0ATX`), desde #003. Se usa en su registro natural, sin etiquetas de energía añadidas. (Christian, `KMLpM4tgKxYUlv81Ue0p`, se usó en #001-#002 y se descartó por plano.)
 
 ## 10. Música y efectos de sonido
 

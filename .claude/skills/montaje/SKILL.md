@@ -40,7 +40,8 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
 1. Escribe `videos/<NNN>/montaje/plan.json` a partir del guion (copia el de `001-bulbasaur` como plantilla).
 2. Ejecuta `python3 herramientas/preparar-montaje.py <video>` y registra el vídeo en `Root.tsx`.
 3. Ejecuta `npx tsc --noEmit -p remotion` y `npx remotion compositions src/index.ts` (desde `remotion/`).
-4. **Revisión con fotogramas antes del render:**
+3b. **Comprobación automática del plan (desde #003):** `python3 herramientas/comprobar-plan.py <video>`. Corrige cada aviso: una cifra en pantalla que la voz no dice, un precio ES en dólares sin "≈ X€" o una conversión que no cuadra. Los gráficos llevan las cifras en `componentes.tsx`: compáralos uno a uno con la voz. Un gráfico reutilizado de otro vídeo se copia con nombre nuevo (`<grafico><NNN>`) si su texto no encaja.
+4. **Revisión con fotogramas antes del render** (de **todos** los gráficos, rótulos y precios, no solo de una muestra):
    - `npx remotion bundle src/index.ts --out-dir <scratch>/bundle`;
    - `npx remotion still <scratch>/bundle V<NNN>-ES <scratch>/<id>.jpg --frame=<n> --scale=0.5` en unas 12 escenas clave;
    - una hoja de contactos con Read. Corrige textos cortados, solapes y precios. Lección de #001: los textos largos de los gráficos se salen; usa `whiteSpace: nowrap` y tamaños prudentes.
@@ -51,7 +52,7 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
    - `videos/*/render/` no se sube a git (pesa mucho).
    - Lecciones de #001 (revisor):
      - **No uses `<Audio loop>`**: al renderizar por tramos dejaba huecos de música en cada vuelta. `preparar-montaje.py` crea `musica/ambiental-larga.mp3` (15 min) y `Video.tsx` la usa sin bucle.
-     - **Las voces se igualan** en `preparar-montaje.py` (ganancia fija por idioma hasta -18 LUFS). Christian salía unos 6 dB más bajo que Mario.
+     - **Las voces se igualan** en `preparar-montaje.py` (ganancia fija por idioma hasta -18 LUFS). La voz EN sale más baja que Mario (Christian unos 6 dB; Dan unos 4 dB).
      - El render normaliza la mezcla final a -16 LUFS.
      - Los gráficos llevan un zoom lento (`ZoomLento`) para no quedarse quietos.
      - Los destellos en blanco duran como mucho 0,6 s (`"dur": 0.6`); después va `fondo-cartas` u otro plano.
@@ -63,4 +64,5 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
 8. Envía a Vicente el vídeo y actualiza `estado.md` y `PLAN.md`.
    - **Para revisar:** copia ligera en 720p (`-vf scale=1280:720 -crf 28`, unos 35 MB).
    - **Para subir a YouTube (cuando lo apruebe):** se envía como **archivo adjunto en el chat** (`SendUserFile` con `display: "attach"`). El render original pesa unos 530-540 MB y **el límite de adjuntos es de 400 MB** (en #001 era de 500 MB). Recomprime en 1080p a tasa fija para que quepa siempre:
-     `ffmpeg -i <video>.mp4 -c:v libx264 -preset medium -b:v 4800k -maxrate 6000k -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart <video>-1080p.mp4` (unos 340 MB para 9,5 min; tarda unos 10 min por idioma, en segundo plano). YouTube recomprime todo lo que se sube, así que no se nota.
+     `ffmpeg -i <video>.mp4 -c:v libx264 -preset medium -b:v 4800k -maxrate 6000k -bufsize 10M -pix_fmt yuv420p -c:a copy -movflags +faststart <video>-1080p.mp4` (unos 340 MB para 9,5 min; tarda unos 10 min por idioma, en segundo plano).
+     **La tasa depende de la duración** (lección de #003: 13,4 min a 4800k dieron 497 MB y no cabían). Calcula `-b:v` ≈ `370 × 8000 / segundos − 200` kbps (13,4 min → 3400k; 9,5 min → 4800k) y `-maxrate` ≈ 1,3 × esa tasa. YouTube recomprime todo lo que se sube, así que no se nota.

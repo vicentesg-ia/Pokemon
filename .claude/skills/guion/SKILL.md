@@ -16,10 +16,11 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
 ## Reglas de contenido
 1. **Solo se afirma lo que está en la ficha.** Los datos marcados ⚠️ se dicen con prudencia ("según algunas fuentes…") o no se dicen. Las decisiones de Vicente en la ficha mandan.
 2. **Estructura:** los 7 bloques con el reparto de pesos aprobado en la ficha.
-3. **Duración:** unas **150 palabras por minuto** en ES. La versión EN suele quedar un 10-15% más corta, lo cual es normal.
+3. **Duración:** unas **150-160 palabras por minuto** en ES (Mario ~159). En EN, Dan habla a ~157 palabras/min (medido en #003), así que las dos versiones duran casi lo mismo.
 4. **Precios:**
    - EN: dólares, tal como vienen de la fuente.
-   - ES: dólares convertidos a euros con el tipo de cambio del día, redondeados y con "unos". En las ventas récord se dicen las dos cifras.
+   - ES: dólares convertidos a euros con el tipo de cambio del día, redondeados y con "unos". En las ventas récord se dicen las dos cifras (dólares y, justo después, euros).
+   - ES: **la voz siempre menciona los euros.** Nunca se dice una cifra solo en dólares, y en un "antes y después" se comparan **euros con euros** ("de unos 830 euros a unos 14.200 euros"). Fallo de #003 (6.4, 6.5, 6.6), marcado por Vicente.
    - Al principio del bloque de cartas va un rótulo con la **fecha de los precios**.
 5. **La promesa elegida en la ficha manda.** El guion existe para cumplir lo que prometen el título y la miniatura (BIBLIA §4, "Retención").
 6. **Terminología oficial de cada idioma:** movimientos, lugares, personajes (Ciudad Celeste / Cerulean City, Excavar / Dig). En ES no se citan títulos de episodios del anime si no están confirmados en el doblaje latino.
@@ -37,7 +38,7 @@ Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo q
 5. **Giros:** al menos uno por bloque, con un "pero…" o un "sin embargo…" que cambie lo que el espectador creía.
 6. **Claridad:** todo término de coleccionista o de juego (PSA 10, 1ª edición, shadowless, reverse holo, VGC, competitivo…) se explica en una frase corta **la primera vez** que sale. Mucha gente no colecciona cartas.
 7. **Sin resumen final.** Prohibido "en resumen", "para terminar", "en conclusión", "y eso es todo" o similares: le dicen al espectador que puede irse.
-8. **El cierre crea una necesidad nueva.**
+8. **El cierre crea una necesidad nueva.** La pregunta final tiene que tener sentido **en los dos idiomas**: si se adapta al EN, comprueba que sigue encajando con el Pokémon (en #003, "Red or Blue?" no pegaba, porque Venusaur no sale en ninguna de esas portadas).
    - El adelanto del siguiente Pokémon es una **pregunta abierta concreta** que solo se resuelve en su vídeo ("…y su evolución esconde una carta que casi nadie sabe que existe"), no "el próximo es Ivysaur".
    - Después, la llamada a suscribirse, en una frase.
 9. **Lo mejor, al final, pero anunciado.** La carta o la venta más espectacular se queda para el final del bloque de cartas, y se ha anunciado en el gancho.
@@ -73,7 +74,7 @@ Cada bloque lleva un título con el tiempo aproximado, y dentro van las **escena
 
 **ES:** texto que dice Mario.
 
-**EN:** texto que dice Christian.
+**EN:** texto que dice Dan.
 ```
 
 Tipos de visual:
@@ -104,6 +105,13 @@ Un **resumen de producción**:
 - palabras y duración por idioma.
 
 ## Al terminar
+0. **Revisión antes de enseñarlo (obligatoria desde #003):**
+   - ejecuta `python3 herramientas/comprobar-guion.py <video>` y corrige todos los avisos (o justifica por escrito en `estado.md` los que no sean fallo);
+   - lanza el agente `revisor-guion` con la carpeta del vídeo y corrige todo lo que marque;
+   - comprueba tú, escena a escena, que cada `CLIP`/`ILU` muestra exactamente lo que dice la voz (forma, rival, lugar) y que cada `Rótulo` dice la misma cifra que la voz, en ES con su "≈ X€";
+   - **en un "antes y después" de precios, en ES las dos cifras van en euros** (euros con euros; los dólares solo como dato original de una venta récord, seguidos de su conversión);
+   - nada de fechas relativas ("hace una semana"): el vídeo se publica días después;
+   - nada de absolutos ("en el mundo", "solo existen") si la ficha no lo dice tal cual.
 1. Guarda el guion, actualiza `estado.md` y haz commit y push.
 2. **Pega el guion completo en la conversación** (ES y EN, con todas las escenas), además de dejarlo en GitHub: Vicente lo revisa en el propio chat. Antes del guion, pon un resumen corto: duración, la promesa que cumple, coste estimado de producción y los puntos en los que necesitas su opinión. Pega también el mapa minuto a minuto.
 3. **Para y espera la aprobación.** Cuando la dé, marca `Estado: ✅ aprobado` y ofrece pasar a títulos y miniaturas.

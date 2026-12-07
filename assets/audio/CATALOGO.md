@@ -28,7 +28,14 @@ La skill `audio` copia lo que haga falta a `videos/<NNN>/audio/`.
 | `sfx/balanza.mp3` | Comparaciones | Old brass balance scale tipping and settling with a single metallic clonk |
 | `sfx/rebobinado.mp3` | Volver atrás en el tiempo | Short cartoonish tape rewind sound, quick reverse whir, playful |
 | `sfx/fuegos-artificiales.mp3` | Celebraciones, holo "fireworks" | Distant fireworks crackling and popping over a quiet lake at night |
+| `sfx/tormenta.mp3` | Tormentas, combates bajo la lluvia | Heavy rain pouring on stone with a loud close thunder crack and rolling thunder, stormy night |
+| `sfx/lluvia.mp3` | Lluvia suave, escenas tristes | Gentle steady rain falling at night on rocks and puddles, melancholic, no thunder, loopable |
+| `sfx/retumbe.mp3` | Gigamax, criaturas colosales, terremotos | Deep earth-shaking rumble of a colossal creature moving, low frequency tremor with rocks and dirt falling, wind howling |
+| `sfx/consola-8bit.mp3` | Videojuegos, consolas, cartas digitales | Soft retro 8-bit handheld console beeps, a short cheerful chiptune blip sequence, quiet, short |
+| `sfx/goteo.mp3` | Invernaderos, cuevas, ambientes húmedos | Warm greenhouse ambience, slow water drops dripping on leaves and tiles, soft humid hush, gentle |
+| `sfx/llamas.mp3` | Lanzallamas, ataques de fuego (Charmander, Charizard…) | Powerful roaring flamethrower blast, intense fire whoosh and crackling flames, cinematic, 4 seconds |
 | `sfx/latigo.mp3` | Látigo Cepa (Bulbasaur, Ivysaur, Venusaur…) | de #001 |
 | `sfx/evolucion-corte.mp3` | Evoluciones | de #001 |
+| (en `videos/001-bulbasaur/audio/sfx/`) `rayo-solar.mp3` | Rayo Solar | de #001, reutilizado en #003 |
 
 Los efectos propios de cada Pokémon (ataques, gritos de animales reales, etc.) se generan en cada vídeo y se quedan en su carpeta. Si alguno sirve para otros, se añade aquí.
