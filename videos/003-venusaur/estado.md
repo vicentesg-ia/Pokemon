@@ -9,7 +9,7 @@
 | 5. Clips realistas | ✅ Aprobados | 2026-12-06 | 3 clips MAGI-2: 1.1 Rayo Solar (10 s), 4.2 ⭐ Mega-Venusaur vs Mega-Charizard X KO (15 s, rehecho el 06-12 con las formas Mega y cara a cara, 41,5 créditos), 4.3 Gigamax (10 s) |
 | 6. Audio | ✅ Aprobado | 2026-12-06 | 68 locuciones (ES Mario 13,1 min · EN Dan 13,1 min; EN rehecho con Dan a petición de Vicente), música reutilizada, 6 efectos nuevos |
 | 7. Montaje | ✅ Renderizado | 2026-12-06 | 34 escenas, 13,4 min (ES y EN) · 8 cartas reales nuevas (pokemontcg.io y PriceCharting) · 6 gráficos nuevos (nombre, ranking, línea, caída, cuadrícula de 5.510, podio) · subtítulos y descripciones listos |
-| 8. Revisión | 👀 Pendiente de Vicente | 2026-12-06 | 2 pasadas del revisor. 2ª: sin nada que regenerar; corregidos en el plan los precios ⚠️ con ≈ (6.4, 6.6), el rango 9.000-10.500$ de 6.5, "sin graduar" en 6.1, 78+ ft en 4.3 EN, "según Sugimori" en las descripciones y el capítulo Cierre (12:43). Nota para #004: el cierre EN "Red or Blue?" pierde sentido |
+| 8. Revisión | ✅ Aprobado por Vicente | 2026-12-07 | 2 pasadas del revisor. 2ª: sin nada que regenerar; corregidos en el plan los precios ⚠️ con ≈ (6.4, 6.6), el rango 9.000-10.500$ de 6.5, "sin graduar" en 6.1, 78+ ft en 4.3 EN, "según Sugimori" en las descripciones y el capítulo Cierre (12:43). Nota para #004: el cierre EN "Red or Blue?" pierde sentido |
 | 9. Publicado | | | Previsto: EN dom 13-12-2026 20:00 · ES lun 14-12-2026 23:00 (hora de España) |
 
 ## Créditos gastados
@@ -26,3 +26,8 @@
 - Saldo de Higgsfield tras los clips: 13,1 créditos.
 - Calendario muy justo otra vez: la ficha se hace el 06-12 y el vídeo EN sale el 13-12. No hay reserva de 2 semanas.
 - Vicente pidió tras #002 que uno de los clips sea un combate contra un rival: propuesto Venusaur contra Charizard.
+- Anotaciones de Vicente al aprobar (07-12), guardadas en BIBLIA, skills `guion` y `audio`, agentes y `comprobar-guion.py` (el vídeo no se toca):
+  1. ES compara euros con dólares (6.4, 6.5, 6.6): la voz ES siempre dice euros y compara euros con euros.
+  2. 11:49 (6.12): "por pe ese á lleva" sonó cortado. Regla: "pe ese a" + espacio + lo siguiente, sin tilde ni coma; tras generar, `silencedetect` en las escenas con siglas.
+  3. El cierre EN "Red or Blue?" no pega: se deja; regla para los siguientes cierres.
+  - El comprobador nuevo encuentra además "uve ge ce" en 5.2 ES (debía ser "ve ge ce"): se deja.

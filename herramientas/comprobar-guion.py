@@ -8,7 +8,8 @@ Revisa guion.md (líneas **ES:** y **EN:** de cada escena) y avisa de:
   2. Frases en ES que mezclan euros y dólares para comparar un antes y un después.
   3. Fechas relativas ("hace una semana", "ago"...), que caducan: el vídeo se publica días después.
   4. Afirmaciones absolutas ("en el mundo", "único", "only"...), que hay que respaldar con la ficha.
-  5. Siglas que la voz ES leerá con pausas raras ("pe ese á," con coma) o con acento de España ("uve").
+  5. Siglas que la voz ES leerá con pausas raras ("pe ese á" con tilde o coma) o con acento de España ("uve").
+  6. Cifras dichas solo en dólares en ES: la voz siempre dice los euros (Vicente, tras #003).
 
 No sustituye al revisor: es una red de seguridad. Cada aviso se resuelve (corrigiendo el guion)
 o se justifica por escrito en estado.md antes de pasar a la siguiente fase.
@@ -76,6 +77,11 @@ def main(video: str) -> int:
                 a = re.search(r'de (?:unos )?' + N + r' (euros|dólares) a ' + N + r' (euros|dólares)', f)
                 if a and a.group(2) != a.group(4):
                     avisos.append((sid, 'MONEDAS', f'«de {a.group(1)} {a.group(2)} a {a.group(3)} {a.group(4)}»: usa la misma moneda en las dos cifras'))
+        # 2b. la voz ES siempre dice euros (Vicente, tras #003): cada cifra en dólares va seguida de su conversión
+        for x in re.finditer(r'\bdólares?\b|\$', es):
+            if not re.search(r'\beuros?\b|€', es[x.end():x.end() + 70]):
+                ini = max(0, x.start() - 60)
+                avisos.append((sid, 'SOLO DÓLARES', f'«…{es[ini:x.end() + 10]}…»: di también los euros (y compara euros con euros)'))
         # 3 y 4. fechas relativas y absolutos
         for lang, txt in (('es', es), ('en', en)):
             for x in re.finditer(RELATIVAS[lang], txt, re.I):
@@ -90,8 +96,11 @@ def main(video: str) -> int:
     if os.path.exists(textos):
         import json
         for o in json.load(open(textos, encoding='utf-8')):
-            if re.search(r'pe ese á,', o['es']):
-                avisos.append((o['escena'], 'PRONUNCIACIÓN', 'textos.json ES: «pe ese á,» con coma mete una pausa rara'))
+            if re.search(r'pe ese á', o['es']):
+                avisos.append((o['escena'], 'PRONUNCIACIÓN', 'textos.json ES: «pe ese á» con tilde (o con coma) corta la frase; escribe «pe ese a» + espacio + lo siguiente'))
+            for x in re.finditer(r'\bdólares?\b', o['es']):
+                if not re.search(r'\beuros?\b', o['es'][x.end():x.end() + 90]):
+                    avisos.append((o['escena'], 'SOLO DÓLARES', f'textos.json ES: «…{o["es"][max(0, x.start() - 50):x.end()]}» sin su conversión a euros'))
             if re.search(r'\buve\b', o['es']):
                 avisos.append((o['escena'], 'PRONUNCIACIÓN', 'textos.json ES: «uve» es de España; en latino neutro, «ve»'))
     for sid, tipo_aviso, msg in avisos:

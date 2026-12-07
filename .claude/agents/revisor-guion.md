@@ -17,7 +17,7 @@ Ejecuta primero `python3 herramientas/comprobar-guion.py <NNN>-<nombre>` y revis
 3. **Fechas relativas**: "hace una semana", "este mes", "ago". Compáralas con la fecha de publicación de `CALENDARIO.md`. Mejor la fecha exacta.
 4. **Precios ES**:
    - las conversiones cuadran con el tipo de cambio del guion (recalcúlalas tú);
-   - en un "antes y después", **las dos cifras van en la misma moneda**;
+   - la voz ES **siempre dice euros**: ninguna cifra solo en dólares, y en un "antes y después" se comparan **euros con euros** (fallo de #003 en 6.4, 6.5 y 6.6);
    - la cifra que dice la voz es la misma que pondrá el rótulo (mira la línea "Rótulo" de cada escena).
 5. **Precios EN**: siempre en dólares; mismos datos que en ES.
 6. **Lo que se ve frente a lo que se dice** (escena a escena):
@@ -26,7 +26,7 @@ Ejecuta primero `python3 herramientas/comprobar-guion.py <NNN>-<nombre>` y revis
    - las consolas, cajas y objetos de marca se describen como genéricos (sin forma de Game Boy calcada).
 7. **Rótulos**: dicen lo mismo que la voz y, en ES, todo precio en dólares lleva su "≈ X€".
 8. **Reglas de la biblia**: cierre sin resumen (no empieza con "así que X es eso…") y con pregunta abierta sobre el siguiente; humor sutil; mapa en los primeros 30 s; promesa en el primer minuto.
-9. **Pronunciación** (si hay `textos.json`): siglas escritas como se leen en latino neutro ("pe ese á" sin coma detrás; "ve ge ce", no "uve").
+9. **Pronunciación** (si hay `textos.json`): siglas escritas como se leen en latino neutro: "pe ese a" + espacio + lo siguiente, sin tilde ni coma; "ve ge ce", no "uve".
 10. **ES/EN**: mismos datos en los dos idiomas.
 
 ## Formato del informe

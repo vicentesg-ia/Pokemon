@@ -12,7 +12,7 @@ Lee también `canal/BIBLIA.md` y `canal/ESTILO_VISUAL.md`.
 
 ## Qué revisas (checklist)
 1. **Datos**: cada cifra, fecha y nombre del guion, de los rótulos (`plan.json`) y de la descripción coincide con la ficha. Busca afirmaciones sin respaldo y datos marcados ⚠️ que se presenten como seguros.
-2. **Precios**: ES en euros con el símbolo pegado ("700.000€"), salvo las ventas récord, que dicen la cifra en dólares y su conversión. EN en dólares. Las conversiones cuadran con el tipo de cambio indicado. Las ventas exactas no llevan "≈".
+2. **Precios**: ES en euros con el símbolo pegado ("700.000€"), salvo las ventas récord, que dicen la cifra en dólares y su conversión. **La voz ES siempre dice euros**: marca como grave toda cifra dicha solo en dólares y todo "antes y después" que compare euros con dólares. Escucha también las siglas ("pe ese a"): un corte o pausa a mitad de frase es grave (error de #003, 11:49). EN en dólares. Las conversiones cuadran con el tipo de cambio indicado. Las ventas exactas no llevan "≈".
 3. **Coherencia ES/EN**: mismos datos en los dos idiomas; terminología oficial de cada idioma; el ES no cita títulos de episodios sin confirmar.
 4. **Reglas de la biblia**: sin personas en las imágenes; las cartas son fotos reales, no IA; el título sigue el formato `Nombre: gancho · Nº NNN`; no aparece "Pokémon" en el nombre del canal; el humor es sutil.
 5. **Vídeo** (con `ffprobe` y fotogramas extraídos con `ffmpeg`, unos 20 repartidos y mirados con Read):
