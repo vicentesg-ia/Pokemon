@@ -22,7 +22,7 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 | 6. Audio | `audio` | Voz ES (Mario) y EN (Dan), música y efectos | ElevenLabs |
 | 7. Montaje | `montaje` | MP4 ES y EN, subtítulos y descripciones | Remotion |
 | 8. Revisión | agente `revisor` | Informe de calidad | Subagente con ojos nuevos |
-| 9. Publicación | — | La hace Vicente, según `canal/CALENDARIO.md` | YouTube |
+| 9. Publicación | — | La hace Vicente, según `canal/CALENDARIO.md`, y fija el comentario de `publicacion/comentario-*.txt` | YouTube |
 | Revisión periódica | `analisis-canal` | Informe en `canal/analisis/` y propuestas de mejora | Datos que exporta Vicente de YouTube Studio |
 
 **Reglas del proceso:**

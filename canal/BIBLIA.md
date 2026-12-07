@@ -165,6 +165,12 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 
 ## 12. Miniaturas y títulos
 
+### Comentario fijado (desde #003, decidido con Vicente el 07-12-2026)
+Cada vídeo lleva un comentario del propio canal, publicado y fijado por Vicente en cuanto sale el vídeo. Sirve para abrir la conversación: los comentarios y las respuestas cuentan como interacción.
+- Una pregunta concreta (la del cierre o una variante) y, si hay, un dato extra comprobado que no salga en el vídeo.
+- Sin "suscríbete", sin enlaces y sin pedir "me gusta". Se escribe en `publicacion/comentario-ES.txt` y `-EN.txt` (skill `montaje`, paso 6).
+- Vicente responde a los primeros comentarios en las primeras horas: es cuando más ayuda.
+
 ### Miniaturas
 - Para cada vídeo se proponen **3 opciones** y Vicente elige:
   - **2 realistas**, a partir de un fotograma tipo clip de Higgsfield con el Pokémon realista;
