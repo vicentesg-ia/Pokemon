@@ -63,7 +63,8 @@ EOF
 Remotion sincroniza el vídeo con estas duraciones. El volumen se iguala solo en el montaje (`preparar-montaje.py`).
 
 ### 5. Música y efectos
-- **Primero mira `assets/audio/CATALOGO.md`.** La música ambiental, la épica y los efectos genéricos (crayón, whoosh, contador, impacto, página, redoble, cámara, bosque) **se reutilizan**: cópialos a `audio/musica/` y `audio/sfx/`.
+- **Primero mira `assets/audio/CATALOGO.md`.** Los efectos genéricos (crayón, whoosh, contador, impacto, página, redoble, cámara, bosque) **se reutilizan**: cópialos a `audio/sfx/`.
+- **Música: rotación (desde #004, BIBLIA §10).** Elige una ambiental y una épica del catálogo que **no se hayan usado en los 2 vídeos anteriores** (columna "Usada en") y cópialas a `audio/musica/` con los nombres `ambiental.mp3` y `epica.mp3` (el montaje usa esos nombres). Si no hay ninguna libre, o mientras haya menos de 3 de cada tipo, genera una nueva de cada tipo (unos 900 créditos cada una): mismo estilo, prompt distinto (otros instrumentos principales, otro tempo u otra tonalidad). Añádelas al catálogo y apunta en "Usada en" el vídeo. Incluye este coste en la estimación de la fase.
 - Genera solo lo nuevo, con `creative_generate_in_flow`:
   - efectos del Pokémon (su ataque estrella, sonidos de su hábitat): `node_type: "sfx"` y `model_id: "eleven_text_to_sound_v3"`. Usa prompts en inglés, cortos y concretos (ver el catálogo);
   - música nueva, solo si Vicente la pide o el vídeo la necesita: `node_type: "music"` y `model_id: "eleven_music_v2_5"`. Lee antes `creative_get_model_guide`.

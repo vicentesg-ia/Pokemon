@@ -72,6 +72,7 @@ Con los datos, propón:
   - Tienen que generar curiosidad y no describir, y la promesa se tiene que poder cumplir con los datos de la ficha.
   - Vicente elige una. El guion se escribe para cumplirla, y la fase 3 parte de ella (allí se generan las imágenes y se afinan los textos).
 - **Reparto de bloques:** ajusta los pesos de la estructura base (BIBLIA §4) a este Pokémon y justifícalo en una línea.
+- **Orden y variedad (desde #004):** ordena los bloques del medio según lo más fuerte de este Pokémon y **compara la estructura con la de los 2 vídeos anteriores** (sus `guion.md`): orden, tipo de gancho, títulos de capítulo y cierre. Cambia al menos una de esas cosas y dilo en la ficha en una línea ("Diferencia con #002 y #003: …"). Ver BIBLIA §4, "Variedad entre vídeos".
 - **Duración estimada:** entre 5 y 15 minutos o más, según cuánto dé de sí.
 - **Momentos para clips realistas:** 1-2 candidatos (un clip de 5-10 s y otro de 10-15 s).
 - **Hábitats y escenas** para las ilustraciones: lista corta, para reutilizar fondos de la biblioteca.
