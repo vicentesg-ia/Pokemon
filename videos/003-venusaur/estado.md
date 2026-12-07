@@ -31,3 +31,4 @@
   2. 11:49 (6.12): "por pe ese á lleva" sonó cortado. Regla: "pe ese a" + espacio + lo siguiente, sin tilde ni coma; tras generar, `silencedetect` en las escenas con siglas.
   3. El cierre EN "Red or Blue?" no pega: se deja; regla para los siguientes cierres.
   - El comprobador nuevo encuentra además "uve ge ce" en 5.2 ES (debía ser "ve ge ce"): se deja.
+- Miniatura M3 rehecha el 07-12 (consola vertical tipo Game Boy Color en vez de horizontal tipo Advance): ~2 créditos de Higgsfield.
