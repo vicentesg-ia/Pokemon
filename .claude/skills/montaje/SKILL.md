@@ -64,6 +64,7 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
      - abre con **una pregunta concreta** que invite a contestar: la del cierre del vídeo o una variante;
      - puede añadir **un dato extra que no salga en el vídeo**, sacado de la ficha y sin ⚠️ (nunca un dato sin comprobar);
      - 1-3 líneas, con un emoji como mucho, en el tono del canal (humor sutil);
+     - ES en **latino neutro**: "ustedes", nunca "vosotros" ("cuéntenme", no "contadme");
      - **sin** "suscríbete", sin enlaces externos y sin pedir "me gusta";
      - ES en euros; EN en dólares; adaptado a cada idioma, no traducido literalmente.
 7. Revisa los MP4: duración, audio (ffprobe) y fotogramas sueltos. Después pasa a la fase 8 (agente `revisor`).
