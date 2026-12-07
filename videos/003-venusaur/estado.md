@@ -10,7 +10,7 @@
 | 6. Audio | ✅ Aprobado | 2026-12-06 | 68 locuciones (ES Mario 13,1 min · EN Dan 13,1 min; EN rehecho con Dan a petición de Vicente), música reutilizada, 6 efectos nuevos |
 | 7. Montaje | ✅ Renderizado | 2026-12-06 | 34 escenas, 13,4 min (ES y EN) · 8 cartas reales nuevas (pokemontcg.io y PriceCharting) · 6 gráficos nuevos (nombre, ranking, línea, caída, cuadrícula de 5.510, podio) · subtítulos y descripciones listos |
 | 8. Revisión | ✅ Aprobado por Vicente | 2026-12-07 | 2 pasadas del revisor. 2ª: sin nada que regenerar; corregidos en el plan los precios ⚠️ con ≈ (6.4, 6.6), el rango 9.000-10.500$ de 6.5, "sin graduar" en 6.1, 78+ ft en 4.3 EN, "según Sugimori" en las descripciones y el capítulo Cierre (12:43). Nota para #004: el cierre EN "Red or Blue?" pierde sentido |
-| 9. Publicado | | | Previsto: EN dom 13-12-2026 20:00 · ES lun 14-12-2026 23:00 (hora de España) |
+| 9. Publicación | ⏳ Programar | 2026-12-07 | Previsto: EN dom 13-12-2026 20:00 · ES lun 14-12-2026 23:00 (hora de España) |
 
 ## Créditos gastados
 | Fase | Higgsfield | ElevenLabs |
