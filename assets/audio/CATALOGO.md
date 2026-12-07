@@ -4,10 +4,12 @@ Sonidos y músicas que sirven para cualquier vídeo. **Antes de generar uno nuev
 La skill `audio` copia lo que haga falta a `videos/<NNN>/audio/`.
 
 ## Música (eleven_music_v2_5, unos 900 créditos por pista)
-| Archivo | Uso | Duración | Origen |
-|---|---|---|---|
-| `musica/ambiental.mp3` | Fondo de la narración (orquesta suave de aventura + toque chiptune) | 3:00 | #001 |
-| `musica/epica.mp3` | Escenas top: gancho, clips, récords. Tiene un pequeño coro que Vicente aceptó | 1:00 | #001 |
+**Rotación (desde #004, BIBLIA §10):** cada vídeo usa una ambiental y una épica que no se hayan usado en los 2 vídeos anteriores. Las pistas nuevas se guardan como `musica/ambiental-N.mp3` y `musica/epica-N.mp3`.
+
+| Archivo | Uso | Duración | Origen | Usada en |
+|---|---|---|---|---|
+| `musica/ambiental.mp3` | Fondo de la narración (orquesta suave de aventura + toque chiptune) | 3:00 | #001 | #001, #002, #003 |
+| `musica/epica.mp3` | Escenas top: gancho, clips, récords. Tiene un pequeño coro que Vicente aceptó | 1:00 | #001 | #001, #002, #003 |
 
 ## Efectos (eleven_text_to_sound_v3, unos 17 créditos cada uno)
 | Archivo | Uso | Prompt |

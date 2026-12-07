@@ -41,6 +41,14 @@ Los últimos minutos se dedican a sus **cartas más famosas y más caras** del m
 | 6 | Las cartas | Cartas más icónicas y más caras, precios actuales | 20% |
 | 7 | Cierre | Conclusión + adelanto del siguiente Pokémon + llamada a suscribirse | 5% |
 
+### Variedad entre vídeos (desde #004, para no parecer "plantilla")
+YouTube desmonetiza los canales con vídeos que parecen hechos con plantilla: misma estructura, misma música, mismas imágenes y un guion leído (política de contenido "no auténtico"; ver §14). Por eso, decidido con Vicente el 07-12-2026:
+- **La estructura de arriba es una base, no un molde.** El gancho va siempre primero y el cierre siempre al final. Los bloques del medio se **ordenan según lo más fuerte de cada Pokémon**: si su historia está en el anime, el anime puede ir antes que el diseño; si su gran tema es el competitivo, puede abrir el vídeo después del gancho. Los bloques se pueden fusionar, partir o renombrar.
+- **Cada vídeo cambia algo de estructura respecto a los 2 anteriores**: el orden de los bloques, sus títulos (los capítulos de la descripción no se repiten tal cual), el tipo de gancho (cifra, pregunta, escena, misterio) o el tipo de cierre.
+- **Sin frases fijas.** Ni la primera ni la última frase del vídeo, ni las transiciones entre bloques, se repiten entre vídeos ("En esta crónica…", "Y ahora, las cartas…"). La llamada a suscribirse se redacta de nuevo cada vez.
+- **Se nota la mano de Vicente:** cuando haya datos que él ha encontrado (capturas de 130point, una venta que detectó, su opinión de coleccionista), el guion lo cuenta. Es lo que diferencia el canal de un canal hecho en serie.
+- En la ficha (skill `investigacion`) se propone la estructura de **este** Pokémon y se compara con la de los 2 vídeos anteriores.
+
 ### Packaging primero y retención (desde #002)
 - **Packaging primero:** la promesa (título + concepto de miniatura) se elige al terminar la ficha, antes del guion. El guion se escribe para cumplirla.
 - **Primeros 30 s:** gancho + mapa del vídeo (qué va a ver y que lo mejor llega al final).
@@ -125,6 +133,11 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 - **Guiño a Pokémon:** composiciones **originales** que recuerden al ambiente de aventura (orquesta de fantasía, toques chiptune). **Nunca música oficial**: Content ID la detecta.
 - **Efectos de sonido: sí.** Pasos, viento, agua, hojas, ambiente y transiciones ("whoosh"). Sirven para dar vida a las ilustraciones animadas.
 - La música va por debajo de la voz: la voz siempre es lo que más se oye.
+- **Rotación de música (desde #004).** Usar siempre las mismas pistas en todos los vídeos es una de las señales de "plantilla" que cita YouTube. Por eso:
+  - la biblioteca (`assets/audio/CATALOGO.md`) tiene **varias pistas ambientales y varias épicas**, con la columna "Usada en";
+  - **cada vídeo usa una pareja ambiental + épica distinta de la de los 2 vídeos anteriores**;
+  - mientras haya menos de 3 de cada tipo, en la fase de audio se genera **1 ambiental y 1 épica nuevas** por vídeo (unos 1.800 créditos de ElevenLabs), con prompts distintos pero el mismo estilo (orquesta de fantasía de aventura con toque chiptune, original); después, una pista nueva cada 3-4 vídeos;
+  - las pistas nuevas se añaden al catálogo y se apunta en qué vídeo se usó cada una.
 
 ## 11. Montaje (Remotion)
 
@@ -194,7 +207,11 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 
 ## 14. Riesgos a vigilar
 
-- **Política de contenido "no auténtico" de YouTube**: hay que evitar los vídeos repetitivos o de poco valor. El valor lo aportan un buen guion, un estilo propio y una revisión de calidad.
+- **Política de contenido "no auténtico" de YouTube** (revisada con Vicente el 07-12-2026, tras la ola de desmonetizaciones de 2026): usar IA no está prohibido, pero se desmonetiza **todo el canal** si los vídeos son repetitivos o parecen de plantilla. El ejemplo de la norma de spam se parece a nuestro formato: "la misma música de fondo y las mismas imágenes de IA en muchos vídeos, cada uno con un guion leído". Defensas:
+  - investigación propia y datos comprobados en cada vídeo (ventas reales, capturas de Vicente), fotos reales de las cartas comentadas, nada de clips ni material de otros;
+  - **variedad entre vídeos**: estructura (§4) y música (§10) que cambian;
+  - al subir: **"¿Es contenido para niños?" → No** (público coleccionista adulto) y **"Contenido alterado o sintético" → Sí** (clips realistas); aviso de IA en la descripción;
+  - no acelerar el ritmo de publicación si eso baja la calidad.
 - **Propiedad intelectual de Pokémon**: no usar material oficial (arte, capturas o fragmentos del anime) sin criterio. Hay que cuidar que los diseños generados no sean copias de los oficiales.
 
 ---

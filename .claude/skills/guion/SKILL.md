@@ -15,7 +15,8 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
 
 ## Reglas de contenido
 1. **Solo se afirma lo que está en la ficha.** Los datos marcados ⚠️ se dicen con prudencia ("según algunas fuentes…") o no se dicen. Las decisiones de Vicente en la ficha mandan.
-2. **Estructura:** los 7 bloques con el reparto de pesos aprobado en la ficha.
+2. **Estructura:** los bloques en el orden y con el reparto de pesos aprobados en la ficha. No copies la estructura del vídeo anterior: BIBLIA §4, "Variedad entre vídeos".
+   - **Sin frases fijas (desde #004):** antes de terminar, compara la primera frase, la última, las transiciones entre bloques, la llamada a suscribirse y los títulos de capítulo con los `guion.md` de los 2 vídeos anteriores. Si alguna se repite o se parece mucho, reescríbela.
 3. **Duración:** unas **150-160 palabras por minuto** en ES (Mario ~159). En EN, Dan habla a ~157 palabras/min (medido en #003), así que las dos versiones duran casi lo mismo.
 4. **Precios:**
    - EN: dólares, tal como vienen de la fuente.

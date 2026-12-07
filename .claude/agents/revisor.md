@@ -39,3 +39,5 @@ Lee también `canal/BIBLIA.md` y `canal/ESTILO_VISUAL.md`.
 Sé concreto y breve. No modifiques archivos: solo informa.
 
 **Miniaturas (lección de #003):** si sale una consola u objeto real (aunque sea genérico), comprueba que su forma corresponde con la de la ficha (Game Boy Color vertical, Game Boy Advance horizontal…).
+
+**Variedad entre vídeos (desde #004, BIBLIA §4 y §10):** compara con los 2 vídeos anteriores. Marca como mejorable si se repite la pareja de música, el orden de los bloques y los títulos de capítulo, o la primera o la última frase.
