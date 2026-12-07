@@ -60,6 +60,12 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
      - El rótulo `precio` acepta `"lado": "izq"` si tapa al Pokémon.
      - Los números de los Pokémon en los rótulos van como "Nº 002" / "No. 002", nunca con "#".
 6. `python3 herramientas/subtitulos.py <video>` y escribe `publicacion/descripcion-ES.txt` y `-EN.txt` con capítulos (inicio de cada bloque), fuentes, aviso de contenido generado con IA y aviso de canal de fans.
+   - **Comentario fijado (desde #003):** escribe también `publicacion/comentario-ES.txt` y `-EN.txt`. Vicente lo publica desde el canal en cuanto sale el vídeo y lo fija. Reglas (BIBLIA §12, "Comentario fijado"):
+     - abre con **una pregunta concreta** que invite a contestar: la del cierre del vídeo o una variante;
+     - puede añadir **un dato extra que no salga en el vídeo**, sacado de la ficha y sin ⚠️ (nunca un dato sin comprobar);
+     - 1-3 líneas, con un emoji como mucho, en el tono del canal (humor sutil);
+     - **sin** "suscríbete", sin enlaces externos y sin pedir "me gusta";
+     - ES en euros; EN en dólares; adaptado a cada idioma, no traducido literalmente.
 7. Revisa los MP4: duración, audio (ffprobe) y fotogramas sueltos. Después pasa a la fase 8 (agente `revisor`).
 8. Envía a Vicente el vídeo y actualiza `estado.md` y `PLAN.md`.
    - **Para revisar:** copia ligera en 720p (`-vf scale=1280:720 -crf 28`, unos 35 MB).
