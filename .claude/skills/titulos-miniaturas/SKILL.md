@@ -35,6 +35,7 @@ Basadas en las lecciones que pasó Vicente. El packaging es una **promesa**, no 
 - Cada miniatura lleva **de 2 a 4 palabras en grande** y se hace en **ES y EN** con la misma imagen.
 - Las cartas no aparecen generadas con IA en la miniatura. Si hace falta una carta, se usa una foto real.
 - Sin personas: solo Pokémon.
+- **Consolas, cajas y objetos reales (lección de #003):** se dibujan genéricos (sin logos, marcas ni letras), pero con la **forma y la orientación de la consola real** de la que habla el vídeo. Antes de generar, comprueba en la ficha qué consola es y descríbela en el prompt: Game Boy y Game Boy Color, **verticales** (pantalla arriba, cruceta y botones debajo); Game Boy Advance, **horizontal** (pantalla en el centro, botones a los lados); Nintendo DS, dos pantallas plegable; Switch, horizontal con mandos a los lados. En #003 el juego era de Game Boy Color y la miniatura mixta salió con una consola horizontal tipo Game Boy Advance: Vicente lo detectó y hubo que rehacerla. Al revisar las miniaturas, compara la consola con la ficha.
 
 ### Composición preferida (decidida en #001)
 - Cuando la carta más cara es el gancho: **foto real de la carta grande a la izquierda** (girada, con borde y brillo dorado), **Pokémon realista grande a la derecha** y **el precio con una flecha que señala la carta**. Es `herramientas/miniatura-carta.js`.

@@ -37,3 +37,5 @@ Lee también `canal/BIBLIA.md` y `canal/ESTILO_VISUAL.md`.
 - **Problemas**, de más grave a menos grave: qué, dónde (escena, minuto o archivo), por qué es un problema y cómo arreglarlo.
 - **Puntos fuertes**: 2-3 líneas.
 Sé concreto y breve. No modifiques archivos: solo informa.
+
+**Miniaturas (lección de #003):** si sale una consola u objeto real (aunque sea genérico), comprueba que su forma corresponde con la de la ficha (Game Boy Color vertical, Game Boy Advance horizontal…).
