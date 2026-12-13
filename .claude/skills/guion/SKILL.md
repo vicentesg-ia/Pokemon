@@ -57,6 +57,7 @@ Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo q
 - **ES latino neutro**: nada de "vosotros" ni de expresiones de España ("guay", "flipar", "mola"). Se usa "ustedes" o se habla de tú al espectador.
 - **EN americano**: el guion se **adapta**, no se traduce. Los chistes y las expresiones se reescriben para que suenen naturales.
 - **El cierre** incluye el adelanto del siguiente Pokémon de `videos/PLAN.md` y una llamada a suscribirse, dentro de la narración.
+- **Petición a mitad del vídeo (desde #003 v2, BIBLIA §4):** hacia el minuto 2-3, justo después de la primera carta completa, una frase corta y sincera: el canal acaba de empezar, si te está gustando, un "me gusta" y suscribirte nos ayuda muchísimo. Redáctala distinta en cada vídeo; márcala en el mapa minuto a minuto.
 
 ## Formato de `guion.md`
 

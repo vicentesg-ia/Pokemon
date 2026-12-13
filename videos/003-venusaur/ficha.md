@@ -196,3 +196,72 @@
 - [SmashWiki](https://www.ssbwiki.com/Venusaur) · [Smogon VGC 21](https://www.smogon.com/forums/threads/venusaur.3696284) · [Smogon Gmax](https://www.smogon.com/forums/threads/venusaur-gmax.3683023) · [KoopaTV](https://www.koopatv.org/2020/02/2020-pokemon-of-year-results-and-zarude.html)
 - [PriceCharting](https://www.pricecharting.com) (guías y ventas de eBay, Goldin y Fanatics) · [pokemontcg.io](https://pokemontcg.io) (TCGplayer y Cardmarket) · [Goldin](https://goldin.co/item/2000-pokemon-black-star-promo-holo-13-venusaur-psa-gem-mt-10xmab5) · [Figoca](https://figoca.com/news/1999-1st-edition-venusaur-psa-10-sells-for-75k) · [Polkastarter](https://polkastarter.com/blog/most-valuable-venusaur-cards) · [Card Ladder](https://www.cardladder.com/ladder/card/1999-pokemon-game-venusaur-1-st-edition-holo-15-psa-10) · [PrismGuard](https://prismguardpro.com/blogs/card-protection-guide/wotc-pokemon-black-star-promos-1120-contests-variants-early-rarities) · [Xe (tipo de cambio)](https://www.xe.com/currencycharts/?from=EUR&to=USD)
 - Imágenes de referencia descargadas en `cartas/ref-*.png` (pokemontcg.io, 06-12-2026).
+
+---
+
+# Revisión del 13-12-2026: vídeo rehecho y centrado en las cartas
+
+> Vicente decidió rehacer #003 antes de publicarlo, con la estructura nueva (BIBLIA §4, análisis del 13-12-2026): todo el vídeo gira alrededor de las cartas, y el anime, los juegos y el diseño solo entran ligados a una carta. Precios consultados el **2026-12-13** en PriceCharting (ventas de eBay, Goldin y Fanatics), salvo que se indique otra fuente. pokemontcg.io devolvía error 500 ese día.
+
+## Tendencia y revalorización (precios a 2026-12-13)
+
+### Nivel 1 · Carta trofeo
+| Carta | Sin gradear | PSA 10 | Evolución | Población PSA 10 | Señal | Fuentes |
+|---|---|---|---|---|---|---|
+| ⭐ Promo #13 (2000) | 196 $ | 427.000 $ (récord, Goldin, 26-10-2026) | Antes del otoño de 2026 otras webs la valoraban en ~6.600 $. La copia 87681369: 19.200 $ (09-2024) → 246.440 $ (11-2026), ×12,8 | 9 de más de 5.510 | Mercado de muy pocas copias: récord, no "precio de mercado" | 130point ✅ (captura de Vicente, 06-12), [Goldin](https://goldin.co/item/2000-pokemon-black-star-promo-holo-13-venusaur-psa-gem-mt-10xmab5), [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-13) |
+| Venusaur "GB" japonesa (1999), la versión japonesa de la promo #13 | 182 $ | ~1.976 $ | 590 $ (09-2025) → 1.400-2.700 $ en otoño de 2026 | — | Subiendo, con muchas ventas | [PriceCharting](https://www.pricecharting.com/game/pokemon-japanese-promo/venusaur-gb-game-boy-3) |
+
+### Nivel 2 · PSA 10 coleccionables (vintage y cartas de videojuego)
+| Carta | Sin gradear | PSA 10 hoy | Hace 1-2 años → máximo → hoy | Señal | Fuentes |
+|---|---|---|---|---|---|
+| Base Set #15 1ª edición (1999) | 885 $ | ~62.900 $ (guía) | 12.600-14.000 $ (2025) → 75.640 $ (Goldin, 16-02-2026, ✅ dos fuentes) · ⚠️ 110.000 $ (eBay, 18-10-2026, una fuente) | ×5 en un año; la venta de Goldin era una copia de la caja que abrió Logan Paul | [PriceCharting](https://www.pricecharting.com/game/pokemon-base-set/venusaur-1st-edition-15), [Figoca](https://figoca.com/news/1999-1st-edition-venusaur-psa-10-sells-for-75k), [SI](https://www.si.com/collectibles/pokemon-trio-pulled-by-logan-paul-sells-for-all-time-high) |
+| Base Set #15 ilimitada (1999) | 50 $ | ~3.550 $ | — → 5.500-6.000 $ (10-2026) → 4.100 $ (11-2026) | Contraste: la misma ilustración, sin el sello, vale 50 $ sin gradear | [PriceCharting](https://www.pricecharting.com/game/pokemon-base-set/venusaur-15) |
+| Legendary Collection #18 reverse holo (2002) | 433 $ | ~30.000 $ (guía) | 1.550-2.125 $ (2024) → 4.495 $ (11-2025) → 72.000 $ ×2 (Fanatics, 09 y 10-2026, 130point ✅) → 60.300 $ (eBay, 12-10-2026) | ×16 en 10 meses; las 4 subastas de 130point tenían 21-39 pujas | 130point ✅, [PriceCharting](https://www.pricecharting.com/game/pokemon-legendary-collection/venusaur-reverse-holo-18) |
+| ⭐ Erika's Venusaur 1ª edición, Gym Challenge (2000) | 292 $ | ~13.200 $ | 8.250 $ (12-2025) → 20.000 $ (22-09-2026) → 15.100 $ (03-11-2026) | Muchas ventas (31 registradas); subió y corrige | [PriceCharting](https://www.pricecharting.com/game/pokemon-gym-challenge/erika%27s-venusaur-1st-edition-4) |
+| Venusaur ex #112, FireRed & LeafGreen (2004) | 375 $ | ~9.000 $ | 4.000 $ (08-2025) → 13.000 $ (07-2026) → 7.100-9.580 $ (11-2026) | La más estable: 30 ventas entre 7.100 y 11.000 $ desde junio | [PriceCharting](https://www.pricecharting.com/game/pokemon-fire-red-&-leaf-green/venusaur-ex-112) |
+| Venusaur #1, Pokémon Rumble (2009) | 227 $ | ~25.000 $ | 946 $ (02-2024) → 25.000-26.000 $ (08/09-2026) | ×27, con muy pocas ventas (9 en 4 años): mercado fino | [PriceCharting](https://www.pricecharting.com/game/pokemon-rumble/venusaur-1) |
+| Venusaur holo, Expedition (2002) | 129 $ | ~6.000 $ | 1.548 $ (01-2026) → 18.000 $ (Fanatics, 10-2026) → 5.655 $ (08-12-2026) | Subió ×11 y ya ha perdido dos tercios | [PriceCharting](https://www.pricecharting.com/game/pokemon-expedition/venusaur-30) |
+
+### Nivel 3 · Populares y modernas (las que alguien puede tener en casa)
+| Carta | Ligada a | Sin gradear | PSA 10 | Señal | Fuentes |
+|---|---|---|---|---|---|
+| Venusaur ex #198, Special Illustration Rare, 151 (2023) | El set de los 151 originales | 85 $ | ~340 $ | Muy líquida (decenas de ventas al mes), estable | [PriceCharting](https://www.pricecharting.com/game/pokemon-scarlet-&-violet-151/venusaur-ex-198) |
+| Mega-Venusaur ex #177, Special Illustration Rare, Mega Evolution (2025) | La megaevolución (clip 4.2) | 91 $ | ~159 $ | El 10 apenas añade valor: hay muchas copias perfectas | [PriceCharting](https://www.pricecharting.com/game/pokemon-mega-evolution/mega-venusaur-ex-177) |
+| Venusaur VMAX promo SWSH102 (2021) | La forma Gigamax (clip 4.3) | 20 $ | ~140 $ | Barata y estable | [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-vmax-swsh102) |
+
+### Alertas (el "no es un consejo de inversión" del vídeo)
+- ~~Venusaur-EX XY123: caída a 2.850 $~~ **Descartado con 130point** (captura de Vicente, 13-12-2026): esa venta no aparece. Las ventas de 130point en PSA 10: **8.000 $** (subasta eBay, 39 pujas, 09-11-2025) → 5.999 $ (07-04-2026) → 10.000 $ (oferta aceptada, 17-05-2026) → **10.601 $** (subasta eBay, 44 pujas, 17-08-2026) → **14.400 $** (Fanatics, 39 pujas, 26-10-2026) → **15.500 $** (oferta aceptada eBay, 14-11-2026). Subida confirmada, **×1,9 en un año**. Colección Red & Blue del 20º aniversario (2016). [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-ex-xy123), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Venusaur-EX_(XY_Promo_123))
+- **Crystal Guardians reverse holo #28** (2006): 3.000-3.500 $ (primavera de 2026) → **19.999 $** (02-10-2026) → 6.950-9.500 $ (diciembre). [PriceCharting](https://www.pricecharting.com/game/pokemon-crystal-guardians/venusaur-reverse-holo-28)
+- **Expedition holo:** 18.000 $ → 5.655 $ en dos meses (arriba).
+
+## Historias que explican cada carta
+- **Base Set 1ª edición:** su ataque es **Rayo Solar** (60), el del clip 1.1. Ilustración de Mitsuhiro Arita. Una de las tres holos de los iniciales del Base Set, con Charizard y Blastoise. En febrero de 2026, una copia de la caja de 1ª edición que abrió Logan Paul se vendió por 75.640 $ en Goldin, entonces el récord de un Venusaur de este set.
+- **Erika's Venusaur:** Erika es la líder del gimnasio de Ciudad Azulona, especialista en tipo Planta. **En los juegos (Rojo, Azul, Amarillo, RojoFuego y VerdeHoja) no tiene Venusaur**: su equipo es Victreebel, Tangela y Vileplume (en Amarillo, Tangela, Weepinbell y Gloom). Su Venusaur solo existe en las cartas de Gym Challenge. [Bulbapedia: Erika](https://bulbapedia.bulbagarden.net/wiki/Erika_(game)), [Game8](https://game8.co/games/Pokemon-FireRed-LeafGreen/archives/582692)
+- **Legendary Collection reverse:** el brillo de "fuegos artificiales", el mismo de la carta récord de Ivysaur (#002).
+- **FireRed & LeafGreen ex:** Pokémon Verde, la portada de Venusaur, solo salió en Japón (1996). En Occidente fue portada por primera vez en **VerdeHoja** (2004), y esta carta es del set de ese juego.
+- **Rumble:** la caja de 16 cartas que salió junto al juego *Pokémon Rumble* de WiiWare (2009).
+- **Expedition:** la primera serie e-Card, con tira para el lector e-Reader de Game Boy Advance.
+- **Promo #13:** se creó para el juego *Pokémon Trading Card Game* de Game Boy Color, donde era una "carta fantasma" de la función *Card Pop!*. En la versión americana, por un error, no se podía conseguir así. En papel, solo venía dentro de la guía oficial de Nintendo Power (marzo de 2000). La versión japonesa venía con la guía japonesa (1999). Ilustración de Ken Sugimori.
+- **Mega y Gigamax:** las cartas modernas que reflejan los clips que ya tenemos (Mega-Venusaur contra Mega-Charizard X, Venusaur Gigamax).
+- **El patrón del vídeo:** las cartas de Venusaur con más historia están unidas a **videojuegos**: Game Boy Color, VerdeHoja, Rumble, el e-Reader.
+
+## Estructura propuesta v2 (sin bloque de presentación)
+| # | Bloque | Carta e historia | Tiempo |
+|---|---|---|---|
+| 1 | Gancho | La promo #13: 427.000 $, "nació en una Game Boy". Mapa: siete cartas; la que nunca debió existir; y al final, la misma copia multiplicada por trece | 0:00-0:25 |
+| 2 | El Rayo Solar | Base Set 1ª edición (clip 1.1): qué es la 1ª edición y el PSA 10; de 13.000 $ a 75.640 $ con la caja de Logan Paul; la ilimitada, 50 $ | 0:25-1:50 |
+| 3 | El Venusaur que Erika nunca tuvo | Erika's Venusaur: el giro del gimnasio; 8.250 $ → 20.000 $ → 15.100 $ | 1:50-2:50 |
+| 4 | Los fuegos artificiales | Legendary Collection reverse: ×16 en 10 meses; el guiño a Ivysaur | 2:50-3:45 |
+| 5 | Las cartas que salieron de una consola | VerdeHoja (la portada que no viajó), Rumble (×27), Expedition (e-Reader). **Bucle abierto:** "y la de la Game Boy, todavía no te la he contado" | 3:45-5:15 |
+| 6 | Las que puedes tener en casa | 151 SIR, Mega-Venusaur ex (clip 4.2), VMAX (clip 4.3): precios asequibles y por qué el 10 no siempre multiplica | 5:15-6:20 |
+| 7 | Ojo: lo que sube también baja | Crystal Guardians (3.500 $ → 19.999 $ → ~7.000-9.500 $) y Expedition (18.000 $ → 5.655 $). No es un consejo de inversión | 6:20-7:05 |
+| 8 | La carta de la Game Boy | Promo #13: Card Pop!, el error americano, la guía, 9 de 5.510, 427.000 $… y la misma copia, de 19.200 $ a 246.440 $ | 7:05-9:00 |
+| 9 | Cierre | Podio de la familia y pregunta abierta sobre la carta más cara de Charmander (una foto de Snap) | 9:00-9:30 |
+
+**Duración estimada: 9-9:30 min.** Diferencia con #001 y #002: no hay presentación; los capítulos se nombran por cartas; el cierre pasa del podio a Charmander.
+
+**Material reutilizable:** los 3 clips (1.1 Rayo Solar, 4.2 Mega, 4.3 Gigamax), ilustraciones de #003 y fondos de `assets/fondos/` (consola con carta, guía de estrategia, subasta, gimnasio de piedra, salón con consola). Fotos de cartas: todas en `cartas/` (añadida `swshp-SWSH102.png`, la VMAX). **Higgsfield: 0 créditos previstos.**
+
+## Datos añadidos al escribir el guion v2 (13-12-2026)
+- **Logan Paul:** la copia de 75.640 $ (Goldin, 16-02-2026) salió de la caja de 1ª edición que abrió Logan Paul. [Sports Illustrated](https://www.si.com/collectibles/pokemon-trio-pulled-by-logan-paul-sells-for-all-time-high). La venta, confirmada con dos fuentes (arriba).
+- **Adelanto de Charmander:** su carta más cara es otra carta-foto del concurso de Pokémon Snap (64 Mario Stadium Best Photo #4): **640.500 $ en PSA 8** (Goldin, 09-08-2026). [Sports Illustrated](https://www.si.com/collectibles/1-3-million-pikachu-leads-top-5-tcg-card-sales-of-week), [Wargamer](https://www.wargamer.com/pokemon-trading-card-game/snap-charmander-sale). ⚠️ Wargamer cita además una venta privada de la única PSA 9 por unos 2,57 millones (29-11-2026), confirmada solo por Collectr: se investiga en la ficha de #004. El guion solo dice que es "otra foto sacada de un videojuego", sin cifra.

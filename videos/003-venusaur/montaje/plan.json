@@ -2,7 +2,7 @@
  "video": "003-venusaur",
  "fps": 30,
  "padding": 0.45,
- "notas": "Plan de montaje para Remotion (ver skill montaje). Escena = voz + padding.",
+ "notas": "Plan de montaje v2 (13-12-2026): vídeo centrado en las cartas. plan-v1.json es el de la versión anterior.",
  "escenas": [
   {
    "id": "1.1",
@@ -11,31 +11,14 @@
     {
      "tipo": "clip",
      "src": "clips/1.1.mp4",
-     "desde": 0,
-     "vel": 0.85
+     "desde": 3.5,
+     "vel": 1.0,
+     "dur": 5.5
     },
     {
      "tipo": "blanco",
      "dur": 0.6
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/bosque.mp3",
-     "at": 0,
-     "vol": 0.35
     },
-    {
-     "src": "sfx/rayo-solar.mp3",
-     "at": -4.5,
-     "vol": 0.8
-    }
-   ]
-  },
-  {
-   "id": "1.2",
-   "musica": "epica",
-   "shots": [
     {
      "tipo": "carta",
      "cartas": [
@@ -53,45 +36,43 @@
       "es": "Promo nº 13 (2000) · PSA 10",
       "en": "Promo No. 13 (2000) · PSA 10"
      },
-     "precio_at": 0.72
+     "precio_at": 0.75
     }
    ],
    "sfx": [
     {
+     "src": "sfx/rayo-solar.mp3",
+     "at": 1.5,
+     "vol": 0.8
+    },
+    {
      "src": "sfx/whoosh.mp3",
-     "at": 0,
-     "vol": 0.5
+     "at": 0.4,
+     "vol": 0.5,
+     "relativo": true
     },
     {
      "src": "sfx/contador.mp3",
-     "at": 0.72,
+     "at": 0.82,
      "vol": 0.6,
      "relativo": true
     },
     {
      "src": "sfx/impacto.mp3",
-     "at": 0.76,
+     "at": 0.86,
      "vol": 0.9,
      "relativo": true
     }
    ]
   },
   {
-   "id": "1.3",
+   "id": "1.2",
    "musica": "ambiental",
    "shots": [
     {
      "tipo": "ilu",
      "src": "ilustraciones/1.3.jpg",
      "mov": "in",
-     "peso": 0.55,
-     "particulas": true
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/1.3.jpg",
-     "mov": "left",
-     "peso": 0.45,
      "particulas": true
     }
    ],
@@ -106,603 +87,215 @@
   {
    "id": "2.1",
    "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/2.1.jpg",
-     "mov": "in",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/2.1b.jpg",
-     "mov": "right",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/whoosh.mp3",
-     "at": 0,
-     "vol": 0.5
-    },
-    {
-     "src": "sfx/crayon.mp3",
-     "at": 0.6,
-     "vol": 0.6
-    }
-   ],
-   "rotulo": {
-    "tipo": "ficha",
-    "at": 0.6,
-    "es": [
-     "Nº 003",
-     "Venusaur",
-     "Planta · Veneno",
-     "Pokémon Semilla · 2 m · 100 kg"
-    ],
-    "en": [
-     "No. 003",
-     "Venusaur",
-     "Grass · Poison",
-     "Seed Pokémon · 6'7\" · 220 lbs"
-    ]
-   },
-   "bloque": true
-  },
-  {
-   "id": "2.2",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/2.2.jpg",
-     "mov": "left",
-     "peso": 0.5,
-     "particulas": true
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/2.2.jpg",
-     "mov": "in",
-     "peso": 0.5,
-     "particulas": true
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/abejas.mp3",
-     "at": 0.5,
-     "vol": 0.35
-    }
-   ],
-   "rotulo": {
-    "tipo": "dato",
-    "at": 3,
-    "es": [
-     "Estadísticas base",
-     "Total: 525"
-    ],
-    "en": [
-     "Base stat total",
-     "525"
-    ]
-   }
-  },
-  {
-   "id": "2.3",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/2.3.jpg",
-     "mov": "right",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/2.3.jpg",
-     "mov": "in",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/whoosh.mp3",
-     "at": 0,
-     "vol": 0.5
-    }
-   ],
-   "rotulo": {
-    "tipo": "titular",
-    "at": 2.5,
-    "es": [
-     "Japón, 1996",
-     "Rojo y Verde"
-    ],
-    "en": [
-     "Japan, 1996",
-     "Red and Green"
-    ]
-   }
-  },
-  {
-   "id": "3.1",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/3.1.jpg",
-     "mov": "in",
-     "peso": 0.45
-    },
-    {
-     "tipo": "grafico",
-     "grafico": "alreves003",
-     "peso": 0.55
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/rebobinado.mp3",
-     "at": 0,
-     "vol": 0.6
-    },
-    {
-     "src": "sfx/crayon.mp3",
-     "at": 0.47,
-     "vol": 0.5,
-     "relativo": true
-    }
-   ],
-   "bloque": true
-  },
-  {
-   "id": "3.2",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/3.2.jpg",
-     "mov": "in",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/3.2b.jpg",
-     "mov": "right",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/pagina.mp3",
-     "at": 0.3,
-     "vol": 0.7
-    }
-   ]
-  },
-  {
-   "id": "3.3",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "grafico",
-     "grafico": "nombre003"
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/pagina.mp3",
-     "at": 0.1,
-     "vol": 0.6,
-     "relativo": true
-    },
-    {
-     "src": "sfx/pagina.mp3",
-     "at": 0.3,
-     "vol": 0.6,
-     "relativo": true
-    },
-    {
-     "src": "sfx/pagina.mp3",
-     "at": 0.5,
-     "vol": 0.6,
-     "relativo": true
-    }
-   ]
-  },
-  {
-   "id": "3.4",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/3.4.jpg",
-     "mov": "right",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/3.4.jpg",
-     "mov": "in",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/rana.mp3",
-     "at": 1.0,
-     "vol": 0.5
-    }
-   ]
-  },
-  {
-   "id": "4.1",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/4.1.jpg",
-     "mov": "up",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/4.1.jpg",
-     "mov": "in",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/evolucion-corte.mp3",
-     "at": 0,
-     "vol": 0.6
-    }
-   ],
-   "rotulo": {
-    "tipo": "dato",
-    "at": 1.5,
-    "es": [
-     "Mega-Venusaur",
-     "Habilidad: Sebo"
-    ],
-    "en": [
-     "Mega Venusaur",
-     "Ability: Thick Fat"
-    ]
-   },
-   "bloque": true
-  },
-  {
-   "id": "4.2",
-   "musica": "epica",
+   "bloque": true,
    "shots": [
     {
      "tipo": "clip",
-     "src": "clips/4.2.mp4",
-     "desde": 0,
-     "vel": 0.78
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/llamas.mp3",
-     "at": 1.0,
-     "vol": 0.7
+     "src": "clips/1.1.mp4",
+     "desde": 7.0,
+     "vel": 1.0,
+     "dur": 2.5
     },
-    {
-     "src": "sfx/latigo.mp3",
-     "at": 12.2,
-     "vol": 0.8
-    },
-    {
-     "src": "sfx/impacto.mp3",
-     "at": 14.3,
-     "vol": 0.9
-    }
-   ]
-  },
-  {
-   "id": "4.3",
-   "musica": "epica",
-   "shots": [
-    {
-     "tipo": "clip",
-     "src": "clips/4.3.mp4",
-     "desde": 0,
-     "vel": 0.8,
-     "dur": 12.4
-    },
-    {
-     "tipo": "ilu",
-     "src": "clips/4.3-final.jpg",
-     "mov": "out"
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/retumbe.mp3",
-     "at": 0.5,
-     "vol": 0.7
-    }
-   ],
-   "rotulo": {
-    "tipo": "dato",
-    "at": 2,
-    "es": [
-     "Venusaur Gigamax",
-     "+24 m"
-    ],
-    "en": [
-     "Gigantamax Venusaur",
-     "78+ ft"
-    ]
-   }
-  },
-  {
-   "id": "4.4",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/4.4.jpg",
-     "mov": "right",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/4.4b.jpg",
-     "mov": "in",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/tormenta.mp3",
-     "at": 0,
-     "vol": 0.45
-    },
-    {
-     "src": "sfx/latigo.mp3",
-     "at": 0.55,
-     "vol": 0.7,
-     "relativo": true
-    }
-   ]
-  },
-  {
-   "id": "4.5",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/4.5.jpg",
-     "mov": "in",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/4.5.jpg",
-     "mov": "left",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/goteo.mp3",
-     "at": 0,
-     "vol": 0.4
-    }
-   ]
-  },
-  {
-   "id": "4.6",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/4.6b.jpg",
-     "mov": "in",
-     "peso": 0.35
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/4.6.jpg",
-     "mov": "in",
-     "peso": 0.65
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/whoosh.mp3",
-     "at": 0.45,
-     "vol": 0.5,
-     "relativo": true
-    }
-   ]
-  },
-  {
-   "id": "5.1",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "grafico",
-     "grafico": "ranking003"
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/redoble.mp3",
-     "at": 0.3,
-     "vol": 0.5,
-     "relativo": true
-    }
-   ],
-   "bloque": true
-  },
-  {
-   "id": "5.2",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/5.2.jpg",
-     "mov": "in",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/5.2b.jpg",
-     "mov": "right",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/whoosh.mp3",
-     "at": 0.5,
-     "vol": 0.5,
-     "relativo": true
-    }
-   ],
-   "rotulo": {
-    "tipo": "dato",
-    "at": 6,
-    "es": [
-     "Clorofila",
-     "con sol, velocidad ×2"
-    ],
-    "en": [
-     "Chlorophyll",
-     "2× Speed in sun"
-    ]
-   }
-  },
-  {
-   "id": "5.3",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/5.3.jpg",
-     "mov": "left",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/5.3.jpg",
-     "mov": "in",
-     "peso": 0.5
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/grillos.mp3",
-     "at": 0,
-     "vol": 0.35
-    },
-    {
-     "src": "sfx/consola-8bit.mp3",
-     "at": 0.55,
-     "vol": 0.4,
-     "relativo": true
-    }
-   ]
-  },
-  {
-   "id": "6.1",
-   "musica": "ambiental",
-   "shots": [
     {
      "tipo": "carta",
      "cartas": [
       "cartas/base1-15.png"
      ],
      "brillo": true,
-     "precio": {
-      "es": 900,
-      "en": 990,
-      "moneda_es": "€",
-      "exacto": false
-     },
      "etiqueta": {
-      "es": "Base Set (1999) · 1ª edición · sin graduar · precios a 6-12-2026",
-      "en": "Base Set (1999) · 1st Edition · ungraded · prices as of Dec 6, 2026"
-     },
-     "precio_at": 0.72
+      "es": "Base Set (1999) · 1ª edición · Arita · precios a 13-12-2026",
+      "en": "Base Set (1999) · 1st Edition · Arita · prices as of Dec 13, 2026"
+     }
     }
    ],
    "sfx": [
     {
      "src": "sfx/shimmer.mp3",
-     "at": 0.3,
-     "vol": 0.6
+     "at": 0.2,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "funda003"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.05,
+     "vol": 0.5,
+     "relativo": true
     },
     {
-     "src": "sfx/contador.mp3",
-     "at": 0.72,
+     "src": "sfx/crayon.mp3",
+     "at": 0.45,
      "vol": 0.5,
      "relativo": true
     }
-   ],
-   "bloque": true
+   ]
   },
   {
-   "id": "6.2",
+   "id": "2.3",
    "musica": "epica",
    "shots": [
     {
      "tipo": "grafico",
-     "grafico": "linea003"
+     "grafico": "linea003v2"
     }
    ],
    "sfx": [
     {
      "src": "sfx/contador.mp3",
-     "at": 0.45,
+     "at": 0.6,
      "vol": 0.5,
      "relativo": true
     },
     {
      "src": "sfx/impacto.mp3",
-     "at": 0.52,
+     "at": 0.68,
      "vol": 0.8,
      "relativo": true
     }
    ]
   },
   {
-   "id": "6.3",
+   "id": "2.4",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/base1-15.png",
+      "cartas/base1-15-ilimitada.jpg"
+     ],
+     "brillo": true,
+     "precio": {
+      "es": 46,
+      "en": 50,
+      "moneda_es": "€",
+      "exacto": false
+     },
+     "etiqueta": {
+      "es": "Ilimitada (sin sello) · sin graduar",
+      "en": "Unlimited (no stamp) · ungraded"
+     },
+     "precio_at": 0.35
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/balanza.mp3",
+     "at": 0.3,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ]
+  },
+  {
+   "id": "2.5",
    "musica": "ambiental",
    "shots": [
     {
      "tipo": "ilu",
-     "src": "ilustraciones/6.3.jpg",
+     "src": "ilustraciones/2.1.jpg",
      "mov": "in",
-     "peso": 0.3,
      "particulas": true
+    }
+   ],
+   "sfx": [],
+   "rotulo": {
+    "tipo": "dato",
+    "at": 0.15,
+    "relativo": true,
+    "es": [
+     "👍 Me gusta · 🔔 Suscríbete"
+    ],
+    "en": [
+     "👍 Like · 🔔 Subscribe"
+    ]
+   }
+  },
+  {
+   "id": "3.1",
+   "musica": "ambiental",
+   "bloque": true,
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.5.jpg",
+     "mov": "right",
+     "peso": 0.4
     },
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/gym2-4.png"
+     ],
+     "brillo": true,
+     "etiqueta": {
+      "es": "Erika’s Venusaur · Gym Challenge (2000) · 1ª edición",
+      "en": "Erika’s Venusaur · Gym Challenge (2000) · 1st Edition"
+     },
+     "peso": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.4,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "erika003"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/contador.mp3",
+     "at": 0.35,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ]
+  },
+  {
+   "id": "4.1",
+   "musica": "ambiental",
+   "bloque": true,
+   "shots": [
     {
      "tipo": "carta",
      "cartas": [
       "cartas/lc18-reverse-psa10-cert27444379.png"
      ],
      "brillo": true,
-     "precio": {
-      "es": 72000,
-      "en": 72000,
-      "moneda_es": "$",
-      "exacto": true,
-      "nota_es": "≈ 66.000€"
-     },
      "etiqueta": {
       "es": "Legendary Collection (2002) · reverse holo · PSA 10",
       "en": "Legendary Collection (2002) · reverse holo · PSA 10"
      },
-     "peso": 0.7,
-     "precio_at": 0.6
+     "peso": 0.55
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/6.3.jpg",
+     "mov": "in",
+     "peso": 0.45,
+     "particulas": true
     }
    ],
    "sfx": [
@@ -710,175 +303,50 @@
      "src": "sfx/fuegos-artificiales.mp3",
      "at": 0,
      "vol": 0.45
+    }
+   ]
+  },
+  {
+   "id": "4.2",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "cartas/130point-lc18-reverse-psa10-2026-12-06.webp",
+     "mov": "left",
+     "peso": 0.4
     },
     {
+     "tipo": "grafico",
+     "grafico": "lc003v2",
+     "peso": 0.6
+    }
+   ],
+   "sfx": [
+    {
      "src": "sfx/contador.mp3",
-     "at": 0.72,
+     "at": 0.6,
      "vol": 0.5,
      "relativo": true
     },
     {
      "src": "sfx/impacto.mp3",
-     "at": 0.76,
+     "at": 0.68,
      "vol": 0.8,
-     "relativo": true
-    }
-   ],
-   "rotulo": {
-    "tipo": "precio",
-    "at": 0.42,
-    "es": [
-     "nov. 2025",
-     "4.495$",
-     "≈ 4.100€"
-    ],
-    "en": [
-     "Nov 2025",
-     "$4,495"
-    ],
-    "relativo": true
-   }
-  },
-  {
-   "id": "6.4",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "carta",
-     "cartas": [
-      "cartas/gym2-4.png"
-     ],
-     "brillo": true,
-     "precio": {
-      "es": 20000,
-      "en": 20000,
-      "moneda_es": "$",
-      "exacto": false,
-      "nota_es": "≈ 18.300€"
-     },
-     "etiqueta": {
-      "es": "Erika's Venusaur · Gym Challenge (2000) · 1ª ed. · PSA 10",
-      "en": "Erika's Venusaur · Gym Challenge (2000) · 1st Ed. · PSA 10"
-     },
-     "precio_at": 0.6
-    },
-    {
-     "tipo": "carta",
-     "cartas": [
-      "cartas/ecard1-30.png"
-     ],
-     "brillo": true,
-     "precio": {
-      "es": 18000,
-      "en": 18000,
-      "moneda_es": "$",
-      "exacto": false,
-      "nota_es": "≈ 16.500€"
-     },
-     "etiqueta": {
-      "es": "Expedition (2002) · PSA 10",
-      "en": "Expedition (2002) · PSA 10"
-     },
-     "precio_at": 0.5
-    },
-    {
-     "tipo": "carta",
-     "cartas": [
-      "cartas/ex14-28-reverse.jpg"
-     ],
-     "brillo": true,
-     "precio": {
-      "es": 19999,
-      "en": 19999,
-      "moneda_es": "$",
-      "exacto": false,
-      "nota_es": "≈ 18.300€"
-     },
-     "etiqueta": {
-      "es": "Crystal Guardians (2006) · reverse holo · PSA 10",
-      "en": "Crystal Guardians (2006) · reverse holo · PSA 10"
-     },
-     "precio_at": 0.4
-    },
-    {
-     "tipo": "carta",
-     "cartas": [
-      "cartas/xyp-XY123.png"
-     ],
-     "brillo": true,
-     "precio": {
-      "es": 15500,
-      "en": 15500,
-      "moneda_es": "$",
-      "exacto": false,
-      "nota_es": "≈ 14.200€"
-     },
-     "etiqueta": {
-      "es": "Venusaur-EX XY123 · Rojo y Azul (2016) · PSA 10",
-      "en": "Venusaur-EX XY123 · Red & Blue (2016) · PSA 10"
-     },
-     "precio_at": 0.6
-    }
-   ],
-   "sfx": [
-    {
-     "src": "sfx/whoosh.mp3",
-     "at": 0,
-     "vol": 0.5
-    },
-    {
-     "src": "sfx/whoosh.mp3",
-     "at": 0.25,
-     "vol": 0.5,
-     "relativo": true
-    },
-    {
-     "src": "sfx/whoosh.mp3",
-     "at": 0.5,
-     "vol": 0.5,
-     "relativo": true
-    },
-    {
-     "src": "sfx/whoosh.mp3",
-     "at": 0.75,
-     "vol": 0.5,
-     "relativo": true
-    },
-    {
-     "src": "sfx/contador.mp3",
-     "at": 0.15,
-     "vol": 0.4,
-     "relativo": true
-    },
-    {
-     "src": "sfx/contador.mp3",
-     "at": 0.375,
-     "vol": 0.4,
-     "relativo": true
-    },
-    {
-     "src": "sfx/contador.mp3",
-     "at": 0.6,
-     "vol": 0.4,
-     "relativo": true
-    },
-    {
-     "src": "sfx/contador.mp3",
-     "at": 0.9,
-     "vol": 0.4,
      "relativo": true
     }
    ]
   },
   {
-   "id": "6.5",
+   "id": "5.1",
    "musica": "ambiental",
+   "bloque": true,
    "shots": [
     {
      "tipo": "ilu",
      "src": "ilustraciones/2.3.jpg",
      "mov": "in",
-     "peso": 0.3
+     "peso": 0.45
     },
     {
      "tipo": "carta",
@@ -886,40 +354,54 @@
       "cartas/ex6-112.png"
      ],
      "brillo": true,
-     "precio": {
-      "es": 10500,
-      "en": 10500,
-      "moneda_es": "$",
-      "exacto": false,
-      "nota_es": "≈ 8.300-9.600€",
-      "desde": 9000
-     },
      "etiqueta": {
-      "es": "Venusaur ex · Verde Hoja (2004) · PSA 10",
-      "en": "Venusaur ex · FireRed & LeafGreen (2004) · PSA 10"
+      "es": "Venusaur ex · Rojo Fuego y Verde Hoja (2004)",
+      "en": "Venusaur ex · FireRed & LeafGreen (2004)"
      },
-     "peso": 0.7,
-     "precio_at": 0.65
+     "peso": 0.55
     }
    ],
    "sfx": [
     {
+     "src": "sfx/consola-8bit.mp3",
+     "at": 0.1,
+     "vol": 0.4
+    },
+    {
      "src": "sfx/shimmer.mp3",
-     "at": 0.3,
+     "at": 0.5,
      "vol": 0.6,
      "relativo": true
     }
    ]
   },
   {
-   "id": "6.6",
+   "id": "5.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "frlg003"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.1,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ]
+  },
+  {
+   "id": "5.3",
    "musica": "ambiental",
    "shots": [
     {
      "tipo": "ilu",
      "src": "ilustraciones/6.6.jpg",
      "mov": "right",
-     "peso": 0.4
+     "peso": 0.35
     },
     {
      "tipo": "carta",
@@ -938,33 +420,34 @@
       "es": "Pokémon Rumble (2009) · PSA 10",
       "en": "Pokémon Rumble (2009) · PSA 10"
      },
-     "peso": 0.6,
-     "precio_at": 0.6
+     "precio_at": 0.62,
+     "peso": 0.65
     }
    ],
    "sfx": [
     {
      "src": "sfx/whoosh.mp3",
-     "at": 0.4,
+     "at": 0.35,
      "vol": 0.5,
      "relativo": true
     },
     {
      "src": "sfx/contador.mp3",
-     "at": 0.76,
+     "at": 0.7,
      "vol": 0.5,
      "relativo": true
     },
     {
      "src": "sfx/impacto.mp3",
-     "at": 0.8,
+     "at": 0.74,
      "vol": 0.8,
      "relativo": true
     }
    ],
    "rotulo": {
     "tipo": "precio",
-    "at": 0.62,
+    "at": 0.5,
+    "relativo": true,
     "es": [
      "feb. 2024",
      "946$",
@@ -973,42 +456,346 @@
     "en": [
      "Feb 2024",
      "$946"
-    ],
-    "relativo": true
+    ]
    }
   },
   {
-   "id": "6.7",
+   "id": "5.4",
    "musica": "ambiental",
    "shots": [
     {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/ecard1-30.png"
+     ],
+     "brillo": true,
+     "etiqueta": {
+      "es": "Expedition (2002) · con tira para e-Reader",
+      "en": "Expedition (2002) · with e-Reader strip"
+     },
+     "peso": 0.4
+    },
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/xyp-XY123.png"
+     ],
+     "brillo": true,
+     "precio": {
+      "es": 15500,
+      "en": 15500,
+      "moneda_es": "$",
+      "exacto": false,
+      "nota_es": "≈ 14.200€"
+     },
+     "etiqueta": {
+      "es": "Venusaur-EX XY123 (2016) · Colección Rojo y Azul · PSA 10",
+      "en": "Venusaur-EX XY123 (2016) · Red & Blue Collection · PSA 10"
+     },
+     "precio_at": 0.6,
+     "peso": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/consola-8bit.mp3",
+     "at": 0.3,
+     "vol": 0.4,
+     "relativo": true
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0.55,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": 0.85,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "rotulo": {
+    "tipo": "precio",
+    "at": 0.7,
+    "relativo": true,
+    "es": [
+     "nov. 2025",
+     "8.000$",
+     "≈ 7.300€"
+    ],
+    "en": [
+     "Nov 2025",
+     "$8,000"
+    ]
+   }
+  },
+  {
+   "id": "5.5",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/5.3.jpg",
+     "mov": "in",
+     "particulas": true
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/consola-8bit.mp3",
+     "at": 0.1,
+     "vol": 0.35
+    }
+   ]
+  },
+  {
+   "id": "6.1",
+   "musica": "epica",
+   "bloque": true,
+   "shots": [
+    {
+     "tipo": "clip",
+     "src": "clips/4.2.mp4",
+     "desde": 0,
+     "vel": 1.0,
+     "dur": 11.0
+    },
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/ref-me1-177.png"
+     ],
+     "brillo": true,
+     "precio": {
+      "es": 146,
+      "en": 159,
+      "moneda_es": "€",
+      "exacto": false
+     },
+     "etiqueta": {
+      "es": "Mega-Venusaur ex (2025) · PSA 10",
+      "en": "Mega Venusaur ex (2025) · PSA 10"
+     },
+     "precio_at": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/llamas.mp3",
+     "at": 1.0,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/latigo.mp3",
+     "at": 8.5,
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.6,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "rotulo": {
+    "tipo": "precio",
+    "at": 0.7,
+    "relativo": true,
+    "es": [
+     "sin graduar",
+     "≈ 83€"
+    ],
+    "en": [
+     "Raw",
+     "~$91"
+    ]
+   }
+  },
+  {
+   "id": "6.2",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "clip",
+     "src": "clips/4.3.mp4",
+     "desde": 0,
+     "vel": 1.0,
+     "dur": 7.0
+    },
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/swshp-SWSH102.png"
+     ],
+     "brillo": true,
+     "precio": {
+      "es": 130,
+      "en": 140,
+      "moneda_es": "€",
+      "exacto": false
+     },
+     "etiqueta": {
+      "es": "Venusaur VMAX · promo SWSH102 (2021) · PSA 10",
+      "en": "Venusaur VMAX · promo SWSH102 (2021) · PSA 10"
+     },
+     "precio_at": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/retumbe.mp3",
+     "at": 0.3,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.55,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "rotulo": {
+    "tipo": "precio",
+    "at": 0.62,
+    "relativo": true,
+    "es": [
+     "sin graduar",
+     "≈ 18€"
+    ],
+    "en": [
+     "Raw",
+     "~$20"
+    ]
+   }
+  },
+  {
+   "id": "6.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/ref-sv3pt5-198.png"
+     ],
+     "brillo": true,
+     "precio": {
+      "es": 310,
+      "en": 340,
+      "moneda_es": "€",
+      "exacto": false
+     },
+     "etiqueta": {
+      "es": "Venusaur ex · 151 (2023) · PSA 10",
+      "en": "Venusaur ex · 151 (2023) · PSA 10"
+     },
+     "precio_at": 0.55
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.1,
+     "vol": 0.6,
+     "relativo": true
+    },
+    {
+     "src": "sfx/pagina.mp3",
+     "at": 0.75,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "rotulo": {
+    "tipo": "precio",
+    "at": 0.35,
+    "relativo": true,
+    "es": [
+     "sin graduar",
+     "≈ 78€"
+    ],
+    "en": [
+     "Raw",
+     "~$85"
+    ]
+   }
+  },
+  {
+   "id": "7.1",
+   "musica": "ambiental",
+   "bloque": true,
+   "shots": [
+    {
+     "tipo": "carta",
+     "cartas": [
+      "cartas/ex14-28-reverse.jpg"
+     ],
+     "brillo": true,
+     "etiqueta": {
+      "es": "Crystal Guardians (2006) · reverse holo",
+      "en": "Crystal Guardians (2006) · reverse holo"
+     },
+     "peso": 0.25
+    },
+    {
      "tipo": "grafico",
-     "grafico": "caida003"
+     "grafico": "caida003v2",
+     "peso": 0.75
     }
    ],
    "sfx": [
     {
      "src": "sfx/balanza.mp3",
-     "at": 0.45,
-     "vol": 0.6,
+     "at": 0.6,
+     "vol": 0.5,
      "relativo": true
     }
    ]
   },
   {
-   "id": "6.8",
+   "id": "7.2",
    "musica": "ambiental",
    "shots": [
     {
      "tipo": "ilu",
-     "src": "ilustraciones/6.8.jpg",
-     "mov": "in",
+     "src": "ilustraciones/5.2b.jpg",
+     "mov": "in"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/grillos.mp3",
+     "at": 0,
+     "vol": 0.35
+    }
+   ],
+   "rotulo": {
+    "tipo": "titular",
+    "at": 0.15,
+    "relativo": true,
+    "es": [
+     "No es un consejo de inversión"
+    ],
+    "en": [
+     "Not investment advice"
+    ]
+   }
+  },
+  {
+   "id": "8.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/1.3.jpg",
+     "mov": "right",
      "peso": 0.5
     },
     {
      "tipo": "ilu",
-     "src": "ilustraciones/6.8.jpg",
-     "mov": "right",
+     "src": "ilustraciones/1.3.jpg",
+     "mov": "out",
      "peso": 0.5
     }
    ],
@@ -1035,10 +822,11 @@
      "Pokémon Trading Card Game",
      "Game Boy Color"
     ]
-   }
+   },
+   "bloque": true
   },
   {
-   "id": "6.9",
+   "id": "8.2",
    "musica": "ambiental",
    "shots": [
     {
@@ -1053,18 +841,11 @@
       "cartas/basep-13.png"
      ],
      "brillo": true,
-     "precio": {
-      "es": 120,
-      "en": 187,
-      "moneda_es": "€",
-      "exacto": false
-     },
      "etiqueta": {
-      "es": "Promo nº 13 · 2000 · sin graduar",
-      "en": "Promo No. 13 · 2000 · ungraded"
+      "es": "Promo nº 13 · 2000 · Ken Sugimori",
+      "en": "Promo No. 13 · 2000 · Ken Sugimori"
      },
-     "peso": 0.55,
-     "precio_at": 0.45
+     "peso": 0.55
     }
    ],
    "sfx": [
@@ -1082,7 +863,7 @@
    ]
   },
   {
-   "id": "6.10",
+   "id": "8.3",
    "musica": "ambiental",
    "shots": [
     {
@@ -1111,7 +892,7 @@
    ]
   },
   {
-   "id": "6.11",
+   "id": "8.4",
    "musica": "epica",
    "shots": [
     {
@@ -1142,7 +923,7 @@
         "n": "≈ 321.000€"
        },
        {
-        "a": "Con la prima del comprador",
+        "a": "Con la comisión del comprador",
         "p": "427.000$",
         "n": "≈ 392.000€"
        }
@@ -1185,7 +966,7 @@
    ]
   },
   {
-   "id": "6.12",
+   "id": "8.5",
    "musica": "ambiental",
    "shots": [
     {
@@ -1262,12 +1043,19 @@
    ]
   },
   {
-   "id": "6.13",
+   "id": "9.1",
    "musica": "ambiental",
    "shots": [
     {
      "tipo": "grafico",
-     "grafico": "podio003"
+     "grafico": "podio003",
+     "peso": 0.65
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/7.1.jpg",
+     "mov": "out",
+     "peso": 0.35
     }
    ],
    "sfx": [
@@ -1277,30 +1065,11 @@
      "vol": 0.5,
      "relativo": true
     }
-   ]
-  },
-  {
-   "id": "7.1",
-   "musica": "ambiental",
-   "shots": [
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/7.1.jpg",
-     "mov": "out",
-     "peso": 0.5
-    },
-    {
-     "tipo": "ilu",
-     "src": "ilustraciones/7.1.jpg",
-     "mov": "left",
-     "peso": 0.5
-    }
    ],
-   "sfx": [],
    "bloque": true
   },
   {
-   "id": "7.2",
+   "id": "9.2",
    "musica": "ambiental",
    "shots": [
     {
