@@ -101,7 +101,9 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
   - **Canal ES, la voz siempre dice euros (Vicente, tras #003).** Toda cifra que se dice en dólares va seguida de su conversión ("…veinte mil dólares, unos dieciocho mil trescientos euros"). En un **antes y después**, se comparan **euros con euros**: "de unos dos mil trescientos euros a unos dieciocho mil trescientos euros", nunca "de 2.300 euros a 20.000 dólares". En #003 (escenas 6.4, 6.5 y 6.6) se comparaban euros con dólares y Vicente lo marcó como fallo.
   - **Formato de cifras en ES (rótulos, miniaturas, títulos):** el símbolo va **pegado** al número: "809.943$", "700.000€". En EN, el formato americano: "$809,943".
   - **Miniaturas y títulos ES: siempre en euros** ("700.000€"). Los dólares solo aparecen en ES dentro de la narración y los rótulos de ventas récord, junto a su conversión.
-  - **Fuente de ventas reales:** 130point.com (reúne eBay, Goldin, Fanatics, Heritage…).
+  - **Fuente de ventas reales:** 130point.com (reúne eBay, Goldin, Fanatics, Heritage…). Como 130point y Cardmarket bloquean el acceso automático (comprobado el 13-12-2026), Claude usa PriceCharting, las casas de subastas y las noticias, y pide a Vicente una captura cuando falta un dato clave.
+  - **Tendencia y revalorización (desde #004, decidido con Vicente el 13-12-2026):** el vídeo cuenta cómo ha evolucionado el precio de cada carta (antes, máximo y ahora, con fechas), cuántas copias hay en PSA 10 y si la subida parece sólida o especulativa. Es el "ojo si tienes una de estas" que interesa al público.
+  - **Sin consejos de inversión.** El canal informa, no recomienda: nunca "compra", "vende", "es buena inversión", "zona de entrada" ni precios objetivo. Cuando el guion habla de revalorización, el narrador lo dice una vez, con naturalidad ("esto no es un consejo de inversión: los precios de las cartas suben y bajan") y la descripción lleva la misma advertencia.
   - **Doblaje:** en el canal ES no se citan títulos de episodios del anime si no se pueden confirmar en el doblaje latino.
 - **Flujo de aprobación:**
   - **Primeros vídeos (opción A):** se presenta una **ficha del Pokémon** (datos, curiosidades, ángulo del vídeo y peso de cada bloque) y Vicente la aprueba antes de pasar al guion.
@@ -218,6 +220,7 @@ Cada vídeo lleva un comentario del propio canal, publicado y fijado por Vicente
   - **variedad entre vídeos**: estructura (§4) y música (§10) que cambian;
   - al subir: **"¿Es contenido para niños?" → No** (público coleccionista adulto) y **"Contenido alterado o sintético" → Sí** (clips realistas); aviso de IA en la descripción;
   - no acelerar el ritmo de publicación si eso baja la calidad.
+- **Consejos financieros:** hablar de revalorización sin advertencias puede parecer asesoramiento de inversión. Por eso el canal da datos y tendencias, nunca recomendaciones de compra (§7).
 - **Propiedad intelectual de Pokémon**: no usar material oficial (arte, capturas o fragmentos del anime) sin criterio. Hay que cuidar que los diseños generados no sean copias de los oficiales.
 
 ---

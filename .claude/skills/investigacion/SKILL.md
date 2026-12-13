@@ -27,7 +27,8 @@ Si piden varios Pokémon ("fichas del 2 al 4"), haz cada uno completo y por orde
 | Cartas: listado e imágenes | `api.pokemontcg.io` (datos e imágenes oficiales de las cartas) | Bulbapedia (`<Name>_(TCG)`) |
 | Precios en USD (canal EN) | TCGplayer y PriceCharting | — |
 | Precios en EUR (canal ES) | Cardmarket | — |
-| Ventas récord y cartas graduadas | **130point.com** (agrega eBay, Goldin, Fanatics, Heritage…) | PSA, Goldin, Heritage, PriceCharting y noticias fiables si la venta fue mediática |
+| Ventas récord y cartas graduadas | **130point.com** (agrega eBay, Goldin, Fanatics, Heritage…), vía captura de Vicente | PSA, Goldin, Heritage, Fanatics Collect, PriceCharting y noticias fiables si la venta fue mediática |
+| Tendencia de precio (últimos 3-12 meses) | Historial de ventas de la ficha de PriceCharting (fecha, título y precio de cada venta) | Fanatics Collect, Goldin, Heritage, capturas de 130point |
 
 ### Cómo acceder desde el entorno cloud (aprendido con #001)
 Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o comprobación anti-bots), aunque estén permitidos en la red. Usa esto:
@@ -61,6 +62,21 @@ Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o 
    - las **3-5 más caras** con precio actual en **USD (TCGplayer/PriceCharting)** y en **EUR (Cardmarket)**;
    - las **ventas récord** en subasta: carta, grado, precio, casa de subastas y fecha;
    - para cada carta, una **URL de imagen real** (pokemontcg.io, TCGplayer o la casa de subastas). **Nunca se generan cartas con IA.**
+   - la **tendencia y revalorización** de las cartas del vídeo (ver abajo).
+
+### Tendencia y revalorización (desde #004, decidido con Vicente el 13-12-2026)
+Al público le interesa saber si una carta que puede tener en casa está subiendo ("ojo si tienes una de estas"). Para cada carta del cuerpo del vídeo, y para 2-3 cartas populares y asequibles aunque no sean las más caras:
+- **Agrupa las cartas en 3 niveles**, porque mezclan mercados muy distintos:
+  1. **cartas trofeo** (promos de concurso, poquísimas copias): solo el récord, no tienen "precio de mercado";
+  2. **PSA 10 coleccionables** (vintage y secret rares): precio sin gradear, PSA 9 y PSA 10;
+  3. **populares y modernas** (las que más se venden): precio sin gradear y PSA 10.
+- **Evolución del precio:** precio de hace 6-12 meses, máximo reciente y precio actual, con fechas ("de ~2.400 $ en mayo a 8.500 $ en septiembre y 4.100 $ el 6 de diciembre"). Sale del historial de ventas de PriceCharting (filtra por grado en el título de cada venta) y de las casas de subastas.
+- **Población PSA** (cuántas copias hay en PSA 10) y, si se encuentra, el porcentaje de copias que sacan un 10. Es lo que explica por qué una carta barata sin gradear vale mucho en PSA 10. PSA bloquea el acceso automático: búscalo con `WebSearch` o pide una captura a Vicente. Si no se encuentra, se dice.
+- **Liquidez:** cuántas ventas hubo en los últimos 90 días, si el dato está.
+- **Señales de alerta**, que el vídeo debe contar: un récord muy por encima de las ventas anteriores (mercado fino o especulativo), una población enorme (miles de PSA 10) que limita el techo, una caída reciente después de un pico.
+- **Cada cifra con fecha y fuente.** Un récord solo se da por bueno si aparece en una casa de subastas, en PSA Auction Prices o en dos fuentes independientes.
+- **Datos que vienen de otra IA** (p. ej. Muse, de Meta): se tratan como pistas, nunca como fuente. Se comprueban uno a uno. Lección del 13-12-2026: Muse dio un "récord de 216.000 $" para la Charmander reverse de Legendary Collection en PSA 10, y la venta más alta que se pudo encontrar era de 22.200 $.
+- **Sin consejos de inversión.** En la ficha y en el vídeo se cuentan datos y tendencias, nunca "compra", "vende", "zona de entrada" ni precios objetivo. Ver BIBLIA §7.
 
 ## Propuesta editorial
 
@@ -115,6 +131,8 @@ Con los datos, propón:
 | Carta | Estado | USD (TCGplayer/PriceCharting) | EUR (Cardmarket) | Imagen | Fuentes |
 ### Ventas récord
 | Carta | Grado | Precio | Casa de subastas | Fecha | Fuente |
+### Tendencia y revalorización (precios a <fecha>)
+| Nivel | Carta | Sin gradear | PSA 10 | Hace 6-12 meses → máximo → hoy | Población PSA 10 | Señal (subiendo, corrigiendo, especulativa…) | Fuentes |
 
 ## Estructura propuesta
 | Bloque | Peso | Por qué |
