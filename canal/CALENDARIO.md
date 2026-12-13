@@ -34,3 +34,6 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 | 005 | Charmeleon | Dom 20-12-2026 | Lun 21-12-2026 | ⬜ |
 
 Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes o miércoles-jueves libre) y dale las fechas a Vicente.
+
+## Pendiente para la revisión del 20-12-2026
+- **NFL y el vídeo inglés del domingo:** el horario de las 20:00 en España (14:00 en la costa este) coincide con los partidos de la NFL de los domingos. Mirar en YouTube Studio del canal EN "Cuándo están conectados tus espectadores" y el rendimiento de los domingos. Si flojean, mover el EN del domingo al sábado, o a la mañana del domingo, hasta la Super Bowl (febrero). Propuesta de Vicente, 13-12-2026.
