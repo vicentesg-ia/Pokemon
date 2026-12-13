@@ -96,9 +96,9 @@
 - **Rótulo:** ES "Erika's Venusaur · Gym Challenge (2000)" / EN "Erika's Venusaur · Gym Challenge (2000)"
 - **Sonido:** brisa y hojas; `sfx/shimmer.mp3`.
 
-**ES:** Esta tiene truco. El Venusaur de Erika, la líder del gimnasio de Ciudad Azulona, especialista en el tipo Planta. Salió en el año dos mil, en Gym Challenge. Porque en los juegos de Kanto, ni en Rojo, Azul y Amarillo, ni en Rojo Fuego y Verde Hoja, Erika lleva un Venusaur. Su equipo son Pokémon como Victreebel, Tangela o Vileplume. Este Venusaur se lo dieron las cartas.
+**ES:** Esta tiene truco. El Venusaur de Erika, la líder del gimnasio de Ciudad Azulona, especialista en el tipo Planta. Salió en el año dos mil, en Gym Challenge. ¿El truco? En los juegos de Kanto, ni en Rojo, Azul y Amarillo, ni en Rojo Fuego y Verde Hoja, Erika lleva un Venusaur. Su equipo son Pokémon como Victreebel, Tangela o Vileplume. Este Venusaur se lo dieron las cartas.
 
-**EN:** This one has a catch. Erika's Venusaur. Erika is the Celadon City Gym Leader, the Grass-type specialist. The card came out in 2000, in Gym Challenge. Because in the Kanto games, Red, Blue, Yellow, FireRed or LeafGreen, Erika doesn't have a Venusaur. Her team is Pokémon like Victreebel, Tangela and Vileplume. The cards gave her this one.
+**EN:** This one has a catch. Erika's Venusaur. Erika is the Celadon City Gym Leader, the Grass-type specialist. The card came out in 2000, in Gym Challenge. The catch? In the Kanto games, Red, Blue, Yellow, FireRed or LeafGreen, Erika doesn't have a Venusaur. Her team is Pokémon like Victreebel, Tangela and Vileplume. The cards gave her this one.
 
 ### 3.2 · Subir y corregir
 - **Visual:** `GRAFICO`: línea de precio de crayón con tres puntos: "dic 2025", "sep 2026" (pico) y "nov 2026", con una pequeña bajada al final.
@@ -290,7 +290,7 @@
 **EN:** On October 26, 2026, one of those nine went up for auction at Goldin. Thirty-three bids. The hammer fell at three hundred fifty thousand dollars, and with the buyer's premium, the total came to four hundred twenty-seven thousand. For a card that was born on a Game Boy screen and reached the real world inside a strategy guide.
 
 ### 8.5 · La misma carta, dos veces
-- **Visual:** `CARTA`: las dos fotos reales de la promo #13 PSA 10 con el certificado 87681369 (`cartas/promo13-psa10-87681369-fanatics.png` y `cartas/promo13-psa10-87681369-goldin.png`), una al lado de la otra; zoom al número de certificado de las dos etiquetas.
+- **Visual:** `CARTA`: las dos fotos reales de la promo #13 PSA 10 con el certificado 87681369 (`cartas/promo13-psa10-87681369-fanatics.png` y `cartas/promo13-psa10-87681369-goldin.png`), una al lado de la otra.
 - **Cámara:** las dos fundas lado a lado, sin zoom al número (las fotos son de baja resolución); el número lo da el rótulo.
 - **Rótulo:** ES "Certificado PSA 87681369" → "Sep 2024: 19.200$ (≈17.600€)" → "Nov 2026: 246.440$ (≈226.000€)" / EN "PSA cert 87681369" → "Sep 2024: $19,200" → "Nov 2026: $246,440"
 - **Sonido:** `sfx/reloj.mp3`; `sfx/contador.mp3` en cada cifra; `sfx/impacto.mp3` en la segunda.
