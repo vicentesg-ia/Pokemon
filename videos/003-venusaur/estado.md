@@ -1,6 +1,7 @@
 # Estado · #003 Venusaur
 
 > **13-12-2026: versión 2.** Vicente decide rehacer el vídeo antes de publicarlo, centrado en las cartas (BIBLIA §4, análisis del 13-12-2026). Ficha ampliada (tendencia y revalorización), guion nuevo (`guion.md`; el anterior en `guion-v1.md`), voz nueva entera, montaje nuevo. Ilustraciones y clips reutilizados (0 créditos de Higgsfield). Publicación: EN hoy a las 22:30-23:00, ES mañana a las 23:00.
+> - ✅ **Vídeo v2 aprobado por Vicente el 13-12-2026.** Publicación: EN dom 13-12 22:30-23:00 · ES lun 14-12 23:00. Etiquetas en `publicacion/etiquetas-*.txt`.
 > - Render v2 (13-12): EN 9:07 y ES 8:55. Revisor: 1 fallo grave corregido (precio de la 2.4 bajo la 1ª edición) + «comisión» en la 8.4 + subtítulos con cifras. A propuesta de Vicente, los 5 gráficos de precio llevan la foto de su carta.
 > - Guion v2 aprobado por Vicente (13-12). Audio v2 (aprobado por Vicente el 13-12): 28 + 28 locuciones (ES 8,7 min · EN 8,9 min), ~8.200 créditos de ElevenLabs (50 % de descuento), saldo 17.535. Montaje v2: plan con los cambios del revisor, fotogramas de todos los gráficos revisados (corregido el rótulo cortado de 5.2 ES).
 > - Guion v2: comprobar-guion sin avisos (los 12 que salen son del `textos.json` antiguo) y revisión del agente `revisor-guion` aplicada (20 puntos; graves: foto ilimitada equivocada, "alguien te la pasara", Bulbasaur a 743.000 €, voz/rótulo de 5.2, "único ataque").
