@@ -1,6 +1,6 @@
 # Guion · #003 Venusaur (v2, centrado en las cartas)
 
-> Estado: pendiente de aprobación · Escrito el 2026-12-13 · Sustituye a `guion-v1.md` (aprobado el 06-12, no publicado)
+> Estado: ✅ aprobado por Vicente el 2026-12-13 · Escrito el 2026-12-13 · Sustituye a `guion-v1.md` (aprobado el 06-12, no publicado)
 > Tipo de cambio usado: **1 € ≈ 1,09 $** (el de v1, [Xe](https://www.xe.com/currencycharts/?from=EUR&to=USD), 29-11-2026; se mantiene para que cuadre con las miniaturas, que dicen "392.000€").
 > Duración estimada: ES ~9:45 (~1.540 palabras) · EN ~9:40
 > **Promesa (sin cambios):** "Venusaur: su carta más cara nació en una Game Boy · Nº 003" + miniaturas M3, M1 y M2.

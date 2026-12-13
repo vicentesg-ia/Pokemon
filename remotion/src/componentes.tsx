@@ -158,10 +158,10 @@ const CartaImg: React.FC<{src: string; alto: number; delay: number; brillo?: boo
 	);
 };
 
-export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean; desde?: number}; precioIzq?: {es: string; en: string; nota_es?: string}; etiqueta: {es: string; en: string}; brillo?: boolean; precioAt?: number}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo, precioAt = 0.55}) => {
+export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio?: {es: number; en: number; moneda_es?: string; nota_es?: string; exacto?: boolean; desde?: number}; precioIzq?: {es: string; en: string; nota_es?: string}; etiqueta: {es: string; en: string}; brillo?: boolean; precioAt?: number}> = ({lang, cartas, precio, precioIzq, etiqueta, brillo, precioAt = 0.55}) => {
 	const {durationInFrames} = useVideoConfig();
 	const inicioPrecio = Math.round(durationInFrames * precioAt);
-	const valor = usePrecio(precio[lang], inicioPrecio, 40, precio.desde ?? 0);
+	const valor = usePrecio(precio ? precio[lang] : 0, inicioPrecio, 40, precio?.desde ?? 0);
 	const {clipPath, visible} = useDibujo(inicioPrecio - 4);
 	const etq = useDibujo(10);
 	const dos = cartas.length === 2;
@@ -176,7 +176,7 @@ export const EscenaCarta: React.FC<{lang: Lang; cartas: string[]; precio: {es: n
 					</div>
 				))}
 			</AbsoluteFill>
-			{visible ? (
+			{precio && visible ? (
 				<div style={{position: 'absolute', right: dos ? 'auto' : 170, left: dos ? '67%' : 'auto', top: dos ? 'auto' : 330, bottom: dos ? 60 : 'auto', translate: dos ? '-50% 0' : '0 0', background: C.papel, padding: '20px 50px 26px', filter: 'url(#rough)', transform: 'rotate(2deg)', clipPath, boxShadow: '10px 14px 0 rgba(0,0,0,0.35)', textAlign: 'center'}}>
 					{precio.desde ? <div style={{fontFamily: FUENTE_MANO, fontSize: 56, color: C.tinta}}>{lang === 'es' ? `de ${fmtPrecio(precio.desde, lang, precio.moneda_es)} a` : `from ${fmtPrecio(precio.desde, lang, precio.moneda_es)} to`}</div> : null}
 					<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: dos ? 96 : 150, color: C.rojo, lineHeight: 1, filter: 'url(#wax)'}}>{precio.exacto || precio.desde ? '' : '≈ '}{fmtPrecio(valor, lang, precio.moneda_es)}</div>
@@ -261,15 +261,15 @@ const SERIES: Record<string, Serie> = {
 	frlg003: {
 		titulo: {es: 'Venusaur ex · Rojo Fuego y Verde Hoja · PSA 10', en: 'Venusaur ex · FireRed & LeafGreen · PSA 10'},
 		pts: {es: [['ago. 2025', '≈ 3.700€', '4.000$'], ['desde jun. 2026', '≈ 6.500-10.100€', '7.100-11.000$']], en: [['Aug 2025', '$4,000', ''], ['Since Jun 2026', '$7,100-11,000', '']]},
-		xs: [420, 1400], ys: [800, 470], destacado: 1, color: 'verde',
-		franja: {x: 1000, w: 820, y1: 420, y2: 560},
+		xs: [420, 1260], ys: [800, 470], destacado: 1, color: 'verde',
+		franja: {x: 900, w: 760, y1: 420, y2: 560},
 		lema: {es: 'La más estable', en: 'The steadiest'}, lemaPos: {left: 180, top: 230},
 	},
 	caida003v2: {
 		titulo: {es: 'Crystal Guardians · reverse holo · PSA 10', en: 'Crystal Guardians · reverse holo · PSA 10'},
 		pts: {es: [['primavera 2026', '≈ 3.200€', '3.500$'], ['oct. 2026', '≈ 18.300€', '19.999$'], ['dic. 2026', '≈ 6.400-8.700€', '6.950-9.500$']], en: [['Spring 2026', '$3,500', ''], ['Oct 2026', '$19,999', ''], ['Dec 2026', '$6,950-9,500', '']]},
 		ys: [860, 400, 680], destacado: 1, color: 'rojo', abajo: [false, false, true],
-		pie: {es: 'Expedition · PSA 10: ≈ 16.500€ (18.000$) → ≈ 5.200€ (5.655$) en menos de dos meses', en: 'Expedition · PSA 10: $18,000 → $5,655 in under two months'},
+		pie: {es: 'Expedition · PSA 10: ≈ 16.500€ (18.000$) → ≈ 5.200€ (5.655$) en unos dos meses', en: 'Expedition · PSA 10: $18,000 → $5,655 in about two months'},
 	},
 };
 
@@ -648,7 +648,7 @@ export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) 
 				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'flex-end', flexDirection: 'column', gap: 30, paddingBottom: 60}}>
 					<div style={{display: 'flex', alignItems: 'flex-end', gap: 40}}>
 						{col(300, 'Venusaur', es ? '427.000$' : '$427,000', es ? '≈ 392.000€' : null, es ? '2º' : '2nd', t(0.42), C.verde)}
-						{col(420, 'Bulbasaur', es ? '809.943$' : '$809,943', es ? '≈ 700.000€' : null, es ? '1º' : '1st', t(0.62), '#5e9e6e')}
+						{col(420, 'Bulbasaur', es ? '809.943$' : '$809,943', es ? '≈ 743.000€' : null, es ? '1º' : '1st', t(0.62), '#5e9e6e')}
 						{col(190, 'Ivysaur', es ? '39.999$' : '$39,999', es ? '≈ 36.700€' : null, es ? '3º' : '3rd', t(0.22), '#7fae8a')}
 					</div>
 				</AbsoluteFill>
