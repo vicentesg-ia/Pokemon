@@ -48,7 +48,7 @@ Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o 
 - Los datos curiosos y de diseño (inspiración, diseñador, origen del nombre) deben aparecer en **dos fuentes**, o en una fuente oficial o una entrevista citada.
 - Distingue **hechos** de **teorías de fans**. Las teorías pueden usarse, pero presentadas como tales.
 - **Precios:** apunta siempre la fecha de consulta, la moneda, el estado de la carta (raw, PSA 9, PSA 10…) y si es precio de mercado o venta concreta.
-- Si una web falla o bloquea el acceso, dilo en la ficha. No rellenes con memoria.
+- Si una web falla o bloquea el acceso, dilo en la ficha. No rellenes con memoria. Si el dato es importante para el vídeo, **pide a Vicente una captura** (la web, qué buscar y qué filtro poner) y sigue con el resto mientras llega.
 
 ## Qué investigar
 

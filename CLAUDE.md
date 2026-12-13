@@ -59,7 +59,8 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 - Es un contenedor en la nube.
   - Remotion usa el Chromium de Playwright (`remotion/remotion.config.ts`).
   - Las dependencias se instalan con el script de preparación del entorno; si faltan, `cd remotion && npm ci`.
-- Bulbapedia, WikiDex, Cardmarket, PSA y 130point bloquean las descargas automáticas. Las alternativas están en la skill `investigacion`. Para las ventas de 130point, pide a Vicente una captura.
+- Bulbapedia, WikiDex, Cardmarket, PSA y 130point bloquean las descargas automáticas. Las alternativas están en la skill `investigacion`.
+- **Capturas de Vicente:** si un dato importante solo está en una web a la que no puedes acceder (130point, Cardmarket, PSA o cualquier otra), pídele a Vicente una captura. Dile la web, qué buscar y qué filtro poner. No lo rellenes de memoria ni lo des por imposible.
 - Los resultados de Higgsfield se descargan de `d8j0ntlcm91z4.cloudfront.net`.
 - Los enlaces de audio de ElevenLabs caducan a las 3 horas: descarga enseguida.
 - `videos/*/render/` y `remotion/public/<video>/` no se suben a git porque pesan mucho.
