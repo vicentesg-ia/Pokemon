@@ -60,6 +60,13 @@ def main(video: str) -> None:
     textos = {}
     for sid, cuerpo in re.findall(r'^### (\d\.\d+) · .+?\n(.*?)(?=^### |^## |\Z)', guion, re.M | re.S):
         textos[sid] = {l: re.search(rf'^\*\*{l.upper()}:\*\* (.*)$', cuerpo, re.M).group(1) for l in ('es', 'en')}
+    # Si el guion ES está escrito como se lee (cifras en palabras), montaje/subtitulos-<lang>.json
+    # da el texto de pantalla con cifras: {"<escena>": "texto"}.
+    for lang in ('es', 'en'):
+        extra = os.path.join(vdir, 'montaje', f'subtitulos-{lang}.json')
+        if os.path.exists(extra):
+            for sid, txt in json.load(open(extra, encoding='utf-8')).items():
+                textos[sid][lang] = txt
     os.makedirs(os.path.join(vdir, 'publicacion'), exist_ok=True)
     for lang in ('es', 'en'):
         t0, n, lineas = 0.0, 1, []
