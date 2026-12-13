@@ -225,6 +225,54 @@ const Venta: React.FC<{inicio: number; anio: string; precio: string; nota?: stri
 	);
 };
 
+// ---------- Series de precios (línea en crayón), por vídeo ----------
+type Serie = {
+	titulo: Record<Lang, string>;
+	pts: Record<Lang, string[][]>; // [fecha, precio, nota]
+	ys: number[];
+	xs?: number[];
+	destacado: number;
+	color: 'verde' | 'rojo';
+	lema?: Record<Lang, string>;
+	lemaPos?: React.CSSProperties;
+	pie?: Record<Lang, string>;
+	abajo?: boolean[];
+	franja?: {x: number; w: number; y1: number; y2: number};
+};
+const SERIES: Record<string, Serie> = {
+	// #003 v2 (13-12-2026)
+	linea003v2: {
+		titulo: {es: 'Base Set · 1ª edición · PSA 10', en: 'Base Set · 1st Edition · PSA 10'},
+		pts: {es: [['2025', '~12.600$', '≈ 11.600€'], ['feb. 2026', '75.640$', '≈ 69.400€ · Goldin']], en: [['2025', '~$12,600', ''], ['Feb 2026', '$75,640', 'Goldin']]},
+		ys: [800, 330], destacado: 1, color: 'verde',
+		lema: {es: '×6 en un año', en: '×6 in one year'},
+	},
+	erika003: {
+		titulo: {es: 'Erika’s Venusaur · 1ª edición · PSA 10', en: 'Erika’s Venusaur · 1st Edition · PSA 10'},
+		pts: {es: [['dic. 2025', '≈ 7.600€', '8.250$'], ['sep. 2026', '≈ 18.300€', '20.000$'], ['nov. 2026', '≈ 13.900€', '15.100$']], en: [['Dec 2025', '$8,250', ''], ['Sep 2026', '$20,000', ''], ['Nov 2026', '$15,100', '']]},
+		ys: [820, 360, 560], destacado: 1, color: 'verde', abajo: [false, false, true],
+	},
+	lc003v2: {
+		titulo: {es: 'Legendary Collection · reverse holo · PSA 10', en: 'Legendary Collection · reverse holo · PSA 10'},
+		pts: {es: [['nov. 2025', '4.495$', '≈ 4.100€'], ['sep.-oct. 2026', '72.000$', '≈ 66.000€']], en: [['Nov 2025', '$4,495', ''], ['Sep-Oct 2026', '$72,000', '']]},
+		ys: [820, 330], destacado: 1, color: 'verde',
+		lema: {es: '×16 en 10 meses', en: '×16 in 10 months'},
+	},
+	frlg003: {
+		titulo: {es: 'Venusaur ex · Rojo Fuego y Verde Hoja · PSA 10', en: 'Venusaur ex · FireRed & LeafGreen · PSA 10'},
+		pts: {es: [['ago. 2025', '≈ 3.700€', '4.000$'], ['desde jun. 2026', '≈ 6.500-10.100€', '7.100-11.000$']], en: [['Aug 2025', '$4,000', ''], ['Since Jun 2026', '$7,100-11,000', '']]},
+		xs: [420, 1400], ys: [800, 470], destacado: 1, color: 'verde',
+		franja: {x: 1000, w: 820, y1: 420, y2: 560},
+		lema: {es: 'La más estable', en: 'The steadiest'}, lemaPos: {left: 180, top: 230},
+	},
+	caida003v2: {
+		titulo: {es: 'Crystal Guardians · reverse holo · PSA 10', en: 'Crystal Guardians · reverse holo · PSA 10'},
+		pts: {es: [['primavera 2026', '≈ 3.200€', '3.500$'], ['oct. 2026', '≈ 18.300€', '19.999$'], ['dic. 2026', '≈ 6.400-8.700€', '6.950-9.500$']], en: [['Spring 2026', '$3,500', ''], ['Oct 2026', '$19,999', ''], ['Dec 2026', '$6,950-9,500', '']]},
+		ys: [860, 400, 680], destacado: 1, color: 'rojo', abajo: [false, false, true],
+		pie: {es: 'Expedition · PSA 10: ≈ 16.500€ (18.000$) → ≈ 5.200€ (5.655$) en menos de dos meses', en: 'Expedition · PSA 10: $18,000 → $5,655 in under two months'},
+	},
+};
+
 // ---------- Gráficos en crayón sobre papel ----------
 const Trazo: React.FC<{inicio: number; children: React.ReactNode; style?: React.CSSProperties}> = ({inicio, children, style}) => {
 	const {clipPath, visible} = useDibujo(inicio, 16);
@@ -497,6 +545,55 @@ export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) 
 				) : null))}
 				{sube ? <Trazo inicio={t(0.62)} style={{position: 'absolute', left: 180, top: 260, ...grande, fontSize: 130, color: C.rojo, whiteSpace: 'nowrap'}}>{lang === 'es' ? '×6 en un año' : '×6 in one year'}</Trazo>
 					: <Trazo inicio={t(0.62)} style={{position: 'absolute', right: 140, top: 200, ...grande, fontSize: 120, color: C.rojo, whiteSpace: 'nowrap'}}>↓ −65%</Trazo>}
+			</Papel>
+		);
+	}
+	if (SERIES[nombre]) {
+		const t = (x: number) => Math.round(x * d);
+		const f = useCurrentFrame();
+		const S = SERIES[nombre];
+		const pts = S.pts[lang];
+		const n = pts.length;
+		const xs = S.xs ?? (n === 2 ? [420, 1500] : [300, 960, 1560]);
+		const ys = S.ys;
+		const p = interpolate(f, [t(0.08), t(0.55)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+		const path = 'M ' + xs.map((x, i) => `${x} ${ys[i]}`).join(' L ');
+		const largo = 3000;
+		const umbral = xs.map((_, i) => (i === 0 ? 0 : (i / (n - 1)) * 0.95));
+		return (
+			<Papel>
+				<Trazo inicio={t(0.02)} style={{position: 'absolute', left: 100, top: 60, ...mano, fontSize: 54, color: C.tinta, whiteSpace: 'nowrap'}}>{S.titulo[lang]}</Trazo>
+				<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+					{S.franja ? <rect x={S.franja.x} y={S.franja.y1} width={S.franja.w} height={S.franja.y2 - S.franja.y1} fill={C.verde} opacity={0.18 * p} /> : null}
+					<path d={path} stroke={S.color === 'rojo' ? C.rojo : C.verde} strokeWidth={14} fill="none" strokeLinecap="round" strokeLinejoin="round" filter="url(#rough)" strokeDasharray={largo} strokeDashoffset={largo * (1 - p)} />
+				</svg>
+				{pts.map(([a, pr, nota], i) => (p >= umbral[i] ? (
+					<div key={i} style={{position: 'absolute', left: xs[i] - 230, top: S.abajo?.[i] ? ys[i] + 40 : ys[i] - 230, width: 460, textAlign: 'center'}}>
+						<div style={{...mano, fontSize: 42, color: C.tinta, whiteSpace: 'nowrap'}}>{a}</div>
+						<div style={{...grande, fontSize: i === S.destacado ? 100 : 72, color: i === S.destacado ? C.rojo : C.tinta, whiteSpace: 'nowrap'}}>{pr}</div>
+						{nota ? <div style={{...mano, fontSize: 38, color: C.tinta, whiteSpace: 'nowrap'}}>{nota}</div> : null}
+					</div>
+				) : null))}
+				{S.lema ? <Trazo inicio={t(0.62)} style={{position: 'absolute', ...(S.lemaPos ?? {left: 180, top: 250}), ...grande, fontSize: 116, color: S.color === 'rojo' ? C.rojo : C.verde, whiteSpace: 'nowrap'}}>{S.lema[lang]}</Trazo> : null}
+				{S.pie ? <Trazo inicio={t(0.7)} style={{position: 'absolute', left: 0, right: 0, bottom: 50, textAlign: 'center', ...mano, fontSize: 44, color: C.tinta, whiteSpace: 'nowrap'}}>{S.pie[lang]}</Trazo> : null}
+			</Papel>
+		);
+	}
+	if (nombre === 'funda003') {
+		const t = (x: number) => Math.round(x * d);
+		const es = lang === 'es';
+		return (
+			<Papel>
+				<AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 70}}>
+					<Trazo inicio={t(0.05)} style={{display: 'flex', alignItems: 'baseline', gap: 30}}>
+						<span style={{...grande, fontSize: 120, color: C.verde, whiteSpace: 'nowrap'}}>{es ? '1ª edición' : '1st Edition'}</span>
+						<span style={{...mano, fontSize: 60, color: C.tinta, whiteSpace: 'nowrap'}}>{es ? '= la primera tirada' : '= the first print run'}</span>
+					</Trazo>
+					<Trazo inicio={t(0.45)} style={{display: 'flex', alignItems: 'baseline', gap: 30}}>
+						<span style={{...grande, fontSize: 120, color: C.rojo, whiteSpace: 'nowrap'}}>PSA 10</span>
+						<span style={{...mano, fontSize: 60, color: C.tinta, whiteSpace: 'nowrap'}}>{es ? '= la nota máxima' : '= the top grade'}</span>
+					</Trazo>
+				</AbsoluteFill>
 			</Papel>
 		);
 	}

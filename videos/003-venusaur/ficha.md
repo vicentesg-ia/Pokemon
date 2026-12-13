@@ -230,7 +230,7 @@
 | Venusaur VMAX promo SWSH102 (2021) | La forma Gigamax (clip 4.3) | 20 $ | ~140 $ | Barata y estable | [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-vmax-swsh102) |
 
 ### Alertas (el "no es un consejo de inversión" del vídeo)
-- ⚠️ **Venusaur-EX XY123, arte completo** (colección Red & Blue del 20º aniversario, 2016): 1.432-2.000 $ (2024) → **15.500 $** (eBay, 14-11-2026) → **2.850 $** (Fanatics, precio fijo, 11-12-2026). Una sola venta a la baja: ¿captura de 130point para confirmarlo? [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-ex-xy123), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Venusaur-EX_(XY_Promo_123))
+- ~~Venusaur-EX XY123: caída a 2.850 $~~ **Descartado con 130point** (captura de Vicente, 13-12-2026): esa venta no aparece. Las ventas de 130point en PSA 10: **8.000 $** (subasta eBay, 39 pujas, 09-11-2025) → 5.999 $ (07-04-2026) → 10.000 $ (oferta aceptada, 17-05-2026) → **10.601 $** (subasta eBay, 44 pujas, 17-08-2026) → **14.400 $** (Fanatics, 39 pujas, 26-10-2026) → **15.500 $** (oferta aceptada eBay, 14-11-2026). Subida confirmada, **×1,9 en un año**. Colección Red & Blue del 20º aniversario (2016). [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/venusaur-ex-xy123), [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Venusaur-EX_(XY_Promo_123))
 - **Crystal Guardians reverse holo #28** (2006): 3.000-3.500 $ (primavera de 2026) → **19.999 $** (02-10-2026) → 6.950-9.500 $ (diciembre). [PriceCharting](https://www.pricecharting.com/game/pokemon-crystal-guardians/venusaur-reverse-holo-28)
 - **Expedition holo:** 18.000 $ → 5.655 $ en dos meses (arriba).
 
@@ -254,10 +254,14 @@
 | 4 | Los fuegos artificiales | Legendary Collection reverse: ×16 en 10 meses; el guiño a Ivysaur | 2:50-3:45 |
 | 5 | Las cartas que salieron de una consola | VerdeHoja (la portada que no viajó), Rumble (×27), Expedition (e-Reader). **Bucle abierto:** "y la de la Game Boy, todavía no te la he contado" | 3:45-5:15 |
 | 6 | Las que puedes tener en casa | 151 SIR, Mega-Venusaur ex (clip 4.2), VMAX (clip 4.3): precios asequibles y por qué el 10 no siempre multiplica | 5:15-6:20 |
-| 7 | Ojo: lo que sube también baja | XY123 (15.500 $ → 2.850 $ ⚠️), Crystal Guardians, Expedition. No es un consejo de inversión | 6:20-7:05 |
+| 7 | Ojo: lo que sube también baja | Crystal Guardians (3.500 $ → 19.999 $ → ~7.000-9.500 $) y Expedition (18.000 $ → 5.655 $). No es un consejo de inversión | 6:20-7:05 |
 | 8 | La carta de la Game Boy | Promo #13: Card Pop!, el error americano, la guía, 9 de 5.510, 427.000 $… y la misma copia, de 19.200 $ a 246.440 $ | 7:05-9:00 |
 | 9 | Cierre | Podio de la familia y pregunta abierta sobre la carta más cara de Charmander (una foto de Snap) | 9:00-9:30 |
 
 **Duración estimada: 9-9:30 min.** Diferencia con #001 y #002: no hay presentación; los capítulos se nombran por cartas; el cierre pasa del podio a Charmander.
 
 **Material reutilizable:** los 3 clips (1.1 Rayo Solar, 4.2 Mega, 4.3 Gigamax), ilustraciones de #003 y fondos de `assets/fondos/` (consola con carta, guía de estrategia, subasta, gimnasio de piedra, salón con consola). Fotos de cartas: todas en `cartas/` (añadida `swshp-SWSH102.png`, la VMAX). **Higgsfield: 0 créditos previstos.**
+
+## Datos añadidos al escribir el guion v2 (13-12-2026)
+- **Logan Paul:** la copia de 75.640 $ (Goldin, 16-02-2026) salió de la caja de 1ª edición que abrió Logan Paul. [Sports Illustrated](https://www.si.com/collectibles/pokemon-trio-pulled-by-logan-paul-sells-for-all-time-high). La venta, confirmada con dos fuentes (arriba).
+- **Adelanto de Charmander:** su carta más cara es otra carta-foto del concurso de Pokémon Snap (64 Mario Stadium Best Photo #4): **640.500 $ en PSA 8** (Goldin, 09-08-2026). [Sports Illustrated](https://www.si.com/collectibles/1-3-million-pikachu-leads-top-5-tcg-card-sales-of-week), [Wargamer](https://www.wargamer.com/pokemon-trading-card-game/snap-charmander-sale). ⚠️ Wargamer cita además una venta privada de la única PSA 9 por unos 2,57 millones (29-11-2026), confirmada solo por Collectr: se investiga en la ficha de #004. El guion solo dice que es "otra foto sacada de un videojuego", sin cifra.
