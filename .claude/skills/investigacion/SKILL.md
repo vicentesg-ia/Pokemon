@@ -56,7 +56,7 @@ Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o 
 3. **Juegos:** papel en la saga (inicial, legendario, rareza…), momentos y mecánicas destacadas, su papel en el competitivo (VGC o Smogon, de forma resumida), formas especiales (Mega, Gigamax, regionales, variocolor).
 4. **Anime y películas:** episodios o momentos icónicos y personajes con los que se asocia. Usa los nombres del **doblaje latino** para el canal ES.
 5. **Fandom:** por qué es querido o famoso, memes, popularidad en encuestas oficiales (p. ej. Pokémon of the Year), merchandising icónico y controversias.
-6. **Cartas** (para el bloque final del vídeo):
+6. **Cartas (lo principal del vídeo desde #004, BIBLIA §4).** Empieza por aquí: los puntos 1-5 solo se investigan para explicar las cartas. Para cada carta candidata, busca **la historia que la explica**: qué momento del anime o del juego refleja su ilustración, quién la dibujó, por qué se imprimió poco, en qué concurso o revista salió, qué error tiene, por qué subió de precio.
    - las **3-5 cartas más icónicas** (primera aparición, ilustraciones famosas, promos);
    - las **3-5 más caras** con precio actual en **USD (TCGplayer/PriceCharting)** y en **EUR (Cardmarket)**;
    - las **ventas récord** en subasta: carta, grado, precio, casa de subastas y fecha;
@@ -71,7 +71,7 @@ Con los datos, propón:
   - Ejemplo: título "Bulbasaur: la foto más cara de la historia de Pokémon" y en la miniatura la carta real con "700.000€".
   - Tienen que generar curiosidad y no describir, y la promesa se tiene que poder cumplir con los datos de la ficha.
   - Vicente elige una. El guion se escribe para cumplirla, y la fase 3 parte de ella (allí se generan las imágenes y se afinan los textos).
-- **Reparto de bloques:** ajusta los pesos de la estructura base (BIBLIA §4) a este Pokémon y justifícalo en una línea.
+- **Reparto de bloques:** propón las **3-5 cartas del cuerpo del vídeo en orden de tensión creciente**, con la historia (anime, juego, diseño o la propia carta) que abre cada una, y la carta récord del final (BIBLIA §4). Sin bloque de presentación.
 - **Orden y variedad (desde #004):** ordena los bloques del medio según lo más fuerte de este Pokémon y **compara la estructura con la de los 2 vídeos anteriores** (sus `guion.md`): orden, tipo de gancho, títulos de capítulo y cierre. Cambia al menos una de esas cosas y dilo en la ficha en una línea ("Diferencia con #002 y #003: …"). Ver BIBLIA §4, "Variedad entre vídeos".
 - **Duración estimada:** entre 5 y 15 minutos o más, según cuánto dé de sí.
 - **Momentos para clips realistas:** 1-2 candidatos (un clip de 5-10 s y otro de 10-15 s).

@@ -57,7 +57,7 @@ Basadas en las lecciones que pasó Vicente. El packaging es una **promesa**, no 
    - Comprueba cada pareja título-miniatura con la regla 1 (sin solapes).
 5. Guarda los JPG en `videos/<NNN>/miniaturas/` (no subas los PNG base, que pesan mucho: apunta los job_id) y escribe `titulos-miniaturas.md`.
 6. Presenta los títulos en una tabla, con la miniatura con la que hace pareja cada uno, y **envía las miniaturas como archivos** al chat. Vicente elige el título y la miniatura principal. Apunta la elección y marca la fase como ✅.
-7. **Probar y comparar:** además de la principal, Vicente sube a YouTube **2-3 miniaturas** en "Probar y comparar" (Studio → el vídeo → Miniatura → "Probar y comparar"). YouTube las enseña a distintas personas y se queda con la que más tiempo de visualización consigue.
+7. **Probar y comparar (obligatorio desde #004, análisis del 13-12-2026):** Vicente sube **las 3 miniaturas** a "Probar y comparar" **en los dos canales** (Studio → el vídeo → Miniatura → "Probar y comparar"). YouTube las enseña a distintas personas y se queda con la que más tiempo de visualización consigue. Por eso las 3 tienen que estar terminadas al mismo nivel, no 1 buena y 2 de relleno.
    - Las variantes tienen que encajar todas con el título elegido (sin solapes).
    - Dale los archivos y recuérdaselo en la guía de subida.
    - El resultado se apunta en la revisión periódica (skill `analisis-canal`).

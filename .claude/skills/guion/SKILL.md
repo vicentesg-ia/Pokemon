@@ -16,6 +16,8 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
 ## Reglas de contenido
 1. **Solo se afirma lo que está en la ficha.** Los datos marcados ⚠️ se dicen con prudencia ("según algunas fuentes…") o no se dicen. Las decisiones de Vicente en la ficha mandan.
 2. **Estructura:** los bloques en el orden y con el reparto de pesos aprobados en la ficha. No copies la estructura del vídeo anterior: BIBLIA §4, "Variedad entre vídeos".
+   - **El vídeo va de cartas (desde #004, BIBLIA §4).** Cada bloque parte de una carta (foto real en pantalla) y cuenta la historia que explica su valor: el momento del anime o del juego que refleja, su diseño, su tirada, su venta. Un dato de anime, juego o diseño que no se pueda atar a una carta no entra.
+   - **Prohibido el bloque de presentación:** nada de "Número 00X de la Pokédex nacional… mide… pesa… evoluciona en el nivel…" ni de "pero antes, déjame presentarte…". Si un dato básico hace falta, se dice de pasada, dentro de la historia de una carta.
    - **Sin frases fijas (desde #004):** antes de terminar, compara la primera frase, la última, las transiciones entre bloques, la llamada a suscribirse y los títulos de capítulo con los `guion.md` de los 2 vídeos anteriores. Si alguna se repite o se parece mucho, reescríbela.
 3. **Duración:** unas **150-160 palabras por minuto** en ES (Mario ~159). En EN, Dan habla a ~157 palabras/min (medido en #003), así que las dos versiones duran casi lo mismo.
 4. **Precios:**
@@ -29,11 +31,11 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
 ## Reglas de retención (desde #002, BIBLIA §4)
 Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo que pasó Vicente).
 
-1. **Primeros 30 segundos = gancho + mapa del vídeo.**
+1. **Primeros 25 segundos = gancho + mapa del vídeo.** (En #001 la mitad del público se fue antes del 0:30.)
    - Arranca con el dato o la escena de la promesa.
    - En 1-2 frases di qué va a ver el espectador y que lo más fuerte llega al final, por ejemplo: "hoy vamos a ver por qué lo diseñaron al revés, qué pasó con el de Ash… y al final, la historia completa de esa foto".
    - Nada de presentaciones.
-2. **La primera promesa se cumple pronto.** En el **primer minuto** el espectador recibe una parte real de lo que prometen el título y la miniatura (el qué); el resto (el cómo, el porqué, el récord) se guarda para después.
+2. **La primera promesa se cumple pronto.** En el **primer minuto** el espectador recibe una parte real de lo que prometen el título y la miniatura (el qué); el resto (el cómo, el porqué, el récord) se guarda para después. **Antes del minuto 2** se ha contado ya una carta entera con su historia: en #001, quien pasaba del minuto 2 se quedaba hasta el final.
 3. **Bucle abierto a mitad del vídeo.** Entre el 40 % y el 60 % del vídeo, una frase que recuerde lo que falta ("y lo de la foto, aún no lo he contado entero…"), para mantener el interés hasta el bloque de cartas.
 4. **Cada minuto necesita una razón para seguir:** un **giro**, una **sorpresa**, una **historia** o un **dato útil**. Si un minuto no tiene ninguno, se reescribe o se recorta.
 5. **Giros:** al menos uno por bloque, con un "pero…" o un "sin embargo…" que cambie lo que el espectador creía.
