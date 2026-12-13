@@ -1,5 +1,8 @@
 # Estado · #003 Venusaur
 
+> **13-12-2026: versión 2.** Vicente decide rehacer el vídeo antes de publicarlo, centrado en las cartas (BIBLIA §4, análisis del 13-12-2026). Ficha ampliada (tendencia y revalorización), guion nuevo (`guion.md`; el anterior en `guion-v1.md`), voz nueva entera, montaje nuevo. Ilustraciones y clips reutilizados (0 créditos de Higgsfield). Publicación: EN hoy a las 22:30-23:00, ES mañana a las 23:00.
+> - Guion v2: comprobar-guion sin avisos (los 12 que salen son del `textos.json` antiguo) y revisión del agente `revisor-guion` aplicada (20 puntos; graves: foto ilimitada equivocada, "alguien te la pasara", Bulbasaur a 743.000 €, voz/rótulo de 5.2, "único ataque").
+
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
 | 1. Ficha | ✅ Aprobada | 2026-12-06 | Promesa P1 (la carta de la Game Boy). Ventas de la promo #13 confirmadas con 130point; la copia 87681369 pasó de 19.200 $ a 246.440 $ |

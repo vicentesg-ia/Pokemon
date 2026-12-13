@@ -7,7 +7,7 @@
 > **Estructura nueva (BIBLIA §4, análisis del 13-12-2026):** sin presentación; cada capítulo es una carta y la historia que la explica. La primera carta completa está contada antes del minuto 2. Petición de "me gusta" y suscripción hacia el minuto 2 (decisión de Vicente del 13-12-2026).
 > Precios: ficha, sección "Revisión del 13-12-2026" (PriceCharting y 130point, consultados el 13-12-2026).
 
-**Conversiones (1 € ≈ 1,09 $):** 50 $ ≈ 46 € · 85 $ ≈ 78 € · 91 $ ≈ 83 € · 140 $ ≈ 130 € · 159 $ ≈ 146 € · 340 $ ≈ 310 € · 946 $ ≈ 870 € · 3.500 $ ≈ 3.200 € · 4.000 $ ≈ 3.700 € · 4.495 $ ≈ 4.100 € · 5.655 $ ≈ 5.200 € · 6.950 $ ≈ 6.400 € · 7.100 $ ≈ 6.500 € · 8.000 $ ≈ 7.300 € · 8.250 $ ≈ 7.600 € · 9.500 $ ≈ 8.700 € · 11.000 $ ≈ 10.100 € · 12.600 $ ≈ 11.600 € · 15.100 $ ≈ 13.900 € · 15.500 $ ≈ 14.200 € · 18.000 $ ≈ 16.500 € · 19.200 $ ≈ 17.600 € · 19.999 $ ≈ 18.300 € · 20.000 $ ≈ 18.300 € · 26.000 $ ≈ 23.900 € · 39.999 $ ≈ 36.700 € · 72.000 $ ≈ 66.000 € · 75.640 $ ≈ 69.400 € · 246.440 $ ≈ 226.000 € · 427.000 $ ≈ 392.000 € · 809.943 $ ≈ 700.000 € (#001).
+**Conversiones (1 € ≈ 1,09 $):** 50 $ ≈ 46 € · 85 $ ≈ 78 € · 91 $ ≈ 83 € · 140 $ ≈ 130 € · 159 $ ≈ 146 € · 340 $ ≈ 310 € · 946 $ ≈ 870 € · 3.500 $ ≈ 3.200 € · 4.000 $ ≈ 3.700 € · 4.495 $ ≈ 4.100 € · 5.655 $ ≈ 5.200 € · 6.950 $ ≈ 6.400 € · 7.100 $ ≈ 6.500 € · 8.000 $ ≈ 7.300 € · 8.250 $ ≈ 7.600 € · 9.500 $ ≈ 8.700 € · 11.000 $ ≈ 10.100 € · 12.600 $ ≈ 11.600 € · 15.100 $ ≈ 13.900 € · 15.500 $ ≈ 14.200 € · 18.000 $ ≈ 16.500 € · 19.200 $ ≈ 17.600 € · 19.999 $ ≈ 18.300 € · 20.000 $ ≈ 18.300 € · 26.000 $ ≈ 23.900 € · 39.999 $ ≈ 36.700 € · 72.000 $ ≈ 66.000 € · 75.640 $ ≈ 69.400 € · 246.440 $ ≈ 226.000 € · 427.000 $ ≈ 392.000 € · 809.943 $ ≈ 743.000 € (en #001 se dijo 700.000 € con otro cambio: la voz dice "más de setecientos mil").
 
 ---
 
@@ -19,18 +19,18 @@
 - **Rótulo:** ES "427.000$ · unos 392.000€" / EN "$427,000"
 - **Sonido:** zumbido de carga y estallido del rayo; `sfx/contador.mp3` + `sfx/impacto.mp3`; arranca la épica.
 
-**ES:** Esta carta de Venusaur no salió en ningún sobre. Nació dentro de un videojuego de Game Boy. Y en octubre de dos mil veintiséis, una copia perfecta se subastó por cuatrocientos veintisiete mil dólares. Unos trescientos noventa y dos mil euros.
+**ES:** Esta carta de Venusaur no salió en ningún sobre: nació en un videojuego de Game Boy. Y en octubre de dos mil veintiséis, una copia perfecta se subastó por cuatrocientos veintisiete mil dólares, unos trescientos noventa y dos mil euros.
 
-**EN:** This Venusaur card never came in a booster pack. It was born inside a Game Boy video game. And in October 2026, a perfect copy sold at auction for four hundred twenty-seven thousand dollars.
+**EN:** This Venusaur card never came in a booster pack: it was born in a Game Boy video game. And in October 2026, a perfect copy sold at auction for four hundred twenty-seven thousand dollars.
 
 ### 1.2 · Carta por carta
 - **Visual:** `ILU`: ♻️ `ilustraciones/1.3.jpg` (consola genérica en la hierba con una carta saliendo de la pantalla).
 - **Cámara:** zoom lento a la carta que asoma.
 - **Sonido:** `sfx/shimmer.mp3`; la épica baja a ambiental.
 
-**ES:** Hoy vamos carta por carta, con la historia que explica cada una. Y al final, una copia de esta misma carta que se vendió dos veces. La segunda, por casi trece veces más.
+**ES:** Hoy, carta por carta y con su historia. Y al final, una copia de esta misma que se vendió dos veces: la segunda, por casi trece veces más.
 
-**EN:** Today we're going card by card, with the story behind each one. And at the end, one copy of this exact card that sold twice. The second time, for almost thirteen times more.
+**EN:** Today, card by card, with the story behind each one. And at the end, one copy of this exact card that sold twice: the second time, for almost thirteen times more.
 
 ---
 
@@ -42,9 +42,9 @@
 - **Rótulo:** ES "Precios a 13 de diciembre de 2026" → "Base Set · 1999 · Ilustración: Mitsuhiro Arita" / EN "Prices as of December 13, 2026" → "Base Set · 1999 · Art: Mitsuhiro Arita"
 - **Sonido:** eco del estallido; `sfx/shimmer.mp3`.
 
-**ES:** Empecemos por la que todos recuerdan. El Venusaur del primer set de cartas, de mil novecientos noventa y nueve, dibujado por Mitsuhiro Arita. Su ataque más fuerte es el que acabas de ver: Rayo Solar, sesenta de daño. Fue una de las tres cartas brillantes de los iniciales de aquel set, junto a Charizard y Blastoise.
+**ES:** Primero, la que todos recuerdan. El Venusaur del primer set de cartas, de mil novecientos noventa y nueve, dibujado por Mitsuhiro Arita. Su único ataque es el que acabas de ver: Rayo Solar, sesenta de daño. Fue una de las tres cartas brillantes de los iniciales de aquel set, junto a Charizard y Blastoise.
 
-**EN:** Let's start with the one everybody remembers. Venusaur from the very first set, back in 1999, drawn by Mitsuhiro Arita. His strongest attack is the one you just saw: Solar Beam, sixty damage. He was one of the three holo starters in that set, right next to Charizard and Blastoise.
+**EN:** First up, the one everybody remembers. Venusaur from the very first set, back in 1999, drawn by Mitsuhiro Arita. His only attack is the one you just saw: Solar Beam, sixty damage. He was one of the three holo starters in that set, right next to Charizard and Blastoise.
 
 ### 2.2 · El sello y el diez
 - **Visual:** `CARTA`: zoom al sello "Edition 1" de la izquierda. Después, `GRAFICO`: una funda PSA de crayón que se cierra sobre la carta y una etiqueta con un "10".
@@ -57,8 +57,8 @@
 **EN:** Two quick terms, in case you don't collect. First Edition: the first print run, the one with this little stamp. And PSA 10: the top grade from PSA, a company that checks a card's condition and seals it in a plastic case.
 
 ### 2.3 · La caja de Logan Paul
-- **Visual:** `ILU-FONDO`: ♻️ `assets/fondos/desvan-cajas-sobres.jpg`. Después, `GRAFICO`: línea de precio de crayón con dos puntos, "2025" y "feb 2026", con el segundo en rojo.
-- **Cámara:** recorrido lento por las cajas; la línea se dibuja de izquierda a derecha.
+- **Visual:** `GRAFICO`: línea de precio de crayón con dos puntos, "2025" y "feb 2026", con el segundo en rojo.
+- **Cámara:** la línea se dibuja de izquierda a derecha.
 - **Rótulo:** ES "2025: ~12.600$ (≈11.600€) → feb 2026: 75.640$ (≈69.400€)" / EN "2025: ~$12,600 → Feb 2026: $75,640"
 - **Sonido:** `sfx/contador.mp3` + `sfx/impacto.mp3`.
 
@@ -67,14 +67,14 @@
 **EN:** In 2025, a First Edition PSA 10 sold for around twelve thousand six hundred dollars. But in February 2026, a copy pulled from the First Edition box that YouTuber Logan Paul opened went to auction at Goldin. It sold for seventy-five thousand six hundred forty dollars. Six times more in a single year.
 
 ### 2.4 · El mismo dibujo, sin sello
-- **Visual:** `CARTA`: la Base Set #15 ilimitada (`cartas/ref-base1-15.png`, comprobada: sin sello) junto a la 1ª edición; las dos giran a la vez.
+- **Visual:** `CARTA`: la Base Set #15 ilimitada (`cartas/base1-15-ilimitada.jpg`, de PriceCharting, comprobada el 13-12: sin sello y con sombra) junto a la 1ª edición (`base1-15.png`); las dos giran a la vez.
 - **Cámara:** plano de las dos; zoom al hueco donde la ilimitada no tiene sello.
 - **Rótulo:** ES "Ilimitada, sin graduar: ~50$ (≈46€)" / EN "Unlimited, raw: ~$50"
 - **Sonido:** `sfx/balanza.mp3`.
 
-**ES:** Y aquí está el giro. Esta es la misma ilustración, pero sin el sello. Sin graduar, se encuentra por unos cuarenta y seis euros. Lo que vale una fortuna no es el dibujo. Es el sello, el estado… y haber sobrevivido veintisiete años sin un rasguño.
+**ES:** Ahora, el contraste. Esta es la misma ilustración, pero sin el sello. Sin graduar, se encuentra por unos cuarenta y seis euros. Lo que vale una fortuna no es el dibujo. Es el sello, el estado… y haber sobrevivido veintisiete años sin un rasguño.
 
-**EN:** And here's the twist. This is the same artwork, just without the stamp. Ungraded, you can find it for about fifty dollars. The fortune isn't in the drawing. It's in the stamp, the condition… and surviving twenty-seven years without a scratch.
+**EN:** Now, the contrast. This is the same artwork, just without the stamp. Ungraded, you can find it for about fifty dollars. The fortune isn't in the drawing. It's in the stamp, the condition… and surviving twenty-seven years without a scratch.
 
 ### 2.5 · Un canal que empieza
 - **Visual:** `ILU`: ♻️ `ilustraciones/2.1.jpg` (Venusaur en la pradera al mediodía).
@@ -82,9 +82,9 @@
 - **Rótulo:** ES "👍 Me gusta · 🔔 Suscríbete" / EN "👍 Like · 🔔 Subscribe" (pequeño, abajo)
 - **Sonido:** la música sigue suave; sin efectos.
 
-**ES:** Por cierto: este canal acaba de empezar. Si te está gustando el vídeo, un me gusta y suscribirte nos ayuda muchísimo a crecer. Y nos hace mucha ilusión, de verdad. Sigamos.
+**ES:** Por cierto: este canal acaba de empezar. Si te está gustando, darle a me gusta y suscribirte me ayuda muchísimo, y me hace mucha ilusión. Sigamos.
 
-**EN:** Quick thing: this channel just got started. If you're enjoying the video, a like and a subscribe helps us grow more than you'd think. It genuinely means a lot. Okay, let's keep going.
+**EN:** Quick thing: this channel just started. If you're enjoying this, a like and a subscribe help more than you'd think, and it genuinely means a lot. Okay, back to it.
 
 ---
 
@@ -96,9 +96,9 @@
 - **Rótulo:** ES "Erika's Venusaur · Gym Challenge (2000)" / EN "Erika's Venusaur · Gym Challenge (2000)"
 - **Sonido:** brisa y hojas; `sfx/shimmer.mp3`.
 
-**ES:** Esta es más rara de lo que parece. El Venusaur de Erika, la líder del gimnasio de Ciudad Azulona, especialista en el tipo Planta. Salió en el año dos mil, en Gym Challenge. Pero aquí está la gracia: en los juegos de Kanto, ni en Rojo, Azul y Amarillo, ni en Rojo Fuego y Verde Hoja, Erika lleva un Venusaur. Su equipo son Pokémon como Victreebel, Tangela o Vileplume. Este Venusaur se lo dieron las cartas.
+**ES:** Esta tiene truco. El Venusaur de Erika, la líder del gimnasio de Ciudad Azulona, especialista en el tipo Planta. Salió en el año dos mil, en Gym Challenge. Porque en los juegos de Kanto, ni en Rojo, Azul y Amarillo, ni en Rojo Fuego y Verde Hoja, Erika lleva un Venusaur. Su equipo son Pokémon como Victreebel, Tangela o Vileplume. Este Venusaur se lo dieron las cartas.
 
-**EN:** This one's stranger than it looks. Erika's Venusaur. Erika is the Celadon City Gym Leader, the Grass-type specialist. The card came out in 2000, in Gym Challenge. But here's the fun part: in the Kanto games, Red, Blue, Yellow, FireRed or LeafGreen, Erika doesn't have a Venusaur. Her team is Pokémon like Victreebel, Tangela and Vileplume. The cards gave her this one.
+**EN:** This one has a catch. Erika's Venusaur. Erika is the Celadon City Gym Leader, the Grass-type specialist. The card came out in 2000, in Gym Challenge. Because in the Kanto games, Red, Blue, Yellow, FireRed or LeafGreen, Erika doesn't have a Venusaur. Her team is Pokémon like Victreebel, Tangela and Vileplume. The cards gave her this one.
 
 ### 3.2 · Subir y corregir
 - **Visual:** `GRAFICO`: línea de precio de crayón con tres puntos: "dic 2025", "sep 2026" (pico) y "nov 2026", con una pequeña bajada al final.
@@ -106,7 +106,7 @@
 - **Rótulo:** ES "PSA 10 · 1ª ed.: dic 2025 ≈7.600€ → sep 2026 ≈18.300€ → nov 2026 ≈13.900€" / EN "PSA 10 · 1st Ed.: Dec 2025 $8,250 → Sep 2026 $20,000 → Nov 2026 $15,100"
 - **Sonido:** `sfx/contador.mp3`; nota descendente al final.
 
-**ES:** Y el mercado la ha descubierto. En diciembre de dos mil veinticinco, una primera edición en pe ese a diez se vendía por unos siete mil seiscientos euros. En septiembre de dos mil veintiséis, alguien pagó unos dieciocho mil trescientos euros. Y en noviembre, otra se vendió por unos trece mil novecientos. Subió como la espuma… y ya está corrigiendo.
+**ES:** Y el mercado la ha descubierto. En diciembre de dos mil veinticinco, una primera edición en pe ese a diez se vendía por unos siete mil seiscientos euros. En septiembre de dos mil veintiséis, alguien pagó unos dieciocho mil trescientos euros. Y en noviembre, otra se vendió por unos trece mil novecientos euros. Subió como la espuma… y ya está corrigiendo.
 
 **EN:** And the market has noticed. In December 2025, a First Edition PSA 10 sold for about eight thousand two hundred fifty dollars. In September 2026, someone paid twenty thousand. And in November, another one sold for fifteen thousand one hundred. It shot up… and it's already cooling off.
 
@@ -115,8 +115,8 @@
 ## 4 · Fuegos artificiales (2:55–3:40)
 
 ### 4.1 · Brilla todo menos el dibujo
-- **Visual:** `CARTA`: Legendary Collection #18 reverse holo PSA 10, certificado 27444379 (`cartas/lc18-reverse-psa10-cert27444379.png`). Detrás, `ILU-FONDO`: ♻️ `ilustraciones/6.3.jpg` (fuegos artificiales sobre el lago).
-- **Cámara:** giro 3D; brillo en todo el fondo de la carta.
+- **Visual:** `CARTA`: Legendary Collection #18 reverse holo PSA 10, certificado 27444379 (`cartas/lc18-reverse-psa10-cert27444379.png`). Al llegar a "Sí, el mismo de la carta récord de Ivysaur", `ILU`: ♻️ `ilustraciones/6.3.jpg` (Ivysaur bajo los fuegos artificiales, la 6.5a de #002: el guiño es intencionado).
+- **Cámara:** giro 3D de la carta; corte a los fuegos con Ivysaur.
 - **Rótulo:** ES "Legendary Collection (2002) · reverse holo" / EN "Legendary Collection (2002) · reverse holo"
 - **Sonido:** `sfx/fuegos-artificiales.mp3`.
 
@@ -154,23 +154,23 @@
 - **Rótulo:** ES "PSA 10: ago 2025 ≈3.700€ → desde jun 2026 ≈6.500-10.100€" / EN "PSA 10: Aug 2025 $4,000 → since Jun 2026 $7,100-11,000"
 - **Sonido:** `sfx/crayon.mp3`.
 
-**ES:** En agosto de dos mil veinticinco, en pe ese a diez valía unos tres mil setecientos euros. Desde junio de dos mil veintiséis, se vende casi siempre entre unos seis mil quinientos y diez mil euros. De todas las cartas de este vídeo, es la más estable.
+**ES:** En agosto de dos mil veinticinco, en pe ese a diez valía unos tres mil setecientos euros. Desde junio de dos mil veintiséis, se vende casi siempre entre unos seis mil quinientos y diez mil cien euros. De las cartas antiguas de este vídeo, es la más estable.
 
-**EN:** In August 2025, a PSA 10 was worth about four thousand dollars. Since June 2026, it has sold almost every time between seven thousand one hundred and eleven thousand. Of every card in this video, it's the steadiest.
+**EN:** In August 2025, a PSA 10 was worth about four thousand dollars. Since June 2026, it has sold almost every time between seven thousand one hundred and eleven thousand. Of the vintage cards in this video, it's the steadiest.
 
 ### 5.3 · La caja de Rumble
-- **Visual:** `ILU`: ♻️ `ilustraciones/6.6.jpg` (caja de juego de mesa con tablero y dados junto a una consola de sobremesa genérica). Después, `CARTA`: Venusaur #1 de Pokémon Rumble (`cartas/ru1-1.png`).
+- **Visual:** `ILU`: ♻️ `ilustraciones/6.6.jpg` (caja de juego de mesa con tablero junto a una consola de sobremesa genérica). Después, `CARTA`: Venusaur #1 de Pokémon Rumble (`cartas/ru1-1.png`).
 - **Cámara:** recorrido de la caja a la carta.
 - **Rótulo:** ES "Pokémon Rumble (2009) · PSA 10: 946$ (≈870€) → 26.000$ (≈23.900€)" / EN "Pokémon Rumble (2009) · PSA 10: $946 → $26,000"
 - **Sonido:** `sfx/contador.mp3` + `sfx/impacto.mp3`.
 
-**ES:** En dos mil nueve salió Pokémon Rumble, un videojuego descargable. Con él se vendió una caja pequeña con un tablero, unos dados y dieciséis cartas. La número uno era este Venusaur. En febrero de dos mil veinticuatro, una en pe ese a diez se vendió por unos ochocientos setenta euros. En septiembre de dos mil veintiséis, por unos veintitrés mil novecientos. Casi treinta veces más. Eso sí: en cuatro años apenas hay nueve ventas registradas.
+**ES:** En dos mil nueve salió Pokémon Rumble, un videojuego descargable. Con él se vendió una caja pequeña con un tablero y dieciséis cartas. La número uno era este Venusaur. En febrero de dos mil veinticuatro, una en pe ese a diez se vendió por unos ochocientos setenta euros. En septiembre de dos mil veintiséis, por unos veintitrés mil novecientos euros. Más de veintisiete veces más. Eso sí: en cuatro años apenas hay nueve ventas registradas.
 
-**EN:** In 2009, a downloadable game called Pokémon Rumble came out. Alongside it came a small box with a board, some dice and sixteen cards. Card number one was this Venusaur. In February 2024, a PSA 10 sold for nine hundred forty-six dollars. In September 2026, for twenty-six thousand. Almost thirty times more. One catch, though: in four years, there are only nine recorded sales.
+**EN:** In 2009, a downloadable game called Pokémon Rumble came out. Alongside it came a small box with a game board and sixteen cards. Card number one was this Venusaur. In February 2024, a PSA 10 sold for nine hundred forty-six dollars. In September 2026, for twenty-six thousand. More than twenty-seven times more. One catch, though: in four years, there are only nine recorded sales.
 
 ### 5.4 · Del lector al aniversario
-- **Visual:** `ILU-FONDO`: ♻️ `assets/fondos/salon-juego-mesa-consola-tarde.jpg`. Después, `CARTA` en sucesión: Venusaur holo de Expedition (`cartas/ecard1-30.png`), con zoom a la tira de puntos del borde, y Venusaur-EX XY123 de arte completo (`cartas/xyp-XY123.png`).
-- **Cámara:** recorrido por el salón; cortes a las cartas.
+- **Visual:** `CARTA` en sucesión: Venusaur holo de Expedition (`cartas/ecard1-30.png`), con zoom a la tira de puntos del borde, y Venusaur-EX XY123 de arte completo (`cartas/xyp-XY123.png`).
+- **Cámara:** giro de cada carta; corte entre las dos.
 - **Rótulo:** ES "Expedition (2002) · tira para e-Reader" → "Venusaur-EX XY123 (2016) · PSA 10: 8.000$ (≈7.300€) → 15.500$ (≈14.200€)" / EN "Expedition (2002) · e-Reader strip" → "Venusaur-EX XY123 (2016) · PSA 10: $8,000 → $15,500"
 - **Sonido:** pitido de lector; `sfx/whoosh.mp3` entre cartas.
 
@@ -179,8 +179,8 @@
 **EN:** There's more. The Expedition Venusaur, from 2002, had a dotted strip you could swipe through a Game Boy Advance card reader. And the full-art one from 2016 came in a collection honoring Red and Blue, for Pokémon's twentieth anniversary. As a PSA 10, it's gone from eight thousand dollars to fifteen thousand five hundred in a year.
 
 ### 5.5 · El patrón
-- **Visual:** `ILU`: ♻️ `ilustraciones/6.8.jpg` (consola portátil de noche con una carta pixelada en la pantalla).
-- **Cámara:** zoom lento a la pantalla.
+- **Visual:** `ILU`: ♻️ `ilustraciones/5.3.jpg` (Venusaur de noche en la hierba junto a una consola portátil de tapa encendida).
+- **Cámara:** zoom lento hacia la consola.
 - **Sonido:** pitidos de 8 bits suaves; la música baja.
 
 **ES:** ¿Ves el patrón? Las cartas de Venusaur con más historia salieron de una consola. Y la más loca de todas, la de la Game Boy, todavía no te la he contado entera.
@@ -212,8 +212,8 @@
 **EN:** This is his Gigantamax form, the one that sweeps everything aside with giant vines: Venusaur VMAX, a 2021 promo. Ungraded, about twenty dollars. As a PSA 10, around a hundred forty.
 
 ### 6.3 · La favorita de hoy
-- **Visual:** `CARTA`: Venusaur ex #198 de 151 (`cartas/ref-sv3pt5-198.png`), con giro 3D. Después, `ILU-FONDO`: ♻️ `assets/fondos/desvan-cajas-sobres.jpg` (un cajón con sobres).
-- **Cámara:** giro de la carta; corte lento al desván.
+- **Visual:** `CARTA`: Venusaur ex #198 de 151 (`cartas/ref-sv3pt5-198.png`), con giro 3D.
+- **Cámara:** giro de la carta; zoom lento a la ilustración.
 - **Rótulo:** ES "Venusaur ex · 151 (2023) · sin graduar ≈78€ · PSA 10 ≈310€" / EN "Venusaur ex · 151 (2023) · raw ~$85 · PSA 10 ~$340"
 - **Sonido:** `sfx/shimmer.mp3`; `sfx/pagina.mp3`.
 
@@ -231,12 +231,12 @@
 - **Rótulo:** ES "Crystal Guardians · PSA 10: ≈3.200€ → ≈18.300€ → hoy ≈6.400-8.700€" → "Expedition · PSA 10: ≈16.500€ → ≈5.200€" / EN "Crystal Guardians · PSA 10: $3,500 → $19,999 → now $6,950-9,500" → "Expedition · PSA 10: $18,000 → $5,655"
 - **Sonido:** `sfx/balanza.mp3`; nota descendente.
 
-**ES:** Ahora, siendo honestos. Casi todas estas subidas son de dos mil veintiséis, en plena fiebre por las cartas antiguas. Y algunas ya bajan. La reverse holo de Crystal Guardians pasó de unos tres mil doscientos euros en primavera a unos dieciocho mil trescientos en octubre. En diciembre, se vendía entre unos seis mil cuatrocientos y ocho mil setecientos. Y la de Expedition, de unos dieciséis mil quinientos a unos cinco mil doscientos en menos de dos meses.
+**ES:** Ahora, siendo honestos. Casi todas estas subidas son de dos mil veintiséis, en plena fiebre por las cartas antiguas. Y algunas ya bajan. La reverse holo de Crystal Guardians pasó de unos tres mil doscientos euros en primavera a unos dieciocho mil trescientos en octubre. En diciembre de dos mil veintiséis, se vendía entre unos seis mil cuatrocientos y ocho mil setecientos. Y la de Expedition, de unos dieciséis mil quinientos euros a unos cinco mil doscientos en unos dos meses.
 
-**EN:** Now, to be honest with you. Almost all of these jumps happened in 2026, in the middle of a vintage card frenzy. And some are already dropping. The Crystal Guardians reverse holo went from about three thousand five hundred dollars in the spring to nineteen thousand nine hundred ninety-nine in October. In December, it was selling between six thousand nine hundred fifty and nine thousand five hundred. And the Expedition one, from eighteen thousand to fifty-six hundred in less than two months.
+**EN:** Now, to be honest with you. Almost all of these jumps happened in 2026, in the middle of a vintage card frenzy. And some are already dropping. The Crystal Guardians reverse holo went from about three thousand five hundred dollars in the spring to nineteen thousand nine hundred ninety-nine in October. In December 2026, it was selling between six thousand nine hundred fifty and nine thousand five hundred. And the Expedition one, from eighteen thousand to fifty-six hundred in about two months.
 
 ### 7.2 · No es un consejo
-- **Visual:** `ILU`: ♻️ `ilustraciones/5.3.jpg` (Venusaur de noche mirando una pantalla en la hierba).
+- **Visual:** `ILU`: ♻️ `ilustraciones/5.2b.jpg` (Venusaur en un estadio soleado, levantando polvo).
 - **Cámara:** zoom lento.
 - **Rótulo:** ES "No es un consejo de inversión" / EN "Not investment advice"
 - **Sonido:** grillos suaves; la música se queda en ambiental.
@@ -250,14 +250,14 @@
 ## 8 · La carta de la Game Boy (7:15–9:20)
 
 ### 8.1 · La carta fantasma
-- **Visual:** `ILU`: ♻️ `ilustraciones/6.8.jpg` (consola portátil de noche con la carta pixelada; a su lado, otra consola apagada). Variante de cámara distinta a 5.5.
-- **Cámara:** recorrido lateral de una consola a la otra.
+- **Visual:** `ILU`: ♻️ `ilustraciones/1.3.jpg` (la consola vertical del gancho, con la carta saliendo de la pantalla: vuelta al principio). No se usa `6.8.jpg`: sus consolas parecen una Game Boy Advance.
+- **Cámara:** zoom de alejamiento lento; después, recorrido hacia la carta.
 - **Rótulo:** ES "Pokémon Trading Card Game · Game Boy Color" / EN "Pokémon Trading Card Game · Game Boy Color"
 - **Sonido:** pitidos de 8 bits suaves; `sfx/grillos.mp3` de fondo.
 
-**ES:** A finales de los noventa salió un videojuego del juego de cartas de Pokémon para Game Boy Color. Y para ese juego crearon una carta de Venusaur que no existía en papel. Los fans la llaman una "carta fantasma": solo aparecía con una función especial para conectar dos consolas. Pero en la versión americana, por un error del juego, esa función nunca la daba. La única forma de tenerla era que alguien te la pasara.
+**ES:** Para Game Boy Color salió un videojuego del juego de cartas de Pokémon. Y para ese juego crearon una carta de Venusaur que no existía en papel. Los fans la llaman una "carta fantasma": solo aparecía con una función especial para conectar dos consolas. Pero en la versión americana, por un error del juego, esa función nunca la daba. En la consola, era casi imposible de tener.
 
-**EN:** In the late nineties, a video game version of the Pokémon card game came out for the Game Boy Color. And for that game, they created a Venusaur card that didn't exist on paper. Fans call it a "phantom card": it only showed up through a special feature that linked two consoles. But in the American version, because of a bug, that feature never gave it out. The only way to get it was for someone to trade it to you.
+**EN:** The Pokémon card game got its own video game for the Game Boy Color. And for that game, they created a Venusaur card that didn't exist on paper. Fans call it a "phantom card": it only showed up through a special feature that linked two consoles. But in the American version, a bug meant that feature never handed it out. On the console, it was almost impossible to get.
 
 ### 8.2 · Dentro del libro
 - **Visual:** `ILU`: ♻️ `ilustraciones/6.9.jpg` (guía de estrategia abierta con la carta en un sobre). Después, `CARTA`: la promo #13 real (`cartas/basep-13.png`), con zoom a la estrella negra de "promo".
@@ -265,9 +265,9 @@
 - **Rótulo:** ES "Promo nº 13 · 2000 · Ilustración: Ken Sugimori" / EN "Promo No. 13 · 2000 · Art: Ken Sugimori"
 - **Sonido:** `sfx/pagina.mp3`; `sfx/shimmer.mp3` con la carta.
 
-**ES:** En papel, la carta llegó en marzo del año dos mil, y solo de una manera: metida dentro de la guía oficial del juego que publicó la revista Nintendo Power. Es esta. La promo número trece, ilustrada por el propio Ken Sugimori, con todo el fondo brillante. En Japón había salido antes en su propia guía, pero allí solo brilla el cielo. Y aquí viene lo difícil: quien compraba una guía de trucos no la guardaba en una vitrina. La hojeaba, la llevaba en la mochila, la doblaba.
+**ES:** En papel, la carta llegó en marzo del año dos mil, y solo de una manera: metida dentro de la guía oficial del juego que publicó la revista Nintendo Power. Es esta. La promo número trece, ilustrada por el propio Ken Sugimori, con todo el fondo brillante. En Japón había salido antes en su propia guía, pero allí solo brilla el cielo. Y eso tiene un problema: quien compraba una guía de trucos no la guardaba en una vitrina. Seguramente la hojeaba, la llevaba en la mochila, la doblaba.
 
-**EN:** On paper, the card arrived in March 2000, and only one way: tucked inside the game's official strategy guide from Nintendo Power magazine. This is it. Promo number thirteen, illustrated by Ken Sugimori himself, with the whole background shining. Japan had already gotten it in its own guide, but there, only the sky shines. And here's the catch: nobody who bought a strategy guide kept it in a display case. They flipped through it, tossed it in a backpack, folded it.
+**EN:** On paper, the card arrived in March 2000, and only one way: tucked inside the game's official strategy guide from Nintendo Power magazine. This is it. Promo number thirteen, illustrated by Ken Sugimori himself, with the whole background shining. Japan had already gotten it in its own guide, but there, only the sky shines. And that's a problem: nobody who bought a strategy guide kept it in a display case. They probably flipped through it, tossed it in a backpack, folded it.
 
 ### 8.3 · Nueve de cinco mil
 - **Visual:** `GRAFICO`: cuadrícula de crayón con más de cinco mil cartitas grises diminutas; solo nueve se iluminan en dorado.
@@ -285,19 +285,19 @@
 - **Rótulo:** ES "Goldin · 26 oct 2026 · 33 pujas" → "427.000$ · unos 392.000€" / EN "Goldin · Oct 26, 2026 · 33 bids" → "$427,000"
 - **Sonido:** `sfx/redoble.mp3` → `sfx/impacto.mp3`; la épica sube al máximo.
 
-**ES:** El veintiséis de octubre de dos mil veintiséis, una de esas nueve salió a subasta en Goldin. Treinta y tres pujas. Con la comisión del comprador, el total fue de cuatrocientos veintisiete mil dólares. Unos trescientos noventa y dos mil euros. Por una carta que nació en una pantalla de Game Boy y llegó al mundo real dentro de un libro de trucos.
+**ES:** El veintiséis de octubre de dos mil veintiséis, una de esas nueve salió a subasta en Goldin. Treinta y tres pujas. El martillo cayó en trescientos cincuenta mil dólares, unos trescientos veintiún mil euros. Con la comisión del comprador, el total fue de cuatrocientos veintisiete mil dólares. Unos trescientos noventa y dos mil euros. Por una carta que nació en una pantalla de Game Boy y llegó al mundo real dentro de un libro de trucos.
 
 **EN:** On October 26, 2026, one of those nine went up for auction at Goldin. Thirty-three bids. The hammer fell at three hundred fifty thousand dollars, and with the buyer's premium, the total came to four hundred twenty-seven thousand. For a card that was born on a Game Boy screen and reached the real world inside a strategy guide.
 
 ### 8.5 · La misma carta, dos veces
 - **Visual:** `CARTA`: las dos fotos reales de la promo #13 PSA 10 con el certificado 87681369 (`cartas/promo13-psa10-87681369-fanatics.png` y `cartas/promo13-psa10-87681369-goldin.png`), una al lado de la otra; zoom al número de certificado de las dos etiquetas.
-- **Cámara:** zoom alterno a las dos etiquetas; las cifras aparecen debajo de cada una.
+- **Cámara:** las dos fundas lado a lado, sin zoom al número (las fotos son de baja resolución); el número lo da el rótulo.
 - **Rótulo:** ES "Certificado PSA 87681369" → "Sep 2024: 19.200$ (≈17.600€)" → "Nov 2026: 246.440$ (≈226.000€)" / EN "PSA cert 87681369" → "Sep 2024: $19,200" → "Nov 2026: $246,440"
 - **Sonido:** `sfx/reloj.mp3`; `sfx/contador.mp3` en cada cifra; `sfx/impacto.mp3` en la segunda.
 
-**ES:** Pero lo más loco no es esa. Cada carta graduada lleva un número de certificado único, como una matrícula. En septiembre de dos mil veinticuatro, la promo con el certificado ocho, siete, seis, ocho, uno, tres, seis, nueve se subastó en Fanatics Collect por unos diecisiete mil seiscientos euros. El treinta de noviembre de dos mil veintiséis, la misma carta, con el mismo número, se subastó en Goldin. Cuarenta y una pujas. Unos doscientos veintiséis mil euros. La misma cartulina. Casi trece veces más en poco más de dos años.
+**ES:** Pero lo más loco no es esa. Las cartas graduadas llevan un número de serie en la etiqueta. Y este número aparece dos veces. En septiembre de dos mil veinticuatro, la promo con el certificado ocho, siete, seis, ocho, uno, tres, seis, nueve se subastó en Fanatics Collect por unos diecisiete mil seiscientos euros. El treinta de noviembre de dos mil veintiséis, la misma carta, con el mismo número, se subastó en Goldin. Cuarenta y una pujas. Unos doscientos veintiséis mil euros. La misma cartulina. Casi trece veces más en poco más de dos años.
 
-**EN:** But that's not even the craziest part. Every graded card has its own certificate number, like a license plate. In September 2024, the promo with certificate eight, seven, six, eight, one, three, six, nine sold at Fanatics Collect for nineteen thousand two hundred dollars. On November 30, 2026, the very same card, same number, went to auction at Goldin. Forty-one bids. Two hundred forty-six thousand four hundred forty dollars. The same piece of cardboard. Almost thirteen times more in just over two years.
+**EN:** But that's not even the craziest part. Every graded card carries a serial number on its label. And this one shows up twice. In September 2024, the promo with certificate eight, seven, six, eight, one, three, six, nine sold at Fanatics Collect for nineteen thousand two hundred dollars. On November 30, 2026, the very same card, same number, went to auction at Goldin. Forty-one bids. Two hundred forty-six thousand four hundred forty dollars. The same piece of cardboard. Almost thirteen times more in just over two years.
 
 ---
 
@@ -306,12 +306,12 @@
 ### 9.1 · El podio
 - **Visual:** `GRAFICO`: podio de crayón con tres escalones: Bulbasaur arriba, Venusaur en el segundo e Ivysaur en el tercero, con sus siluetas. Después, `ILU`: ♻️ `ilustraciones/7.1.jpg` (Venusaur en la colina al atardecer).
 - **Cámara:** recorrido de abajo arriba; fundido a la colina.
-- **Rótulo:** ES "Bulbasaur: ≈700.000€ · Venusaur: ≈392.000€ · Ivysaur: ≈36.700€" / EN "Bulbasaur: $809,943 · Venusaur: $427,000 · Ivysaur: $39,999"
+- **Rótulo:** ES "Bulbasaur: 809.943$ (≈743.000€) · Venusaur: 427.000$ (≈392.000€) · Ivysaur: 39.999$ (≈36.700€)" / EN "Bulbasaur: $809,943 · Venusaur: $427,000 · Ivysaur: $39,999"
 - **Sonido:** `sfx/balanza.mp3`; la épica baja a ambiental.
 
-**ES:** ¿Y en la familia? El récord de Ivysaur, unos treinta y seis mil setecientos euros. El de Venusaur, unos trescientos noventa y dos mil. Pero arriba del todo sigue Bulbasaur, con aquella foto convertida en carta: unos setecientos mil euros. El más pequeño de los tres también gana en las subastas.
+**ES:** ¿Y en la familia? El récord de Ivysaur, unos treinta y seis mil setecientos euros. El de Venusaur, unos trescientos noventa y dos mil. Pero arriba del todo sigue Bulbasaur, con aquella foto convertida en carta: más de setecientos mil euros. El más pequeño de los tres es el que más vale.
 
-**EN:** And within the family? Ivysaur's record, about forty thousand dollars. Venusaur's, four hundred twenty-seven thousand. But Bulbasaur is still at the very top, with that photo turned into a card: over eight hundred thousand dollars. The smallest of the three wins at auction too.
+**EN:** And within the family? Ivysaur's record, about forty thousand dollars. Venusaur's, four hundred twenty-seven thousand. But Bulbasaur is still at the very top, with that photo turned into a card: over eight hundred thousand dollars. The smallest of the three is worth the most.
 
 ### 9.2 · Una llama
 - **Visual:** `ILU`: ♻️ `ilustraciones/7.2.jpg` (llama de Charmander bajo la lluvia).
@@ -319,9 +319,9 @@
 - **Rótulo:** ES "Próxima crónica: Nº 004 Charmander" / EN "Next chronicle: No. 004 Charmander"
 - **Sonido:** lluvia suave; `sfx/crayon.mp3` final.
 
-**ES:** La próxima crónica empieza una familia nueva: la de Charmander. Y su carta más cara tampoco salió de un sobre. Es otra foto sacada de un videojuego. ¿Cuánto crees que pagaron por ella? Déjamelo en los comentarios… y suscríbete para descubrirlo.
+**ES:** Con Charmander empieza una familia nueva. Y su carta más cara tampoco salió de un sobre. Es otra foto sacada de un videojuego. ¿Cuánto crees que pagaron por ella? Déjamelo en los comentarios… y suscríbete para descubrirlo.
 
-**EN:** The next chronicle starts a brand-new family: Charmander's. And his most expensive card didn't come from a pack either. It's another photo taken from a video game. How much do you think someone paid for it? Drop your guess in the comments… and subscribe to find out.
+**EN:** Charmander opens a brand-new family. And his most expensive card didn't come from a pack either. It's another photo taken from a video game. How much do you think someone paid for it? Drop your guess in the comments… and subscribe to find out.
 
 ---
 
@@ -334,7 +334,7 @@
 | 1:45-2:00 | 2.5 | Petición sincera: el canal acaba de empezar | "Me gusta" y suscripción |
 | 2:00-2:55 | 3.1-3.2 | **Giro:** Erika no tiene Venusaur en los juegos; subió y corrige | — |
 | 2:55-3:40 | 4.1-4.2 | **Sorpresa:** guiño a Ivysaur; ×16 en 10 meses | — |
-| 3:40-5:20 | 5.1-5.5 | **Historia en ráfaga:** la portada que no viajó; la más estable; Rumble ×27; e-Reader; el aniversario | **Bucle abierto (5:10, ~53 %):** "la de la Game Boy, todavía no te la he contado entera" |
+| 3:40-5:20 | 5.1-5.5 | **Historia en ráfaga:** la portada que no viajó; la más estable de las antiguas; Rumble ×27; e-Reader; el aniversario | **Bucle abierto (5:10, ~53 %):** "la de la Game Boy, todavía no te la he contado entera" |
 | 5:20-6:25 | 6.1-6.3 | **Dato útil:** cartas asequibles (Mega, Gigamax, 151) con los clips; "si tienes una en un cajón" | — |
 | 6:25-7:15 | 7.1-7.2 | **Giro honesto:** lo que sube también baja; no es un consejo de inversión | Lleva a la carta que más ha subido |
 | 7:15-8:40 | 8.1-8.4 | **Historia:** carta fantasma, error americano, guía de Nintendo Power, 9 de 5.510, 427.000 $ | Cumple la promesa completa |
@@ -348,7 +348,7 @@
 ## Resumen de producción
 
 ### Ilustraciones (fase 4): ninguna nueva
-Todas reutilizadas: `ilustraciones/1.3, 2.1, 2.3, 4.5, 5.3, 6.3, 6.6, 6.8, 6.9, 7.1, 7.2` + fondos `desvan-cajas-sobres`, `salon-juego-mesa-consola-tarde` y `subasta-mazo-calendario-noche`. **Higgsfield: 0 créditos.**
+Todas reutilizadas de #003: `ilustraciones/1.3 (gancho y 8.1), 2.1, 2.3, 4.5, 5.2b, 5.3, 6.6, 6.9, 6.11, 7.1, 7.2`, más el guiño `6.3` (Ivysaur, de #002) en 4.1. No se usan `6.8` (consolas con forma de Game Boy Advance) ni el desván de #002. **Higgsfield: 0 créditos.**
 El ritmo lo dan las cartas: unas 20 fotos de cartas y 8 gráficos, así que ninguna imagen pasa de ~12 s en pantalla.
 
 ### Clips realistas (fase 5): reutilizados
@@ -358,8 +358,8 @@ El ritmo lo dan las cartas: unas 20 fotos de cartas y 8 gráficos, así que ning
 | Escena | Carta | Archivo |
 |---|---|---|
 | 1.1, 8.4 | Promo #13 PSA 10 (cert. 82989439) | `promo13-psa10-82989439-slab.png` |
-| 2.1-2.4 | Base Set #15 1ª edición / ilimitada | `base1-15.png`, `ref-base1-15.png` (comprobar la edición antes del montaje) |
-| 3.1 | Erika's Venusaur 1ª ed. | `gym2-4.png` (comprobar que es 1ª edición) |
+| 2.1-2.4 | Base Set #15 1ª edición / ilimitada | `base1-15.png` (1ª edición, sin sombra) · `base1-15-ilimitada.jpg` (PriceCharting, sin sello y con sombra) |
+| 3.1 | Erika's Venusaur 1ª ed. | `gym2-4.png` (1ª edición, comprobada por el revisor) |
 | 4.1-4.2 | Legendary Collection reverse PSA 10 + captura de 130point | `lc18-reverse-psa10-cert27444379.png`, `130point-lc18-reverse-psa10-2026-12-06.webp` |
 | 5.1 | Venusaur ex FRLG | `ex6-112.png` |
 | 5.3 | Rumble #1 | `ru1-1.png` |
