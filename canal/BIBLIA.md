@@ -26,24 +26,24 @@ Se va completando a medida que tomamos decisiones.
 
 ## 4. Contenido de cada vídeo
 
-Quién es el Pokémon, sus características principales, sus curiosidades y, sobre todo, **por qué es conocido y querido en el fandom**.
-Los últimos minutos se dedican a sus **cartas más famosas y más caras** del mercado.
+### El canal va de cartas (desde #004, análisis del 13-12-2026)
+Los datos de #001 y #002 lo dejaron claro. YouTube enseñó Bulbasaur a miles de personas gracias al gancho de la carta de 700.000€. Pero **la mitad se fue antes del 0:30 y la caída siguió hasta el minuto 2**, justo cuando el vídeo pasaba a "Número 001… mide 70 cm, pesa 7 kilos" y la promesa no se pagaba hasta el minuto 5:54. Vicente decidió:
+- **Todo el vídeo gira alrededor de las cartas del Pokémon.** Ya no es un documental del Pokémon con las cartas al final.
+- **Los datos de juegos, anime, diseño y fandom solo entran ligados a una carta**: explican por qué esa carta existe, por qué es así o por qué vale lo que vale. Por ejemplo: "esta carta de Charmander es tan buscada porque reproduce el momento del anime en que…" o "esta ilustración copia la escena del juego en la que…".
+- **Nada de bloque de presentación.** El número de Pokédex, el tipo, la altura, el peso o el nivel de evolución solo se dicen si sirven a una carta, de pasada y en una frase. Nunca "Número 00X de la Pokédex nacional…" justo después del gancho, ni "pero antes, déjame presentarte…".
 
 ### Estructura base (flexible)
 
 | # | Bloque | Contenido | Peso orientativo |
 |---|---|---|---|
-| 1 | Gancho (0:00–0:30) | Un dato potente o una pregunta que enganche | 5% |
-| 2 | Presentación | Nº de Pokédex, tipo, generación, primera aparición | 10% |
-| 3 | Diseño y origen | En qué se inspira, quién lo diseñó, curiosidades del nombre | 15% |
-| 4 | Juegos, anime y películas | Momentos clave, su papel en la saga | 25% |
-| 5 | Por qué el fandom lo adora | Memes, momentos icónicos, competitivo, popularidad | 20% |
-| 6 | Las cartas | Cartas más icónicas y más caras, precios actuales | 20% |
-| 7 | Cierre | Conclusión + adelanto del siguiente Pokémon + llamada a suscribirse | 5% |
+| 1 | Gancho (0:00–0:25) | La carta o la venta de la promesa, con su cifra, y el mapa del vídeo en 1-2 frases | 5% |
+| 2 | Cartas que cuentan su historia | 3-5 cartas o ventas en tensión creciente. **Cada carta abre una historia** (anime, juego, diseño, fandom, la propia carta: error de imprenta, promo de concurso, tirada corta…) que explica su valor. La primera ya paga parte de la promesa **antes del minuto 2** | 80% |
+| 3 | La carta récord | La carta o la venta más espectacular, anunciada en el gancho | 10% |
+| 4 | Cierre | Pregunta abierta sobre las cartas del siguiente Pokémon + llamada a suscribirse | 5% |
 
 ### Variedad entre vídeos (desde #004, para no parecer "plantilla")
 YouTube desmonetiza los canales con vídeos que parecen hechos con plantilla: misma estructura, misma música, mismas imágenes y un guion leído (política de contenido "no auténtico"; ver §14). Por eso, decidido con Vicente el 07-12-2026:
-- **La estructura de arriba es una base, no un molde.** El gancho va siempre primero y el cierre siempre al final. Los bloques del medio se **ordenan según lo más fuerte de cada Pokémon**: si su historia está en el anime, el anime puede ir antes que el diseño; si su gran tema es el competitivo, puede abrir el vídeo después del gancho. Los bloques se pueden fusionar, partir o renombrar.
+- **La estructura de arriba es una base, no un molde.** El gancho va siempre primero y el cierre siempre al final. Lo que cambia entre vídeos es **qué cartas se eligen, en qué orden y qué historia abre cada una**, según lo más fuerte de cada Pokémon: si su gran momento está en el anime, la carta que lo refleja va pronto; si su tema es un error de imprenta o una promo rara, el vídeo puede girar alrededor de eso. Los capítulos se nombran por cartas o historias, no por "Diseño" o "Anime".
 - **Cada vídeo cambia algo de estructura respecto a los 2 anteriores**: el orden de los bloques, sus títulos (los capítulos de la descripción no se repiten tal cual), el tipo de gancho (cifra, pregunta, escena, misterio) o el tipo de cierre.
 - **Sin frases fijas.** Ni la primera ni la última frase del vídeo, ni las transiciones entre bloques, se repiten entre vídeos ("En esta crónica…", "Y ahora, las cartas…"). La llamada a suscribirse se redacta de nuevo cada vez.
 - **Se nota la mano de Vicente:** cuando haya datos que él ha encontrado (capturas de 130point, una venta que detectó, su opinión de coleccionista), el guion lo cuenta. Es lo que diferencia el canal de un canal hecho en serie.
@@ -51,8 +51,8 @@ YouTube desmonetiza los canales con vídeos que parecen hechos con plantilla: mi
 
 ### Packaging primero y retención (desde #002)
 - **Packaging primero:** la promesa (título + concepto de miniatura) se elige al terminar la ficha, antes del guion. El guion se escribe para cumplirla.
-- **Primeros 30 s:** gancho + mapa del vídeo (qué va a ver y que lo mejor llega al final).
-- **Primer minuto:** se cumple ya una parte real de la promesa.
+- **Primeros 25 s:** gancho + mapa del vídeo (qué va a ver y que lo mejor llega al final). En #001 el gancho duraba 35 s y en #003, 50 s: demasiado.
+- **Primer minuto:** se cumple ya una parte real de la promesa. **Antes del minuto 2**, la primera carta completa con su historia (análisis del 13-12-2026: quien pasaba del minuto 2 se quedaba).
 - **A mitad del vídeo:** un bucle abierto que recuerda lo que falta.
 - **Cada minuto** tiene una razón para seguir: giro, sorpresa, historia o dato útil. El guion lleva un mapa minuto a minuto.
 - **Al menos un giro por bloque** ("pero…", "sin embargo…").
@@ -60,7 +60,7 @@ YouTube desmonetiza los canales con vídeos que parecen hechos con plantilla: mi
 - **Sin resumen final.** El cierre crea una necesidad nueva con una pregunta abierta sobre el siguiente Pokémon.
 - Origen: lecciones de un creador de vídeos largos que pasó Vicente (bloques de packaging y retención).
 
-**Regla:** los pesos son orientativos. En cada Pokémon hay que valorar qué bloque tiene más interés y repartir el tiempo según eso. Un Pokémon muy popular puede dedicar mucho más a "por qué el fandom lo adora". Otro con poca historia puede saltarse o reducir bloques.
+**Regla:** los pesos son orientativos. En cada Pokémon hay que valorar qué cartas tienen más historia y repartir el tiempo según eso. Un Pokémon con pocas cartas interesantes da un vídeo más corto (5-7 min), no uno relleno de datos de enciclopedia.
 
 ## 5. Estilo visual
 
@@ -182,11 +182,11 @@ Cada vídeo lleva un comentario del propio canal, publicado y fijado por Vicente
 - **Se complementan, nunca se solapan:** el texto de la miniatura no repite el título. En #001 los dos decían "700.000€": es el error que hay que evitar.
 - **Curiosidad y contraste, no descripción.** La promesa tiene que ser honesta y cumplirse en el vídeo.
 - **Pocos elementos** y comprobación a 320×180 (tamaño en el móvil).
-- **"Probar y comparar":** se suben 2-3 miniaturas por vídeo a la prueba A/B de YouTube y se apunta cuál gana en cada revisión periódica.
+- **"Probar y comparar" (obligatorio desde #004, análisis del 13-12-2026):** las **3 miniaturas** de cada vídeo se suben a la prueba A/B de YouTube **en los dos canales**, y en cada revisión periódica se apunta cuál gana. El CTR del ES fue de 1,5 % en #001: hay que averiguar qué miniatura funciona.
 
 ### Títulos
 - **Formato fijo: `<Nombre>: <gancho> · Nº <NNN>`** (EN: `· No. <NNN>`). El nombre del Pokémon va siempre primero y el número de Pokédex al final con "Nº", **nunca con "#"**, para que YouTube no lo convierta en un hashtag que saque al espectador del vídeo. Ejemplo: "Bulbasaur: una foto suya se vendió por 700.000€ · Nº 001".
-- **Gancho variable:** cada título busca la curiosidad más potente de ese Pokémon ("El Pokémon que casi fue la mascota de Pokémon").
+- **Gancho variable, centrado en sus cartas (desde #004):** cada título busca la curiosidad más potente de las cartas de ese Pokémon (un precio, una subida, una carta rara, un error, la historia detrás de una ilustración). El título y el vídeo prometen lo mismo.
 - Se proponen **3 opciones** por vídeo y Vicente elige. Se adaptan a cada idioma, no se traducen palabra por palabra.
 
 ## 13. Nombre de los canales

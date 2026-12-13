@@ -10,7 +10,9 @@ Cada informe se llama `AAAA-MM-DD.md`. Los CSV exportados de YouTube Studio van 
 
 | Fecha | Vídeos incluidos | Suscriptores ES / EN | Horas de visualización ES / EN | Decisiones principales |
 |---|---|---|---|---|
-| 2026-12-20 | *(primera revisión)* | | | |
+| [2026-12-13](2026-12-13.md) | 001 Bulbasaur y 002 Ivysaur | 0 / 1 | 3,0 / 1,3 | El canal pasa a girar alrededor de las cartas (desde #004); 3 miniaturas a "Probar y comparar" en los dos canales |
 
 ## Pruebas en marcha
-- **Horario del español:** probar a las 22:00 en vez de las 23:00 (ver `canal/CALENDARIO.md`). Se decide en la revisión de las 4-6 semanas.
+- **Horario del español:** probar a las 22:00 en vez de las 23:00 (ver `canal/CALENDARIO.md`). Se decide en la revisión de las 4-6 semanas. El 13-12-2026 aún no había datos de horas.
+- **Vídeo centrado en cartas, sin bloque de presentación** (desde #004): comprobar en la curva de retención si deja de caer la audiencia entre el 0:30 y el minuto 2.
+- **Probar y comparar con 3 miniaturas** en los dos canales (desde #004; en #003 solo se probó en un canal): apuntar la ganadora de cada vídeo.
