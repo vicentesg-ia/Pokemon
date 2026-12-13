@@ -238,6 +238,8 @@ type Serie = {
 	pie?: Record<Lang, string>;
 	abajo?: boolean[];
 	franja?: {x: number; w: number; y1: number; y2: number};
+	carta?: string; // ruta dentro de la carpeta del vídeo, p. ej. cartas/gym2-4.png
+	cartaPos?: {left: number; top: number; alto: number; giro?: number};
 };
 const SERIES: Record<string, Serie> = {
 	// #003 v2 (13-12-2026)
@@ -246,17 +248,20 @@ const SERIES: Record<string, Serie> = {
 		pts: {es: [['2025', '~12.600$', '≈ 11.600€'], ['feb. 2026', '75.640$', '≈ 69.400€ · Goldin']], en: [['2025', '~$12,600', ''], ['Feb 2026', '$75,640', 'Goldin']]},
 		ys: [800, 330], destacado: 1, color: 'verde',
 		lema: {es: '×6 en un año', en: '×6 in one year'},
+		carta: 'cartas/base1-15.png', cartaPos: {left: 1430, top: 560, alto: 440},
 	},
 	erika003: {
 		titulo: {es: 'Erika’s Venusaur · 1ª edición · PSA 10', en: 'Erika’s Venusaur · 1st Edition · PSA 10'},
 		pts: {es: [['dic. 2025', '≈ 7.600€', '8.250$'], ['sep. 2026', '≈ 18.300€', '20.000$'], ['nov. 2026', '≈ 13.900€', '15.100$']], en: [['Dec 2025', '$8,250', ''], ['Sep 2026', '$20,000', ''], ['Nov 2026', '$15,100', '']]},
 		ys: [820, 360, 560], destacado: 1, color: 'verde', abajo: [false, false, true],
+		carta: 'cartas/gym2-4.png', cartaPos: {left: 1480, top: 140, alto: 340, giro: 5},
 	},
 	lc003v2: {
 		titulo: {es: 'Legendary Collection · reverse holo · PSA 10', en: 'Legendary Collection · reverse holo · PSA 10'},
 		pts: {es: [['nov. 2025', '4.495$', '≈ 4.100€'], ['sep.-oct. 2026', '72.000$', '≈ 66.000€']], en: [['Nov 2025', '$4,495', ''], ['Sep-Oct 2026', '$72,000', '']]},
 		ys: [820, 330], destacado: 1, color: 'verde',
 		lema: {es: '×16 en 10 meses', en: '×16 in 10 months'},
+		carta: 'cartas/lc18-reverse-psa10-cert27444379.png', cartaPos: {left: 1430, top: 540, alto: 470},
 	},
 	frlg003: {
 		titulo: {es: 'Venusaur ex · Rojo Fuego y Verde Hoja · PSA 10', en: 'Venusaur ex · FireRed & LeafGreen · PSA 10'},
@@ -264,11 +269,13 @@ const SERIES: Record<string, Serie> = {
 		xs: [420, 1260], ys: [800, 470], destacado: 1, color: 'verde',
 		franja: {x: 900, w: 760, y1: 420, y2: 560},
 		lema: {es: 'La más estable', en: 'The steadiest'}, lemaPos: {left: 180, top: 230},
+		carta: 'cartas/ex6-112.png', cartaPos: {left: 1520, top: 590, alto: 360},
 	},
 	caida003v2: {
 		titulo: {es: 'Crystal Guardians · reverse holo · PSA 10', en: 'Crystal Guardians · reverse holo · PSA 10'},
 		pts: {es: [['primavera 2026', '≈ 3.200€', '3.500$'], ['oct. 2026', '≈ 18.300€', '19.999$'], ['dic. 2026', '≈ 6.400-8.700€', '6.950-9.500$']], en: [['Spring 2026', '$3,500', ''], ['Oct 2026', '$19,999', ''], ['Dec 2026', '$6,950-9,500', '']]},
 		ys: [860, 400, 680], destacado: 1, color: 'rojo', abajo: [false, false, true],
+		carta: 'cartas/ex14-28-reverse.jpg', cartaPos: {left: 840, top: 600, alto: 330, giro: -3},
 		pie: {es: 'Expedition · PSA 10: ≈ 16.500€ (18.000$) → ≈ 5.200€ (5.655$) en unos dos meses', en: 'Expedition · PSA 10: $18,000 → $5,655 in about two months'},
 	},
 };
@@ -280,7 +287,7 @@ const Trazo: React.FC<{inicio: number; children: React.ReactNode; style?: React.
 	return <div style={{clipPath, ...style}}>{children}</div>;
 };
 
-export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) => {
+export const Grafico: React.FC<{nombre: string; lang: Lang; raiz?: string}> = ({nombre, lang, raiz = ''}) => {
 	const {durationInFrames: d, fps} = useVideoConfig();
 	const s = (seg: number) => Math.round(seg * fps);
 	const grande: React.CSSProperties = {fontFamily: FUENTE_CRAYON, fontWeight: 700, color: C.tinta, filter: 'url(#wax)', lineHeight: 1};
@@ -574,6 +581,11 @@ export const Grafico: React.FC<{nombre: string; lang: Lang}> = ({nombre, lang}) 
 						{nota ? <div style={{...mano, fontSize: 38, color: C.tinta, whiteSpace: 'nowrap'}}>{nota}</div> : null}
 					</div>
 				) : null))}
+				{S.carta && S.cartaPos ? (
+					<div style={{position: 'absolute', left: S.cartaPos.left, top: S.cartaPos.top, height: S.cartaPos.alto, opacity: interpolate(f, [t(0.03), t(0.12)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}), transform: `rotate(${S.cartaPos.giro ?? 4}deg)`, filter: 'drop-shadow(10px 14px 0 rgba(0,0,0,0.3))'}}>
+						<Img src={staticFile(`${raiz}/${S.carta}`)} style={{height: '100%', borderRadius: 14}} />
+					</div>
+				) : null}
 				{S.lema ? <Trazo inicio={t(0.62)} style={{position: 'absolute', ...(S.lemaPos ?? {left: 180, top: 250}), ...grande, fontSize: 116, color: S.color === 'rojo' ? C.rojo : C.verde, whiteSpace: 'nowrap'}}>{S.lema[lang]}</Trazo> : null}
 				{S.pie ? <Trazo inicio={t(0.7)} style={{position: 'absolute', left: 0, right: 0, bottom: 50, textAlign: 'center', ...mano, fontSize: 44, color: C.tinta, whiteSpace: 'nowrap'}}>{S.pie[lang]}</Trazo> : null}
 			</Papel>
