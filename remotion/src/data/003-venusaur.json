@@ -222,8 +222,8 @@
     {
      "tipo": "carta",
      "cartas": [
-      "cartas/base1-15-ilimitada.jpg",
-      "cartas/base1-15.png"
+      "cartas/base1-15.png",
+      "cartas/base1-15-ilimitada.jpg"
      ],
      "brillo": true,
      "precio": {
@@ -1163,7 +1163,7 @@
         "n": "≈ 321.000€"
        },
        {
-        "a": "Con la prima del comprador",
+        "a": "Con la comisión del comprador",
         "p": "427.000$",
         "n": "≈ 392.000€"
        }
