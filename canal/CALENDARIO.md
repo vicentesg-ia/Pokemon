@@ -30,10 +30,11 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 | 001 | Bulbasaur | Dom 6-12-2026 | Lun 7-12-2026 | ✅ Publicado en los dos canales |
 | 002 | Ivysaur | Mié 9-12-2026 | Jue 10-12-2026 | ✅ Publicado en los dos canales |
 | 003 | Venusaur | Dom 13-12-2026 (20:00) | Lun 14-12-2026 | 🔁 Rehecho el 13-12-2026, centrado en las cartas (v2). Sale a la hora habitual |
-| 004 | Charmander | Mié 16-12-2026 | Jue 17-12-2026 | ⬜ |
-| 005 | Charmeleon | Dom 20-12-2026 | Lun 21-12-2026 | ⬜ |
+| 004 | Charmander | Dom 20-12-2026 (20:00) | Lun 21-12-2026 | ⬜ Movido el 15-12: primer vídeo con el formato del ranking (BIBLIA §4) |
+| 005 | Charmeleon | Por decidir | Por decidir | ⬜ Depende de la frecuencia (1 o 2 vídeos por semana), que se decide con Vicente el fin de semana del 18-19-12 |
 
 Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes o miércoles-jueves libre) y dale las fechas a Vicente.
 
 ## Pendiente para la revisión del 20-12-2026
+- **Reunión con Vicente (vie 18 o sáb 19 por la tarde):** (1) ¿1 o 2 vídeos por semana? (2) Confirmar el formato del ranking y si se sigue con Charmander o se rehacen 001-003. Antes, mirar cómo han evolucionado #001-#003 durante la semana.
 - **NFL y el vídeo inglés del domingo:** el horario de las 20:00 en España (14:00 en la costa este) coincide con los partidos de la NFL de los domingos. Mirar en YouTube Studio del canal EN "Cuándo están conectados tus espectadores" y el rendimiento de los domingos. Si flojean, mover el EN del domingo al sábado, o a la mañana del domingo, hasta la Super Bowl (febrero). Propuesta de Vicente, 13-12-2026.
