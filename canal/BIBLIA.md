@@ -32,7 +32,31 @@ Los datos de #001 y #002 lo dejaron claro. YouTube enseñó Bulbasaur a miles de
 - **Los datos de juegos, anime, diseño y fandom solo entran ligados a una carta**: explican por qué esa carta existe, por qué es así o por qué vale lo que vale. Por ejemplo: "esta carta de Charmander es tan buscada porque reproduce el momento del anime en que…" o "esta ilustración copia la escena del juego en la que…".
 - **Nada de bloque de presentación.** El número de Pokédex, el tipo, la altura, el peso o el nivel de evolución solo se dicen si sirven a una carta, de pasada y en una frase. Nunca "Número 00X de la Pokédex nacional…" justo después del gancho, ni "pero antes, déjame presentarte…".
 
-### Estructura base (flexible)
+### Formato del ranking (desde #004, notas de Vicente del 15-12-2026)
+Vicente lo dejó por escrito (`canal/notas-vicente/2026-12-15-formato-*.jpg`). **Estas piezas aparecen en todos los vídeos, sí o sí:**
+
+1. **Tabla del top 5-7 cartas** del Pokémon, de la más cara (arriba) a la menos cara (abajo). Cada fila lleva la foto de la carta a la izquierda, una barra proporcional al precio y el precio a la derecha. Al principio, **fotos y precios salen difuminados** y se van viendo nítidos a medida que se habla de cada carta. La tabla vuelve entre carta y carta con la siguiente desvelada. Se cuenta **del 7 al 1**: la más cara se guarda para el final.
+2. **"¿Qué la hace especial?"** Cada carta del top explica por qué cuesta lo que cuesta, por dos lados:
+   - **su historia:** un momento de la serie (anime), del juego, del diseño o una curiosidad;
+   - **la propia carta:** holo, arte, rareza y **número de copias en PSA** (población y cuántas tienen PSA 10), destacado en pantalla.
+3. **Gráficos de evolución de precio** con el nombre de la carta arriba, **la foto de la carta al lado** y la línea **verde en los tramos que suben y roja en los que bajan**.
+4. **Cartas asequibles que se están calentando:** en cada vídeo, cartas interesantes con potencial que la gente **puede tener en casa o conseguir**, cuánto valen y cómo reconocerlas (sello, edición, estado). A la gente le interesa porque piensa que puede tener algo de valor. **Nunca es una recomendación de compra:** se dice que no es un consejo de inversión (§7 y §14).
+5. **Imágenes centradas en las cartas:** fotos reales, la tabla y los gráficos. Higgsfield solo para **imágenes o clips realistas de la historia** de una carta (el momento del anime, del juego…), no para rellenar. Las ilustraciones de cera bajan mucho.
+
+**Orden base (8-10 min):**
+
+| # | Bloque | Contenido |
+|---|---|---|
+| 1 | Gancho (0:00-0:30) | La tabla difuminada y la cifra del nº 1 tapada ("una de estas se vendió por…") |
+| 2 | Del 7 al 4 | Ritmo rápido: cada carta con lo que la hace especial y su precio |
+| 3 | Suscripción | Una frase corta (ver más abajo) |
+| 4 | Las que puedes tener en casa | 2-3 cartas asequibles que se están calentando, cómo reconocerlas y lo que valen |
+| 5 | Del 3 al 1 | Más tiempo: historia, rareza, población PSA y gráfico de precio |
+| 6 | Cierre | La tabla completa desvelada y la pregunta sobre el siguiente Pokémon |
+
+Las asequibles van en medio a propósito: si van al final, mucha gente se va después del nº 1. Si un Pokémon tiene pocas cartas caras, el top es de 5 y el vídeo, más corto.
+
+### Estructura anterior (#003, sustituida por el ranking)
 
 | # | Bloque | Contenido | Peso orientativo |
 |---|---|---|---|
@@ -43,6 +67,7 @@ Los datos de #001 y #002 lo dejaron claro. YouTube enseñó Bulbasaur a miles de
 
 ### Variedad entre vídeos (desde #004, para no parecer "plantilla")
 YouTube desmonetiza los canales con vídeos que parecen hechos con plantilla: misma estructura, misma música, mismas imágenes y un guion leído (política de contenido "no auténtico"; ver §14). Por eso, decidido con Vicente el 07-12-2026:
+- **Con el ranking (desde #004), lo fijo es la tabla, el "¿qué la hace especial?", los gráficos y el bloque de asequibles.** Lo que varía en cada vídeo: el tamaño del top (5-7), qué historia abre cada carta, el tipo de gancho, las transiciones, dónde cae exactamente el bloque de asequibles y el cierre. La tabla cambia de color y de fondo según el tipo del Pokémon.
 - **La estructura de arriba es una base, no un molde.** El gancho va siempre primero y el cierre siempre al final. Lo que cambia entre vídeos es **qué cartas se eligen, en qué orden y qué historia abre cada una**, según lo más fuerte de cada Pokémon: si su gran momento está en el anime, la carta que lo refleja va pronto; si su tema es un error de imprenta o una promo rara, el vídeo puede girar alrededor de eso. Los capítulos se nombran por cartas o historias, no por "Diseño" o "Anime".
 - **Cada vídeo cambia algo de estructura respecto a los 2 anteriores**: el orden de los bloques, sus títulos (los capítulos de la descripción no se repiten tal cual), el tipo de gancho (cifra, pregunta, escena, misterio) o el tipo de cierre.
 - **Sin frases fijas.** Ni la primera ni la última frase del vídeo, ni las transiciones entre bloques, se repiten entre vídeos ("En esta crónica…", "Y ahora, las cartas…"). La llamada a suscribirse se redacta de nuevo cada vez.

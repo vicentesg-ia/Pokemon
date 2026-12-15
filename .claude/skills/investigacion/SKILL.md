@@ -64,6 +64,12 @@ Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o 
    - para cada carta, una **URL de imagen real** (pokemontcg.io, TCGplayer o la casa de subastas). **Nunca se generan cartas con IA.**
    - la **tendencia y revalorización** de las cartas del vídeo (ver abajo).
 
+### Para el ranking (desde #004, notas de Vicente del 15-12-2026)
+- **Top 5-7 cartas por precio** (PSA 10 o la mejor venta verificada), con foto real de cada una y su edición comprobada.
+- Para cada carta del top, **"¿qué la hace especial?"**: su historia (momento del anime, del juego, del diseño o una curiosidad) y sus características (holo, arte, rareza, **población PSA**: total certificadas y cuántas en PSA 10). Si la población PSA no es accesible, pide a Vicente una captura de psacard.com (pop report).
+- **2-3 cartas asequibles que se están calentando** (que la gente pueda tener en casa o conseguir): precio sin graduar y en PSA 10, tendencia y cómo reconocerlas (sello, edición, detalles).
+- Momentos de historia que merecen una imagen o clip realista (Higgsfield).
+
 ### Tendencia y revalorización (desde #004, decidido con Vicente el 13-12-2026)
 Al público le interesa saber si una carta que puede tener en casa está subiendo ("ojo si tienes una de estas"). Para cada carta del cuerpo del vídeo, y para 2-3 cartas populares y asequibles aunque no sean las más caras:
 - **Agrupa las cartas en 3 niveles**, porque mezclan mercados muy distintos:

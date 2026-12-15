@@ -29,6 +29,13 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
 6. **Terminología oficial de cada idioma:** movimientos, lugares, personajes (Ciudad Celeste / Cerulean City, Excavar / Dig). En ES no se citan títulos de episodios del anime si no están confirmados en el doblaje latino.
 7. **Revalorización (desde #004, BIBLIA §7):** usa la tabla "Tendencia y revalorización" de la ficha para contar cómo se ha movido el precio (ES: "en mayo se pagaban unos dos mil euros; en septiembre, más de siete mil; y la última, el 6 de diciembre, unos tres mil quinientos"; en ES siempre euros con euros, BIBLIA §7). Es un buen giro y una buena razón para seguir viendo. Pero **nunca** digas "compra", "vende", "es buena inversión" ni des precios objetivo. La primera vez que el guion hable de revalorización, el narrador añade una frase natural, redactada de nuevo en cada vídeo, de que no es un consejo de inversión, y la descripción lleva la advertencia.
 
+## Formato del ranking (desde #004, BIBLIA §4, notas de Vicente del 15-12-2026)
+- El vídeo es un **top 5-7 cartas** contado **del 7 al 1**, con la tabla de precios difuminada que se va desvelando (escena `ranking`). El gancho la enseña difuminada con la cifra del nº 1 tapada.
+- **Cada carta responde "¿qué la hace especial?"** por dos lados: su historia (anime, juego, diseño o curiosidad) y la propia carta (holo, arte, rareza y población PSA: cuántas certificadas y cuántas en PSA 10).
+- **Bloque "las que puedes tener en casa"** entre el nº 4 y el nº 3: 2-3 cartas asequibles que se están calentando, cuánto valen y cómo reconocerlas. **Nunca** se recomienda comprar; se dice que no es un consejo de inversión.
+- Cada evolución de precio va en un gráfico con la foto de la carta y tramos verdes (sube) y rojos (baja).
+- Visuales: sobre todo fotos de cartas, tabla y gráficos. Las escenas ILU de cera son pocas; los momentos de historia (anime, juego) van como CLIP o imagen realista.
+
 ## Reglas de retención (desde #002, BIBLIA §4)
 Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo que pasó Vicente).
 

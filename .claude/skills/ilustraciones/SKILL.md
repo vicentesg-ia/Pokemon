@@ -7,6 +7,9 @@ description: Fase 4 de producción del canal Crónicas del Entrenador / Trainer 
 
 Requisitos: `guion.md` aprobado. Lee `canal/ESTILO_VISUAL.md` (estilo C, plantilla, correcciones) y BIBLIA §5.
 
+## Desde #004 (formato del ranking, BIBLIA §4)
+Los vídeos se centran en las cartas: fotos reales, tabla de precios y gráficos. Las ilustraciones de cera son **pocas** (gancho, transiciones y cierre, unas 6-10) y los momentos de historia de una carta (anime, juego) van como imagen o clip realista. Antes de generar, comprueba si una de la biblioteca (`assets/fondos/`) sirve.
+
 ## Reglas visuales (obligatorias)
 - **Estilo C:** el Pokémon dibujado con cuidado y sombreado de crayón limpio; el fondo con trazos de crayón sueltos. Nunca infantil.
 - **Sombra de contacto** siempre, coherente con la luz. **Huellas** del tamaño y la forma correctos si camina.
