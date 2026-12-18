@@ -22,7 +22,8 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 | 6. Audio | `audio` | Voz ES (Mario) y EN (Dan), música y efectos | ElevenLabs |
 | 7. Montaje | `montaje` | MP4 ES y EN, subtítulos y descripciones | Remotion |
 | 8. Revisión | agente `revisor` | Informe de calidad | Subagente con ojos nuevos |
-| 9. Publicación | — | La hace Vicente, según `canal/CALENDARIO.md`, y fija el comentario de `publicacion/comentario-*.txt` | YouTube |
+| 8b. Shorts | `shorts` | Al aprobar el vídeo largo, **propón tú** 2 Shorts verticales (qué escenas, gancho y textos); cuando Vicente los aprueba, móntalos (0 créditos) | Remotion |
+| 9. Publicación | — | La hace Vicente, según `canal/CALENDARIO.md` (vídeo largo + 2 Shorts), y fija el comentario de `publicacion/comentario-*.txt` | YouTube |
 | Revisión periódica | `analisis-canal` | Informe en `canal/analisis/` y propuestas de mejora | Datos que exporta Vicente de YouTube Studio |
 
 **Reglas del proceso:**
@@ -34,7 +35,7 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
   - antes del render, `herramientas/comprobar-plan.py` y fotogramas de **todos** los gráficos y rótulos.
   - Objetivo: el `revisor` final no debe encontrar nada que obligue a regenerar.
 - Tras el render, lanza **siempre** el agente `revisor` y corrige lo grave antes de enviar el vídeo.
-- **Publicación:** sigue `canal/CALENDARIO.md`. 1 vídeo por semana: inglés el domingo a las 20:00 (España); español el lunes a las 23:00. Al aprobar un vídeo, dale a Vicente sus dos fechas y actualiza el calendario.
+- **Publicación:** sigue `canal/CALENDARIO.md`. 1 vídeo por semana: inglés el domingo a las 20:00 (España); español el lunes a las 23:00. Más 2 Shorts por vídeo: EN miércoles y viernes a las 20:00; ES jueves y sábado a las 23:00. Al aprobar un vídeo, dale a Vicente sus dos fechas y actualiza el calendario.
 - Los renders largos van en segundo plano. **Avisa a Vicente con una notificación push** cuando el vídeo esté listo.
 
 ## Reglas que no se negocian

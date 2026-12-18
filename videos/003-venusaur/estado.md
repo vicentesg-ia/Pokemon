@@ -39,3 +39,6 @@
   3. El cierre EN "Red or Blue?" no pega: se deja; regla para los siguientes cierres.
   - El comprobador nuevo encuentra además "uve ge ce" en 5.2 ES (debía ser "ve ge ce"): se deja.
 - Miniatura M3 rehecha el 07-12 (consola vertical tipo Game Boy Color en vez de horizontal tipo Advance): ~2 créditos de Higgsfield.
+
+## Shorts
+- 18-12-2026: Short 1 (promo nº 13, récord de 427.000 $), ES 53,9 s y EN 49,7 s, 0 créditos. Programado por Vicente el 18-19-12. Venusaur solo tiene este Short; los 2 por vídeo empiezan con Charmander.
