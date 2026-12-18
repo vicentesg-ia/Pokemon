@@ -5,7 +5,7 @@
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
 | 1. Ficha | ✅ Aprobada | 2026-12-18 | Vicente elige P1 (foto Snap) con miniatura mixta (Charmander realista + ranking difuminado). Alt confirmado (1.545.000 $) y 130point recibido; población PSA opcional |
-| 2. Guion | ⏳ Pendiente de aprobación | 2026-12-18 | ES ~9:40 · EN ~9:45 · comprobar-guion sin avisos · revisor-guion: 16 puntos, todos aplicados (criterio del ranking = venta más alta, "sello y diez", cierre distinto de #003, ES sin graduar convertido de TCGplayer) |
+| 2. Guion | ✅ Aprobada | 2026-12-18 | ES ~9:46 · EN ~9:52 · bucle abierto en 1.1 a petición de Vicente · comprobar-guion sin avisos · revisor-guion: 16 puntos, todos aplicados (criterio del ranking = venta más alta, "sello y diez", cierre distinto de #003, ES sin graduar convertido de TCGplayer) |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
