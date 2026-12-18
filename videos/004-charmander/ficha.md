@@ -1,6 +1,6 @@
 # Ficha · #004 Charmander (Charmander)
 
-> Estado: pendiente de aprobación · Investigado el 2026-12-18 · Actualizada el 18-12 con las capturas de 130point de Vicente
+> Estado: **aprobada por Vicente el 18-12-2026** · Investigado el 2026-12-18 · Actualizada el 18-12 con las capturas de 130point de Vicente
 > **Promesa elegida por Vicente: P1** (la foto de Snap), con miniatura mixta: Charmander realista a un lado y el ranking difuminado al otro. Venta de Alt **confirmada** por captura de Vicente (18-12): el título lleva 1,4 millones€.
 > Primer vídeo con el **formato del ranking** (BIBLIA §4). Tipo de cambio provisional: **1 € ≈ 1,09 $** (el de #003; se actualiza el día del guion).
 
@@ -139,3 +139,6 @@ Duración estimada: **8,5-9,5 min**.
 - PokeAPI (CSV), pokemontcg.io (`/v2/cards?q=name:charmander`, 46 cartas, precios TCGplayer 15-10-2026).
 - Alt, Goldin vía ICv2 / Comics Beat, Fanatics Collect, Sports Card Investor, PriceCharting (vía búsqueda), Wargamer, GamesRadar, Yahoo Sports, Otakura, Polkastarter, Card Codex, Pikawiz, WikiDex, Bulbapedia, Serebii, Wikipedia, Pokémon.com.
 - **No accesibles desde el entorno:** PriceCharting ahora tiene un control anti-bots de Cloudflare (nuevo desde #003), además de Bulbapedia, WikiDex, Cardmarket, PSA y 130point. Los datos de esas webs vienen de los resúmenes de búsqueda.
+
+## Notas de Vicente al aprobar (18-12)
+- La PSA 7 y la PSA 8 "deberían" valer más que la PSA 6 de 1,5 millones, pero nadie lo sabe hasta que vuelvan a venderse. Frase para el guion: "En teoría, la copia de 640.500 dólares, mejor conservada, debería valer más. En la práctica, nadie lo sabe hasta que vuelva a subasta."
