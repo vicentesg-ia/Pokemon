@@ -25,7 +25,7 @@
 **EN:** These are the seven Charmander cards that have sold for the most. Number seven, for about six hundred fifty dollars. Number one never came out of a pack. It's a photo: a photo someone took on a game console in 1999… and in November 2026, it sold for over one and a half million dollars. Which photo it is, and why someone paid that much, I'll show you at the very end. We're counting down from seven to one.
 
 ### 1.2 · El mapa
-- **Visual:** `CLIP` (C3, opcional): en la oscuridad se enciende la llama de la cola de Charmander, que ilumina su cara. Si no se genera, `ILU`: ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` (llama bajo la lluvia).
+- **Visual:** `ILU`: ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` (llama de Charmander bajo la lluvia). **Decidido por Vicente (18-12): sin clip C3.**
 - **Cámara:** plano fijo; la llama ilumina poco a poco.
 - **Rótulo:** ES "Ventas consultadas el 18-12-2026" / EN "Sales checked Dec. 18, 2026"
 - **Sonido:** chispazo de la llama; la tensión sube y se corta.
