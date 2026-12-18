@@ -1,7 +1,7 @@
 // Identidad de los canales: foto de perfil (800×800) y banner (2560×1440), en ES y EN.
 // El texto se escribe con las fuentes de crayón de los vídeos (Cabin Sketch + Gochi Hand), incrustadas.
-// Uso: node herramientas/identidad-canal.js <fondo_perfil> <fondo_banner> <carpeta_salida> [lado|mesa carta1 carta2 ...]
-//   Sin variante: perfil + banner clásico. Con variante "lado" o "mesa" y fotos reales de cartas: solo los banners con cartas.
+// Uso: node herramientas/identidad-canal.js <fondo_perfil> <fondo_banner> <carpeta_salida> [lado|mesa|tres carta1 carta2 ...]
+//   Sin variante: perfil + banner clásico. Con variante "lado", "mesa" o "tres" y fotos reales de cartas: solo los banners con cartas.
 const {chromium} = require('playwright');
 const fs = require('fs');
 const path = require('path');
@@ -85,6 +85,15 @@ const bannerMesa = (c, bg, cs) => `<div class="bg" style="background-image:url('
 </div>
 ${carta(cs[0], 1470, 565, 320, -9)}${carta(cs[1], 1610, 540, 360, 0)}${carta(cs[2], 1760, 565, 320, 9)}`;
 
+// "tres": como "lado" pero todo dentro de la zona del móvil (x 507-2053): dos cartas a la izquierda, una a la derecha.
+const bannerTres = (c, bg, cs) => `<div class="bg" style="background-image:url('${bg}')"></div>
+${carta(cs[0], 545, 575, 320, -9)}${carta(cs[1], 680, 555, 340, 4)}
+<div class="papel" style="left:1300px;top:718px;translate:-50% -50%;transform:rotate(-1.5deg);padding:16px 48px 22px;text-align:center">
+ <div class="crayon" style="font-size:${c.l2 ? 104 : 124}px">${c.l1}${c.l2 ? ` <span class="mano" style="font-size:74px;filter:none">${c.l2}</span>` : ''}<br><span style="color:${C.verdeOscuro}">${c.l3}</span></div>
+ <div class="mano" style="font-size:46px;margin-top:2px;line-height:1.05">${c.lema2}</div>
+</div>
+${carta(cs[2], 1720, 555, 345, 7)}`;
+
 (async () => {
 	const br = await chromium.launch();
 	const p = await br.newPage();
@@ -99,7 +108,7 @@ ${carta(cs[0], 1470, 565, 320, -9)}${carta(cs[1], 1610, 540, 360, 0)}${carta(cs[
 	if (variante) {
 		const cs = cartas.map(b64);
 		for (const [lang, c] of Object.entries(CANALES))
-			await shot(variante === 'lado' ? bannerLado(c, bb, cs) : bannerMesa(c, bb, cs), 2560, 1440, `banner-${variante}-${lang}.png`);
+			await shot(({lado: bannerLado, mesa: bannerMesa, tres: bannerTres})[variante](c, bb, cs), 2560, 1440, `banner-${variante}-${lang}.png`);
 		return await br.close();
 	}
 	for (const [lang, c] of Object.entries(CANALES)) {
