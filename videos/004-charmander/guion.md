@@ -2,36 +2,37 @@
 
 > Estado: pendiente de aprobación · Escrito el 2026-12-18 · Primer vídeo con el **formato del ranking** (BIBLIA §4)
 > Tipo de cambio usado: **1 € ≈ 1,12 $** (Trading Economics, 15-10-2026: 1,1218, el último dato con fecha que se pudo consultar). Con este cambio, 1.545.000 $ ≈ 1.380.000 €: el título "1,4 millones€" sigue valiendo.
-> Duración estimada: ES ~9:40 (1.706 palabras; Mario fue a ~177 palabras/min en el audio real de #003) · EN ~9:20 (1.514 palabras)
+> Duración estimada: ES ~9:40 (1.719 palabras; Mario fue a ~177 palabras/min en el audio real de #003) · EN ~9:45 (1.531 palabras; Dan ~157 palabras/min)
 > **Promesa (P1, elegida por Vicente):** "Charmander: una foto de 1999 vendida por 1,4 millones€ · Nº 004" + miniatura mixta (Charmander realista y el ranking difuminado, con "¿CUÁL ES?").
 > Precios: ficha (130point, Alt y PSA, capturas de Vicente del 18-12-2026; pokemontcg.io para Cardmarket). Rótulo de fecha: "Precios a 18 de diciembre de 2026".
 
 **Conversiones (1 € ≈ 1,12 $):** 3 $ ≈ 2,7 € · 20-45 $ ≈ 18-40 € · 48 $ ≈ 43 € · 85 $ ≈ 76 € · 327 $ ≈ 292 € · 520-660 $ ≈ 465-590 € · 542-645 $ ≈ 484-576 € · 662 $ ≈ 591 € · 2.372 $ ≈ 2.100 € · 3.480 $ ≈ 3.100 € · 4.148 $ ≈ 3.700 € · 4.845 $ ≈ 4.300 € · 5.255 $ ≈ 4.700 € · 6.100 $ ≈ 5.400 € · 6.500 $ ≈ 5.800 € · 6.794 $ ≈ 6.100 € · 7.632 $ ≈ 6.800 € · 11.700 $ ≈ 10.400 € · 22.200 $ ≈ 19.800 € · 22.500 $ ≈ 20.100 € · 36.000 $ ≈ 32.100 € · 78.000 $ ≈ 69.600 € · 79.300 $ ≈ 70.800 € · 84.000 $ ≈ 75.000 € · 96.000 $ ≈ 85.700 € · 190.130 $ ≈ 170.000 € · 216.000 $ ≈ 193.000 € · 640.500 $ ≈ 572.000 € · 1.545.000 $ ≈ 1.380.000 € · 2.570.000 $ ≈ 2.300.000 €.
-Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33 € (promo 044 sin sello), 48 € (151 IR sin graduar), 224 € (Legendary Collection reverse sin graduar).
+**Precios sin graduar en ES:** conversión del precio de TCGplayer (15-10-2026), no Cardmarket: los datos de Cardmarket de pokemontcg.io son de noviembre de 2025 a febrero de 2026 (antes de la subida de las LC reverse) y no casaban con los de EN (revisor, punto 8). 327 $ ≈ 292 € · 48 $ ≈ 43 € · 70 $ ≈ 62 € · 85 $ ≈ 76 € · 662 $ ≈ 591 €.
+**Criterio del ranking (revisor, punto 1):** cada carta va en la tabla con **su venta más alta** (no con el precio de hoy); la voz cuenta después cómo está ahora.
 
 ---
 
 ## 1 · Siete cartas y una foto (0:00–0:25)
 
 ### 1.1 · La tabla tapada
-- **Visual:** `GRAFICO` (ranking): la tabla de 7 filas, color fuego, con fotos y precios difuminados. Las barras crecen de abajo arriba; la del nº 1 se sale del marco. Un destello en la fila 7, que se ve un instante ("≈500€").
+- **Visual:** `GRAFICO` (ranking): la tabla de 7 filas, color fuego, con fotos y precios difuminados. Las barras crecen de abajo arriba; la del nº 1 se sale del marco. Un destello en la fila 7, que se ve un instante ("≈576€" / "$645").
 - **Cámara:** recorrido lento de abajo arriba; se para en la fila 1, tapada.
-- **Rótulo:** ES "Las 7 cartas más caras de Charmander" / EN "Charmander's 7 most expensive cards"
+- **Rótulo:** ES "Las 7 ventas más altas de cartas de Charmander" / EN "Charmander's 7 highest-selling cards" (título de la tabla: ES "Su venta más alta" / EN "Highest sale")
 - **Sonido:** música de tensión suave; `sfx/crayon.mp3` al dibujarse cada barra.
 
-**ES:** Estas son las siete cartas más caras de Charmander. La séptima ronda los quinientos euros. La primera nunca salió de un sobre. Es una foto: una foto que alguien hizo con una consola en mil novecientos noventa y nueve… y que en noviembre de dos mil veintiséis se vendió por más de un millón de euros.
+**ES:** Estas son las siete cartas de Charmander que más caro se han vendido. La séptima, por casi seiscientos euros. La primera nunca salió de un sobre. Es una foto: una foto que alguien hizo con una consola en mil novecientos noventa y nueve… y que en noviembre de dos mil veintiséis se vendió por más de un millón de euros.
 
-**EN:** These are Charmander's seven most expensive cards. Number seven goes for around six hundred dollars. Number one never came out of a pack. It's a photo: a photo someone took on a game console in 1999… and in November 2026, it sold for over one and a half million dollars.
+**EN:** These are the seven Charmander cards that have sold for the most. Number seven, for about six hundred fifty dollars. Number one never came out of a pack. It's a photo: a photo someone took on a game console in 1999… and in November 2026, it sold for over one and a half million dollars.
 
 ### 1.2 · El mapa
 - **Visual:** `CLIP` (C3, opcional): en la oscuridad se enciende la llama de la cola de Charmander, que ilumina su cara. Si no se genera, `ILU`: ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` (llama bajo la lluvia).
 - **Cámara:** plano fijo; la llama ilumina poco a poco.
-- **Rótulo:** ES "Precios a 18 de diciembre de 2026" / EN "Prices as of December 18, 2026"
+- **Rótulo:** ES "Ventas consultadas el 18-12-2026" / EN "Sales checked Dec. 18, 2026"
 - **Sonido:** chispazo de la llama; la tensión sube y se corta.
 
-**ES:** Vamos de la séptima a la primera. Por el camino verás una carta que regalaban dentro de una caja, otra que se multiplicó casi por diez en seis meses y luego se desplomó… y alguna que quizá tengas en casa. La foto, al final, con su historia entera.
+**ES:** Vamos de la séptima a la primera: una carta que regalaban, otra que se multiplicó casi por diez y luego se desplomó… y alguna que quizá tengas en casa.
 
-**EN:** We're counting down from seven to one. Along the way: a card they used to give away inside a box, one that went up almost tenfold in six months and then crashed… and a few you might have at home. The photo comes last, with the whole story.
+**EN:** We're counting down from seven to one: a card they used to give away, one that went up almost tenfold and then crashed… and a few you might have at home.
 
 ---
 
@@ -50,12 +51,12 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 ### 2.2 · Qué es un diez
 - **Visual:** `GRAFICO`: una funda de crayón que se cierra sobre la carta y una etiqueta con un "10". Rótulo de precios al lado.
 - **Cámara:** la funda baja y se cierra; zoom al "10".
-- **Rótulo:** ES "Sin graduar ≈93€ · PSA 10 ≈484-576€" → "PSA 10 = carta perfecta" / EN "Raw ~$327 · PSA 10 $542-$645" → "PSA 10 = a perfect card"
+- **Rótulo:** ES "Sin graduar ≈292€ · PSA 10 ≈484-576€" → "PSA 10 = ni un fallo" / EN "Raw ~$327 · PSA 10 $542-$645" → "PSA 10 = not a single flaw"
 - **Sonido:** clic de la funda; `sfx/crayon.mp3`.
 
-**ES:** Sin graduar, ronda los noventa y tres euros. Con un diez de pe ese a, entre unos cuatrocientos ochenta y unos quinientos ochenta. Pe ese a es la empresa que revisa el estado de una carta y le pone nota del uno al diez: el diez es una carta perfecta. Y aun así, esta es la más barata de la lista.
+**ES:** Sin graduar, ronda los doscientos noventa euros. Con un diez de pe ese a, entre unos cuatrocientos ochenta y unos quinientos ochenta. Pe ese a es una empresa que mete la carta en una funda sellada y le pone nota, del uno al diez. Un diez quiere decir que no le encuentran ni un fallo. Y aun así, esta es la más barata de la lista.
 
-**EN:** Ungraded, it goes for about three hundred twenty-seven dollars. As a PSA 10, somewhere between five hundred forty and six hundred forty-five. PSA is the company that checks a card's condition and grades it from one to ten: a ten is a perfect card. And still, this is the cheapest one on the list.
+**EN:** Ungraded, it goes for about three hundred twenty-seven dollars. As a PSA 10, somewhere between five hundred forty and six hundred forty-five. PSA seals the card in a plastic slab and grades it from one to ten. A ten means they couldn't find a single flaw. And still, this is the cheapest one on the list.
 
 ---
 
@@ -64,12 +65,12 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 ### 3.1 · El texto de la carta
 - **Visual:** `GRAFICO` (ranking): se desvela la fila 6. Después, `CARTA`: Charmander #46 1ª edición, Set Base (foto real de una venta PSA 10 de 130point; ⚠️ **comprobar el sello "Edition 1"**), con giro 3D; zoom al texto de abajo.
 - **Cámara:** de la tabla a la carta; recorrido lento por el texto.
-- **Rótulo:** ES "Nº 6 · Set Base 1ª edición (1999)" → "«Si le cae la lluvia, sale vapor de la punta de su cola»" / EN "No. 6 · Base Set 1st Edition (1999)" → "“If it gets caught in the rain, steam is said to spout from the tip of its tail”"
+- **Rótulo:** ES "Nº 6 · Set Base 1ª edición (1999)" → "«Dicen que cuando llueve sale vapor de la punta de su cola»" / EN "No. 6 · Base Set 1st Edition (1999)" → "“If it gets caught in the rain, steam is said to spout from the tip of its tail”"
 - **Sonido:** lluvia suave de fondo; `sfx/pagina.mp3`.
 
-**ES:** Número seis: el Charmander del primer set de cartas, de mil novecientos noventa y nueve. Lee el texto de abajo. Dice que prefiere los sitios calientes, y que si le cae la lluvia, sale vapor de la punta de su cola. Acuérdate de la lluvia: vuelve más adelante.
+**ES:** Número seis: el Charmander del Set Base, el primer set que salió fuera de Japón, en mil novecientos noventa y nueve. Lee el texto de abajo. Dice que prefiere los sitios calientes, y que cuando llueve, sale vapor de la punta de su cola. Acuérdate de la lluvia: vuelve más adelante.
 
-**EN:** Number six: Charmander from the very first set, back in 1999. Read the text at the bottom. It says he obviously prefers hot places, and that if he gets caught in the rain, steam is said to spout from the tip of his tail. Remember the rain. It comes back later.
+**EN:** Number six: Charmander from Base Set, the first set released outside Japan, back in 1999. Read the text at the bottom. It says he obviously prefers hot places, and that if he gets caught in the rain, steam is said to spout from the tip of his tail. Remember the rain. It comes back later.
 
 ### 3.2 · Un sello diminuto
 - **Visual:** `CARTA`: zoom al sello "Edition 1" bajo la ilustración, a la izquierda. Al lado, la misma carta sin sello (ilimitada, `cartas/base1-46-ilimitada.png`, de PriceCharting; ⚠️ comprobar que **no** lleva sello).
@@ -77,33 +78,33 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 - **Rótulo:** ES "1ª edición = primera tirada" → "Sin sello: <3€ · Con sello, PSA 10: ≈4.700€ (feb.) · ≈3.700-4.300€ (oct. 2026)" / EN "1st Edition = first print run" → "No stamp: ~$3 · Stamped, PSA 10: $5,255 (Feb.) · $4,148-$4,845 (Oct. 2026)"
 - **Sonido:** `sfx/crayon.mp3`.
 
-**ES:** Y lleva este sello: primera edición, la primera tirada. Sin el sello, la misma carta se encuentra por menos de tres euros. Con el sello y un diez de pe ese a, en febrero de dos mil veintiséis se pagaron unos cuatro mil setecientos euros. En octubre, las últimas se vendieron entre unos tres mil setecientos y cuatro mil trescientos. Mismo dibujo, mismo texto. La diferencia la pone un sello diminuto.
+**ES:** Y lleva este sello: primera edición, la primera tirada. Sin el sello, la misma carta se encuentra por menos de tres euros. Con el sello y un diez de pe ese a, en febrero de dos mil veintiséis se pagaron unos cuatro mil setecientos euros. En octubre, las últimas se vendieron entre unos tres mil setecientos y cuatro mil trescientos. Mismo dibujo, mismo texto. La diferencia la ponen un sello diminuto… y un diez perfecto.
 
-**EN:** And it has this stamp: First Edition, the first print run. Without the stamp, the same card goes for about three dollars. With the stamp and a PSA 10, someone paid five thousand two hundred fifty-five dollars in February 2026. In October, the latest ones sold for between four thousand one hundred and four thousand eight hundred. Same art, same text. The difference is one tiny stamp.
+**EN:** And it has this stamp: First Edition, the first print run. Without the stamp, the same card goes for about three dollars. With the stamp and a PSA 10, someone paid five thousand two hundred fifty-five dollars in February 2026. In October, the latest ones sold for between four thousand one hundred and four thousand eight hundred. Same art, same text. The difference is one tiny stamp… and a perfect ten.
 
 ---
 
 ## 4 · Nº 5 · La que venía de regalo (1:45–2:35)
 
 ### 4.1 · Dentro de la caja
-- **Visual:** `GRAFICO` (ranking): se desvela la fila 5. Después, `ILU`: una caja de cartas naranja abierta sobre una mesa de madera, con una carta asomando, luz cálida de lámpara (sin logos ni manos). Después, `CARTA`: promo 044 con el sello de Pokémon Center (foto real de 130point; ⚠️ comprobar que se ve el sello).
+- **Visual:** `GRAFICO` (ranking): se desvela la fila 5. Después, `ILU`: una caja de cartas naranja abierta sobre una mesa de madera, con cartas de canto o boca abajo (reverso liso, sin logo; **ninguna cara de carta visible**), luz cálida de lámpara (sin logos ni manos). Después, `CARTA`: promo 044 con el sello de Pokémon Center (foto real de 130point; ⚠️ comprobar que se ve el sello).
 - **Cámara:** zoom lento a la caja; corte a la carta y acercamiento al sello.
 - **Rótulo:** ES "Nº 5 · Promo 044 · Llamas Obsidianas (2023) · sello Pokémon Center" / EN "No. 5 · Promo 044 · Obsidian Flames (2023) · Pokémon Center stamp"
 - **Sonido:** cartón que se abre; `sfx/shimmer.mp3`.
 
-**ES:** Número cinco. Y esta, en realidad, no la compró nadie. En dos mil veintitrés venía de regalo dentro de una Caja de Entrenador Élite de Llamas Obsidianas… pero solo en la versión de la tienda oficial, el Pokémon Center. Por eso lleva este sello.
+**ES:** Número cinco. Y esta, en realidad, no se vendía sola: en dos mil veintitrés venía de regalo dentro de una Caja de Entrenador Élite de Llamas Obsidianas… pero solo en la versión de la tienda oficial, el Pokémon Center. Por eso lleva este sello.
 
-**EN:** Number five. And technically, nobody bought this one. In 2023, it came free inside an Obsidian Flames Elite Trainer Box… but only in the version sold by the official store, the Pokémon Center. That's why it has this stamp.
+**EN:** Number five. And technically, this one was never sold on its own: in 2023, it came free inside an Obsidian Flames Elite Trainer Box… but only in the version sold by the official store, the Pokémon Center. That's why it has this stamp.
 
 ### 4.2 · Un regalo de cinco mil euros
-- **Visual:** `GRAFICO`: dos cartas juntas, sin sello y con sello, con sus precios; debajo, ocho puntos de ventas casi a la misma altura (jun.-sept. 2026).
+- **Visual:** `GRAFICO`: dos cartas juntas, sin sello y con sello, con sus precios sin graduar; después, la sellada en su funda PSA 10; debajo, ocho puntos de ventas casi a la misma altura (jun.-sept. 2026).
 - **Cámara:** recorrido de la carta sin sello a la sellada; los puntos aparecen uno a uno.
-- **Rótulo:** ES "Sin sello ≈33€ · Con sello, PSA 10: ≈5.400-5.800€ (8 ventas, jun.-sept. 2026)" / EN "No stamp ~$48 · Stamped, PSA 10: $6,100-$6,500 (8 sales, Jun.-Sept. 2026)"
+- **Rótulo:** ES "Sin sello ≈43€ · Con sello ≈62€ · Con sello y PSA 10: ≈5.400-5.800€ (8 ventas, jun.-sept. 2026)" / EN "No stamp ~$48 · Stamped ~$70 · Stamped, PSA 10: $6,100-$6,500 (8 sales, Jun.-Sept. 2026)"
 - **Sonido:** `sfx/balanza.mp3`.
 
-**ES:** Sin el sello, la misma carta vale unos treinta y tres euros. Con el sello y un diez de pe ese a, entre junio y septiembre de dos mil veintiséis se vendieron ocho copias, todas entre unos cinco mil cuatrocientos y cinco mil ochocientos euros. Y no es una venta suelta: siempre se paga más o menos lo mismo. No está mal, para un regalo.
+**ES:** Sin el sello, la misma carta vale unos cuarenta y tres euros. Con el sello, sin graduar, unos sesenta. Y con un diez de pe ese a, entre junio y septiembre de dos mil veintiséis se vendieron ocho copias, todas entre unos cinco mil cuatrocientos y cinco mil ochocientos euros. Y no fue una venta suelta: en esos meses se pagó casi siempre lo mismo. Bastante, para algo que venía de regalo.
 
-**EN:** Without the stamp, the same card is worth about forty-eight dollars. With the stamp and a PSA 10, eight copies sold between June and September 2026, every one of them between six thousand one hundred and six thousand five hundred dollars. And it's not a one-off: the price barely moves. Not bad for a freebie.
+**EN:** Without the stamp, the same card is worth about forty-eight dollars. With the stamp, ungraded, about seventy. And as a PSA 10, eight copies sold between June and September 2026, every one of them between six thousand one hundred and six thousand five hundred dollars. And it wasn't a one-off: over those months, the price barely moved. Pretty good for something that came free.
 
 ### 4.3 · Un canal que se construye
 - **Visual:** `GRAFICO` (ranking): la tabla con las filas 7, 6 y 5 desveladas y el resto difuminado.
@@ -132,7 +133,7 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 ### 5.2 · Lo que sube deprisa
 - **Visual:** `GRAFICO`: línea de precio con la foto de la carta al lado, en rojo de principio a fin: 20-07 → septiembre → 25-10 → 29-10-2026.
 - **Cámara:** la línea se dibuja; pausa en el último punto.
-- **Rótulo:** ES "Julio ≈6.800€ → septiembre ≈3.100€ → octubre ≈2.100€ (2026)" → "No es un consejo de inversión" / EN "July $7,632 → September $3,500 → October $2,372 (2026)" → "Not investment advice"
+- **Rótulo:** ES "Julio ≈6.800€ → septiembre ≈3.100€ → 25 oct. ≈2.700€ → 29 oct. ≈2.100€ (2026)" → "No es un consejo de inversión" / EN "July $7,632 → September $3,500 → Oct. 25 $2,979 → Oct. 29 $2,372 (2026)" → "Not investment advice"
 - **Sonido:** nota descendente; `sfx/balanza.mp3`.
 
 **ES:** En julio de dos mil veintiséis, en la casa de subastas Goldin, alguien pagó por ella unos seis mil ochocientos euros, después de sesenta y tres pujas. En septiembre, otra igual se vendió por unos tres mil cien. Y a finales de octubre, por unos dos mil cien. Un sesenta y nueve por ciento menos en tres meses. Por eso, una cosa clara antes de seguir: aquí no te digo qué comprar. Esto no es un consejo de inversión. Estas cartas suben y bajan, y a veces muy deprisa.
@@ -144,12 +145,12 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 ## 6 · Las que puedes tener en casa (3:20–4:25)
 
 ### 6.1 · La del dibujo entero
-- **Visual:** `ILU`: un cajón de madera entreabierto con cartas y fundas dentro, luz de tarde por una ventana (sin manos). Después, `CARTA`: Charmander 168/165, ilustración rara de 151 (`cartas/sv3pt5-168.png`, pokemontcg.io), con giro 3D; zoom al número.
+- **Visual:** `ILU`: un cajón de madera entreabierto con fundas y cartas boca abajo o de canto (**ninguna cara de carta visible**), luz de tarde por una ventana (sin manos). Después, `CARTA`: Charmander 168/165, ilustración rara de 151 (`cartas/sv3pt5-168.png`, pokemontcg.io), con giro 3D; zoom al número.
 - **Cámara:** zoom al cajón; corte a la carta y recorrido hasta "168/165".
-- **Rótulo:** ES "151 (2023) · 168/165 · Ilustración: miki kudo · sin graduar ≈48€" / EN "151 (2023) · 168/165 · Art: miki kudo · raw ~$85"
+- **Rótulo:** ES "151 (2023) · 168/165 · Ilustración: miki kudo · sin graduar ≈76€" / EN "151 (2023) · 168/165 · Art: miki kudo · raw ~$85"
 - **Sonido:** cajón que se abre; `sfx/shimmer.mp3`.
 
-**ES:** Ahora, las que sí podrías tener en un cajón. La primera es de dos mil veintitrés, de la expansión 151: Charmander en una de las llamadas ilustraciones raras, dibujada por miki kudo. La reconoces por el número, ciento sesenta y ocho de ciento sesenta y cinco, y porque el dibujo ocupa toda la carta. Sin graduar, unos cuarenta y ocho euros.
+**ES:** Ahora, las que sí podrías tener en un cajón. La primera es de dos mil veintitrés, de la expansión 151: Charmander en una de las llamadas ilustraciones raras, dibujada por miki kudo. La reconoces por el número, ciento sesenta y ocho de ciento sesenta y cinco, y porque el dibujo ocupa toda la carta. Sin graduar, unos setenta y seis euros.
 
 **EN:** Now, the ones you might actually have in a drawer. First, from 2023, the 151 set: Charmander as an Illustration Rare, drawn by miki kudo. You'll know it by the number, one sixty-eight out of one sixty-five, and because the art covers the whole card. Ungraded, about eighty-five dollars.
 
@@ -159,17 +160,17 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 - **Rótulo:** ES "PSA 10: ≈465-590€ · 9.039 copias con un 10 (casi 1 de cada 4)" / EN "PSA 10: $520-$660 · 9,039 copies graded 10 (almost 1 in 4)"
 - **Sonido:** `sfx/crayon.mp3` rápido.
 
-**ES:** Con un diez de pe ese a, entre unos cuatrocientos sesenta y cinco y quinientos noventa euros. Pero ojo con este dato: pe ese a ya le ha puesto un diez a más de nueve mil copias. Casi una de cada cuatro de las que le mandan. Con tantas perfectas, nunca va a ser tan escasa como las antiguas.
+**ES:** Con un diez de pe ese a, entre unos cuatrocientos sesenta y cinco y quinientos noventa euros. Pero ojo con este dato: pe ese a ya le ha puesto un diez a más de nueve mil copias. Casi una de cada cuatro de las que le mandan. Con tantas perfectas, es difícil que llegue a ser tan escasa como las antiguas.
 
-**EN:** As a PSA 10, between five hundred twenty and six hundred sixty dollars. But watch this number: PSA has already given a ten to more than nine thousand copies. Almost one in every four sent in. With that many perfect ones, it'll never be as scarce as the old cards.
+**EN:** As a PSA 10, between five hundred twenty and six hundred sixty dollars. But watch this number: PSA has already given a ten to more than nine thousand copies. Almost one in every four sent in. With that many perfect ones, it's hard to see it ever getting as scarce as the old cards.
 
 ### 6.3 · Fuegos artificiales
 - **Visual:** `CARTA`: Charmander #70 reverse holo de Legendary Collection (foto real de Fanatics/130point; ⚠️ la imagen de pokemontcg.io es la versión normal), con brillo animado sobre el borde, no sobre el dibujo.
 - **Cámara:** giro 3D lento que hace brillar el fondo de la carta.
-- **Rótulo:** ES "Legendary Collection (2002) · reverse holo · sin graduar ≈224€" / EN "Legendary Collection (2002) · reverse holo · raw ~$662"
+- **Rótulo:** ES "Legendary Collection (2002) · reverse holo · sin graduar ≈591€" / EN "Legendary Collection (2002) · reverse holo · raw ~$662"
 - **Sonido:** `sfx/shimmer.mp3` largo.
 
-**ES:** La segunda es más antigua: un Charmander de dos mil dos, de la expansión Legendary Collection. Tiene un brillo especial por toda la carta menos el dibujo, y los coleccionistas lo llaman fuegos artificiales. Sin graduar, ronda los doscientos veinticuatro euros. Si el dibujo te suena, es normal: es el mismo de la número seis. Y guárdala en la memoria, porque con un diez es la número dos de esta lista.
+**ES:** La segunda es más antigua: un Charmander de dos mil dos, de la expansión Legendary Collection. Tiene un brillo especial por toda la carta menos el dibujo, y los coleccionistas lo llaman fuegos artificiales. Sin graduar, ronda los quinientos noventa euros. Si el dibujo te suena, es normal: es el mismo de la número seis. Y guárdala en la memoria, porque con un diez es la número dos de esta lista.
 
 **EN:** The second one is older: a 2002 Charmander from Legendary Collection. It has a special shine across the whole card except the artwork, and collectors call it the fireworks pattern. Ungraded, it's around six hundred sixty-two dollars. If the art looks familiar, that's because it's the same one as number six. And keep it in mind, because graded a ten, it's number two on this list.
 
@@ -179,16 +180,16 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 - **Rótulo:** ES "Antes de emocionarte: busca el sello" / EN "Before you get excited: check the stamp"
 - **Sonido:** `sfx/crayon.mp3` en cada círculo.
 
-**ES:** Y un consejo de coleccionista, que no de inversión: antes de emocionarte, busca el sello. El de primera edición en las antiguas, el del Pokémon Center en la promo de Llamas Obsidianas. Sin sello, la misma carta vale una pequeña parte.
+**ES:** Y un consejo de coleccionista, que no de inversión: antes de emocionarte, busca el sello. El de primera edición en las del Set Base, el del Pokémon Center en la promo de Llamas Obsidianas. Sin sello, la misma carta vale una pequeña parte.
 
-**EN:** And a collector's tip, not an investment one: before you get excited, check the stamp. The First Edition stamp on the old cards, the Pokémon Center stamp on the Obsidian Flames promo. Without it, the same card is worth a fraction.
+**EN:** And a collector's tip, not an investment one: before you get excited, check the stamp. The First Edition stamp on Base Set cards, the Pokémon Center stamp on the Obsidian Flames promo. Without it, the same card is worth a fraction.
 
 ---
 
 ## 7 · Nº 3 · Cartas con chicle (4:25–5:10)
 
 ### 7.1 · Cartón azul
-- **Visual:** `GRAFICO` (ranking): se desvela la fila 3. Después, `ILU`: un montón de paquetitos de chicle de colores con cartas asomando, sobre el mostrador de una tienda japonesa de los 90 (sin personas, sin marcas legibles). Después, `CARTA`: Charmander Topsun Blue Back en PSA 10 (foto real de 130point), por delante y por detrás.
+- **Visual:** `GRAFICO` (ranking): se desvela la fila 3. Después, `ILU`: un montón de paquetitos de chicle de colores, cerrados (**ninguna cara de carta visible**), sobre el mostrador de una tienda japonesa de los 90 (sin personas, sin marcas legibles). Después, `CARTA`: Charmander Topsun Blue Back en PSA 10 (foto real de 130point), por delante y por detrás.
 - **Cámara:** zoom a los paquetes; corte a la carta, que gira y enseña el reverso azul.
 - **Rótulo:** ES "Nº 3 · Topsun (Japón, 1997) · reverso azul" / EN "No. 3 · Topsun (Japan, 1997) · blue back"
 - **Sonido:** `sfx/whoosh.mp3`; papel de envoltorio.
@@ -212,9 +213,9 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 - **Cámara:** zoom lento a las dos filas tapadas.
 - **Sonido:** la música de tensión vuelve.
 
-**ES:** Y quedan dos. Una se multiplicó casi por diez en seis meses. La otra es la foto. Y para entender la primera, hay que hablar de lluvia.
+**ES:** Y quedan dos. Una se multiplicó casi por diez en seis meses. La otra es la foto. Y para entender la número dos, hay que hablar de lluvia.
 
-**EN:** Two left. One went up almost tenfold in six months. The other is the photo. And to understand the first, we need to talk about rain.
+**EN:** Two left. One went up almost tenfold in six months. The other is the photo. And to understand number two, we need to talk about rain.
 
 ---
 
@@ -251,7 +252,7 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 **EN:** And here's what makes it special. Out of roughly thirteen hundred copies PSA has graded, only about thirty-five got a ten. Very few survive in perfect shape.
 
 ### 8.4 · La subida
-- **Visual:** `GRAFICO`: línea de precio con la foto de la carta al lado, en verde: marzo → abril → junio → dos puntos juntos el 21-09-2026, en lo alto.
+- **Visual:** `GRAFICO`: línea de precio con la foto de la carta al lado: marzo → abril (verde), → junio, 29.400 $ (rojo) → dos puntos juntos el 21-09-2026, en lo alto (verde).
 - **Cámara:** la línea se dibuja deprisa; zoom a los dos puntos de septiembre.
 - **Rótulo:** ES "PSA 10: mar. ≈19.800€ → abr. ≈32.100€ → 21 sept. 2026: 2 × 216.000$ (≈193.000€)" / EN "PSA 10: Mar. $22,200 → Apr. $36,000 → Sept. 21, 2026: 2 × $216,000"
 - **Sonido:** música épica que entra; `sfx/martillo.mp3` en cada punto de septiembre.
@@ -290,9 +291,9 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 - **Rótulo:** ES "Nº 1 · Snap Charmander · Japón, 1999 · «Snap Best Photo Grand Prize»" / EN "No. 1 · Snap Charmander · Japan, 1999 · “Snap Best Photo Grand Prize”"
 - **Sonido:** `sfx/shimmer.mp3`; música épica suave.
 
-**ES:** Ese año hubo concursos de fotos del juego en Japón. A los ganadores les imprimieron su foto como una carta de verdad, con sus ataques y todo. Unas quince copias para cada uno, según la mayoría de las fuentes. Esta es una de ellas: el Charmander que alguien fotografió en ese juego. Pe ese a la registra como gran premio del concurso.
+**ES:** Ese año, en Japón, hubo un concurso de fotos del juego. A los ganadores les imprimieron su foto como una carta de verdad, con ataques, como cualquier otra. Unas quince copias para cada uno, aunque hay fuentes que dicen veinte. Esta es una de ellas: el Charmander que alguien fotografió en ese juego. Pe ese a la registra como gran premio del concurso.
 
-**EN:** That year, Japan held photo contests for the game. The winners got their photo printed as a real card, attacks and all. About fifteen copies each, according to most sources. This is one of them: the Charmander someone photographed in that game. PSA lists it as the contest's grand prize.
+**EN:** That year, Japan held a photo contest for the game. The winners got their photo printed as a real card, attacks and all. About fifteen copies each, though some sources say twenty. This is one of them: the Charmander someone photographed in that game. PSA lists it as the contest's grand prize.
 
 ### 9.3 · De setenta mil a medio millón
 - **Visual:** `GRAFICO`: línea de precio con la foto de la carta al lado, en verde: noviembre de 2023 (PSA 7) → agosto de 2026 (PSA 8).
@@ -310,12 +311,12 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 - **Rótulo:** ES "PSA 6 · Alt · 19 nov. 2026 · 58 pujas: 1.545.000$ (≈1.380.000€)" / EN "PSA 6 · Alt · Nov. 19, 2026 · 58 bids: $1,545,000"
 - **Sonido:** redoble que crece; `sfx/martillo.mp3` final; silencio de un segundo.
 
-**ES:** El diecinueve de noviembre, en la casa de subastas Alt, y después de cincuenta y ocho pujas, una copia con un seis de pe ese a se vendió por un millón quinientos cuarenta y cinco mil dólares. Unos un millón trescientos ochenta mil euros. Por una foto de un videojuego. Casi el doble que la foto de Bulbasaur de la que te hablé en su vídeo.
+**ES:** El diecinueve de noviembre, en la casa de subastas Alt, y después de cincuenta y ocho pujas, una copia con un seis de pe ese a se vendió por un millón quinientos cuarenta y cinco mil dólares. Más o menos, un millón trescientos ochenta mil euros. Por una foto de un videojuego. Casi el doble que la foto de Bulbasaur de la que te hablé en su vídeo.
 
 **EN:** On November 19, at the auction house Alt, after fifty-eight bids, a PSA 6 copy sold for one million five hundred forty-five thousand dollars. For a photo from a video game. Almost twice what that Bulbasaur photo I told you about in his video went for.
 
 ### 9.5 · Cinco mejores
-- **Visual:** `GRAFICO`: siete siluetas de funda PSA en fila; una con un "6" iluminada en dorado y cinco, a su derecha, con notas más altas, en gris.
+- **Visual:** `GRAFICO`: siete siluetas de funda PSA en fila: dos con un "6" (la vendida, en dorado; la otra, en gris) y cinco, a su derecha, con notas más altas, en gris.
 - **Cámara:** recorrido de la funda dorada a las cinco grises.
 - **Rótulo:** ES "Certificado PSA: 2 copias con un 6 · 5 con mejor nota" / EN "PSA cert: 2 copies graded 6 · 5 graded higher"
 - **Sonido:** música en suspenso; `sfx/crayon.mp3`.
@@ -349,34 +350,34 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 **EN:** So there's the full list. And if you look closely, almost every one follows the same rule: the prettiest card doesn't win. The one almost nobody got in perfect shape does… or the one almost nobody ever had.
 
 ### 10.2 · La pregunta
-- **Visual:** `ILU`: ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` (llama de Charmander bajo la lluvia).
-- **Cámara:** zoom muy lento hacia la llama.
-- **Rótulo:** ES "Próxima crónica: Nº 005 Charmeleon" / EN "Next chronicle: No. 005 Charmeleon"
-- **Sonido:** lluvia suave; `sfx/crayon.mp3` final.
+- **Visual:** `GRAFICO` (ranking): la tabla completa se aparta a la izquierda; a la derecha aparece una tabla nueva, vacía y difuminada, con la silueta de crayón de una carta y un "?" (sin carta real ni dibujo de Charmeleon).
+- **Cámara:** recorrido lateral de una tabla a la otra; se para en el "?".
+- **Rótulo:** ES "Siguiente: Nº 005 Charmeleon" / EN "Up next: No. 005 Charmeleon"
+- **Sonido:** chispazo de llama; `sfx/crayon.mp3` dibujando el "?"; la música se apaga.
 
-**ES:** Ahora te toca a ti: de estas siete, ¿cuál te llevarías a casa? Te leo en los comentarios. Y la próxima crónica es de Charmeleon, la evolución que casi nadie elige. ¿Tendrá alguna carta capaz de sorprendernos? Suscríbete y lo vemos juntos.
+**ES:** Ahora te toca a ti: de estas siete, ¿cuál te llevarías a casa? Te leo en los comentarios. Y la próxima crónica es de Charmeleon, la etapa que todos queríamos pasar rápido. ¿Tendrá alguna carta capaz de sorprendernos? Suscríbete y lo vemos juntos.
 
-**EN:** Your turn: of these seven, which one would you take home? I'll be reading the comments. And the next chronicle is Charmeleon, the middle child nobody picks. Does he have a card that can surprise us? Subscribe, and we'll find out together.
+**EN:** Your turn: of these seven, which one would you take home? I'll be reading the comments. And the next chronicle is Charmeleon, the stage everyone rushed through. Does he have a card that can surprise us? Subscribe, and we'll find out together.
 
 ---
 
 ## Mapa minuto a minuto
 | Minuto | Escenas | Razón para seguir | Promesa o bucle abierto |
 |---|---|---|---|
-| 0:00-0:25 | 1.1-1.2 | **Sorpresa:** una foto de consola vendida por más de un millón | Gancho + mapa. El "qué" de la promesa se cumple en el segundo 15 |
-| 0:25-1:00 | 2.1-2.2 | **Dato útil:** qué es una rara secreta y qué es un PSA 10; **giro:** "y aun así, la más barata" | Primera carta completa antes del minuto 1 |
-| 1:00-1:45 | 3.1-3.2 | **Historia + giro:** el texto de la lluvia; el sello vale ×1.700 | **Bucle:** "acuérdate de la lluvia" |
-| 1:45-2:25 | 4.1-4.2 | **Sorpresa:** una carta de regalo, ~5.600 € | — |
-| 2:25-2:35 | 4.3 | Petición sincera: el canal es nuevo | "Me gusta" y suscripción |
-| 2:35-3:20 | 5.1-5.2 | **Giro honesto:** −69 % en tres meses; no es un consejo de inversión | — |
-| 3:20-4:25 | 6.1-6.4 | **Dato útil:** las que puedes tener en casa y cómo reconocerlas; 9.000 dieces | **Bucle:** "esta, con un diez, es la nº 2" |
-| 4:25-5:10 | 7.1-7.3 | **Sorpresa:** cartas de chicle; precio al revés | **Bucle abierto (~4:55, 53 %):** "quedan dos… la otra es la foto" |
-| 5:10-6:45 | 8.1-8.5 | **Historia:** el Charmander abandonado bajo la lluvia (clip); 35 de 1.324; ×10 y −60 % | Cumple el bucle de la lluvia |
-| 6:45-7:50 | 9.1-9.3 | **Historia:** Pokémon Snap, el concurso, 15 copias; de 70.800 € a 572.000 € | Lleva a la cifra de la promesa |
-| 7:50-8:45 | 9.4-9.6 | **Sorpresa final:** 1,38 millones; **giro:** hay 5 copias mejores y Alt la valora en 170.000 € | **Cumple la promesa completa** |
-| 8:45-9:15 | 10.1-10.2 | **Pregunta abierta:** ¿cuál te llevarías?; Charmeleon | Necesidad nueva + suscripción |
+| 0:00-0:28 | 1.1-1.2 | **Sorpresa:** una foto de consola vendida por más de un millón | Gancho + mapa. El "qué" de la promesa se cumple en el segundo 15 |
+| 0:28-1:12 | 2.1-2.2 | **Dato útil:** qué es una rara secreta y qué es un PSA 10; **giro:** "y aun así, la más barata" | Primera carta completa hacia el 1:10 |
+| 1:12-2:00 | 3.1-3.2 | **Historia + giro:** el texto de la lluvia; el sello y el diez | **Bucle:** "acuérdate de la lluvia" |
+| 2:00-2:45 | 4.1-4.2 | **Sorpresa:** una carta de regalo, ~5.600 € | — |
+| 2:45-2:57 | 4.3 | Petición sincera: el canal es nuevo | "Me gusta" y suscripción |
+| 2:57-3:45 | 5.1-5.2 | **Giro honesto:** −69 % en tres meses; no es un consejo de inversión | — |
+| 3:45-4:55 | 6.1-6.4 | **Dato útil:** las que puedes tener en casa y cómo reconocerlas; 9.000 dieces | **Bucle:** "esta, con un diez, es la nº 2" |
+| 4:55-5:35 | 7.1-7.3 | **Sorpresa:** cartas de chicle; precio al revés | **Bucle abierto (~5:30, ~57 %):** "quedan dos… la otra es la foto" |
+| 5:35-7:15 | 8.1-8.5 | **Historia:** el Charmander abandonado bajo la lluvia (clip); 35 de 1.324; ×10 y −60 % | Cumple el bucle de la lluvia |
+| 7:15-8:15 | 9.1-9.3 | **Historia:** Pokémon Snap, el concurso, 15-20 copias; de 70.800 € a 572.000 € | Lleva a la cifra de la promesa |
+| 8:15-9:10 | 9.4-9.6 | **Sorpresa final:** 1,38 millones; **giro:** hay 5 copias mejores y Alt la valora en 170.000 € | **Cumple la promesa completa** |
+| 9:10-9:40 | 10.1-10.2 | **Pregunta abierta:** ¿cuál te llevarías?; Charmeleon | Necesidad nueva + suscripción |
 
-**Diferencia con #002 y #003:** formato de ranking (tabla del 7 al 1), gancho de "tabla tapada" (en #003 era una sorpresa narrada sobre una carta), bloque de asequibles a mitad del vídeo y cierre con la tabla completa y una pregunta de elegir carta (en #003 era el podio de la familia y "¿cuánto crees que pagaron?"). Capítulos con número de ranking. La petición de suscripción, la advertencia de inversión, la primera y la última frase están redactadas de nuevo.
+**Diferencia con #002 y #003:** formato de ranking (tabla del 7 al 1), gancho de "tabla tapada" (en #003 era una sorpresa narrada sobre una carta), bloque de asequibles a mitad del vídeo y cierre con la tabla completa, una tabla nueva vacía para Charmeleon y una pregunta de elegir carta (en #003 era el podio de la familia, la ilustración de la llama y "¿cuánto crees que pagaron?"). Capítulos con número de ranking. La petición de suscripción, la advertencia de inversión, la primera y la última frase están redactadas de nuevo.
 
 ## Resumen de producción
 
@@ -386,7 +387,7 @@ Precios de Cardmarket en euros directos (ES): 93 € (EX Dragon sin graduar), 33
 | 4.1 | Caja de cartas naranja abierta sobre una mesa, luz de lámpara | Nueva |
 | 6.1 | Cajón de madera entreabierto con cartas y fundas, luz de tarde | Nueva |
 | 7.1 | Paquetitos de chicle con cartas en un mostrador japonés de los 90 | Nueva |
-| 1.2 (si no hay clip C3) y 10.2 | Llama de Charmander bajo la lluvia | ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` |
+| 1.2 (solo si no hay clip C3) | Llama de Charmander bajo la lluvia | ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` |
 Total: **3 nuevas** (~4,5 créditos) + 1 reutilizada. Fondo de volcán: no hace falta (sale en el clip).
 
 **Clips realistas (MAGI-2):**

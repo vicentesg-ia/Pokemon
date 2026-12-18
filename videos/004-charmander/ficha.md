@@ -142,3 +142,9 @@ Duración estimada: **8,5-9,5 min**.
 
 ## Notas de Vicente al aprobar (18-12)
 - La PSA 7 y la PSA 8 "deberían" valer más que la PSA 6 de 1,5 millones, pero nadie lo sabe hasta que vuelvan a venderse. Frase para el guion: "En teoría, la copia de 640.500 dólares, mejor conservada, debería valer más. En la práctica, nadie lo sabe hasta que vuelva a subasta."
+
+## Añadidos al escribir el guion (18-12)
+- Texto de la carta del Set Base #46 y de la LC #70 (pokemontcg.io, `flavorText`): "Obviously prefers hot places. If it gets caught in the rain, steam is said to spout from the tip of its tail." Texto oficial en español de la Pokédex de Rojo/Azul (PokeAPI): "Prefiere los sitios calientes. Dicen que cuando llueve sale vapor de la punta de su cola."
+- La Snap Charmander tiene ataques como cualquier carta: ひっかく (Arañazo) 10 y ひのこ (Ascuas) 30, visibles en la foto de PSA (cert. 178180805, captura de Vicente).
+- Precios sin graduar en ES: se usa la conversión del precio de TCGplayer (15-10-2026). Los de Cardmarket de pokemontcg.io son de nov. 2025-feb. 2026 y no casaban con los de EN.
+- Tipo de cambio del guion: 1 € ≈ 1,12 $ (Trading Economics, 15-10-2026).
