@@ -89,9 +89,10 @@ const Nueve: React.FC<{raiz: string; textos: any; lang: Lang; reveal: number}> =
 	);
 };
 
-const Record: React.FC<{raiz: string; textos: any; lang: Lang; subasta: number; precioEn: number}> = ({raiz, textos, lang, subasta, precioEn}) => {
+const Record: React.FC<{raiz: string; textos: any; lang: Lang; subasta: number; precioEn: number; portada?: boolean}> = ({raiz, textos, lang, subasta, precioEn, portada}) => {
 	const valor = usePrecio(427000, precioEn - 30, 36);
-	const [p, nota] = textos.precio[lang];
+	// En la portada ES manda el euro (BIBLIA: miniaturas en ES siempre en euros)
+	const [p, nota] = portada && textos.portada ? textos.portada[lang] : textos.precio[lang];
 	const {visible} = useDibujo(precioEn - 30);
 	return (
 		<AbsoluteFill>
@@ -101,7 +102,7 @@ const Record: React.FC<{raiz: string; textos: any; lang: Lang; subasta: number; 
 				<Papelito inicio={subasta} giro={-1.5} style={{padding: '10px 30px 12px'}}><div style={{fontFamily: FUENTE_MANO, fontSize: 48, color: C.tinta}}>{textos.subasta[lang]}</div></Papelito>
 				{visible ? (
 					<Papelito inicio={precioEn - 30} giro={2.5}>
-						<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 112, color: C.rojo, lineHeight: 1, filter: 'url(#wax)'}}>{fmtPrecio(valor, lang, '$')}</div>
+						<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 112, color: C.rojo, lineHeight: 1, filter: 'url(#wax)'}}>{portada && textos.portada ? p : fmtPrecio(valor, lang, '$')}</div>
 						{nota ? <div style={{fontFamily: FUENTE_MANO, fontSize: 52, color: C.tinta}}>{nota}</div> : null}
 					</Papelito>
 				) : null}
@@ -126,7 +127,7 @@ const Final: React.FC<{textos: any; lang: Lang}> = ({textos, lang}) => {
 	);
 };
 
-export const ShortVertical: React.FC<{data: ShortData; lang: Lang}> = ({data, lang}) => {
+export const ShortVertical: React.FC<{data: ShortData; lang: Lang; portada?: boolean}> = ({data, lang, portada}) => {
 	const {fps, durationInFrames} = useVideoConfig();
 	const {raiz, textos} = data;
 	const {segs, caps, voz} = data[lang];
@@ -144,13 +145,13 @@ export const ShortVertical: React.FC<{data: ShortData; lang: Lang}> = ({data, la
 					<Sequence key={i} from={desde} durationInFrames={hasta - desde}>
 						{v === 'gancho' ? <Gancho raiz={raiz} textos={textos} lang={lang} dur={hasta - desde} /> : null}
 						{v === 'nueve' ? <Nueve raiz={raiz} textos={textos} lang={lang} reveal={momento(caps, s, /^(Nueve|Nine)/, fps, 0.7)} /> : null}
-						{v === 'record' ? <Record raiz={raiz} textos={textos} lang={lang} subasta={momento(caps, s, /Goldin/, fps, 0.2)} precioEn={momento(caps, s, /427/, fps, 0.7) + 14} /> : null}
+						{v === 'record' ? <Record raiz={raiz} textos={textos} lang={lang} subasta={momento(caps, s, /Goldin/, fps, 0.2)} precioEn={momento(caps, s, /427/, fps, 0.7) + 14} portada={portada} /> : null}
 						<Audio src={staticFile(`${raiz}/${s.src}`)} startFrom={fr(s.desde)} />
 					</Sequence>
 				);
 			})}
 			<Sequence from={vozF}><Final textos={textos} lang={lang} /></Sequence>
-			<Subtitulos caps={caps} />
+			{portada ? null : <Subtitulos caps={caps} />}
 			{/* Efectos */}
 			<Sequence from={fr(segs[2].inicio) + momento(caps, segs[2], /427/, fps, 0.7) - 20}><Audio src={staticFile(`${raiz}/sfx/contador.mp3`)} volume={0.3} /></Sequence>
 			<Sequence from={fr(segs[2].inicio) + momento(caps, segs[2], /427/, fps, 0.7) + 14}><Audio src={staticFile(`${raiz}/sfx/impacto.mp3`)} volume={0.45} /></Sequence>
