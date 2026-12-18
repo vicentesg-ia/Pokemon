@@ -37,11 +37,20 @@ Decidido por Vicente el 29-11-2026 (2 por semana) y cambiado en la reunión del 
 Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes libre) y dale las fechas a Vicente.
 
 ## Shorts (prueba de 4 semanas, desde el 19-12-2026)
-- Un Short vertical por semana en cada canal, sacado del vídeo largo (Remotion, 0 créditos; `herramientas/short.py` + composición `S<NNN>-<n>`). Siempre con "Vídeo relacionado" = el vídeo largo.
-- Hueco fijo: los días que dejó libres el segundo vídeo semanal. **EN miércoles 20:00 · ES jueves 23:00** (hora de España).
+- **2 Shorts por vídeo largo** en cada canal, entre un vídeo largo y el siguiente (decidido con Vicente el 18-12-2026). Remotion, 0 créditos: `herramientas/short.py` + composición `S<NNN>-<n>`. Siempre con "Vídeo relacionado" = el vídeo largo.
+- Qué cuenta cada uno, siempre con su propio gancho (nunca un trozo cortado sin más):
+  1. **Short 1:** la carta #1 o el récord del ranking.
+  2. **Short 2:** una carta asequible o una curiosidad ("¿la tienes en casa?", un error, una historia del anime).
+- Huecos fijos (hora de España):
+
+| Canal | Vídeo largo | Short 1 | Short 2 |
+|---|---|---|---|
+| 🇺🇸 EN | Domingo 20:00 | Miércoles 20:00 | Viernes 20:00 |
+| 🇪🇸 ES | Lunes 23:00 | Jueves 23:00 | Sábado 23:00 |
+
 - Primero, de prueba: Short 1 de Venusaur (promo nº 13), **sábado 19-12-2026: EN 20:00 y ES 23:00**.
-- Después: Short de Charmander el mié 23-12 (EN) y el jue 24-12 (ES), y así cada semana.
-- Revisar a mediados de enero de 2027: visualizaciones, suscriptores que trae cada Short y visitas al vídeo largo desde el Short. Si no aportan, se dejan.
+- Después, los 2 Shorts de Charmander: EN mié 23-12 y vie 25-12; ES jue 24-12 y sáb 26-12.
+- Revisar a mediados de enero de 2027: visualizaciones, suscriptores que trae cada Short y visitas al vídeo largo desde el Short. Si no aportan, se baja a 1 o se dejan.
 
 ## Pendiente para la revisión del 20-12-2026
 - ✅ **Reunión con Vicente (vie 18-12):** (1) **1 vídeo por semana** (EN domingo 20:00, ES lunes 23:00). (2) Formato ranking confirmado; **se sigue con Charmander** (004) el 20/21-12; 001-003 se quedan publicados y se pueden rehacer más adelante si el ranking funciona. (3) NFL: **el EN se queda el domingo a las 20:00** hasta tener datos de audiencia. Falta mirar en la revisión del 20-12 cómo han evolucionado #001-#003.
