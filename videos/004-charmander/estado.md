@@ -21,3 +21,4 @@
 
 ## Notas
 - PriceCharting tiene ahora un control anti-bots (Cloudflare): no se puede leer directamente. Los precios vienen de búsquedas web y de pokemontcg.io.
+- 18-12: saldo Higgsfield 1.363,6 créditos (plan Plus). ElevenLabs 17.372 créditos libres (se renueva el 22-12-2026). Estimación: Higgsfield ~105 (3 ilustraciones ~4,5 + 2-3 clips ~90 + miniaturas ~8); ElevenLabs ~10.700 (voz ES 9.249 + EN 8.575 caracteres con el 50 % de descuento ≈ 8.900, más 1 ambiental y 1 épica nuevas ≈ 1.800).
