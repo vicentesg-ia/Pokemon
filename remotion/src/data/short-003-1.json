@@ -1,0 +1,515 @@
+{
+ "raiz": "003-venusaur",
+ "fps": 30,
+ "final": 3.0,
+ "tramos": [
+  {
+   "escena": "1.1",
+   "visual": "gancho"
+  },
+  {
+   "escena": "8.3",
+   "desde": {
+    "es": 1.4,
+    "en": 1.65
+   },
+   "visual": "nueve"
+  },
+  {
+   "escena": "8.4",
+   "visual": "record"
+  }
+ ],
+ "textos": {
+  "titulo": {
+   "es": [
+    "¿392.000€",
+    "por esta carta?"
+   ],
+   "en": [
+    "$427,000",
+    "for this card?"
+   ]
+  },
+  "nueve": {
+   "es": [
+    "5.510+ certificadas",
+    "Solo 9 en PSA 10"
+   ],
+   "en": [
+    "5,510+ graded",
+    "Only 9 PSA 10s"
+   ]
+  },
+  "subasta": {
+   "es": "Goldin · 26 oct 2026 · 33 pujas",
+   "en": "Goldin · Oct 26, 2026 · 33 bids"
+  },
+  "precio": {
+   "es": [
+    "427.000$",
+    "≈ 392.000€"
+   ],
+   "en": [
+    "$427,000",
+    ""
+   ]
+  },
+  "etiqueta": {
+   "es": "Promo nº 13 · 2000 · Venusaur",
+   "en": "Promo No. 13 · 2000 · Venusaur"
+  },
+  "final": {
+   "es": [
+    "La historia completa:",
+    "Venusaur · Nº 003",
+    "en el canal"
+   ],
+   "en": [
+    "Full story:",
+    "Venusaur · No. 003",
+    "on the channel"
+   ]
+  }
+ },
+ "es": {
+  "segs": [
+   {
+    "src": "es/1.1.mp3",
+    "desde": 0.0,
+    "dur": 14.028,
+    "inicio": 0.0
+   },
+   {
+    "src": "es/8.3.mp3",
+    "desde": 1.4,
+    "dur": 10.878,
+    "inicio": 14.278
+   },
+   {
+    "src": "es/8.4.mp3",
+    "desde": 0.0,
+    "dur": 25.469,
+    "inicio": 25.405
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.05,
+    "b": 2.002,
+    "t": "Esta carta de Venusaur"
+   },
+   {
+    "a": 2.002,
+    "b": 3.599,
+    "t": "no salió en ningún"
+   },
+   {
+    "a": 3.599,
+    "b": 4.131,
+    "t": "sobre:"
+   },
+   {
+    "a": 4.181,
+    "b": 6.098,
+    "t": "nació en un videojuego"
+   },
+   {
+    "a": 6.098,
+    "b": 7.143,
+    "t": "de Game Boy."
+   },
+   {
+    "a": 7.193,
+    "b": 8.542,
+    "t": "Y en octubre de"
+   },
+   {
+    "a": 8.542,
+    "b": 8.992,
+    "t": "2026,"
+   },
+   {
+    "a": 8.992,
+    "b": 10.88,
+    "t": "una copia perfecta se"
+   },
+   {
+    "a": 10.88,
+    "b": 12.769,
+    "t": "subastó por 427.000$,"
+   },
+   {
+    "a": 12.769,
+    "b": 14.028,
+    "t": "unos 392.000€."
+   },
+   {
+    "a": 14.309,
+    "b": 15.591,
+    "t": "Según la casa de"
+   },
+   {
+    "a": 15.591,
+    "b": 16.312,
+    "t": "subastas,"
+   },
+   {
+    "a": 16.312,
+    "b": 18.074,
+    "t": "PSA ha certificado más"
+   },
+   {
+    "a": 18.074,
+    "b": 19.516,
+    "t": "de 5.510 copias de"
+   },
+   {
+    "a": 19.516,
+    "b": 20.397,
+    "t": "esta carta."
+   },
+   {
+    "a": 20.447,
+    "b": 22.314,
+    "t": "¿Cuántas tienen la nota"
+   },
+   {
+    "a": 22.314,
+    "b": 23.045,
+    "t": "perfecta?"
+   },
+   {
+    "a": 23.045,
+    "b": 23.532,
+    "t": "Nueve."
+   },
+   {
+    "a": 23.532,
+    "b": 24.912,
+    "t": "Solo nueve con un"
+   },
+   {
+    "a": 24.912,
+    "b": 25.155,
+    "t": "10."
+   },
+   {
+    "a": 25.456,
+    "b": 26.908,
+    "t": "El 26 de octubre"
+   },
+   {
+    "a": 26.908,
+    "b": 27.635,
+    "t": "de 2026,"
+   },
+   {
+    "a": 27.635,
+    "b": 29.178,
+    "t": "una de esas nueve"
+   },
+   {
+    "a": 29.178,
+    "b": 30.813,
+    "t": "salió a subasta en"
+   },
+   {
+    "a": 30.813,
+    "b": 31.448,
+    "t": "Goldin."
+   },
+   {
+    "a": 31.448,
+    "b": 32.266,
+    "t": "33 pujas."
+   },
+   {
+    "a": 32.316,
+    "b": 34.0,
+    "t": "El martillo cayó en"
+   },
+   {
+    "a": 34.0,
+    "b": 34.798,
+    "t": "350.000$,"
+   },
+   {
+    "a": 34.798,
+    "b": 36.039,
+    "t": "unos 321.000€."
+   },
+   {
+    "a": 36.089,
+    "b": 37.801,
+    "t": "Con la comisión del"
+   },
+   {
+    "a": 37.801,
+    "b": 38.703,
+    "t": "comprador,"
+   },
+   {
+    "a": 38.703,
+    "b": 40.055,
+    "t": "el total fue de"
+   },
+   {
+    "a": 40.055,
+    "b": 40.866,
+    "t": "427.000$."
+   },
+   {
+    "a": 40.866,
+    "b": 42.128,
+    "t": "Unos 392.000€."
+   },
+   {
+    "a": 42.178,
+    "b": 43.699,
+    "t": "Por una carta que"
+   },
+   {
+    "a": 43.699,
+    "b": 45.577,
+    "t": "nació en una pantalla"
+   },
+   {
+    "a": 45.577,
+    "b": 46.741,
+    "t": "de Game Boy y"
+   },
+   {
+    "a": 46.741,
+    "b": 48.44,
+    "t": "llegó al mundo real"
+   },
+   {
+    "a": 48.44,
+    "b": 49.246,
+    "t": "dentro de"
+   },
+   {
+    "a": 49.296,
+    "b": 50.875,
+    "t": "un libro de trucos."
+   }
+  ],
+  "voz": 50.875
+ },
+ "en": {
+  "segs": [
+   {
+    "src": "en/1.1.mp3",
+    "desde": 0.0,
+    "dur": 13.166,
+    "inicio": 0.0
+   },
+   {
+    "src": "en/8.3.mp3",
+    "desde": 1.65,
+    "dur": 11.751,
+    "inicio": 13.416
+   },
+   {
+    "src": "en/8.4.mp3",
+    "desde": 0.0,
+    "dur": 21.238,
+    "inicio": 25.417
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.05,
+    "b": 2.222,
+    "t": "This Venusaur card never"
+   },
+   {
+    "a": 2.222,
+    "b": 3.76,
+    "t": "came in a booster"
+   },
+   {
+    "a": 3.76,
+    "b": 4.213,
+    "t": "pack:"
+   },
+   {
+    "a": 4.263,
+    "b": 5.542,
+    "t": "it was born in"
+   },
+   {
+    "a": 5.542,
+    "b": 7.004,
+    "t": "a Game Boy video"
+   },
+   {
+    "a": 7.004,
+    "b": 7.461,
+    "t": "game."
+   },
+   {
+    "a": 7.511,
+    "b": 9.306,
+    "t": "And in October 2026,"
+   },
+   {
+    "a": 9.306,
+    "b": 11.012,
+    "t": "a perfect copy sold"
+   },
+   {
+    "a": 11.012,
+    "b": 13.166,
+    "t": "at auction for $427,000."
+   },
+   {
+    "a": 13.416,
+    "b": 13.764,
+    "t": "That's why this happens."
+   },
+   {
+    "a": 13.814,
+    "b": 15.897,
+    "t": "According to the auction"
+   },
+   {
+    "a": 15.897,
+    "b": 16.418,
+    "t": "house,"
+   },
+   {
+    "a": 16.418,
+    "b": 18.067,
+    "t": "PSA has graded more"
+   },
+   {
+    "a": 18.067,
+    "b": 19.804,
+    "t": "than 5,510 copies of"
+   },
+   {
+    "a": 19.804,
+    "b": 20.672,
+    "t": "this card."
+   },
+   {
+    "a": 20.722,
+    "b": 21.942,
+    "t": "How many got a"
+   },
+   {
+    "a": 21.942,
+    "b": 23.162,
+    "t": "perfect grade?"
+   },
+   {
+    "a": 23.162,
+    "b": 23.598,
+    "t": "Nine."
+   },
+   {
+    "a": 23.598,
+    "b": 25.167,
+    "t": "Just nine PSA 10s."
+   },
+   {
+    "a": 25.467,
+    "b": 26.675,
+    "t": "On October 26,"
+   },
+   {
+    "a": 26.675,
+    "b": 27.106,
+    "t": "2026,"
+   },
+   {
+    "a": 27.106,
+    "b": 28.572,
+    "t": "one of those nine"
+   },
+   {
+    "a": 28.572,
+    "b": 30.211,
+    "t": "went up for auction"
+   },
+   {
+    "a": 30.211,
+    "b": 31.074,
+    "t": "at Goldin."
+   },
+   {
+    "a": 31.074,
+    "b": 31.764,
+    "t": "33 bids."
+   },
+   {
+    "a": 31.814,
+    "b": 33.376,
+    "t": "The hammer fell at"
+   },
+   {
+    "a": 33.376,
+    "b": 34.157,
+    "t": "$350,000,"
+   },
+   {
+    "a": 34.157,
+    "b": 35.892,
+    "t": "and with the buyer's"
+   },
+   {
+    "a": 35.892,
+    "b": 36.587,
+    "t": "premium,"
+   },
+   {
+    "a": 36.587,
+    "b": 38.062,
+    "t": "the total came to"
+   },
+   {
+    "a": 38.062,
+    "b": 38.496,
+    "t": "$427,"
+   },
+   {
+    "a": 38.496,
+    "b": 38.843,
+    "t": "000."
+   },
+   {
+    "a": 38.893,
+    "b": 40.167,
+    "t": "For a card that"
+   },
+   {
+    "a": 40.167,
+    "b": 41.271,
+    "t": "was born on a"
+   },
+   {
+    "a": 41.271,
+    "b": 42.885,
+    "t": "Game Boy screen and"
+   },
+   {
+    "a": 42.885,
+    "b": 44.754,
+    "t": "reached the real world"
+   },
+   {
+    "a": 44.754,
+    "b": 45.434,
+    "t": "inside a"
+   },
+   {
+    "a": 45.484,
+    "b": 46.654,
+    "t": "strategy guide."
+   }
+  ],
+  "voz": 46.654
+ }
+}
