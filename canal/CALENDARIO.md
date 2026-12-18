@@ -37,4 +37,5 @@ Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes o mié
 
 ## Pendiente para la revisión del 20-12-2026
 - **Reunión con Vicente (vie 18 o sáb 19 por la tarde):** (1) ¿1 o 2 vídeos por semana? (2) Confirmar el formato del ranking y si se sigue con Charmander o se rehacen 001-003. Antes, mirar cómo han evolucionado #001-#003 durante la semana.
+- **Identidad del canal (pregunta de Vicente del 18-12):** con el giro a las cartas, ¿cambiar nombre, imágenes y descripciones? Propuesta de Claude: mantener los nombres y los identificadores, y cambiar lema, banner, descripción del canal y palabras clave para que digan "cartas". Llevar 2 propuestas de banner y de texto (se hacen con `herramientas/identidad-canal.js`, 0 créditos).
 - **NFL y el vídeo inglés del domingo:** el horario de las 20:00 en España (14:00 en la costa este) coincide con los partidos de la NFL de los domingos. Mirar en YouTube Studio del canal EN "Cuándo están conectados tus espectadores" y el rendimiento de los domingos. Si flojean, mover el EN del domingo al sábado, o a la mañana del domingo, hasta la Super Bowl (febrero). Propuesta de Vicente, 13-12-2026.
