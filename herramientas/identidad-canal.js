@@ -1,6 +1,6 @@
 // Identidad de los canales: foto de perfil (800×800) y banner (2560×1440), en ES y EN.
 // El texto se escribe con las fuentes de crayón de los vídeos (Cabin Sketch + Gochi Hand), incrustadas.
-// Uso: node herramientas/identidad-canal.js <fondo_perfil> <fondo_banner> <carpeta_salida> [lado|mesa|tres carta1 carta2 ...]
+// Uso: node herramientas/identidad-canal.js <fondo_perfil> <fondo_banner> <carpeta_salida> [perfil | lado|mesa|tres carta1 carta2 ...]
 //   Sin variante: perfil + banner clásico. Con variante "lado", "mesa" o "tres" y fotos reales de cartas: solo los banners con cartas.
 const {chromium} = require('playwright');
 const fs = require('fs');
@@ -59,6 +59,34 @@ const perfilMono = (c, bg) => `${fondoCirculo(bg)}
  <span class="crayon" style="font-size:380px">${c.mono[0]}</span><span class="crayon" style="font-size:380px;color:${C.verdeOscuro};margin-left:-10px">${c.mono[1]}</span>
 </div>`;
 
+// Perfil con cartas (18-12-2026). Cartas dibujadas en crayón, sin arte oficial: en 98 px una foto no se distinguiría.
+// "cartaGrande": las iniciales escritas sobre una carta inclinada. "abanico": el nombre y tres cartas (verde, azul, roja) en lugar de las huellas.
+const cartaDibujo = (x, y, w, giro, color, estrella = true) => `<g transform="translate(${x} ${y}) rotate(${giro})" filter="url(#rough)">
+ <rect x="${-w / 2 + 10}" y="${-w * 0.7 + 12}" width="${w}" height="${w * 1.4}" rx="${w * 0.07}" fill="rgba(0,0,0,.25)"/>
+ <rect x="${-w / 2}" y="${-w * 0.7}" width="${w}" height="${w * 1.4}" rx="${w * 0.07}" fill="#e9c94a" stroke="${C.tinta}" stroke-width="${w * 0.025}"/>
+ <rect x="${-w * 0.42}" y="${-w * 0.6}" width="${w * 0.84}" height="${w * 1.2}" rx="${w * 0.04}" fill="${color}" opacity=".92"/>
+ <rect x="${-w * 0.34}" y="${-w * 0.45}" width="${w * 0.68}" height="${w * 0.5}" fill="${C.papel}" opacity=".55"/>
+ ${estrella ? `<path d="M0 ${-w * 0.33} l${w * 0.05} ${w * 0.1} ${w * 0.11} 0 -${w * 0.09} ${w * 0.07} ${w * 0.04} ${w * 0.11} -${w * 0.11} -${w * 0.07} -${w * 0.11} ${w * 0.07} ${w * 0.04} -${w * 0.11} -${w * 0.09} -${w * 0.07} ${w * 0.11} 0z" fill="${C.papel}"/>` : ''}
+ <line x1="${-w * 0.3}" y1="${w * 0.2}" x2="${w * 0.3}" y2="${w * 0.2}" stroke="${C.papel}" stroke-width="${w * 0.04}" opacity=".7"/>
+ <line x1="${-w * 0.3}" y1="${w * 0.35}" x2="${w * 0.15}" y2="${w * 0.35}" stroke="${C.papel}" stroke-width="${w * 0.04}" opacity=".7"/>
+</g>`;
+const aro = `<circle cx="400" cy="400" r="372" fill="none" stroke="${C.verdeOscuro}" stroke-width="16" filter="url(#rough)" opacity=".9"/>
+ <circle cx="400" cy="400" r="350" fill="none" stroke="${C.rojo}" stroke-width="5" stroke-dasharray="26 12" filter="url(#rough)" opacity=".8"/>`;
+const perfilCartaGrande = (c, bg) => `<div class="bg" style="background-image:url('${bg}');background-size:230%"></div>
+<svg width="800" height="800" style="position:absolute;inset:0">${aro}
+ ${cartaDibujo(585, 440, 215, 14, C.verde)}</svg>
+<div style="position:absolute;left:85px;top:185px;transform:rotate(-6deg)">
+ <span class="crayon" style="font-size:300px">${c.mono[0]}</span><span class="crayon" style="font-size:300px;color:${C.verdeOscuro};margin-left:-8px">${c.mono[1]}</span>
+</div>`;
+const perfilAbanico = (c, bg) => `<div class="bg" style="background-image:url('${bg}');background-size:230%"></div>
+<svg width="800" height="800" style="position:absolute;inset:0">${aro}
+ ${cartaDibujo(350, 628, 96, -20, C.verde, false)}${cartaDibujo(450, 628, 96, 20, "#3f78b5", false)}${cartaDibujo(400, 608, 104, 0, C.rojo)}</svg>
+<div style="position:absolute;left:0;right:0;top:${c.l2 ? 135 : 165}px;display:flex;flex-direction:column;align-items:center;transform:rotate(-4deg)">
+ <div class="crayon" style="font-size:${c.l2 ? 130 : 160}px">${c.l1}</div>
+ ${c.l2 ? `<div class="mano" style="font-size:66px;line-height:1">${c.l2}</div>` : '<div style="height:10px"></div>'}
+ <div class="crayon" style="font-size:${c.l2 ? 112 : 126}px;color:${C.verdeOscuro}">${c.l3}</div>
+</div>`;
+
 // Banner: todo lo importante dentro de la zona segura central de 1546×423 (lo que se ve en el móvil).
 const banner = (c, bg) => `<div class="bg" style="background-image:url('${bg}')"></div>
 <div class="papel" style="left:50%;top:50%;translate:-50% -50%;transform:rotate(-1.5deg);padding:26px 80px 34px;text-align:center">
@@ -105,6 +133,13 @@ ${carta(cs[2], 1720, 555, 345, 7)}`;
 		await p.screenshot({path: path.join(out, f), type: 'png'});
 	};
 	const bp = b64(fPerfil), bb = b64(fBanner);
+	if (variante === 'perfil') {
+		for (const [lang, c] of Object.entries(CANALES)) {
+			await shot(perfilCartaGrande(c, bp), 800, 800, `perfil-carta-${lang}.png`);
+			await shot(perfilAbanico(c, bp), 800, 800, `perfil-abanico-${lang}.png`);
+		}
+		return await br.close();
+	}
 	if (variante) {
 		const cs = cartas.map(b64);
 		for (const [lang, c] of Object.entries(CANALES))
