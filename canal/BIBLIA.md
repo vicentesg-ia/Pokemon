@@ -17,7 +17,7 @@ Se va completando a medida que tomamos decisiones.
 - **Un vídeo por Pokémon**. Cada evolución tiene su propio vídeo (Bulbasaur, Ivysaur y Venusaur son tres vídeos).
 - Orden: en principio el de la **Pokédex nacional**, aunque puede variar.
 - **Duración: entre 5 y 15 minutos o más** (es orientativo). Unos 5 minutos para los Pokémon con poco contenido y 15 o más para los que tienen mucho.
-- **Solo vídeos largos** por ahora. Los Shorts se valorarán más adelante.
+- **Vídeos largos + Shorts:** desde el 18-12-2026, cada vídeo largo lleva 2 Shorts verticales sacados de sus escenas (§13 bis, skill `shorts`).
 
 ## 3. Público y tono
 
@@ -233,7 +233,8 @@ Cada vídeo lleva un comentario del propio canal, publicado y fijado por Vicente
 
 ## 13 bis. Calendario de publicación
 
-- 2 vídeos por semana en cada canal: **inglés domingo y miércoles a las 20:00**, **español lunes y jueves a las 23:00** (hora de España).
+- **1 vídeo por semana en cada canal** (decidido el 18-12-2026; antes eran 2): **inglés el domingo a las 20:00**, **español el lunes a las 23:00** (hora de España).
+- **Shorts** (prueba desde el 18-12-2026): 2 por vídeo largo, sacados de sus escenas y cada uno con su propio gancho. EN miércoles y viernes a las 20:00; ES jueves y sábado a las 23:00. Se hacen con la skill `shorts`, después de aprobar el vídeo largo y con el visto bueno de Vicente a la propuesta.
 - Detalle, motivos, reserva de vídeos y fechas: `canal/CALENDARIO.md`.
 
 ## 13 ter. Análisis y mejora continua

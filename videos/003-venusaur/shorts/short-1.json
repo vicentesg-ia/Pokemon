@@ -1,0 +1,85 @@
+{
+ "video": "003-venusaur",
+ "nota": "Short de prueba (18-12-2026): la promo nº 13, de la Game Boy al récord de 427.000 $. Voz de las escenas 1.1, 8.3 (sin 'Por eso pasa esto') y 8.4.",
+ "tramos": [
+  {
+   "escena": "1.1",
+   "visual": "gancho"
+  },
+  {
+   "escena": "8.3",
+   "desde": {
+    "es": 1.4,
+    "en": 1.65
+   },
+   "visual": "nueve"
+  },
+  {
+   "escena": "8.4",
+   "visual": "record"
+  }
+ ],
+ "final": 3.0,
+ "textos": {
+  "titulo": {
+   "es": [
+    "¿392.000€",
+    "por esta carta?"
+   ],
+   "en": [
+    "$427,000",
+    "for this card?"
+   ]
+  },
+  "nueve": {
+   "es": [
+    "5.510+ certificadas",
+    "Solo 9 en PSA 10"
+   ],
+   "en": [
+    "5,510+ graded",
+    "Only 9 PSA 10s"
+   ]
+  },
+  "subasta": {
+   "es": "Goldin · 26 oct 2026 · 33 pujas",
+   "en": "Goldin · Oct 26, 2026 · 33 bids"
+  },
+  "precio": {
+   "es": [
+    "427.000$",
+    "≈ 392.000€"
+   ],
+   "en": [
+    "$427,000",
+    ""
+   ]
+  },
+  "etiqueta": {
+   "es": "Promo nº 13 · 2000 · Venusaur",
+   "en": "Promo No. 13 · 2000 · Venusaur"
+  },
+  "final": {
+   "es": [
+    "La historia completa:",
+    "Venusaur · Nº 003",
+    "en el canal"
+   ],
+   "en": [
+    "Full story:",
+    "Venusaur · No. 003",
+    "on the channel"
+   ]
+  },
+  "portada": {
+   "es": [
+    "392.000€",
+    "(427.000$)"
+   ],
+   "en": [
+    "$427,000",
+    ""
+   ]
+  }
+ }
+}

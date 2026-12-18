@@ -81,7 +81,7 @@ export const Papel: React.FC<{children?: React.ReactNode}> = ({children}) => (
 );
 
 // ---------- Animación "se dibuja a mano" ----------
-const useDibujo = (inicio: number, durFrames = 14) => {
+export const useDibujo = (inicio: number, durFrames = 14) => {
 	const f = useCurrentFrame();
 	const p = interpolate(f, [inicio, inicio + durFrames], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 	const pasos = Math.floor(p * 9) / 9; // a trompicones, como un trazo a mano
@@ -132,7 +132,7 @@ export const Rotulo: React.FC<{tipo: string; lineas: string[]; inicio: number; l
 };
 
 // ---------- Contador de precio ----------
-const usePrecio = (objetivo: number, inicio: number, dur: number, desde = 0) => {
+export const usePrecio = (objetivo: number, inicio: number, dur: number, desde = 0) => {
 	const f = useCurrentFrame();
 	const p = interpolate(f, [inicio, inicio + dur], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
 	return desde + (objetivo - desde) * p;
@@ -144,7 +144,7 @@ export const FondoCartas: React.FC = () => (
 	</AbsoluteFill>
 );
 
-const CartaImg: React.FC<{src: string; alto: number; delay: number; brillo?: boolean; inclinacion?: number}> = ({src, alto, delay, brillo, inclinacion = -6}) => {
+export const CartaImg: React.FC<{src: string; alto: number; delay: number; brillo?: boolean; inclinacion?: number}> = ({src, alto, delay, brillo, inclinacion = -6}) => {
 	const f = useCurrentFrame();
 	const {fps} = useVideoConfig();
 	const ent = spring({frame: f - delay, fps, config: {damping: 14, mass: 0.8}});
