@@ -1,11 +1,12 @@
 // Identidad de los canales: foto de perfil (800×800) y banner (2560×1440), en ES y EN.
 // El texto se escribe con las fuentes de crayón de los vídeos (Cabin Sketch + Gochi Hand), incrustadas.
-// Uso: node herramientas/identidad-canal.js <fondo_perfil> <fondo_banner> <carpeta_salida>
+// Uso: node herramientas/identidad-canal.js <fondo_perfil> <fondo_banner> <carpeta_salida> [lado|mesa carta1 carta2 ...]
+//   Sin variante: perfil + banner clásico. Con variante "lado" o "mesa" y fotos reales de cartas: solo los banners con cartas.
 const {chromium} = require('playwright');
 const fs = require('fs');
 const path = require('path');
 
-const [fPerfil, fBanner, out] = process.argv.slice(2);
+const [fPerfil, fBanner, out, variante, ...cartas] = process.argv.slice(2);
 fs.mkdirSync(out, {recursive: true});
 const b64 = (f) => 'data:image/' + (f.endsWith('.png') ? 'png' : 'jpeg') + ';base64,' + fs.readFileSync(f).toString('base64');
 const ts = fs.readFileSync(path.join(__dirname, '../remotion/src/fuentes-b64.ts'), 'utf8');
@@ -13,8 +14,8 @@ const fuente = (n) => ts.match(new RegExp(`${n} = ['"\`]([^'"\`]+)`))[1];
 
 const C = {papel: '#fbf6e6', tinta: '#22352a', rojo: '#c8442f', verde: '#3b8a3e', verdeOscuro: '#2c6e30'};
 const CANALES = {
-	es: {l1: 'Crónicas', l2: 'del', l3: 'Entrenador', mono: ['C', 'E'], lema: 'Una crónica por cada Pokémon'},
-	en: {l1: 'Trainer', l2: '', l3: 'Chronicles', mono: ['T', 'C'], lema: 'One chronicle for every Pokémon'},
+	es: {l1: 'Crónicas', l2: 'del', l3: 'Entrenador', mono: ['C', 'E'], lema: 'Las cartas Pokémon y la historia que hay detrás', lema2: 'Las cartas Pokémon<br>y la historia que hay detrás'},
+	en: {l1: 'Trainer', l2: '', l3: 'Chronicles', mono: ['T', 'C'], lema: 'The stories behind Pokémon cards', lema2: 'The stories behind<br>Pokémon cards'},
 };
 
 const css = `
@@ -65,6 +66,25 @@ const banner = (c, bg) => `<div class="bg" style="background-image:url('${bg}')"
  <div class="mano" style="font-size:70px;margin-top:6px">${c.lema}</div>
 </div>`;
 
+// Banners con cartas (desde el formato ranking, 18-12-2026). Siempre fotos reales de cartas.
+// Escritorio ve una franja de 2560×423 (y 508-931); móvil, solo el centro de 1546×423 (x 507-2053).
+const carta = (src, x, y, alto, giro) => `<img src="${src}" style="position:absolute;left:${x}px;top:${y}px;height:${alto}px;transform:rotate(${giro}deg);border-radius:${alto * 0.035}px;box-shadow:12px 16px 0 rgba(0,0,0,.30)">`;
+// "lado": el papel en el centro (zona del móvil) y un abanico de cartas a cada lado (se ve en escritorio y TV).
+const bannerLado = (c, bg, cs) => `<div class="bg" style="background-image:url('${bg}')"></div>
+${carta(cs[0], 30, 575, 320, -12)}${carta(cs[1], 165, 545, 340, -3)}${carta(cs[2], 300, 565, 320, 7)}
+${carta(cs[3], 2030, 565, 320, -7)}${carta(cs[4], 2165, 545, 340, 3)}${carta(cs[5], 2300, 575, 320, 12)}
+<div class="papel" style="left:50%;top:50%;translate:-50% -50%;transform:rotate(-1.5deg);padding:26px 70px 34px;text-align:center">
+ <div class="crayon" style="font-size:${c.l2 ? 128 : 150}px">${c.l1}${c.l2 ? ` <span class="mano" style="font-size:84px;filter:none">${c.l2}</span>` : ''} <span style="color:${C.verdeOscuro}">${c.l3}</span></div>
+ <div class="mano" style="font-size:60px;margin-top:6px">${c.lema}</div>
+</div>`;
+// "mesa": todo dentro de la zona del móvil; el papel a la izquierda y tres cartas que asoman por la derecha.
+const bannerMesa = (c, bg, cs) => `<div class="bg" style="background-image:url('${bg}')"></div>
+<div class="papel" style="left:560px;top:528px;transform:rotate(-1.5deg);padding:22px 56px 30px;text-align:left">
+ <div class="crayon" style="font-size:${c.l2 ? 112 : 132}px">${c.l1}${c.l2 ? ` <span class="mano" style="font-size:74px;filter:none">${c.l2}</span>` : ''}<br><span style="color:${C.verdeOscuro}">${c.l3}</span></div>
+ <div class="mano" style="font-size:50px;margin-top:4px;line-height:1.05">${c.lema2}</div>
+</div>
+${carta(cs[0], 1470, 565, 320, -9)}${carta(cs[1], 1610, 540, 360, 0)}${carta(cs[2], 1760, 565, 320, 9)}`;
+
 (async () => {
 	const br = await chromium.launch();
 	const p = await br.newPage();
@@ -76,6 +96,12 @@ const banner = (c, bg) => `<div class="bg" style="background-image:url('${bg}')"
 		await p.screenshot({path: path.join(out, f), type: 'png'});
 	};
 	const bp = b64(fPerfil), bb = b64(fBanner);
+	if (variante) {
+		const cs = cartas.map(b64);
+		for (const [lang, c] of Object.entries(CANALES))
+			await shot(variante === 'lado' ? bannerLado(c, bb, cs) : bannerMesa(c, bb, cs), 2560, 1440, `banner-${variante}-${lang}.png`);
+		return await br.close();
+	}
 	for (const [lang, c] of Object.entries(CANALES)) {
 		await shot(perfilNombre(c, bp), 800, 800, `perfil-nombre-${lang}.png`);
 		await shot(perfilMono(c, bp), 800, 800, `perfil-iniciales-${lang}.png`);
