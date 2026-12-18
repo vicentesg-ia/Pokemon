@@ -2,7 +2,7 @@
 
 > Estado: pendiente de aprobación · Escrito el 2026-12-18 · Primer vídeo con el **formato del ranking** (BIBLIA §4)
 > Tipo de cambio usado: **1 € ≈ 1,12 $** (Trading Economics, 15-10-2026: 1,1218, el último dato con fecha que se pudo consultar). Con este cambio, 1.545.000 $ ≈ 1.380.000 €: el título "1,4 millones€" sigue valiendo.
-> Duración estimada: ES ~9:40 (1.719 palabras; Mario fue a ~177 palabras/min en el audio real de #003) · EN ~9:45 (1.531 palabras; Dan ~157 palabras/min)
+> Duración estimada: ES ~9:46 (1.737 palabras; Mario fue a ~177 palabras/min en el audio real de #003) · EN ~9:52 (1.549 palabras; Dan ~157 palabras/min)
 > **Promesa (P1, elegida por Vicente):** "Charmander: una foto de 1999 vendida por 1,4 millones€ · Nº 004" + miniatura mixta (Charmander realista y el ranking difuminado, con "¿CUÁL ES?").
 > Precios: ficha (130point, Alt y PSA, capturas de Vicente del 18-12-2026; TCGplayer vía pokemontcg.io para las cartas sin graduar). Rótulo de fecha: "Ventas consultadas el 18-12-2026".
 
@@ -16,13 +16,13 @@
 
 ### 1.1 · La tabla tapada
 - **Visual:** `GRAFICO` (ranking): la tabla de 7 filas, color fuego, con fotos y precios difuminados. Las barras crecen de abajo arriba; la del nº 1 se sale del marco. Un destello en la fila 7, que se ve un instante ("≈576€" / "$645").
-- **Cámara:** recorrido lento de abajo arriba; se para en la fila 1, tapada.
+- **Cámara:** recorrido lento de abajo arriba; se para en la fila 1, tapada; en "te lo cuento al final" aparece un "?" de crayón sobre ella.
 - **Rótulo:** ES "Las 7 ventas más altas de cartas de Charmander" / EN "Charmander's 7 highest-selling cards" (título de la tabla: ES "Su venta más alta" / EN "Highest sale")
 - **Sonido:** música de tensión suave; `sfx/crayon.mp3` al dibujarse cada barra.
 
-**ES:** Estas son las siete cartas de Charmander que más caro se han vendido. La séptima, por casi seiscientos euros. La primera nunca salió de un sobre. Es una foto: una foto que alguien hizo con una consola en mil novecientos noventa y nueve… y que en noviembre de dos mil veintiséis se vendió por más de un millón de euros.
+**ES:** Estas son las siete cartas de Charmander que más caro se han vendido. La séptima, por casi seiscientos euros. La primera nunca salió de un sobre. Es una foto: una foto que alguien hizo con una consola en mil novecientos noventa y nueve… y que en noviembre de dos mil veintiséis se vendió por más de un millón de euros. Qué foto es, y por qué alguien pagó tanto, te lo cuento al final: vamos a ir de la séptima a la primera.
 
-**EN:** These are the seven Charmander cards that have sold for the most. Number seven, for about six hundred fifty dollars. Number one never came out of a pack. It's a photo: a photo someone took on a game console in 1999… and in November 2026, it sold for over one and a half million dollars.
+**EN:** These are the seven Charmander cards that have sold for the most. Number seven, for about six hundred fifty dollars. Number one never came out of a pack. It's a photo: a photo someone took on a game console in 1999… and in November 2026, it sold for over one and a half million dollars. Which photo it is, and why someone paid that much, I'll show you at the very end. We're counting down from seven to one.
 
 ### 1.2 · El mapa
 - **Visual:** `CLIP` (C3, opcional): en la oscuridad se enciende la llama de la cola de Charmander, que ilumina su cara. Si no se genera, `ILU`: ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` (llama bajo la lluvia).
@@ -30,9 +30,9 @@
 - **Rótulo:** ES "Ventas consultadas el 18-12-2026" / EN "Sales checked Dec. 18, 2026"
 - **Sonido:** chispazo de la llama; la tensión sube y se corta.
 
-**ES:** Vamos de la séptima a la primera: una carta que regalaban, otra que se multiplicó casi por diez y luego se desplomó… y alguna que quizá tengas en casa.
+**ES:** Por el camino: una carta que regalaban, otra que se multiplicó casi por diez y luego se desplomó… y alguna que quizá tengas en casa.
 
-**EN:** We're counting down from seven to one: a card they used to give away, one that went up almost tenfold and then crashed… and a few you might have at home.
+**EN:** Along the way: a card they used to give away, one that went up almost tenfold and then crashed… and a few you might have at home.
 
 ---
 
@@ -364,7 +364,7 @@
 ## Mapa minuto a minuto
 | Minuto | Escenas | Razón para seguir | Promesa o bucle abierto |
 |---|---|---|---|
-| 0:00-0:28 | 1.1-1.2 | **Sorpresa:** una foto de consola vendida por más de un millón | Gancho + mapa. El "qué" de la promesa se cumple en el segundo 15 |
+| 0:00-0:34 | 1.1-1.2 | **Sorpresa:** una foto de consola vendida por más de un millón; **bucle abierto:** "qué foto es, te lo cuento al final" | Gancho + mapa. El "qué" de la promesa se cumple en el segundo 15 (el resto del mapa se desplaza ~6 s) |
 | 0:28-1:12 | 2.1-2.2 | **Dato útil:** qué es una rara secreta y qué es un PSA 10; **giro:** "y aun así, la más barata" | Primera carta completa hacia el 1:10 |
 | 1:12-2:00 | 3.1-3.2 | **Historia + giro:** el texto de la lluvia; el sello y el diez | **Bucle:** "acuérdate de la lluvia" |
 | 2:00-2:45 | 4.1-4.2 | **Sorpresa:** una carta de regalo, ~5.600 € | — |
