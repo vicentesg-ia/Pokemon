@@ -36,6 +36,13 @@ Decidido por Vicente el 29-11-2026 (2 por semana) y cambiado en la reunión del 
 
 Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes libre) y dale las fechas a Vicente.
 
+## Shorts (prueba de 4 semanas, desde el 19-12-2026)
+- Un Short vertical por semana en cada canal, sacado del vídeo largo (Remotion, 0 créditos; `herramientas/short.py` + composición `S<NNN>-<n>`). Siempre con "Vídeo relacionado" = el vídeo largo.
+- Hueco fijo: los días que dejó libres el segundo vídeo semanal. **EN miércoles 20:00 · ES jueves 23:00** (hora de España).
+- Primero, de prueba: Short 1 de Venusaur (promo nº 13), **sábado 19-12-2026: EN 20:00 y ES 23:00**.
+- Después: Short de Charmander el mié 23-12 (EN) y el jue 24-12 (ES), y así cada semana.
+- Revisar a mediados de enero de 2027: visualizaciones, suscriptores que trae cada Short y visitas al vídeo largo desde el Short. Si no aportan, se dejan.
+
 ## Pendiente para la revisión del 20-12-2026
 - ✅ **Reunión con Vicente (vie 18-12):** (1) **1 vídeo por semana** (EN domingo 20:00, ES lunes 23:00). (2) Formato ranking confirmado; **se sigue con Charmander** (004) el 20/21-12; 001-003 se quedan publicados y se pueden rehacer más adelante si el ranking funciona. (3) NFL: **el EN se queda el domingo a las 20:00** hasta tener datos de audiencia. Falta mirar en la revisión del 20-12 cómo han evolucionado #001-#003.
 - **Identidad del canal (pregunta de Vicente del 18-12):** con el giro a las cartas, ¿cambiar nombre, imágenes y descripciones? Propuesta de Claude: mantener los nombres y los identificadores, y cambiar lema, banner, descripción del canal y palabras clave para que digan "cartas". Propuestas preparadas el 18-12 en `canal/identidad/propuestas-2026-12/`: banner "lado" (abanico de cartas a cada lado) y "mesa"; Vicente eligió el 18-12 el banner "mesa" con Venusaur, Blastoise y Charizard (Charizard a la derecha, Set Base 1ª edición): `banner-mesa-es/en.jpg`. Descripción: opción A (directa). ✅ Decidido el 18-12 y apuntado en BIBLIA §13; falta que Vicente lo cambie en YouTube Studio. Foto de perfil: versión "abanico" (nombre + 3 cartas en crayón).
