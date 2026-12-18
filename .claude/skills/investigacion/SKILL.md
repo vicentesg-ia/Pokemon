@@ -81,7 +81,7 @@ Al público le interesa saber si una carta que puede tener en casa está subiend
 - **Liquidez:** cuántas ventas hubo en los últimos 90 días, si el dato está.
 - **Señales de alerta**, que el vídeo debe contar: un récord muy por encima de las ventas anteriores (mercado fino o especulativo), una población enorme (miles de PSA 10) que limita el techo, una caída reciente después de un pico.
 - **Cada cifra con fecha y fuente.** Un récord solo se da por bueno si aparece en una casa de subastas, en PSA Auction Prices o en dos fuentes independientes.
-- **Datos que vienen de otra IA** (p. ej. Muse, de Meta): se tratan como pistas, nunca como fuente. Se comprueban uno a uno. Lección del 13-12-2026: Muse dio un "récord de 216.000 $" para la Charmander reverse de Legendary Collection en PSA 10, y la venta más alta que se pudo encontrar era de 22.200 $.
+- **Datos que vienen de otra IA** (p. ej. Muse, de Meta): se tratan como pistas, nunca como fuente. Se comprueban uno a uno. Lección del 13-12-2026: Muse dio un "récord de 216.000 $" para la Charmander reverse de Legendary Collection en PSA 10, y la venta más alta que se pudo encontrar era de 22.200 $. Al final, la captura de 130point de Vicente (18-12-2026) demostró que **la venta era real** (dos copias a 216.000 $ en Fanatics, 21-09-2026): las búsquedas no la encontraban. La regla es la misma en los dos sentidos: ni se da por buena ni se descarta sin una fuente primaria; si falta, se pide la captura.
 - **Sin consejos de inversión.** En la ficha y en el vídeo se cuentan datos y tendencias, nunca "compra", "vende", "zona de entrada" ni precios objetivo. Ver BIBLIA §7.
 
 ## Propuesta editorial

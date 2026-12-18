@@ -4,7 +4,7 @@
 
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
-| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-18 | 3 promesas (P1 foto Snap ⭐, P2 ranking, P3 promo gratis). Faltan capturas de 130point y PSA |
+| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-18 | Vicente elige P1 (foto Snap) con miniatura mixta (Charmander realista + ranking difuminado). 130point recibido; faltan Alt y PSA Pop |
 | 2. Guion | | | |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |
