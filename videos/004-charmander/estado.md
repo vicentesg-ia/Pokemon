@@ -8,7 +8,7 @@
 | 2. Guion | ✅ Aprobada | 2026-12-18 | ES ~9:46 · EN ~9:52 · bucle abierto en 1.1 a petición de Vicente · comprobar-guion sin avisos · revisor-guion: 16 puntos, todos aplicados (criterio del ranking = venta más alta, "sello y diez", cierre distinto de #003, ES sin graduar convertido de TCGplayer) |
 | 3. Títulos y miniaturas | ✅ Aprobada | 2026-12-18 | T1 (la promesa) + M1 ranking principal; M2 y M3 a "Probar y comparar" en los dos canales · ~7,5 créditos de Higgsfield |
 | 4. Ilustraciones | ✅ Aprobada | 2026-12-18 | 3 nuevas (4.1, 6.1, 7.1) · ~4,5 créditos |
-| 5. Clips realistas | ⏳ Generando | 2026-12-18 | C1 lluvia y C2 volcán (15 s cada uno); C3 descartado (1.2 usa la ILU 7.2 de #003) · ~81 créditos |
+| 5. Clips realistas | ⏳ Pendiente de aprobación | 2026-12-18 | C1 lluvia y C2 volcán (15 s cada uno); C3 descartado (1.2 usa la ILU 7.2 de #003) · ~81 créditos |
 | 6. Audio | | | |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
