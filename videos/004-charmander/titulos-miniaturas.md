@@ -1,6 +1,10 @@
 # Títulos y miniaturas · #004 Charmander
 
-> **Estado: ⏳ pendiente de que Vicente elija** · 2026-12-18
+> **Estado: ✅ decidido por Vicente el 2026-12-18**
+>
+> **Título final ES:** Charmander: una foto de 1999 vendida por 1,4 millones€ · Nº 004
+> **Título final EN:** Charmander: A 1999 Photo That Sold for $1.5 Million · No. 004
+> **Probar y comparar (A/B, en los dos canales):** M1 `ranking_*.jpg` (principal) + M2 `volcan_*.jpg` + M3 `mixta_*.jpg`. Las tres encajan con T1.
 > Promesa de la ficha (P1): la foto de Pokémon Snap vendida por 1.545.000$ (≈1,38 M€) + idea de miniatura de Vicente (Charmander realista + ranking difuminado).
 
 ## Títulos (formato `<Nombre>: <gancho> · Nº <NNN>`)
