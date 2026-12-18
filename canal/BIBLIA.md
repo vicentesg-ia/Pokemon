@@ -226,7 +226,9 @@ Cada vídeo lleva un comentario del propio canal, publicado y fijado por Vicente
   - Archivos en `canal/identidad/`, generados con `herramientas/identidad-canal.js` y las fuentes de crayón de los vídeos.
   - Foto de perfil (800×800): diseñada para el recorte circular de YouTube (papel, aro de crayón y huellas), con el nombre o con las iniciales (CE / TC). Vicente usa la versión con huellas (probó siluetas de Pokémon y no le convencieron).
   - Sin marca de agua en los vídeos: Vicente decidió no ponerla (aporta poco).
-  - Banner (2560×1440): paisaje de crayón con el nombre y el lema "Una crónica por cada Pokémon" / "One chronicle for every Pokémon".
+  - Banner (2560×1440, desde el 18-12-2026 con el giro a las cartas): paisaje de crayón, el nombre en un papel a la izquierda y el lema "Las cartas Pokémon y la historia que hay detrás" / "The stories behind Pokémon cards". A la derecha, tres fotos reales de Set Base 1ª edición: Venusaur, Blastoise y Charizard (Charizard a la derecha, encima). Todo cabe en la zona del móvil (1546×423). Es la variante "mesa" de `identidad-canal.js`; los archivos son `canal/identidad/banner-es/en.jpg` y las cartas están en `canal/identidad/cartas/`.
+  - Descripción del canal y palabras clave: `canal/identidad/descripcion-canal-ES/EN.txt` y `palabras-clave-ES/EN.txt` (elegida la opción A, "directa", el 18-12-2026). Las demás propuestas están en `canal/identidad/propuestas-2026-12/`.
+  - Lema anterior (hasta el 18-12-2026): "Una crónica por cada Pokémon" / "One chronicle for every Pokémon".
 - **Nunca** poner "Poké" delante ni imitar la tipografía o los colores del logo oficial (existió una serie oficial llamada "Pokémon Chronicles").
 
 ## 13 bis. Calendario de publicación
