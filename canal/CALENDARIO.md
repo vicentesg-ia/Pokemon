@@ -1,11 +1,11 @@
 # Calendario de publicación
 
-Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siempre los mismos días y a la misma hora. Se programan en YouTube Studio con la **hora de España**: cuando España y EE. UU. cambian de hora en fechas distintas, la hora local se mueve 1 h unas semanas, y no pasa nada.
+Decidido por Vicente el 29-11-2026 (2 por semana) y cambiado en la reunión del 18-12-2026: **1 vídeo por semana en cada canal**, siempre el mismo día y a la misma hora. Se programan en YouTube Studio con la **hora de España**: cuando España y EE. UU. cambian de hora en fechas distintas, la hora local se mueve 1 h unas semanas, y no pasa nada.
 
 | Canal | Días | Hora (España) | Hora local del público |
 |---|---|---|---|
-| 🇺🇸 Trainer Chronicles | **Domingo y miércoles** | **20:00** | 14:00 Nueva York · 11:00 Los Ángeles |
-| 🇪🇸 Crónicas del Entrenador | **Lunes y jueves** | **23:00** | 16:00 México · 17:00 Bogotá/Lima · 19:00 Buenos Aires |
+| 🇺🇸 Trainer Chronicles | **Domingo** | **20:00** | 14:00 Nueva York · 11:00 Los Ángeles |
+| 🇪🇸 Crónicas del Entrenador | **Lunes** | **23:00** | 16:00 México · 17:00 Bogotá/Lima · 19:00 Buenos Aires |
 
 **Por qué así:**
 - El domingo es el mejor día para vídeos largos. Se lo damos al inglés porque la publicidad en EE. UU. paga varias veces más que en Latinoamérica.
@@ -15,10 +15,10 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 - **Prueba pendiente para el español: 22:00 en vez de 23:00** (= 15:00 México). Así también lo pilla España a una hora razonable. Se decidirá con los datos de esa revisión.
 
 **Reserva:**
-- Hay que tener siempre unas **2 semanas de vídeos producidos por adelantado** (4 vídeos) para que el calendario no se rompa.
+- Hay que tener siempre unas **2 semanas de vídeos producidos por adelantado** (2 vídeos) para que el calendario no se rompa.
 - Cada vídeo se programa en los dos canales en cuanto está aprobado.
 
-**Créditos por mes (2 vídeos por semana = 8-9 vídeos):**
+**Créditos por mes (desde el 18-12: 1 vídeo por semana = 4-5 vídeos; con el ranking hay menos ilustraciones):**
 - Higgsfield: unos 135 créditos por vídeo, unos 1.200 al mes. El plan Plus da **1.200 al mes**: justo. Evita repetir generaciones.
 - ElevenLabs: unos 17.000 créditos por vídeo (voz ES + EN), unos 150.000 al mes. El plan Creator da **131.000**: llega para 7-8 vídeos.
 - Si no llegan, en los meses de 9 vídeos se publica una semana con 1 solo vídeo, o se recortan los clips realistas a 2 por vídeo. **Nunca se compran créditos.**
@@ -31,11 +31,12 @@ Decidido por Vicente el 29-11-2026. **2 vídeos por semana en cada canal**, siem
 | 002 | Ivysaur | Mié 9-12-2026 | Jue 10-12-2026 | ✅ Publicado en los dos canales |
 | 003 | Venusaur | Dom 13-12-2026 (20:00) | Lun 14-12-2026 | 🔁 Rehecho el 13-12-2026, centrado en las cartas (v2). Sale a la hora habitual |
 | 004 | Charmander | Dom 20-12-2026 (20:00) | Lun 21-12-2026 | ⬜ Movido el 15-12: primer vídeo con el formato del ranking (BIBLIA §4) |
-| 005 | Charmeleon | Por decidir | Por decidir | ⬜ Depende de la frecuencia (1 o 2 vídeos por semana), que se decide con Vicente el fin de semana del 18-19-12 |
+| 005 | Charmeleon | Dom 27-12-2026 | Lun 28-12-2026 | ⬜ |
+| 006 | Charizard | Dom 3-1-2027 | Lun 4-1-2027 | ⬜ |
 
-Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes o miércoles-jueves libre) y dale las fechas a Vicente.
+Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes libre) y dale las fechas a Vicente.
 
 ## Pendiente para la revisión del 20-12-2026
-- **Reunión con Vicente (vie 18 o sáb 19 por la tarde):** (1) ¿1 o 2 vídeos por semana? (2) Confirmar el formato del ranking y si se sigue con Charmander o se rehacen 001-003. Antes, mirar cómo han evolucionado #001-#003 durante la semana.
+- ✅ **Reunión con Vicente (vie 18-12):** (1) **1 vídeo por semana** (EN domingo 20:00, ES lunes 23:00). (2) Formato ranking confirmado; **se sigue con Charmander** (004) el 20/21-12; 001-003 se quedan publicados y se pueden rehacer más adelante si el ranking funciona. (3) NFL: **el EN se queda el domingo a las 20:00** hasta tener datos de audiencia. Falta mirar en la revisión del 20-12 cómo han evolucionado #001-#003.
 - **Identidad del canal (pregunta de Vicente del 18-12):** con el giro a las cartas, ¿cambiar nombre, imágenes y descripciones? Propuesta de Claude: mantener los nombres y los identificadores, y cambiar lema, banner, descripción del canal y palabras clave para que digan "cartas". Propuestas preparadas el 18-12 en `canal/identidad/propuestas-2026-12/`: banner "lado" (abanico de cartas a cada lado) y "mesa"; Vicente eligió el 18-12 el banner "mesa" con Venusaur, Blastoise y Charizard (Charizard a la derecha, Set Base 1ª edición): `banner-mesa-es/en.jpg`. Descripción: opción A (directa). ✅ Decidido el 18-12 y apuntado en BIBLIA §13; falta que Vicente lo cambie en YouTube Studio. Foto de perfil: versión "abanico" (nombre + 3 cartas en crayón).
 - **NFL y el vídeo inglés del domingo:** el horario de las 20:00 en España (14:00 en la costa este) coincide con los partidos de la NFL de los domingos. Mirar en YouTube Studio del canal EN "Cuándo están conectados tus espectadores" y el rendimiento de los domingos. Si flojean, mover el EN del domingo al sábado, o a la mañana del domingo, hasta la Super Bowl (febrero). Propuesta de Vicente, 13-12-2026.

@@ -233,7 +233,7 @@ Cada vídeo lleva un comentario del propio canal, publicado y fijado por Vicente
 
 ## 13 bis. Calendario de publicación
 
-- 2 vídeos por semana en cada canal: **inglés domingo y miércoles a las 20:00**, **español lunes y jueves a las 23:00** (hora de España).
+- **1 vídeo por semana en cada canal** (decidido el 18-12-2026; antes eran 2): **inglés el domingo a las 20:00**, **español el lunes a las 23:00** (hora de España).
 - Detalle, motivos, reserva de vídeos y fechas: `canal/CALENDARIO.md`.
 
 ## 13 ter. Análisis y mejora continua

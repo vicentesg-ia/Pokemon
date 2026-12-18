@@ -34,7 +34,7 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
   - antes del render, `herramientas/comprobar-plan.py` y fotogramas de **todos** los gráficos y rótulos.
   - Objetivo: el `revisor` final no debe encontrar nada que obligue a regenerar.
 - Tras el render, lanza **siempre** el agente `revisor` y corrige lo grave antes de enviar el vídeo.
-- **Publicación:** sigue `canal/CALENDARIO.md`. Inglés: domingo y miércoles a las 20:00 (España); español: lunes y jueves a las 23:00. Al aprobar un vídeo, dale a Vicente sus dos fechas y actualiza el calendario.
+- **Publicación:** sigue `canal/CALENDARIO.md`. 1 vídeo por semana: inglés el domingo a las 20:00 (España); español el lunes a las 23:00. Al aprobar un vídeo, dale a Vicente sus dos fechas y actualiza el calendario.
 - Los renders largos van en segundo plano. **Avisa a Vicente con una notificación push** cuando el vídeo esté listo.
 
 ## Reglas que no se negocian
