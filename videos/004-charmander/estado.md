@@ -4,7 +4,7 @@
 
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
-| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-18 | Vicente elige P1 (foto Snap) con miniatura mixta (Charmander realista + ranking difuminado). 130point recibido; faltan Alt y PSA Pop |
+| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-18 | Vicente elige P1 (foto Snap) con miniatura mixta (Charmander realista + ranking difuminado). Alt confirmado (1.545.000 $) y 130point recibido; población PSA opcional |
 | 2. Guion | | | |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |
