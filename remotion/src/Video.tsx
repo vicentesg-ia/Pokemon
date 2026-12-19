@@ -2,11 +2,12 @@ import React from 'react';
 import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {FiltrosCrayon, FuentesCrayon} from './estilo';
 import {Blanco, Clip, EscenaCarta, FondoCartas, EscenaRecord, Grafico, Ilustracion, Lang, Rotulo} from './componentes';
+import {Grafico004, LineaPrecio, Ranking, TEMA_ACTUAL, ZoomCarta} from './ranking';
 
 // ---------- Tipos del plan (videos/<NNN>/montaje/plan.json + duraciones) ----------
-type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number; precio_at?: number};
+type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number; precio_at?: number; modo?: string; foco?: [number, number]; zoom?: number; zoom_at?: [number, number]; notas?: any[]; circulo?: any; dorso?: string; dorso_at?: number; ratio?: number; alto_carta?: number};
 type Escena = {id: string; musica: string; bloque?: boolean; shots: Shot[]; rotulo?: {tipo: string; at: number; relativo?: boolean; lado?: string; es: string[]; en: string[]}; sfx?: {src: string; at: number; relativo?: boolean; vol: number}[]; voz: Record<Lang, {src: string; dur: number}>};
-export type Plan = {raiz: string; fps: number; padding: number; escenas: Escena[]};
+export type Plan = {raiz: string; fps: number; padding: number; escenas: Escena[]; tema?: string; ranking?: string};
 
 // épica bajada de 0,16 a 0,125 (unos -2 dB) tras #001: Vicente la notó demasiado fuerte
 const VOL = {voz: 1, ambiental: 0.09, epica: 0.125};
@@ -41,6 +42,10 @@ const RenderShot: React.FC<{s: Shot; lang: Lang}> = ({s, lang}) => {
 	if (s.tipo === 'ilu') return <Ilustracion src={`${RAIZ.v}/${s.src}`} mov={s.mov} particulas={s.particulas} />;
 	if (s.tipo === 'clip') return <Clip src={`${RAIZ.v}/${s.src}`} desde={s.desde} vel={s.vel} />;
 	if (s.tipo === 'blanco') return <Blanco />;
+	if (s.tipo === 'ranking') return <Ranking video={RAIZ.ranking} modo={s.modo ?? 'full'} lang={lang} raiz={RAIZ.v} />;
+	if (s.tipo === 'linea') return <LineaPrecio nombre={s.grafico!} lang={lang} raiz={RAIZ.v} />;
+	if (s.tipo === 'zoomcarta') return <ZoomCarta src={`${RAIZ.v}/${s.src}`} lang={lang} foco={s.foco} zoom={s.zoom} zoomAt={s.zoom_at} etiqueta={s.etiqueta} notas={s.notas} brillo={s.brillo} alto={s.alto_carta} circulo={s.circulo} dorso={s.dorso ? `${RAIZ.v}/${s.dorso}` : undefined} dorsoAt={s.dorso_at} ratio={s.ratio} />;
+	if (s.tipo === 'grafico' && /004[ab]?$/.test(s.grafico!)) return <ZoomLento><Grafico004 nombre={s.grafico!} lang={lang} raiz={RAIZ.v} /></ZoomLento>;
 	if (s.tipo === 'grafico') return <ZoomLento><Grafico nombre={s.grafico!} lang={lang} raiz={RAIZ.v} /></ZoomLento>;
 	if (s.tipo === 'fondo-cartas') return <FondoCartas />;
 	if (s.tipo === 'carta') return <EscenaCarta lang={lang} cartas={s.cartas!.map((c) => `${RAIZ.v}/${c}`)} precio={s.precio} precioIzq={s.precio_izq} etiqueta={s.etiqueta} brillo={s.brillo} precioAt={s.precio_at} />;
@@ -48,7 +53,7 @@ const RenderShot: React.FC<{s: Shot; lang: Lang}> = ({s, lang}) => {
 	return null;
 };
 
-const RAIZ = {v: ''};
+const RAIZ = {v: '', ranking: ''};
 
 // Zoom muy lento para que los gráficos no se queden quietos
 const ZoomLento: React.FC<{children: React.ReactNode}> = ({children}) => {
@@ -61,6 +66,8 @@ const ZoomLento: React.FC<{children: React.ReactNode}> = ({children}) => {
 export const VideoCronica: React.FC<{plan: Plan; lang: Lang}> = ({plan, lang}) => {
 	const {fps} = useVideoConfig();
 	RAIZ.v = plan.raiz;
+	RAIZ.ranking = plan.ranking ?? '';
+	TEMA_ACTUAL.v = plan.tema ?? 'planta';
 	const total = duracionTotal(plan, lang);
 	let cursor = 0;
 	const tramos = plan.escenas.map((e) => {
