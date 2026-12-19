@@ -1,6 +1,6 @@
 # Guion · #004 Charmander
 
-> Estado: ✅ aprobado el 2026-12-18 · ⏳ cambios del 19-12 (población PSA) pendientes de Vicente · Escrito el 2026-12-18 · Primer vídeo con el **formato del ranking** (BIBLIA §4)
+> Estado: ✅ aprobado el 2026-12-18 · cambios del 19-12 (población PSA) aprobados · Escrito el 2026-12-18 · Primer vídeo con el **formato del ranking** (BIBLIA §4)
 > Tipo de cambio usado: **1 € ≈ 1,12 $** (Trading Economics, 15-10-2026: 1,1218, el último dato con fecha que se pudo consultar). Con este cambio, 1.545.000 $ ≈ 1.380.000 €: el título "1,4 millones€" sigue valiendo.
 > Duración estimada: ES ~10:15 (1.817 palabras; Mario fue a ~177 palabras/min en el audio real de #003) · EN ~10:20 (1.622 palabras; Dan ~157 palabras/min)
 > **Promesa (P1, elegida por Vicente):** "Charmander: una foto de 1999 vendida por 1,4 millones€ · Nº 004" + miniatura mixta (Charmander realista y el ranking difuminado, con "¿CUÁL ES?").
