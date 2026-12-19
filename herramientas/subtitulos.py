@@ -20,7 +20,8 @@ def trozos(texto: str):
     out = []
     for f in frases:
         while len(f) > MAX:
-            corte = f.rfind(',', 0, MAX)
+            # coma seguida de espacio: no parte cifras como "$1,545,000"
+            corte = max((m.start() for m in re.finditer(r',\s', f[:MAX + 1])), default=-1)
             if corte < 20:
                 corte = f.rfind(' ', 0, MAX)
             out.append(f[:corte + 1].strip())

@@ -49,7 +49,7 @@ export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record
 		sub: {es: 'Su venta más alta', en: 'Highest sale'},
 		siguiente: {es: 'Siguiente: Nº 005 Charmeleon', en: 'Up next: No. 005 Charmeleon'},
 		filas: [
-			{n: 1, carta: 'cartas/alt-snap-psa6-cert178180805.png', nombre: {es: 'Snap Charmander (1999) · PSA 6', en: 'Snap Charmander (1999) · PSA 6'}, precio: {es: '≈1.380.000€', en: '$1,545,000'}, usd: 1545000},
+			{n: 1, carta: 'cartas/alt-snap-psa6-cert178180805.png', nombre: {es: 'Snap Charmander (1999) · PSA 6', en: 'Snap Charmander (1999) · PSA 6'}, precio: {es: '1.545.000$ ≈ 1.380.000€', en: '$1,545,000'}, usd: 1545000},
 			{n: 2, carta: 'cartas/lc70-reverse-psa10-26261188.jpg', nombre: {es: 'Legendary Collection reverse (2002) · PSA 10', en: 'Legendary Collection reverse (2002) · PSA 10'}, precio: {es: '≈193.000€', en: '$216,000'}, usd: 216000},
 			{n: 3, carta: 'cartas/topsun-psa10-116387548-frente.jpg', nombre: {es: 'Topsun reverso azul (1997) · PSA 10', en: 'Topsun Blue Back (1997) · PSA 10'}, precio: {es: '≈20.100€', en: '$22,500'}, usd: 22500},
 			{n: 4, carta: 'cartas/038-bgs10bl-0020387930.jpg', nombre: {es: 'Promo 038 (2026) · Beckett 10 Black Label', en: 'Promo 038 (2026) · Beckett 10 Black Label'}, precio: {es: '≈6.800€', en: '$7,632'}, usd: 7632},
@@ -238,7 +238,7 @@ export const LINEAS: Record<string, LineaDef> = {
 	lineaTopsun: {
 		titulo: {es: 'Topsun reverso azul · PSA 10', en: 'Topsun Blue Back · PSA 10'},
 		pts: [
-			{x: 280, y: 780, fecha: {es: 'abr. 2025', en: 'Apr 2025'}, precio: {es: '≈3.100€', en: '$3,480'}, dx: -90},
+			{x: 280, y: 780, fecha: {es: 'abr. 2025', en: 'Apr 2025'}, precio: {es: '≈3.100€', en: '$3,480'}, dx: -30},
 			{x: 760, y: 290, fecha: {es: 'oct. 2025', en: 'Oct 2025'}, precio: {es: '≈20.100€', en: '$22,500'}, grande: true},
 			{x: 1240, y: 540, fecha: {es: 'sept. 2026', en: 'Sept 2026'}, precio: {es: '≈10.400€', en: '$11,700'}, dx: 100},
 			{x: 1600, y: 700, fecha: {es: 'nov. 2026', en: 'Nov 2026'}, precio: {es: '≈6.100€', en: '$6,794'}},
@@ -252,7 +252,7 @@ export const LINEAS: Record<string, LineaDef> = {
 			{x: 220, y: 830, fecha: {es: 'mar.', en: 'Mar'}, precio: {es: '≈19.800€', en: '$22,200'}},
 			{x: 460, y: 720, fecha: {es: 'abr.', en: 'Apr'}, precio: {es: '≈32.100€', en: '$36,000'}},
 			{x: 700, y: 770, fecha: {es: 'jun.', en: 'Jun'}, abajo: true},
-			{x: 1000, y: 330, fecha: {es: '21 sept. · Fanatics', en: 'Sept 21 · Fanatics'}, precio: {es: '2 × 216.000$', en: '2 × $216,000'}, nota: {es: '≈193.000€ cada una', en: 'each'}, grande: true},
+			{x: 1000, y: 330, fecha: {es: '21 sept. · Fanatics', en: 'Sept 21 · Fanatics'}, precio: {es: '2 × 216.000$', en: '2 × $216,000'}, nota: {es: '≈193.000€ cada una', en: ''}, grande: true},
 		],
 		carta: 'cartas/lc70-reverse-psa10-26261188.jpg', cartaPos: {left: 1600, top: 70, alto: 330, giro: 4},
 		lema: {es: '×10 en 6 meses', en: '×10 in 6 months'}, lemaPos: {left: 140, top: 400}, lemaColor: 'verde',
@@ -483,7 +483,7 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 			<Papel>
 				<div style={{position: 'absolute', left: 140, top: 110, height: 860, width: 625, transform: 'rotate(-3deg)'}}>
 					<Img src={img('cartas/base1-46.png')} style={{height: '100%', borderRadius: 16, boxShadow: '0 16px 40px rgba(0,0,0,0.35)'}} />
-					<div style={{position: 'absolute', left: '0%', top: '50.5%', width: 150, height: 90, translate: '-10% -50%', border: `9px solid ${C.rojo}`, borderRadius: '50%', filter: 'url(#rough)', clipPath: `inset(0 ${100 - c}% 0 0)`}} />
+					<div style={{position: 'absolute', left: '0%', top: '55.5%', width: 150, height: 90, translate: '-10% -50%', border: `9px solid ${C.rojo}`, borderRadius: '50%', filter: 'url(#rough)', clipPath: `inset(0 ${100 - c}% 0 0)`}} />
 				</div>
 				<div style={{position: 'absolute', left: 860, top: 120, display: 'flex', flexDirection: 'column', gap: 40}}>
 					<Aparece inicio={t(0.04)}><div style={{...grande, fontSize: 84, color: C.verde}}>{es ? '1ª edición = primera tirada' : '1st Edition = first print run'}</div></Aparece>
@@ -512,7 +512,7 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 						<div style={{...grande, fontSize: 74}}>{es ? '≈43€' : '~$48'}</div>
 					</Aparece>
 					<Aparece inicio={t(0.12)} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16}}>
-						<Img src={img('cartas/svp44-pc-psa10-109148770.jpg')} style={{height: 470, borderRadius: 10, boxShadow: '0 12px 30px rgba(0,0,0,0.3)'}} />
+						<Img src={img('cartas/svp44-pc-carta.png')} style={{height: 470, borderRadius: 14, boxShadow: '0 12px 30px rgba(0,0,0,0.3)'}} />
 						<div style={{...mano, fontSize: 46}}>{es ? 'Con sello' : 'Stamped'}</div>
 						<div style={{...grande, fontSize: 74}}>{es ? '≈62€' : '~$70'}<span style={{...mano, fontSize: 40, marginLeft: 14}}>{es ? 'sin graduar' : 'ungraded'}</span></div>
 					</Aparece>
@@ -628,7 +628,7 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 						);
 					})}
 				</div>
-				<Aparece inicio={t(0.55)} style={{position: 'absolute', left: 940, top: 780}}><span style={{...grande, fontSize: 80, color: C.verde}}>{es ? '← mejor conservadas' : '← better preserved'}</span></Aparece>
+				<Aparece inicio={t(0.55)} style={{position: 'absolute', left: 940, top: 780}}><span style={{...grande, fontSize: 80, color: C.verde}}>{es ? '↑ mejor conservadas' : '↑ better preserved'}</span></Aparece>
 			</Papel>
 		);
 	}
@@ -664,7 +664,7 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 	if (nombre === 'sellos004') {
 		// 6.4: busca el sello
 		const cartas = [
-			{src: 'cartas/base1-46.png', txt: es ? '1ª edición' : '1st Edition', marca: 'circulo', cx: 7, cy: 50.5},
+			{src: 'cartas/base1-46.png', txt: es ? '1ª edición' : '1st Edition', marca: 'circulo', cx: 7, cy: 55.5},
 			{src: 'cartas/svp44-pc-psa10-109148770.jpg', txt: es ? 'Pokémon Center' : 'Pokémon Center', marca: 'ok', cx: 50, cy: 50},
 			{src: 'cartas/svp-44.png', txt: es ? 'sin sello' : 'no stamp', marca: 'x', cx: 50, cy: 50},
 		];
