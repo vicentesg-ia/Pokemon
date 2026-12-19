@@ -10,6 +10,8 @@ La skill `audio` copia lo que haga falta a `videos/<NNN>/audio/`.
 |---|---|---|---|---|
 | `musica/ambiental.mp3` | Fondo de la narración (orquesta suave de aventura + toque chiptune) | 3:00 | #001 | #001, #002, #003 |
 | `musica/epica.mp3` | Escenas top: gancho, clips, récords. Tiene un pequeño coro que Vicente aceptó | 1:00 | #001 | #001, #002, #003 |
+| `musica/ambiental-2.mp3` | Fondo de la narración: arpa, pizzicato, clarinete y trompa, re mayor, toque chiptune. Prompt en `videos/004-charmander/audio/README.md` | 2:00 | #004 | #004 |
+| `musica/epica-2.mp3` | Escenas top: taiko, timbales, ostinato de cuerdas y fanfarria de metales, do menor, 120 BPM, sin coro | 1:00 | #004 | #004 |
 
 ## Efectos (eleven_text_to_sound_v3, unos 17 créditos cada uno)
 | Archivo | Uso | Prompt |
@@ -39,5 +41,15 @@ La skill `audio` copia lo que haga falta a `videos/<NNN>/audio/`.
 | `sfx/latigo.mp3` | Látigo Cepa (Bulbasaur, Ivysaur, Venusaur…) | de #001 |
 | `sfx/evolucion-corte.mp3` | Evoluciones | de #001 |
 | (en `videos/001-bulbasaur/audio/sfx/`) `rayo-solar.mp3` | Rayo Solar | de #001, reutilizado en #003 |
+
+| `sfx/martillo.mp3` | Subastas, récords | Single wooden auction gavel strike on a sound block, sharp solid knock with a short room echo |
+| `sfx/chispazo.mp3` | Llama que se enciende (tipo Fuego) | Small flame igniting with a soft whoomph and a crackling spark, short, close-mic |
+| `sfx/clic-funda.mp3` | Cartas graduadas (funda PSA/Beckett) | Hard plastic card case snapping shut, crisp click, close-mic, short |
+| `sfx/siseo-vapor.mp3` | Fuego bajo la lluvia, vapor | Raindrops hitting a small fire and turning into steam, soft hissing sizzle, gentle, 4 seconds |
+| `sfx/lava.mp3` | Volcanes, lava | Thick molten lava bubbling and popping slowly inside a volcano, deep rumble, 5 seconds |
+| `sfx/cajon.mp3` | "Las que tienes en un cajón" | Old wooden drawer sliding open, soft wood scrape, short |
+| `sfx/envoltorio.mp3` | Sobres, chicles, envoltorios | Tearing open a small foil candy wrapper, crinkly paper rustle, close-mic, short |
+| `sfx/nota-baja.mp3` | Precios que caen | Single soft descending piano note with a gentle reverb tail, melancholic, short |
+| `sfx/tintineo.mp3` | Puntos de gráfico, detalles que brillan | Small bright glass chime tinkle, single sparkle ding, short |
 
 Los efectos propios de cada Pokémon (ataques, gritos de animales reales, etc.) se generan en cada vídeo y se quedan en su carpeta. Si alguno sirve para otros, se añade aquí.

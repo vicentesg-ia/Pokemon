@@ -9,7 +9,7 @@
 | 3. Títulos y miniaturas | ✅ Aprobada | 2026-12-18 | T1 (la promesa) + M1 ranking principal; M2 y M3 a "Probar y comparar" en los dos canales · ~7,5 créditos de Higgsfield |
 | 4. Ilustraciones | ✅ Aprobada | 2026-12-18 | 3 nuevas (4.1, 6.1, 7.1) · ~4,5 créditos |
 | 5. Clips realistas | ✅ Aprobada | 2026-12-19 | C1 lluvia y C2 volcán (15 s cada uno); C3 descartado (1.2 usa la ILU 7.2 de #003) · ~81 créditos |
-| 6. Audio | | | |
+| 6. Audio | 👀 Muestras enviadas | 2026-12-19 | Voz ES Mario 9:56 · EN Dan 10:08 (31 escenas, 1 toma) · música nueva ambiental-2 y epica-2 (rotación) · 9 efectos nuevos · ~11.050 créditos ElevenLabs |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
 | 9. Publicado | | | |
@@ -18,6 +18,8 @@
 | Fase | Higgsfield | ElevenLabs |
 |---|---|---|
 | 1. Ficha | 0 | 0 |
+| 3-5. Miniaturas, ilustraciones y clips | ~93 | 0 |
+| 6. Audio | 0 | ~11.050 (voz ~9.410 · música 1.350 · efectos ~290) |
 
 ## Notas
 - PriceCharting tiene ahora un control anti-bots (Cloudflare): no se puede leer directamente. Los precios vienen de búsquedas web y de pokemontcg.io.
