@@ -5,7 +5,7 @@ import {Blanco, Clip, EscenaCarta, FondoCartas, EscenaRecord, Grafico, Ilustraci
 import {Grafico004, LineaPrecio, Ranking, TEMA_ACTUAL, ZoomCarta} from './ranking';
 
 // ---------- Tipos del plan (videos/<NNN>/montaje/plan.json + duraciones) ----------
-type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number; precio_at?: number; modo?: string; foco?: [number, number]; zoom?: number; zoom_at?: [number, number]; notas?: any[]; circulo?: any; dorso?: string; dorso_at?: number; ratio?: number; alto_carta?: number};
+type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number; precio_at?: number; modo?: string; foco?: [number, number]; zoom?: number; zoom_at?: [number, number]; notas?: any[]; circulo?: any; dorso?: string; dorso_at?: number; dorso_fin?: number; ratio?: number; alto_carta?: number};
 type Escena = {id: string; musica: string; bloque?: boolean; shots: Shot[]; rotulo?: {tipo: string; at: number; relativo?: boolean; lado?: string; es: string[]; en: string[]}; sfx?: {src: string; at: number; relativo?: boolean; vol: number}[]; voz: Record<Lang, {src: string; dur: number}>};
 export type Plan = {raiz: string; fps: number; padding: number; escenas: Escena[]; tema?: string; ranking?: string};
 
@@ -44,7 +44,7 @@ const RenderShot: React.FC<{s: Shot; lang: Lang}> = ({s, lang}) => {
 	if (s.tipo === 'blanco') return <Blanco />;
 	if (s.tipo === 'ranking') return <Ranking video={RAIZ.ranking} modo={s.modo ?? 'full'} lang={lang} raiz={RAIZ.v} />;
 	if (s.tipo === 'linea') return <LineaPrecio nombre={s.grafico!} lang={lang} raiz={RAIZ.v} />;
-	if (s.tipo === 'zoomcarta') return <ZoomCarta src={`${RAIZ.v}/${s.src}`} lang={lang} foco={s.foco} zoom={s.zoom} zoomAt={s.zoom_at} etiqueta={s.etiqueta} notas={s.notas} brillo={s.brillo} alto={s.alto_carta} circulo={s.circulo} dorso={s.dorso ? `${RAIZ.v}/${s.dorso}` : undefined} dorsoAt={s.dorso_at} ratio={s.ratio} />;
+	if (s.tipo === 'zoomcarta') return <ZoomCarta src={`${RAIZ.v}/${s.src}`} lang={lang} foco={s.foco} zoom={s.zoom} zoomAt={s.zoom_at} etiqueta={s.etiqueta} notas={s.notas} brillo={s.brillo} alto={s.alto_carta} circulo={s.circulo} dorso={s.dorso ? `${RAIZ.v}/${s.dorso}` : undefined} dorsoAt={s.dorso_at} dorsoFin={s.dorso_fin} ratio={s.ratio} />;
 	if (s.tipo === 'grafico' && /004[ab]?$/.test(s.grafico!)) return <ZoomLento><Grafico004 nombre={s.grafico!} lang={lang} raiz={RAIZ.v} /></ZoomLento>;
 	if (s.tipo === 'grafico') return <ZoomLento><Grafico nombre={s.grafico!} lang={lang} raiz={RAIZ.v} /></ZoomLento>;
 	if (s.tipo === 'fondo-cartas') return <FondoCartas />;

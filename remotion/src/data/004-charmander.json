@@ -327,7 +327,7 @@
     },
     {
      "tipo": "zoomcarta",
-     "src": "cartas/130point-svp44-pc-psa10-6500.png",
+     "src": "cartas/svp44-pc-psa10-109148770.jpg",
      "peso": 1.2,
      "etiqueta": {
       "es": "Nº 5 · Promo 044 · Llamas Obsidianas (2023) · sello Pokémon Center",
@@ -340,7 +340,7 @@
        "en": "It came free in the Pokémon Center box"
       }
      ],
-     "ratio": 0.632
+     "ratio": 0.598
     }
    ],
    "sfx": [
@@ -455,7 +455,7 @@
     },
     {
      "tipo": "zoomcarta",
-     "src": "cartas/130point-038-bgs10bl-7632.png",
+     "src": "cartas/038-bgs10bl-0020387930.jpg",
      "brillo": true,
      "etiqueta": {
       "es": "Nº 4 · Promo 038 · 30 aniversario (2026) · Beckett 10 «Black Label»",
@@ -481,7 +481,7 @@
        "grande": true
       }
      ],
-     "ratio": 0.639
+     "ratio": 0.637
     }
    ],
    "sfx": [
@@ -667,7 +667,7 @@
    "shots": [
     {
      "tipo": "zoomcarta",
-     "src": "cartas/130point-lc70-reverse-psa10-216000.png",
+     "src": "cartas/lc70-reverse-psa10-26261188.jpg",
      "brillo": true,
      "etiqueta": {
       "es": "Legendary Collection (2002) · reverse holo",
@@ -699,7 +699,7 @@
        "grande": true
       }
      ],
-     "ratio": 0.603
+     "ratio": 0.6
     }
    ],
    "sfx": [
@@ -779,37 +779,44 @@
      "tipo": "ilu",
      "src": "ilustraciones/7.1.jpg",
      "mov": "in",
-     "peso": 0.8
+     "dur": 4.5
     },
     {
      "tipo": "zoomcarta",
-     "src": "cartas/130point-topsun-psa10-22500.png",
-     "peso": 1.3,
+     "src": "cartas/topsun-psa10-116387548-frente.jpg",
+     "dorso": "cartas/topsun-psa10-116387548-dorso.jpg",
+     "dorso_at": 0.23,
+     "dorso_fin": 0.42,
      "etiqueta": {
       "es": "Nº 3 · Topsun (Japón, 1997) · reverso azul",
       "en": "No. 3 · Topsun (Japan, 1997) · blue back"
      },
      "notas": [
       {
-       "t": 0.15,
+       "t": 0.02,
        "es": "Venía con chicles",
        "en": "It came with gum",
        "grande": true
       },
       {
-       "t": 0.45,
+       "t": 0.24,
+       "es": "Por detrás, cartón azul",
+       "en": "Blue cardboard back"
+      },
+      {
+       "t": 0.5,
        "es": "PSA: 278 revisadas",
        "en": "PSA: 278 graded"
       },
       {
-       "t": 0.65,
+       "t": 0.72,
        "es": "solo 13 con un 10",
        "en": "only 13 got a 10",
        "grande": true,
        "color": "rojo"
       }
      ],
-     "ratio": 0.576
+     "ratio": 0.599
     }
    ],
    "sfx": [
@@ -949,7 +956,7 @@
     },
     {
      "tipo": "zoomcarta",
-     "src": "cartas/130point-lc70-reverse-psa10-216000.png",
+     "src": "cartas/lc70-reverse-psa10-26261188.jpg",
      "brillo": true,
      "etiqueta": {
       "es": "Legendary Collection (2002) · mismo dibujo y mismo texto que el Set Base",
@@ -969,7 +976,7 @@
        "color": "rojo"
       }
      ],
-     "ratio": 0.603
+     "ratio": 0.6
     }
    ],
    "sfx": [

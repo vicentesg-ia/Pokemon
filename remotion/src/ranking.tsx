@@ -50,11 +50,11 @@ export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record
 		siguiente: {es: 'Siguiente: Nº 005 Charmeleon', en: 'Up next: No. 005 Charmeleon'},
 		filas: [
 			{n: 1, carta: 'cartas/alt-snap-psa6-cert178180805.png', nombre: {es: 'Snap Charmander (1999) · PSA 6', en: 'Snap Charmander (1999) · PSA 6'}, precio: {es: '≈1.380.000€', en: '$1,545,000'}, usd: 1545000},
-			{n: 2, carta: 'cartas/130point-lc70-reverse-psa10-216000.png', nombre: {es: 'Legendary Collection reverse (2002) · PSA 10', en: 'Legendary Collection reverse (2002) · PSA 10'}, precio: {es: '≈193.000€', en: '$216,000'}, usd: 216000},
-			{n: 3, carta: 'cartas/130point-topsun-psa10-22500.png', nombre: {es: 'Topsun reverso azul (1997) · PSA 10', en: 'Topsun Blue Back (1997) · PSA 10'}, precio: {es: '≈20.100€', en: '$22,500'}, usd: 22500},
-			{n: 4, carta: 'cartas/130point-038-bgs10bl-7632.png', nombre: {es: 'Promo 038 (2026) · Beckett 10 Black Label', en: 'Promo 038 (2026) · Beckett 10 Black Label'}, precio: {es: '≈6.800€', en: '$7,632'}, usd: 7632},
-			{n: 5, carta: 'cartas/130point-svp44-pc-psa10-6500.png', nombre: {es: 'Promo 044 sello Pokémon Center (2023) · PSA 10', en: 'Promo 044 Pokémon Center stamp (2023) · PSA 10'}, precio: {es: '≈5.800€', en: '$6,500'}, usd: 6500},
-			{n: 6, carta: 'cartas/130point-base1-46-1ed-psa10-5255.png', nombre: {es: 'Set Base 1ª edición (1999) · PSA 10', en: 'Base Set 1st Edition (1999) · PSA 10'}, precio: {es: '≈4.700€', en: '$5,255'}, usd: 5255},
+			{n: 2, carta: 'cartas/lc70-reverse-psa10-26261188.jpg', nombre: {es: 'Legendary Collection reverse (2002) · PSA 10', en: 'Legendary Collection reverse (2002) · PSA 10'}, precio: {es: '≈193.000€', en: '$216,000'}, usd: 216000},
+			{n: 3, carta: 'cartas/topsun-psa10-116387548-frente.jpg', nombre: {es: 'Topsun reverso azul (1997) · PSA 10', en: 'Topsun Blue Back (1997) · PSA 10'}, precio: {es: '≈20.100€', en: '$22,500'}, usd: 22500},
+			{n: 4, carta: 'cartas/038-bgs10bl-0020387930.jpg', nombre: {es: 'Promo 038 (2026) · Beckett 10 Black Label', en: 'Promo 038 (2026) · Beckett 10 Black Label'}, precio: {es: '≈6.800€', en: '$7,632'}, usd: 7632},
+			{n: 5, carta: 'cartas/svp44-pc-psa10-109148770.jpg', nombre: {es: 'Promo 044 sello Pokémon Center (2023) · PSA 10', en: 'Promo 044 Pokémon Center stamp (2023) · PSA 10'}, precio: {es: '≈5.800€', en: '$6,500'}, usd: 6500},
+			{n: 6, carta: 'cartas/base1-46-1ed-psa10-49292388.jpg', nombre: {es: 'Set Base 1ª edición (1999) · PSA 10', en: 'Base Set 1st Edition (1999) · PSA 10'}, precio: {es: '≈4.700€', en: '$5,255'}, usd: 5255},
 			{n: 7, carta: 'cartas/ex3-98.png', nombre: {es: 'EX Dragon 98/97 (2003) · PSA 10', en: 'EX Dragon 98/97 (2003) · PSA 10'}, precio: {es: '≈576€', en: '$645'}, usd: 645},
 		],
 	},
@@ -231,7 +231,7 @@ export const LINEAS: Record<string, LineaDef> = {
 			{x: 1180, y: 630, fecha: {es: '25 oct.', en: 'Oct 25'}, precio: {es: '≈2.700€', en: '$2,979'}, dx: 60},
 			{x: 1520, y: 690, fecha: {es: '29 oct.', en: 'Oct 29'}, precio: {es: '≈2.100€', en: '$2,372'}},
 		],
-		carta: 'cartas/130point-038-bgs10bl-7632.png', cartaPos: {left: 1520, top: 70, alto: 380, giro: 4},
+		carta: 'cartas/038-bgs10bl-0020387930.jpg', cartaPos: {left: 1520, top: 70, alto: 380, giro: 4},
 		lema: {es: '−69% en 3 meses', en: '−69% in 3 months'}, lemaPos: {left: 560, top: 110}, lemaColor: 'rojo',
 		tituloPos: {left: 100, top: 40},
 	},
@@ -243,7 +243,7 @@ export const LINEAS: Record<string, LineaDef> = {
 			{x: 1240, y: 540, fecha: {es: 'sept. 2026', en: 'Sept 2026'}, precio: {es: '≈10.400€', en: '$11,700'}, dx: 100},
 			{x: 1600, y: 700, fecha: {es: 'nov. 2026', en: 'Nov 2026'}, precio: {es: '≈6.100€', en: '$6,794'}},
 		],
-		carta: 'cartas/130point-topsun-psa10-22500.png', cartaPos: {left: 1560, top: 60, alto: 360, giro: 4},
+		carta: 'cartas/topsun-psa10-116387548-frente.jpg', cartaPos: {left: 1560, top: 60, alto: 360, giro: 4},
 		tituloPos: {left: 100, top: 40},
 	},
 	lineaLC1: {
@@ -254,7 +254,7 @@ export const LINEAS: Record<string, LineaDef> = {
 			{x: 700, y: 770, fecha: {es: 'jun.', en: 'Jun'}, abajo: true},
 			{x: 1000, y: 330, fecha: {es: '21 sept. · Fanatics', en: 'Sept 21 · Fanatics'}, precio: {es: '2 × 216.000$', en: '2 × $216,000'}, nota: {es: '≈193.000€ cada una', en: 'each'}, grande: true},
 		],
-		carta: 'cartas/130point-lc70-reverse-psa10-216000.png', cartaPos: {left: 1600, top: 70, alto: 330, giro: 4},
+		carta: 'cartas/lc70-reverse-psa10-26261188.jpg', cartaPos: {left: 1600, top: 70, alto: 330, giro: 4},
 		lema: {es: '×10 en 6 meses', en: '×10 in 6 months'}, lemaPos: {left: 140, top: 400}, lemaColor: 'verde',
 		tituloPos: {left: 0, right: 0, bottom: 40, textAlign: 'center'},
 	},
@@ -270,7 +270,7 @@ export const LINEAS: Record<string, LineaDef> = {
 			{x: 1650, y: 556, fecha: {es: 'nov.', en: 'Nov'}, precio: {es: '≈69.600€', en: '$78,000'}, abajo: true, grande: true},
 		],
 		desde: 3,
-		carta: 'cartas/130point-lc70-reverse-psa10-216000.png', cartaPos: {left: 1600, top: 70, alto: 330, giro: 4},
+		carta: 'cartas/lc70-reverse-psa10-26261188.jpg', cartaPos: {left: 1600, top: 70, alto: 330, giro: 4},
 		lema: {es: 'Menos de la mitad\nen 6 semanas', en: 'Less than half\nin 6 weeks'}, lemaPos: {left: 1060, top: 760, fontSize: 80}, lemaColor: 'rojo',
 		tituloPos: {left: 0, right: 0, bottom: 40, textAlign: 'center'},
 	},
@@ -388,7 +388,7 @@ export const LineaPrecio: React.FC<{nombre: string; lang: Lang; raiz: string}> =
 
 // ---------- Carta con zoom a un detalle (número, texto, sello) ----------
 export type Nota = {t: number; es: string; en: string; color?: 'rojo' | 'verde' | 'tinta'; grande?: boolean};
-export const ZoomCarta: React.FC<{src: string; lang: Lang; foco?: [number, number]; zoom?: number; zoomAt?: [number, number]; etiqueta?: Record<Lang, string>; notas?: Nota[]; brillo?: boolean; alto?: number; circulo?: {x: number; y: number; r: number; t: number}; dorso?: string; dorsoAt?: number; ratio?: number}> = ({ratio = 0.716, src, lang, foco = [50, 50], zoom = 1, zoomAt = [0.2, 0.55], etiqueta, notas = [], brillo, alto = 880, circulo, dorso, dorsoAt}) => {
+export const ZoomCarta: React.FC<{src: string; lang: Lang; foco?: [number, number]; zoom?: number; zoomAt?: [number, number]; etiqueta?: Record<Lang, string>; notas?: Nota[]; brillo?: boolean; alto?: number; circulo?: {x: number; y: number; r: number; t: number}; dorso?: string; dorsoAt?: number; dorsoFin?: number; ratio?: number}> = ({ratio = 0.716, dorsoFin, src, lang, foco = [50, 50], zoom = 1, zoomAt = [0.2, 0.55], etiqueta, notas = [], brillo, alto = 880, circulo, dorso, dorsoAt}) => {
 	const f = useCurrentFrame();
 	const {durationInFrames: d, fps} = useVideoConfig();
 	const t = (x: number) => Math.round(x * d);
@@ -396,7 +396,7 @@ export const ZoomCarta: React.FC<{src: string; lang: Lang; foco?: [number, numbe
 	const z = interpolate(f, [t(zoomAt[0]), t(zoomAt[1])], [1, zoom], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)});
 	const giro = Math.sin(f / 50) * 4;
 	const brilloX = (f * 6) % 900 - 300;
-	const vuelta = dorso && dorsoAt !== undefined ? interpolate(f, [t(dorsoAt), t(dorsoAt) + 18], [0, 180], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)}) : 0;
+	const vuelta = dorso && dorsoAt !== undefined ? (dorsoFin !== undefined ? interpolate(f, [t(dorsoAt), t(dorsoAt) + 18, t(dorsoFin), t(dorsoFin) + 18], [0, 180, 180, 360], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)}) : interpolate(f, [t(dorsoAt), t(dorsoAt) + 18], [0, 180], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.cubic)})) : 0;
 	const conNotas = notas.length > 0;
 	const papel = TEMA_ACTUAL.v === 'fuego' ? '#fbf3e4' : C.papel;
 	const caja = {w: Math.round(alto * ratio), h: alto};
@@ -491,6 +491,9 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 					<Aparece inicio={t(0.3)}><div style={{...mano, fontSize: 52}}>{es ? 'Con sello · PSA 10' : 'Stamped · PSA 10'}</div><div style={{...grande, fontSize: 84, color: C.rojo}}>{es ? 'feb. 2026: ≈4.700€' : 'Feb 2026: $5,255'}</div><div style={{...grande, fontSize: 64}}>{es ? 'oct. 2026: ≈3.700-4.300€' : 'Oct 2026: $4,148-$4,845'}</div></Aparece>
 					<Aparece inicio={t(0.62)}><div style={{...mano, fontSize: 56}}>{es ? 'casi 1.000 copias con un 10' : 'almost 1,000 copies with a 10'}</div></Aparece>
 				</div>
+				<Aparece inicio={t(0.16)} style={{position: 'absolute', left: 1630, top: 250, transform: 'rotate(3deg)'}}>
+					<Img src={img('cartas/base1-46-ilimitada.png')} style={{height: 240, borderRadius: 10, boxShadow: '0 12px 30px rgba(0,0,0,0.3)'}} />
+				</Aparece>
 			</Papel>
 		);
 	}
@@ -509,7 +512,7 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 						<div style={{...grande, fontSize: 74}}>{es ? '≈43€' : '~$48'}</div>
 					</Aparece>
 					<Aparece inicio={t(0.12)} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16}}>
-						<Img src={img('cartas/130point-svp44-pc-psa10-6500.png')} style={{height: 470, borderRadius: 10, boxShadow: '0 12px 30px rgba(0,0,0,0.3)'}} />
+						<Img src={img('cartas/svp44-pc-psa10-109148770.jpg')} style={{height: 470, borderRadius: 10, boxShadow: '0 12px 30px rgba(0,0,0,0.3)'}} />
 						<div style={{...mano, fontSize: 46}}>{es ? 'Con sello' : 'Stamped'}</div>
 						<div style={{...grande, fontSize: 74}}>{es ? '≈62€' : '~$70'}<span style={{...mano, fontSize: 40, marginLeft: 14}}>{es ? 'sin graduar' : 'ungraded'}</span></div>
 					</Aparece>
@@ -662,7 +665,7 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 		// 6.4: busca el sello
 		const cartas = [
 			{src: 'cartas/base1-46.png', txt: es ? '1ª edición' : '1st Edition', marca: 'circulo', cx: 7, cy: 50.5},
-			{src: 'cartas/130point-svp44-pc-psa10-6500.png', txt: es ? 'Pokémon Center' : 'Pokémon Center', marca: 'ok', cx: 50, cy: 50},
+			{src: 'cartas/svp44-pc-psa10-109148770.jpg', txt: es ? 'Pokémon Center' : 'Pokémon Center', marca: 'ok', cx: 50, cy: 50},
 			{src: 'cartas/svp-44.png', txt: es ? 'sin sello' : 'no stamp', marca: 'x', cx: 50, cy: 50},
 		];
 		return (

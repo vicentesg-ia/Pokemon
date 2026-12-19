@@ -31,7 +31,7 @@ esc("3.1","ambiental",[rev(6),{"tipo":"zoomcarta","src":"cartas/base1-46.png","f
 esc("3.2","ambiental",[{"tipo":"grafico","grafico":"sello004"}],
     [sfx("crayon",0.05,0.5,True),sfx("crayon",0.3,0.4,True)])
 esc("4.1","ambiental",[rev(5),{"tipo":"ilu","src":"ilustraciones/4.1.jpg","mov":"in","peso":1},
-    {"tipo":"zoomcarta","src":"cartas/130point-svp44-pc-psa10-6500.png","peso":1.2,
+    {"tipo":"zoomcarta","src":"cartas/svp44-pc-psa10-109148770.jpg","peso":1.2,
     "etiqueta":et("Nº 5 · Promo 044 · Llamas Obsidianas (2023) · sello Pokémon Center","No. 5 · Promo 044 · Obsidian Flames (2023) · Pokémon Center stamp"),
     "notas":[nota(0.1,"Venía de regalo en la caja del Pokémon Center","It came free in the Pokémon Center box")]}],
     [sfx("whoosh",0.5,0.5),sfx("cajon",3.4,0.4),sfx("shimmer",0.6,0.5,True)])
@@ -39,7 +39,7 @@ esc("4.2","ambiental",[{"tipo":"grafico","grafico":"regalo004"}],
     [sfx("balanza",0.12,0.6,True),sfx("tintineo",0.32,0.5,True)])
 esc("4.3","ambiental",[{"tipo":"ranking","modo":"hasta5","peso":0.45},{"tipo":"ilu","src":"ilustraciones/4.1.jpg","mov":"out","peso":0.55}],None,
     {"tipo":"dato","at":0.5,"relativo":True,"es":["Me gusta · Suscríbete"],"en":["Like · Subscribe"]})
-esc("5.1","ambiental",[rev(4),{"tipo":"zoomcarta","src":"cartas/130point-038-bgs10bl-7632.png","brillo":True,
+esc("5.1","ambiental",[rev(4),{"tipo":"zoomcarta","src":"cartas/038-bgs10bl-0020387930.jpg","brillo":True,
     "etiqueta":et("Nº 4 · Promo 038 · 30 aniversario (2026) · Beckett 10 «Black Label»","No. 4 · Promo 038 · 30th Anniversary (2026) · Beckett 10 Black Label"),
     "notas":[nota(0.2,"Sin graduar: ≈18-40€","Ungraded: $20-$45"),nota(0.45,"Beckett 10 «Black Label»","Beckett 10 Black Label",grande=True),nota(0.7,"≈2.500 revisadas · solo 69","~2,500 graded · only 69",color="rojo",grande=True)]}],
     [sfx("whoosh",0.5,0.5),sfx("shimmer",3.4,0.5)])
@@ -53,16 +53,16 @@ esc("6.1","ambiental",[{"tipo":"ilu","src":"ilustraciones/6.1.jpg","mov":"in","p
     [sfx("cajon",0.3,0.6),sfx("shimmer",0.36,0.5,True)])
 esc("6.2","ambiental",[{"tipo":"grafico","grafico":"cuadricula004a"}],
     [sfx("crayon",0.3,0.5,True),sfx("crayon",0.4,0.4,True)])
-esc("6.3","ambiental",[{"tipo":"zoomcarta","src":"cartas/130point-lc70-reverse-psa10-216000.png","brillo":True,
+esc("6.3","ambiental",[{"tipo":"zoomcarta","src":"cartas/lc70-reverse-psa10-26261188.jpg","brillo":True,
     "etiqueta":et("Legendary Collection (2002) · reverse holo","Legendary Collection (2002) · reverse holo"),
     "notas":[nota(0.15,"Brillo de «fuegos artificiales»","The “fireworks” shine",grande=True),nota(0.35,"Sin graduar ≈590€","Ungraded ~$662",grande=True),nota(0.6,"Mismo dibujo que la nº 6","Same art as No. 6"),nota(0.78,"Con un 10: la nº 2","Graded 10: No. 2",color="rojo",grande=True)]}],
     [sfx("shimmer",0.5,0.6),sfx("shimmer",0.5,0.4,True)])
 esc("6.4","ambiental",[{"tipo":"grafico","grafico":"sellos004"}],
     [sfx("crayon",0.2,0.5,True),sfx("crayon",0.42,0.5,True),sfx("crayon",0.64,0.5,True)])
-esc("7.1","ambiental",[rev(3),{"tipo":"ilu","src":"ilustraciones/7.1.jpg","mov":"in","peso":0.8},
-    {"tipo":"zoomcarta","src":"cartas/130point-topsun-psa10-22500.png","peso":1.3,
+esc("7.1","ambiental",[rev(3),{"tipo":"ilu","src":"ilustraciones/7.1.jpg","mov":"in","dur":4.5},
+    {"tipo":"zoomcarta","src":"cartas/topsun-psa10-116387548-frente.jpg","dorso":"cartas/topsun-psa10-116387548-dorso.jpg","dorso_at":0.23,"dorso_fin":0.42,
     "etiqueta":et("Nº 3 · Topsun (Japón, 1997) · reverso azul","No. 3 · Topsun (Japan, 1997) · blue back"),
-    "notas":[nota(0.15,"Venía con chicles","It came with gum",grande=True),nota(0.45,"PSA: 278 revisadas","PSA: 278 graded"),nota(0.65,"solo 13 con un 10","only 13 got a 10",grande=True,color="rojo")]}],
+    "notas":[nota(0.02,"Venía con chicles","It came with gum",grande=True),nota(0.24,"Por detrás, cartón azul","Blue cardboard back"),nota(0.5,"PSA: 278 revisadas","PSA: 278 graded"),nota(0.72,"solo 13 con un 10","only 13 got a 10",grande=True,color="rojo")]}],
     [sfx("whoosh",0.5,0.5),sfx("envoltorio",3.6,0.6)])
 esc("7.2","ambiental",[{"tipo":"linea","grafico":"lineaTopsun"}],
     [sfx("tintineo",0.25,0.6,True),sfx("nota-baja",0.45,0.6,True)])
@@ -71,7 +71,7 @@ esc("7.3","ambiental",[{"tipo":"ranking","modo":"hasta3"}],
 esc("8.1","ambiental",[{"tipo":"clip","src":"clips/8.1-C1.mp4","desde":1.0,"vel":0.75}],
     [sfx("lluvia",0.0,0.8),sfx("siseo-vapor",3.0,0.6),sfx("siseo-vapor",10.0,0.5)])
 esc("8.2","ambiental",[{"tipo":"clip","src":"clips/8.1-C1.mp4","desde":11.5,"vel":0.8,"dur":4.0},
-    {"tipo":"zoomcarta","src":"cartas/130point-lc70-reverse-psa10-216000.png","brillo":True,
+    {"tipo":"zoomcarta","src":"cartas/lc70-reverse-psa10-26261188.jpg","brillo":True,
     "etiqueta":et("Legendary Collection (2002) · mismo dibujo y mismo texto que el Set Base","Legendary Collection (2002) · same art and text as Base Set"),
     "notas":[nota(0.25,"El vapor bajo la lluvia","Steam in the rain",grande=True),nota(0.6,"…con brillo de fuegos artificiales","…with the fireworks shine",color="rojo")]}],
     [sfx("lluvia",0.0,0.5),sfx("shimmer",4.2,0.6)])
