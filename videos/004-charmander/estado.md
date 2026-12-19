@@ -24,3 +24,4 @@
 - 18-12: saldo Higgsfield 1.363,6 créditos (plan Plus). ElevenLabs 17.372 créditos libres (se renueva el 22-12-2026). Estimación: Higgsfield ~105 (3 ilustraciones ~4,5 + 2-3 clips ~90 + miniaturas ~8); ElevenLabs ~10.700 (voz ES 9.249 + EN 8.575 caracteres con el 50 % de descuento ≈ 8.900, más 1 ambiental y 1 épica nuevas ≈ 1.800).
 
 - **Charmander realista de referencia (Vicente, 18-12):** job `89cd0a00-b674-4bb4-8ee2-fec82cef461c` (miniatura M1). Usarlo como `image_references` en todos los fotogramas de clips (fase 5). No usar el estilo de la primera M2 (`b2a658ef…`).
+- **19-12:** población PSA de todo el top (vía Muse, pop report oficial) en la ficha y en el guion (2.2, 3.2, 4.2, 5.1, 6.2, 7.1, 8.3). revisor-guion: 8 puntos, aplicados. Duración ES ~10:15 · EN ~10:20.

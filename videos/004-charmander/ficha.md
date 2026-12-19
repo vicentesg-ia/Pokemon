@@ -68,7 +68,7 @@ Solo se usan si sirven a una carta (BIBLIA §4): la frase del vapor bajo la lluv
 | 1 ⭐ | (la misma carta, **la que se cuenta como récord**) | PSA 6 (pop. 2 en PSA 6 y 5 por encima, cert. 178180805) | **1.545.000 $** (Alt, 58 pujas, vendida el 19-11-2026) | ≈1.417.000 € | Una copia **peor conservada** que la de 640.500 $ y vale más del doble | **Alt (captura de Vicente)**, [Alt](https://alt.xyz/itm/f2b64ef1-c324-4c10-a461-5e41c142470c/sold) | ✅ Señal de alerta: el "Alt Value" de esa copia es **190.130 $** (rango 116.806-309.482 $): la propia web la valora 8 veces por debajo de lo pagado |
 | 2 | Charmander #70 **reverse holo**, Legendary Collection (2002) | PSA 10 | **216.000 $** ×2 (Fanatics, 21-09-2026, 25 pujas cada una, dos copias distintas) | ≈198.200 € | Brillo "fuegos artificiales"; solo ~35 PSA 10 de 1.324 graduadas; sin graduar ~662 $ / 224 € | **130point (captura de Vicente)**, pop: [Pikawiz](https://www.pikawiz.com/cards/pop-report/legendarycollection) | ✅ |
 | 3 | Charmander #4 **Topsun Blue Back** (1997, cartas japonesas de chicle) | PSA 10 | **22.500 $** (eBay, precio fijo, 19-10-2025) | ≈20.600 € | Venían con chicles en Japón; cartón azul; existe con número y sin número | **130point (captura de Vicente)** | ✅ (ojo: las últimas, 11.700 $ y 6.794 $) |
-| 4 | Charmander #038 First Partner Illustration (promo 30º aniversario, 2026) | BGS 10 Black Label (pop. ~20) | **7.632 $** (Goldin, 63 pujas, 20-07-2026) | ≈7.000 € | Promo moderna que sin graduar vale 20-45 $; el "10 perfecto" la multiplica ×200. **Y ya ha caído:** 3.500 $ (09), 2.979 $ (25-10), 2.372 $ (29-10-2026) | **130point (captura de Vicente)**, [Yahoo Sports](https://sports.yahoo.com/articles/most-expensive-pok-mon-cards-174156884.html) | ✅ (la de 7.999 $ en eBay tuvo 1 sola puja: no se usa) |
+| 4 | Charmander #038 First Partner Illustration (promo 30º aniversario, 2026) | BGS 10 Black Label (pop. 69 en Beckett, 19-12) | **7.632 $** (Goldin, 63 pujas, 20-07-2026) | ≈7.000 € | Promo moderna que sin graduar vale 20-45 $; el "10 perfecto" la multiplica ×200. **Y ya ha caído:** 3.500 $ (09), 2.979 $ (25-10), 2.372 $ (29-10-2026) | **130point (captura de Vicente)**, [Yahoo Sports](https://sports.yahoo.com/articles/most-expensive-pok-mon-cards-174156884.html) | ✅ (la de 7.999 $ en eBay tuvo 1 sola puja: no se usa) |
 | 5 | Charmander promo **044 con sello Pokémon Center** (2023, caja ETB de Llamas Obsidianas del Pokémon Center) | PSA 10 | **6.500 $** (eBay, subasta, 30 pujas, 25-08-2026); 8 ventas entre 6.100 y 6.500 $ (06-09/2026) | ≈5.960 € | **Venía de regalo** dentro de la caja; sin graduar ~70 $; sin el sello, 48 $ / 33 € | **130point (captura de Vicente, 200 ventas)** | ✅ mercado estable y líquido |
 | 6 | Charmander #46 **1ª edición**, Set Base (1999) | PSA 10 | **5.255 $** (eBay, 68 pujas, 09-02-2026); hoy 3.800-4.850 $ (4.148 $ Goldin y 4.200 $ Fanatics, 19-10-2026) | ≈4.820 € | El sello "Edition 1"; la ilimitada sin graduar vale 3 $ | **130point (captura de Vicente, 200 ventas)** | ✅ |
 | 7 | Charmander 98/97 **secret rare**, EX Dragon (2003, art. Arita) | PSA 10 | **542-645 $** | ≈500-590 € | Numerada por encima del set (98 de 97): la carta "escondida" del sobre | [PriceCharting](https://www.pricecharting.com/game/pokemon-dragon/charmander-98), [SCI](https://www.sportscardinvestor.com/cards/charmander-pokemon/2003-ex-dragon-holo-secret-98-97) | ✅ guía (sin graduar 327 $ / 93 €) |
@@ -92,7 +92,7 @@ Alternativas si alguna cae: Crystal Guardians #48 reverse holo PSA 10 (595-4.515
 | 3. Moderna | 151 IR #168 | 85 $ / 48 € | 517-659 $ | PSA 10 225 $ (04-2025) → ~520-660 $ (2026) | **9.039 de 39.799 (22,7 %)** | Población enorme: techo limitado | [Card Codex](https://cardcodex.com/pokemon/scarlet-violet/151/charmander-168-165-illustration-rare/?variant=holofoil), [SCI](https://sportscardinvestor.com/cards/charmander-pokemon/2023-scarlet-violet-151-illustration-rare-168-165) |
 | 2. PSA 10 vintage | Topsun Blue Back #4 | — | 6.794-11.700 $ hoy | 3.480 $ (04-2025) → 22.500 $ (10-2025) → 11.700 $ (14-09-2026) → 6.794 $ (30-11-2026) | — | **Bajando** desde el pico de 2025 | 130point (captura de Vicente) |
 | 3. Moderna | Promo 044 sello PC | ~70 $ | 6.100-6.500 $ | ~2.000 $ (Wargamer, 2025) → 3.300 $ (01-2026) → 6.100-6.500 $ (06-09/2026) | ⚠️ pedir | **Subiendo y estable**; 200 ventas registradas: mercado líquido | 130point (captura de Vicente) |
-| 3. Moderna | Promo 038 30º aniv. | 20-45 $ | 160-300 $ (anuncios) | Black Label: 7.632 $ (07-2026) → 3.500 $ (09) → 2.372 $ (10-2026) | BL ~20 | **Cayendo −69 % en 3 meses**: la euforia de la salida | arriba |
+| 3. Moderna | Promo 038 30º aniv. | 20-45 $ | 160-300 $ (anuncios) | Black Label: 7.632 $ (07-2026) → 3.500 $ (09) → 2.372 $ (10-2026) | BL 69 (Beckett) | **Cayendo −69 % en 3 meses**: la euforia de la salida | arriba |
 
 ### Las que puedes tener en casa (bloque de asequibles)
 1. **151 IR #168** (85 $ / 48 €): cómo reconocerla (número 168/165, ilustración a toda carta de miki kudo). La lección: 9.000 PSA 10 → no sube como las antiguas.
@@ -108,7 +108,7 @@ Alternativas si alguna cae: Crystal Guardians #48 reverse holo PSA 10 (595-4.515
 | 2. Del 7 al 4 | 0:25-2:30 | 7 secret rare (carta escondida) · 6 1ª edición y el vapor bajo la lluvia (enlaza con el anime) · 5 la promo que venía de regalo (6.500 $) · 4 la promo del 30º aniversario: Black Label a 7.632 $ y ya a 2.372 $ |
 | 3. Suscripción | ~2:30 | Una frase nueva, corta |
 | 4. Las que puedes tener en casa | 2:35-4:00 | 151 IR, promo 044, LC reverse sin graduar; aviso de inversión |
-| 5. Del 3 al 1 | 4:00-8:30 | 3 Topsun (cartas que venían con chicles; 22.500 $ y bajando) · 2 LC reverse: la roca bajo la lluvia del anime → el mismo dibujo, 35 PSA 10, gráfico de la montaña rusa (22.200 $ → 216.000 $ → 78.000 $) · 1 Snap Charmander: el Volcán de Snap, el concurso, 15 copias, gráfico 79.300 $ → 640.500 $ → 1.545.000 $ (una PSA 6 que vale más que la PSA 8; Alt la valora en 190.130 $: señal de alerta). La venta privada de 2,57 M solo como "se habla de" ⚠️ |
+| 5. Del 3 al 1 | 4:00-8:30 | 3 Topsun (cartas que venían con chicles; 22.500 $ y bajando) · 2 LC reverse: la roca bajo la lluvia del anime → el mismo dibujo, 36 PSA 10, gráfico de la montaña rusa (22.200 $ → 216.000 $ → 78.000 $) · 1 Snap Charmander: el Volcán de Snap, el concurso, 15 copias, gráfico 79.300 $ → 640.500 $ → 1.545.000 $ (una PSA 6 que vale más que la PSA 8; Alt la valora en 190.130 $: señal de alerta). La venta privada de 2,57 M solo como "se habla de" ⚠️ |
 | 6. Cierre | 8:30-9:00 | Tabla desvelada; pregunta sobre Charmeleon ("¿puede una evolución intermedia tener una carta de seis cifras?") |
 
 **Diferencia con #002 y #003:** formato nuevo de ranking (tabla del 7 al 1), gancho de "tabla tapada" (en #003 era sorpresa narrada), bloque de asequibles en medio y cierre con la tabla completa en lugar del podio de familia.
@@ -148,3 +148,20 @@ Duración estimada: **8,5-9,5 min**.
 - La Snap Charmander tiene ataques como cualquier carta: ひっかく (Arañazo) 10 y ひのこ (Ascuas) 30, visibles en la foto de PSA (cert. 178180805, captura de Vicente).
 - Precios sin graduar en ES: se usa la conversión del precio de TCGplayer (15-10-2026). Los de Cardmarket de pokemontcg.io son de nov. 2025-feb. 2026 y no casaban con los de EN.
 - Tipo de cambio del guion: 1 € ≈ 1,12 $ (Trading Economics, 15-10-2026).
+
+## Población PSA de todas las cartas del top (19-12-2026)
+Consultada por Muse (Meta AI) en el Pop Report oficial de PSA, a petición de Vicente (PSA nos bloquea con Cloudflare). Total = grados enteros + medios + qualifiers; PSA 10 y 9 sin qualifiers. Cuadra con lo que teníamos de terceros (LC: Pikawiz 35 de 1.324; 151: 9.039 de 39.799) y Muse lo cruzó con 3 certificados.
+
+| Nº | Carta (nombre en PSA) | Total graduadas | PSA 10 | PSA 9 | Enlace |
+|---|---|---|---|---|---|
+| 1 | Snap Charmander (cert. 178180805) | ≥7 | — | — | 2 en PSA 6 y 5 con mejor nota (captura de Vicente, 18-12) |
+| 2 | 2002 Legendary Collection «70 — Charmander-Reverse Foil» | 1.812 | **36** | 254 | [PSA](https://www.psacard.com/pop/tcg-cards/2002/pokemon-legendary-collection/59164) |
+| 3 | 1997 Japanese Topsun «4 — Charmander Blue Back» | 278 | **13** | 55 | [PSA](https://www.psacard.com/pop/non-sport-cards/1997/pokemon-japanese-topsun/63305) |
+| 4 | 2026 Mega Evolution Black Star Promos #038 (inglés) — **Beckett** | ~2.475 BGS | **69 Black Label** (736 BGS 10 Pristine) | — | Pop report de Beckett (vía Muse). ⚠️ Es la versión **inglesa**; la japonesa (#102MP) tiene 0 Black Label |
+| 5 | 2023 SVP Promos «044 — Charmander», Obsidian Flames **Pokemon Center** ETB | 8.522 | **688** | 3.572 | [PSA](https://www.psacard.com/pop/tcg-cards/2023/pokemon-svp-en-scarlet-violet-black-star-promos/230299) |
+| 6 | 1999 Pokemon Game «46 — Charmander 1st Edition» | 7.052 | **978** | 2.112 | [PSA](https://www.psacard.com/pop/tcg-cards/1999/pokemon-game/57801) |
+| 7 | 2003 EX Dragon «98 — Charmander-Holo» | 1.423 | **120** | 382 | [PSA](https://www.psacard.com/pop/tcg-cards/2003/pokemon-ex-dragon/57275) |
+| Asequible | 2023 MEW EN-151 «168 — Charmander Illustration Rare» | 40.478 | **9.081** (22,4 %) | 20.997 | [PSA](https://www.psacard.com/pop/tcg-cards/2023/pokemon-mew-en-151/249030) |
+
+- CardFacts de PSA da +1 en tres (980 / 121 / 37): se usan las del pop report.
+- Lo que cuenta: quitando la Snap (nº 1), la Topsun es la más escasa (13 dieces); la 044 y la 1ª edición no son escasas (688 y 978 dieces) y aun así valen miles; la Black Label "pop ~20" de Yahoo estaba desfasada (69).
