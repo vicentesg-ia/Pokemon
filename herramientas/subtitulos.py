@@ -58,7 +58,7 @@ def main(video: str) -> None:
     plan = json.load(open(os.path.join(RAIZ, 'remotion', 'src', 'data', f'{video}.json'), encoding='utf-8'))
     fps, pad = plan['fps'], plan['padding']
     textos = {}
-    for sid, cuerpo in re.findall(r'^### (\d\.\d+) · .+?\n(.*?)(?=^### |^## |\Z)', guion, re.M | re.S):
+    for sid, cuerpo in re.findall(r'^### (\d+\.\d+) · .+?\n(.*?)(?=^### |^## |\Z)', guion, re.M | re.S):
         textos[sid] = {l: re.search(rf'^\*\*{l.upper()}:\*\* (.*)$', cuerpo, re.M).group(1) for l in ('es', 'en')}
     # Si el guion ES está escrito como se lee (cifras en palabras), montaje/subtitulos-<lang>.json
     # da el texto de pantalla con cifras: {"<escena>": "texto"}.
