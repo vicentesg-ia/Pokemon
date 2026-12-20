@@ -65,6 +65,7 @@ Reglas:
    - título `<Nombre>: <gancho> · Nº <NNN>` / `· No. <NNN>`, sin "#" en el título;
    - descripción con "No es un consejo de inversión" y el aviso de IA si hay clip;
    - `#Shorts` y 2 hashtags más;
+   - **etiquetas** ES y EN (unas 12-15, menos de 500 caracteres): Pokémon, carta y tema concreto del Short (venta, casa de subastas, nota), «Shorts» y el nombre del canal. Obligatorias (Vicente, 20-12-2026);
    - fechas del calendario;
    - "Vídeo relacionado" = el vídeo largo.
 9. Envía a Vicente los MP4, las portadas y el `.txt` con `SendUserFile`, y pega el título y la descripción en el chat.
@@ -72,9 +73,9 @@ Reglas:
 
 ## Paso 3. Entrega a Vicente (obligatorio, desde #004: «que sea la última vez, me lo pasas todo bien hecho»)
 Nada se envía hasta que los 4 vídeos estén terminados y comprobados (`buscar-parpadeos.py` sin salida en los 4). Entonces, en `render/entrega/`, un juego por canal y Short con el mismo nombre, que lleva el idioma, el número, la fecha y el tema:
-`ES-1-jueves24-23h_Snap.mp4` / `.jpg` (portada) / `.txt` (título, descripción, comentario fijado, fecha y qué marcar al subir).
+`ES-1-jueves24-23h_Snap.mp4` / `.jpg` (portada) / `.txt` (título, descripción, etiquetas, comentario fijado, fecha y qué marcar al subir).
 Envío, **en orden de publicación** y un `SendUserFile` por Short y canal (vídeo + portada + txt juntos), con la fecha en el pie.
-En el chat, después: una tabla con las 4 publicaciones (fecha, canal, Short y archivo) y, por cada una, en el mismo orden, el título, la descripción y el comentario fijado, listos para copiar. Los dos idiomas siempre. Nada de envíos sueltos ni de reenvíos a medias.
+En el chat, después: una tabla con las 4 publicaciones (fecha, canal, Short y archivo) y, por cada una, en el mismo orden, el título, la descripción, las etiquetas y el comentario fijado, listos para copiar. Los dos idiomas siempre. Nada de envíos sueltos ni de reenvíos a medias.
 
 ## Revisión de la prueba (mediados de enero de 2027)
 Con la skill `analisis-canal`: visualizaciones de cada Short, suscriptores que trae y visitas al vídeo largo desde el Short. Si no aportan, se baja a 1 por vídeo o se dejan.
