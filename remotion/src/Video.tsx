@@ -63,6 +63,27 @@ const ZoomLento: React.FC<{children: React.ReactNode}> = ({children}) => {
 	return <AbsoluteFill style={{transform: `scale(${k})`}}>{children}</AbsoluteFill>;
 };
 
+// Una escena del vídeo largo, solo imagen (sin voz ni música): la usan los Shorts en formato banda.
+export const EscenaVisual: React.FC<{plan: Plan; lang: Lang; id: string}> = ({plan, lang, id}) => {
+	const {fps} = useVideoConfig();
+	RAIZ.v = plan.raiz;
+	RAIZ.ranking = plan.ranking ?? '';
+	TEMA_ACTUAL.v = plan.tema ?? 'planta';
+	const e = plan.escenas.find((x) => x.id === id)!;
+	const dur = duracionEscena(e, lang, plan);
+	return (
+		<AbsoluteFill style={{backgroundColor: '#000'}}>
+			<FiltrosCrayon />
+			{repartirShots(e.shots, dur, fps).map(({shot, from: f0, dur: d0}, i) => (
+				<Sequence key={i} from={f0} durationInFrames={d0}>
+					<RenderShot s={shot} lang={lang} />
+				</Sequence>
+			))}
+			{e.rotulo ? <Rotulo tipo={e.rotulo.tipo} lineas={e.rotulo[lang]} inicio={segAFrames(e.rotulo.at, e.rotulo.relativo, dur, fps)} lado={e.rotulo.lado} /> : null}
+		</AbsoluteFill>
+	);
+};
+
 export const VideoCronica: React.FC<{plan: Plan; lang: Lang}> = ({plan, lang}) => {
 	const {fps} = useVideoConfig();
 	RAIZ.v = plan.raiz;

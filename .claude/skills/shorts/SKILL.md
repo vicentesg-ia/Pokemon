@@ -14,6 +14,19 @@ Desde el 18-12-2026 (prueba de 4 semanas, ver `canal/CALENDARIO.md`): **2 Shorts
 
 **Cuándo:** en cuanto Vicente aprueba el vídeo largo (tras el agente `revisor`), **sin que tenga que pedirlo**. Recuérdalo también si se pasa una semana sin Shorts.
 
+## Siempre: pregunta y final abierto (desde #004, pedido por Vicente el 20-12-2026)
+Cada Short busca comentarios y visitas al vídeo largo:
+- **Frase final con voz** (Mario / Dan, 1 toma, unos 75 créditos por frase): una **pregunta concreta** para comentar («¿Tú pagarías…? Te leo en los comentarios») y un **final abierto** hacia el vídeo completo («Y esta es solo la número tres. ¿Sabes cuál es la número uno? Está en el vídeo completo»).
+- En pantalla, el cartel final con la pregunta y «Vídeo completo ↓» (señala el enlace de «Vídeo relacionado», que sale encima del título).
+- Comentario fijado con la misma pregunta en `publicacion-short-<n>.txt`.
+- Iguala el volumen de la frase nueva a −18 LUFS (`loudnorm`) y quita pausas largas (>0,8 s) con `atrim`.
+
+## Formato «banda» (desde #004)
+`remotion/src/ShortBanda.tsx`: arriba el gancho fijo, en el centro las escenas del vídeo largo tal cual (`EscenaVisual` de `Video.tsx`, reducidas a 1080×608), subtítulos grandes debajo y el cartel final. No hace falta construir visuales nuevos.
+- En `short-<n>.json`: `"formato": "banda"`, `tramos` con `escena`, `desde`/`hasta` por idioma (segundos de la voz) y `ini`/`fin` (texto con el que empieza y acaba el tramo, para cortar los subtítulos exactos); `cierre` con el mp3 de la frase final y su texto; `textos.titulo`, `textos.final`, `textos.enlace`, `textos.portada` y `textos.carta` (foto de la portada).
+- Una escena puede ir dos veces para quitar una frase del medio (dos tramos con `hasta` y `desde`).
+- Composición `S<NNN>-<n>-ES/EN` en `Root.tsx` (lista de Shorts en banda). Portada: `npx remotion still … --props='{"portada":true}' --frame=30`.
+
 ## Paso 1. Proponer (no montar nada todavía)
 Lee el `guion.md` y `montaje/plan.json` del vídeo y propone en el chat **2 Shorts (y 1 de reserva)**:
 1. **Short 1, el récord:** la carta #1 del ranking o la venta más alta.

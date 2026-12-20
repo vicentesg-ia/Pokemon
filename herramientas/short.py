@@ -55,17 +55,40 @@ def main(entrada):
         segs, caps, cursor = [], [], 0.0
         for tr in cfg['tramos']:
             esc, desde = tr['escena'], tr.get('desde', {}).get(lang, 0.0)
-            hasta = durs[lang][esc]
+            hasta = tr.get('hasta', {}).get(lang, durs[lang][esc])
             a0, a1 = inicio[esc] + desde, inicio[esc] + hasta
+            # 'ini' y 'fin': texto con el que empieza y acaba el tramo (los tiempos de los trozos son aproximados)
+            ini, fin = tr.get('ini', {}).get(lang), tr.get('fin', {}).get(lang)
+            empezado, acabado, hecho = ini is None, False, ''
             for (a, b, txt) in srt:
-                if b <= a0 + 0.05 or a >= a1:
+                if acabado or b <= a0 - 2.5 or a >= a1 + 2.5:
                     continue
                 for (x, y, trozo) in trocear(a, b, txt):
-                    if y <= a0 + 0.05:
+                    if acabado:
+                        break
+                    if not empezado:
+                        if ini in trozo: empezado = True
+                        else: continue
+                    elif ini is None and (y <= a0 + 0.05):
                         continue
-                    caps.append({'a': round(cursor + max(x, a0) - a0, 3), 'b': round(cursor + min(y, a1) - a0, 3), 't': trozo})
+                    if fin is None and x >= a1 - 0.15:
+                        continue
+                    caps.append({'a': round(cursor + max(x, a0) - a0, 3), 'b': round(cursor + min(max(y, x + 0.4), a1) - a0, 3), 't': trozo})
+                    hecho += ' ' + trozo
+                    if fin is not None and fin in hecho:
+                        acabado = True
             segs.append({'src': f'{lang}/{esc}.mp3', 'desde': desde, 'dur': round(hasta - desde, 3), 'inicio': round(cursor, 3)})
             cursor += hasta - desde + HUECO
+        ci = cfg.get('cierre')
+        if ci:  # frase final grabada para el Short (pregunta + enlace al vídeo completo)
+            import subprocess
+            src = ci['src'][lang]
+            dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(RAIZ / f'videos/{vid}/{src}')]))
+            cursor += 0.15
+            for (x, y, trozo) in trocear(cursor, cursor + dur - 0.2, ci['texto'][lang]):
+                caps.append({'a': round(x, 3), 'b': round(y, 3), 't': trozo})
+            segs.append({'src': src, 'desde': 0.0, 'dur': round(dur, 3), 'inicio': round(cursor, 3), 'cierre': True})
+            cursor += dur + HUECO
         salida[lang] = {'segs': segs, 'caps': caps, 'voz': round(cursor - HUECO, 3)}
     n = Path(entrada).stem.split('-')[-1]
     out = RAIZ / f"remotion/src/data/short-{vid.split('-')[0]}-{n}.json"

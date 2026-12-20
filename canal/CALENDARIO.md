@@ -49,7 +49,7 @@ Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes libre)
 | 🇪🇸 ES | Lunes 23:00 | Jueves 23:00 | Sábado 23:00 |
 
 - Primero, de prueba: **un solo Short de Venusaur** (promo nº 13), que Vicente sube entre el viernes 18-12 y el sábado 19-12-2026. Venusaur no tendrá un segundo Short; los 2 por vídeo empiezan con Charmander.
-- Después, los 2 Shorts de Charmander: EN mié 23-12 y vie 25-12; ES jue 24-12 y sáb 26-12.
+- Después, los 2 Shorts de Charmander: EN mié 23-12 y vie 25-12; ES jue 24-12 y sáb 26-12. ✅ Montados el 20-12: Short 1 = la foto de Snap (mié/jue), Short 2 = la de McDonald's (vie/sáb), con pregunta y final abierto con voz.
 - Revisar a mediados de enero de 2027: visualizaciones, suscriptores que trae cada Short y visitas al vídeo largo desde el Short. Si no aportan, se baja a 1 o se dejan.
 
 ## Pendiente para la revisión del 20-12-2026

@@ -1,0 +1,584 @@
+{
+ "raiz": "004-charmander",
+ "fps": 30,
+ "final": 0.8,
+ "tramos": [
+  {
+   "escena": "9.1",
+   "desde": {
+    "es": 2.0,
+    "en": 2.45
+   },
+   "hasta": {
+    "es": 13.25,
+    "en": 14.55
+   },
+   "ini": {
+    "es": "1999",
+    "en": "1999"
+   },
+   "fin": {
+    "es": "Charmander.",
+    "en": "Charmander."
+   }
+  },
+  {
+   "escena": "9.2",
+   "hasta": {
+    "es": 9.0,
+    "en": 7.45
+   },
+   "fin": {
+    "es": "otra.",
+    "en": "all."
+   }
+  },
+  {
+   "escena": "9.2",
+   "desde": {
+    "es": 13.3,
+    "en": 11.15
+   },
+   "ini": {
+    "es": "Esta es una",
+    "en": "This is one"
+   }
+  },
+  {
+   "escena": "9.4",
+   "hasta": {
+    "es": 16.95,
+    "en": 12.65
+   },
+   "fin": {
+    "es": "videojuego.",
+    "en": "video game."
+   }
+  }
+ ],
+ "textos": {
+  "titulo": {
+   "es": [
+    "¿1,38 MILLONES€",
+    "por una FOTO?"
+   ],
+   "en": [
+    "$1.5 MILLION",
+    "for a PHOTO?"
+   ]
+  },
+  "final": {
+   "es": [
+    "¿Pagarías",
+    "1,38 millones€",
+    "por una foto?"
+   ],
+   "en": [
+    "Would you pay",
+    "$1.5 million",
+    "for a photo?"
+   ]
+  },
+  "enlace": {
+   "es": "Las 7 cartas: vídeo completo ↓",
+   "en": "All 7 cards: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "1.380.000€",
+    "por una foto de un videojuego"
+   ],
+   "en": [
+    "$1,545,000",
+    "for a video game photo"
+   ]
+  },
+  "carta": "cartas/alt-snap-psa6-cert178180805.png"
+ },
+ "es": {
+  "segs": [
+   {
+    "src": "es/9.1.mp3",
+    "desde": 2.0,
+    "dur": 11.25,
+    "inicio": 0.0
+   },
+   {
+    "src": "es/9.2.mp3",
+    "desde": 0.0,
+    "dur": 9.0,
+    "inicio": 11.5
+   },
+   {
+    "src": "es/9.2.mp3",
+    "desde": 13.3,
+    "dur": 7.467,
+    "inicio": 20.75
+   },
+   {
+    "src": "es/9.4.mp3",
+    "desde": 0.0,
+    "dur": 16.95,
+    "inicio": 28.467
+   },
+   {
+    "src": "shorts/audio/cierre-1-es.mp3",
+    "desde": 0.0,
+    "dur": 9.169,
+    "inicio": 45.817,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.014,
+    "b": 1.486,
+    "t": "En 1999 sale Pokémon"
+   },
+   {
+    "a": 1.486,
+    "b": 1.886,
+    "t": "Snap,"
+   },
+   {
+    "a": 1.904,
+    "b": 3.408,
+    "t": "un juego de Nintendo"
+   },
+   {
+    "a": 3.408,
+    "b": 4.311,
+    "t": "64 en el que"
+   },
+   {
+    "a": 4.311,
+    "b": 5.514,
+    "t": "tu única arma es"
+   },
+   {
+    "a": 5.514,
+    "b": 7.018,
+    "t": "una cámara de fotos."
+   },
+   {
+    "a": 7.068,
+    "b": 8.057,
+    "t": "En uno de sus"
+   },
+   {
+    "a": 8.057,
+    "b": 8.666,
+    "t": "niveles,"
+   },
+   {
+    "a": 8.666,
+    "b": 9.426,
+    "t": "un volcán,"
+   },
+   {
+    "a": 9.426,
+    "b": 10.872,
+    "t": "vive un Charmander."
+   },
+   {
+    "a": 11.55,
+    "b": 12.068,
+    "t": "Ese año,"
+   },
+   {
+    "a": 12.068,
+    "b": 12.652,
+    "t": "en Japón,"
+   },
+   {
+    "a": 12.652,
+    "b": 13.883,
+    "t": "hubo un concurso de"
+   },
+   {
+    "a": 13.883,
+    "b": 14.92,
+    "t": "fotos del juego."
+   },
+   {
+    "a": 14.97,
+    "b": 16.186,
+    "t": "A los ganadores les"
+   },
+   {
+    "a": 16.186,
+    "b": 17.722,
+    "t": "imprimieron su foto como"
+   },
+   {
+    "a": 17.722,
+    "b": 19.002,
+    "t": "una carta de verdad,"
+   },
+   {
+    "a": 19.002,
+    "b": 19.77,
+    "t": "con ataques,"
+   },
+   {
+    "a": 19.82,
+    "b": 20.5,
+    "t": "como cualquier otra."
+   },
+   {
+    "a": 20.93,
+    "b": 21.828,
+    "t": "Esta es una de"
+   },
+   {
+    "a": 21.828,
+    "b": 22.228,
+    "t": "ellas:"
+   },
+   {
+    "a": 22.213,
+    "b": 23.817,
+    "t": "el Charmander que alguien"
+   },
+   {
+    "a": 23.817,
+    "b": 25.357,
+    "t": "fotografió en ese juego."
+   },
+   {
+    "a": 25.407,
+    "b": 26.656,
+    "t": "PSA la registra como"
+   },
+   {
+    "a": 26.656,
+    "b": 28.217,
+    "t": "gran premio del concurso."
+   },
+   {
+    "a": 28.517,
+    "b": 30.204,
+    "t": "El 19 de noviembre,"
+   },
+   {
+    "a": 30.204,
+    "b": 31.359,
+    "t": "en la casa de"
+   },
+   {
+    "a": 31.359,
+    "b": 32.513,
+    "t": "subastas Alt,"
+   },
+   {
+    "a": 32.513,
+    "b": 33.845,
+    "t": "y después de 58"
+   },
+   {
+    "a": 33.845,
+    "b": 34.378,
+    "t": "pujas,"
+   },
+   {
+    "a": 34.428,
+    "b": 35.818,
+    "t": "una copia con un"
+   },
+   {
+    "a": 35.818,
+    "b": 36.774,
+    "t": "6 de PSA se"
+   },
+   {
+    "a": 36.774,
+    "b": 38.685,
+    "t": "vendió por 1.545.000$."
+   },
+   {
+    "a": 38.735,
+    "b": 39.766,
+    "t": "Más o menos,"
+   },
+   {
+    "a": 39.766,
+    "b": 40.712,
+    "t": "1.380.000€."
+   },
+   {
+    "a": 40.762,
+    "b": 42.046,
+    "t": "Por una foto de"
+   },
+   {
+    "a": 42.046,
+    "b": 43.245,
+    "t": "un videojuego."
+   },
+   {
+    "a": 45.817,
+    "b": 47.819,
+    "t": "¿Tú pagarías 1,38 millones€"
+   },
+   {
+    "a": 47.819,
+    "b": 48.782,
+    "t": "por una foto?"
+   },
+   {
+    "a": 48.782,
+    "b": 49.746,
+    "t": "Te leo en los"
+   },
+   {
+    "a": 49.746,
+    "b": 50.635,
+    "t": "comentarios."
+   },
+   {
+    "a": 50.635,
+    "b": 51.821,
+    "t": "Y las otras seis"
+   },
+   {
+    "a": 51.821,
+    "b": 53.23,
+    "t": "cartas de la lista,"
+   },
+   {
+    "a": 53.23,
+    "b": 54.786,
+    "t": "en el vídeo completo."
+   }
+  ],
+  "voz": 54.986
+ },
+ "en": {
+  "segs": [
+   {
+    "src": "en/9.1.mp3",
+    "desde": 2.45,
+    "dur": 12.1,
+    "inicio": 0.0
+   },
+   {
+    "src": "en/9.2.mp3",
+    "desde": 0.0,
+    "dur": 7.45,
+    "inicio": 12.35
+   },
+   {
+    "src": "en/9.2.mp3",
+    "desde": 11.15,
+    "dur": 7.292,
+    "inicio": 20.05
+   },
+   {
+    "src": "en/9.4.mp3",
+    "desde": 0.0,
+    "dur": 12.65,
+    "inicio": 27.592
+   },
+   {
+    "src": "shorts/audio/cierre-1-en.mp3",
+    "desde": 0.0,
+    "dur": 8.046,
+    "inicio": 40.642,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.0,
+    "b": 0.224,
+    "t": "In 1999,"
+   },
+   {
+    "a": 0.224,
+    "b": 1.913,
+    "t": "Pokémon Snap comes out,"
+   },
+   {
+    "a": 1.963,
+    "b": 3.305,
+    "t": "a Nintendo 64 game"
+   },
+   {
+    "a": 3.305,
+    "b": 4.945,
+    "t": "where your only weapon"
+   },
+   {
+    "a": 4.945,
+    "b": 5.84,
+    "t": "is a camera."
+   },
+   {
+    "a": 5.89,
+    "b": 6.878,
+    "t": "In one of its"
+   },
+   {
+    "a": 6.878,
+    "b": 7.41,
+    "t": "levels,"
+   },
+   {
+    "a": 7.41,
+    "b": 8.171,
+    "t": "a volcano,"
+   },
+   {
+    "a": 8.171,
+    "b": 9.767,
+    "t": "there's a Charmander."
+   },
+   {
+    "a": 12.4,
+    "b": 13.075,
+    "t": "That year,"
+   },
+   {
+    "a": 13.075,
+    "b": 14.291,
+    "t": "Japan held a photo"
+   },
+   {
+    "a": 14.291,
+    "b": 15.709,
+    "t": "contest for the game."
+   },
+   {
+    "a": 15.759,
+    "b": 17.19,
+    "t": "The winners got their"
+   },
+   {
+    "a": 17.19,
+    "b": 18.416,
+    "t": "photo printed as a"
+   },
+   {
+    "a": 18.416,
+    "b": 19.098,
+    "t": "real card,"
+   },
+   {
+    "a": 19.098,
+    "b": 19.8,
+    "t": "attacks and all."
+   },
+   {
+    "a": 20.05,
+    "b": 21.003,
+    "t": "This is one of"
+   },
+   {
+    "a": 21.003,
+    "b": 21.403,
+    "t": "them:"
+   },
+   {
+    "a": 21.399,
+    "b": 23.716,
+    "t": "the Charmander someone photographed"
+   },
+   {
+    "a": 23.716,
+    "b": 24.576,
+    "t": "in that game."
+   },
+   {
+    "a": 24.626,
+    "b": 25.62,
+    "t": "PSA lists it as"
+   },
+   {
+    "a": 25.62,
+    "b": 27.342,
+    "t": "the contest's grand prize."
+   },
+   {
+    "a": 27.642,
+    "b": 29.022,
+    "t": "On November 19,"
+   },
+   {
+    "a": 29.022,
+    "b": 30.861,
+    "t": "at the auction house"
+   },
+   {
+    "a": 30.861,
+    "b": 31.261,
+    "t": "Alt,"
+   },
+   {
+    "a": 31.229,
+    "b": 32.516,
+    "t": "after 58 bids,"
+   },
+   {
+    "a": 32.566,
+    "b": 33.635,
+    "t": "a PSA 6 copy"
+   },
+   {
+    "a": 33.635,
+    "b": 35.417,
+    "t": "sold for $1,545,000."
+   },
+   {
+    "a": 35.467,
+    "b": 36.894,
+    "t": "For a photo from"
+   },
+   {
+    "a": 36.894,
+    "b": 38.054,
+    "t": "a video game."
+   },
+   {
+    "a": 40.642,
+    "b": 41.86,
+    "t": "Would you pay $1.5"
+   },
+   {
+    "a": 41.86,
+    "b": 43.213,
+    "t": "million for a photo?"
+   },
+   {
+    "a": 43.213,
+    "b": 44.159,
+    "t": "Tell me in the"
+   },
+   {
+    "a": 44.159,
+    "b": 44.768,
+    "t": "comments."
+   },
+   {
+    "a": 44.768,
+    "b": 45.918,
+    "t": "And the other six"
+   },
+   {
+    "a": 45.918,
+    "b": 47.068,
+    "t": "cards on the list"
+   },
+   {
+    "a": 47.068,
+    "b": 48.082,
+    "t": "are in the full"
+   },
+   {
+    "a": 48.082,
+    "b": 48.488,
+    "t": "video."
+   }
+  ],
+  "voz": 48.688
+ }
+}
