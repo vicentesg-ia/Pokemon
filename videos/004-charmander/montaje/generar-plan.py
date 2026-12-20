@@ -49,7 +49,7 @@ esc("5.1","ambiental",[rev(4),{"tipo":"zoomcarta","src":"cartas/ex14-48-rev-psa1
 esc("5.2","ambiental",[{"tipo":"grafico","grafico":"fechas004"}],
     [sfx("crayon",0.05,0.5,True),sfx("nota-baja",0.62,0.6,True)])
 esc("6.1","ambiental",[{"tipo":"ilu","src":"ilustraciones/6.1.jpg","mov":"in","peso":0.7},
-    {"tipo":"zoomcarta","src":"cartas/sv3pt5-168.png","foco":[12,90],"zoom":2.8,"zoom_at":[0.35,0.65],"peso":1.3,
+    {"tipo":"zoomcarta","src":"cartas/sv3pt5-168.png","foco":[24,95],"zoom":2.8,"zoom_at":[0.35,0.65],"peso":1.3,
     "etiqueta":et("151 (2023) · 168/165 · Ilustración: miki kudo","151 (2023) · 168/165 · Art: miki kudo"),
     "notas":[nota(0.1,"Ilustración rara","Illustration Rare",grande=True),nota(0.38,"168/165","168/165",grande=True,color="rojo"),nota(0.75,"Sin graduar ≈76€","Ungraded ~$85",grande=True)]}],
     [sfx("cajon",0.3,0.6),sfx("shimmer",0.36,0.5,True)])

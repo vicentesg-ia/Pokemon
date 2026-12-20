@@ -539,8 +539,8 @@
      "tipo": "zoomcarta",
      "src": "cartas/sv3pt5-168.png",
      "foco": [
-      12,
-      90
+      24,
+      95
      ],
      "zoom": 2.8,
      "zoom_at": [
