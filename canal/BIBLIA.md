@@ -161,7 +161,7 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 - **No es la misma persona** en los dos idiomas. Se elige la mejor voz para cada uno.
 - Modelo: `eleven_v4`.
 - **Voz elegida ES: Mario – Animated and chatty** (`voice_id: tomkxGQGz4b1kE0EM722`), latino. La eligió Vicente tras escuchar el primer vídeo; sustituye a Jose (`C12mZePhNoo0RoTXhSFV`). Es más joven y animada que el criterio inicial de "voz madura".
-- **Voz elegida EN:** Dan – Friendly, Relaxed & Real (`voice_id: XA3P1cj7XJexe6Zq0ATX`), desde #003. Se usa en su registro natural, sin etiquetas de energía añadidas. (Christian, `KMLpM4tgKxYUlv81Ue0p`, se usó en #001-#002 y se descartó por plano.)
+- **Voz elegida EN:** Dan – Friendly, Relaxed & Real (`voice_id: XA3P1cj7XJexe6Zq0ATX`), desde #003. Se usa en su registro natural, sin etiquetas de energía añadidas. (Christian, `KMLpM4tgKxYUlv81Ue0p`, se usó en #001-#002 y se descartó por plano.) El 18-12-2026 se probó Mike (`cBTYF7NiJbR8Bvmdeuse`, 163 créditos, `assets/audio/pruebas-voz/`) y Vicente prefirió seguir con Dan.
 
 ## 10. Música y efectos de sonido
 

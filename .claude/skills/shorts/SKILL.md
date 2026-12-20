@@ -29,19 +29,31 @@ Cada Short busca comentarios y visitas al vídeo largo:
 - **Lección de #004 (parpadeo negro):** dentro de la banda reducida, las cartulinas grandes con `filter: url(#rough)` salían a ratos como un rectángulo negro (el gráfico de precio de 9.4). Eran bloques negros, o trozos de imagen que desaparecían un fotograma (la carta de Beckett del Short 2): trozos que el navegador no pintaba al renderizar con varios procesos. **Renderiza los Shorts con `--concurrency=1`** (con eso salió limpio). Los fotogramas sueltos no lo muestran, así que tras el render pasa `herramientas/buscar-parpadeos.py <mp4>`: no debe imprimir nada (busca bloques negros y fotogramas sueltos que saltan).
 - El texto del enlace final ajusta su tamaño a la longitud; aun así mira el fotograma final de cada idioma.
 
+## Por qué el final abierto (lección del Short de Venusaur, 19-12-2026)
+El primer Short (Venusaur) tuvo unas 97 visitas el primer día y, al parecer, ninguna pasó al vídeo largo: **lo contaba todo**, precio final incluido. Un Short cerrado y satisfactorio recibe un "me gusta" y la gente sigue deslizando.
+- **Es un tráiler, no un resumen:** 30-40 s de tensión y se corta **justo antes del desenlace** (la cifra, el puesto #1, la explicación clave).
+  - Mal: "…y se vendió por 427.000 $. El vídeo completo, en el canal."
+  - Bien: "…33 pujas. Y cuando cayó el martillo, la cifra dejó a todos sin palabras…" → corte.
+- **Sin despedida:** nada de "el vídeo completo en mi canal" ni "suscríbete" a secas; la promesa final dice exactamente qué hay en el vídeo largo.
+- **Bucle:** la última frase o imagen engancha con la primera, para que el Short se repita sin corte y dé tiempo a leer el enlace.
+- **Coherencia:** el título y la miniatura del vídeo largo mantienen la misma intriga, y en la propuesta se dice en qué minuto del vídeo largo se resuelve lo que el Short deja abierto.
+- **Cómo medirlo:** en el Short, las visualizaciones del vídeo relacionado y los suscriptores conseguidos; en el vídeo largo, Alcance → Fuentes de tráfico → "Shorts".
+
+
 ## Paso 1. Proponer (no montar nada todavía)
 Lee el `guion.md` y `montaje/plan.json` del vídeo y propone en el chat **2 Shorts (y 1 de reserva)**:
 1. **Short 1, el récord:** la carta #1 del ranking o la venta más alta.
 2. **Short 2, lo cercano:** una carta asequible ("¿la tienes en casa?"), un error de imprenta o una curiosidad del anime o del juego.
 
 Para cada uno, en una tabla corta:
-- escenas que se usan (p. ej. `1.1 + 8.3 desde 1,4 s + 8.4`) y duración estimada ES / EN (**30-55 s**, nunca más de 60);
+- escenas que se usan (p. ej. `1.1 + 8.3 desde 1,4 s + 8.4 hasta antes de la cifra`) y duración estimada ES / EN (**30-45 s**, nunca más de 60);
+- **dónde se corta** (qué se queda sin resolver), la frase final (pregunta + final abierto) y en qué minuto del vídeo largo se resuelve;
 - qué frase de la voz se recorta y por qué (frases que dependen de lo anterior: "Por eso…", "Sigamos", "Ahora, el contraste");
 - el gancho de los 2 primeros segundos (texto grande arriba) y qué se ve en cada parte;
 - título ES / EN y la idea de portada.
 
 Reglas:
-- Cada Short cuenta **una historia completa con su propio gancho**. Nunca un trozo cortado sin más (política de contenido repetitivo de YouTube, BIBLIA §14).
+- Cada Short tiene **su propio gancho y deja la historia abierta** (ver arriba). Nunca un trozo cortado sin más (política de contenido repetitivo de YouTube, BIBLIA §14).
 - Solo datos que ya están en el guion aprobado. Nada nuevo sin pasar por la ficha.
 - Precios como en el vídeo: ES en euros (récords en dólares con la conversión), EN en dólares. **La portada ES, siempre en euros.**
 - Sin la petición de suscripción de la escena del vídeo largo (el Short enlaza al vídeo con "Vídeo relacionado").
@@ -52,7 +64,7 @@ Reglas:
 ## Paso 2. Montar (cuando Vicente apruebe)
 1. Crea `videos/<NNN>/shorts/short-<n>.json` (modelo: `videos/003-venusaur/shorts/short-1.json`):
    - `tramos`: `escena`, `desde` por idioma (segundos que se recortan al principio de la voz; búscalos con `ffmpeg -af silencedetect=n=-35dB:d=0.25`), y `visual`;
-   - `textos`: título del gancho, rótulos, precio, `portada` (ES en euros) y cierre ("La historia completa: <Pokémon> · Nº <NNN>").
+   - `textos`: título del gancho, rótulos, precio, `portada` (ES en euros) y el cartel final (pregunta + «Vídeo completo ↓», sin despedida).
 2. `python3 herramientas/short.py videos/<NNN>/shorts/short-<n>.json` → `remotion/src/data/short-<NNN>-<n>.json`, con los tramos de voz y subtítulos cortos (3-4 palabras) sacados de los `.srt` del vídeo largo. Comprueba la duración que imprime.
 3. `remotion/src/Short.tsx`: cada `visual` es una parte de la pantalla.
    - Ya existen `gancho` (clip + carta), `nueve` (carta + dos rótulos) y `record` (funda PSA + subasta + contador). Tienen rutas y cifras de Venusaur: **generalízalas** (que lean la carta, el clip y la cifra de `textos`) antes de reutilizarlas, o añade visuales nuevos.
