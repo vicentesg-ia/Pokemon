@@ -1,116 +1,115 @@
 # Guion · #004 Charmander
 
-> Estado: ✅ aprobado el 2026-12-18 · cambios del 19-12 (población PSA) aprobados · Escrito el 2026-12-18 · Primer vídeo con el **formato del ranking** (BIBLIA §4)
+> Estado: 🔄 **v2 del 20-12-2026: ranking rehecho (solo cartas TCG, cada carta con su venta más alta comprobada)**, pendiente de aprobación · v1 aprobada el 2026-12-18 · Escrito el 2026-12-18 · Primer vídeo con el **formato del ranking** (BIBLIA §4)
 > Tipo de cambio usado: **1 € ≈ 1,12 $** (Trading Economics, 15-10-2026: 1,1218, el último dato con fecha que se pudo consultar). Con este cambio, 1.545.000 $ ≈ 1.380.000 €: el título "1,4 millones€" sigue valiendo.
-> Duración estimada: ES ~10:15 (1.817 palabras; Mario fue a ~177 palabras/min en el audio real de #003) · EN ~10:20 (1.622 palabras; Dan ~157 palabras/min)
+> Duración estimada (v2): ES ~10:30 (1.862 palabras; Mario fue a ~177 palabras/min en el audio real de #003) · EN ~10:22 (1.629 palabras; Dan ~157 palabras/min)
 > **Promesa (P1, elegida por Vicente):** "Charmander: una foto de 1999 vendida por 1,4 millones€ · Nº 004" + miniatura mixta (Charmander realista y el ranking difuminado, con "¿CUÁL ES?").
-> Precios: ficha (130point, Alt y PSA, capturas de Vicente del 18-12-2026; TCGplayer vía pokemontcg.io para las cartas sin graduar). Rótulo de fecha: "Ventas consultadas el 18-12-2026".
+> Precios: ficha (130point, Alt y PSA, capturas de Vicente del 18-12-2026; TCGplayer vía pokemontcg.io para las cartas sin graduar). Rótulo de fecha: "Ventas consultadas el 20-12-2026".
 
 **Conversiones (1 € ≈ 1,12 $):** 3 $ ≈ 2,7 € · 20-45 $ ≈ 18-40 € · 48 $ ≈ 43 € · 85 $ ≈ 76 € · 327 $ ≈ 292 € · 520-660 $ ≈ 465-590 € · 542-645 $ ≈ 484-576 € · 662 $ ≈ 591 € · 2.372 $ ≈ 2.100 € · 3.480 $ ≈ 3.100 € · 4.148 $ ≈ 3.700 € · 4.845 $ ≈ 4.300 € · 5.255 $ ≈ 4.700 € · 6.100 $ ≈ 5.400 € · 6.500 $ ≈ 5.800 € · 6.794 $ ≈ 6.100 € · 7.632 $ ≈ 6.800 € · 11.700 $ ≈ 10.400 € · 22.200 $ ≈ 19.800 € · 22.500 $ ≈ 20.100 € · 36.000 $ ≈ 32.100 € · 78.000 $ ≈ 69.600 € · 79.300 $ ≈ 70.800 € · 84.000 $ ≈ 75.000 € · 96.000 $ ≈ 85.700 € · 190.130 $ ≈ 170.000 € · 216.000 $ ≈ 193.000 € · 640.500 $ ≈ 572.000 € · 1.545.000 $ ≈ 1.380.000 € · 2.570.000 $ ≈ 2.300.000 €.
 **Precios sin graduar en ES:** conversión del precio de TCGplayer (15-10-2026), no Cardmarket: los datos de Cardmarket de pokemontcg.io son de noviembre de 2025 a febrero de 2026 (antes de la subida de las LC reverse) y no casaban con los de EN (revisor, punto 8). 327 $ ≈ 292 € · 48 $ ≈ 43 € · 70 $ ≈ 62 € · 85 $ ≈ 76 € · 662 $ ≈ 591 €.
-**Criterio del ranking (revisor, punto 1):** cada carta va en la tabla con **su venta más alta** (no con el precio de hoy); la voz cuenta después cómo está ahora.
+**Criterio del ranking (v2, 20-12-2026):** solo cartas del juego de cartas (TCG); cada carta aparece una vez, con **su venta real más alta** (nunca un precio de guía). Lista completa en la ficha (top 15).
+**Conversiones v2:** 70 $ ≈ 62 € · 1.525 $ ≈ 1.360 € · 3.450 $ ≈ 3.100 € · 7.000 $ ≈ 6.250 € · 15.019 $ ≈ 13.400 € · 15.600 $ ≈ 13.900 € · 37.200 $ ≈ 33.200 € · 41.700 $ ≈ 37.200 € · 52.800 $ ≈ 47.100 €.
 
 ---
 
 ## 1 · Siete cartas y una foto (0:00–0:34)
 
 ### 1.1 · La tabla tapada
-- **Visual:** `GRAFICO` (ranking): la tabla de 7 filas, color fuego, con fotos y precios difuminados. Las barras crecen de abajo arriba; la del nº 1 se sale del marco. Un destello en la fila 7, que se ve un instante ("≈576€" / "$645").
+- **Visual:** `GRAFICO` (ranking): la tabla de 7 filas, color fuego, con fotos y precios difuminados. Las barras crecen de abajo arriba; la del nº 1 se sale del marco. Un destello en la fila 7, que se ve un instante ("≈13.400€" / "$15,019").
 - **Cámara:** recorrido lento de abajo arriba; se para en la fila 1, tapada; en "te lo cuento al final" aparece un "?" de crayón sobre ella.
-- **Rótulo:** ES "Las 7 ventas más altas de cartas de Charmander" / EN "Charmander's 7 highest-selling cards" (título de la tabla: ES "Su venta más alta" / EN "Highest sale")
+- **Rótulo:** ES "Las 7 cartas de Charmander mejor pagadas · solo cartas del juego (TCG)" / EN "Charmander's 7 highest-selling cards · card game (TCG) only" (título de la tabla: ES "Su venta más alta" / EN "Highest sale")
 - **Sonido:** música de tensión suave; `sfx/crayon.mp3` al dibujarse cada barra.
 
-**ES:** Estas son las siete cartas de Charmander que más caro se han vendido. La séptima, por casi seiscientos euros. La primera nunca salió de un sobre. Es una foto: una foto que alguien hizo con una consola en mil novecientos noventa y nueve… y que en noviembre de dos mil veintiséis se vendió por más de un millón de euros. Qué foto es, y por qué alguien pagó tanto, te lo cuento al final: vamos a ir de la séptima a la primera.
+**ES:** Estas son las siete cartas de Charmander del juego oficial que más caro se han vendido. La séptima, por unos trece mil cuatrocientos euros. La primera nunca salió de un sobre. Es una foto: una foto que alguien hizo con una consola en mil novecientos noventa y nueve… y que en noviembre de dos mil veintiséis se vendió por más de un millón de euros. Qué foto es, y por qué alguien pagó tanto, te lo cuento al final: vamos a ir de la séptima a la primera.
 
-**EN:** These are the seven Charmander cards that have sold for the most. Number seven, for about six hundred fifty dollars. Number one never came out of a pack. It's a photo: a photo someone took on a game console in 1999… and in November 2026, it sold for over one and a half million dollars. Which photo it is, and why someone paid that much, I'll show you at the very end. We're counting down from seven to one.
+**EN:** These are the seven Charmander cards from the official card game that have sold for the most. Number seven, for about fifteen thousand dollars. Number one never came out of a pack. It's a photo: a photo someone took on a game console in 1999… and in November 2026, it sold for over one and a half million dollars. Which photo it is, and why someone paid that much, I'll show you at the very end. We're counting down from seven to one.
 
 ### 1.2 · El mapa
 - **Visual:** `ILU`: ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` (llama de Charmander bajo la lluvia). **Decidido por Vicente (18-12): sin clip C3.**
 - **Cámara:** plano fijo; la llama ilumina poco a poco.
-- **Rótulo:** ES "Ventas consultadas el 18-12-2026" / EN "Sales checked Dec. 18, 2026"
+- **Rótulo:** ES "Ventas consultadas el 20-12-2026" / EN "Sales checked Dec. 20, 2026"
 - **Sonido:** chispazo de la llama; la tensión sube y se corta.
 
-**ES:** Por el camino: una carta que regalaban, otra que se multiplicó casi por diez y luego se desplomó… y alguna que quizá tengas en casa.
+**ES:** Por el camino: una que repartían en McDonald's, un Charmander de tipo eléctrico, otra que se multiplicó casi por diez y luego se desplomó… y alguna que quizá tengas en casa.
 
-**EN:** Along the way: a card they used to give away, one that went up almost tenfold and then crashed… and a few you might have at home.
+**EN:** Along the way: one they handed out at McDonald's, an Electric-type Charmander, one that went up almost tenfold and then crashed… and a few you might have at home.
 
 ---
 
-## 2 · Nº 7 · La que no cabía en el set (0:34–1:24)
+## 2 · Nº 7 · La que salió sin símbolo (0:34–1:40)
 
-### 2.1 · Noventa y ocho de noventa y siete
-- **Visual:** `GRAFICO` (ranking): se desvela la fila 7. Después, `CARTA`: Charmander 98/97, EX Dragon (`cartas/ex3-98.png`, pokemontcg.io), con giro 3D; zoom al número "98/97".
-- **Cámara:** de la tabla a la carta; recorrido hasta la esquina del número.
-- **Rótulo:** ES "Nº 7 · EX Dragon (2003) · Ilustración: Mitsuhiro Arita" / EN "No. 7 · EX Dragon (2003) · Art: Mitsuhiro Arita"
+### 2.1 · Sin símbolo de rareza
+- **Visual:** `GRAFICO` (ranking): se desvela la fila 7. Después, `CARTA`: Charmander nº 4 del Set Base japonés sin símbolo de rareza en PSA 10 (foto real del lote de Goldin, cert 28737365); zoom a la esquina de abajo a la derecha, vacía.
+- **Cámara:** de la tabla a la carta; recorrido hasta la esquina.
+- **Rótulo:** ES "Nº 7 · Set Base japonés (1996) · sin símbolo de rareza · Ilustración: Mitsuhiro Arita" / EN "No. 7 · Japanese Base Set (1996) · No Rarity · Art: Mitsuhiro Arita"
 - **Sonido:** `sfx/whoosh.mp3`; `sfx/shimmer.mp3`.
 
-**ES:** Número siete. Fíjate en el número de abajo: noventa y ocho de noventa y siete. Una carta con un número más alto que el propio set. Es una rara secreta, la sorpresa escondida de los sobres de EX Dragon, de dos mil tres. La dibujó Mitsuhiro Arita, el mismo que dibujó al primer Charizard.
+**ES:** Número siete, y es japonesa: el Charmander del primer set de Japón, de mil novecientos noventa y seis, dibujado por Mitsuhiro Arita, el mismo que dibujó al primer Charizard. Fíjate en la esquina de abajo a la derecha: no hay nada. Las primeras cartas que se imprimieron salieron sin el símbolo de rareza, y después se lo añadieron. Por eso los coleccionistas las buscan: son de la primera tirada de todas.
 
-**EN:** Number seven. Look at the number at the bottom: ninety-eight out of ninety-seven. A card numbered higher than its own set. It's a secret rare, the hidden surprise in EX Dragon packs back in 2003. It was drawn by Mitsuhiro Arita, the same artist behind the very first Charizard.
+**EN:** Number seven, and it's Japanese: Charmander from Japan's very first set, from 1996, drawn by Mitsuhiro Arita, the same artist behind the very first Charizard. Look at the bottom right corner: there's nothing there. The first cards printed came out without a rarity symbol, and it was added later. That's why collectors hunt for them: they're from the very first print run.
 
 ### 2.2 · Qué es un diez
-- **Visual:** `GRAFICO`: una funda de crayón que se cierra sobre la carta y una etiqueta con un "10". Rótulo de precios al lado.
-- **Cámara:** la funda baja y se cierra; zoom al "10".
-- **Rótulo:** ES "Sin graduar ≈292€ · PSA 10 ≈484-576€" → "PSA 10 = ni un fallo" / EN "Raw ~$327 · PSA 10 $542-$645" → "PSA 10 = not a single flaw"
-- **Sonido:** clic de la funda; `sfx/crayon.mp3`.
+- **Visual:** `GRAFICO`: una funda de crayón que se cierra sobre la carta y una etiqueta con un "10"; cuadrícula "60 de 1.131". Después, la carta en su funda con el precio de Goldin, y zoom al texto japonés con su traducción.
+- **Cámara:** la funda baja y se cierra; zoom al "10"; recorrido por el texto.
+- **Rótulo:** ES "PSA 10: 60 de 1.131" → "Goldin, nov. 2026 · ≈13.400€ · 41 pujas" → «Su llama arde desde que nace. Si se apaga, su vida se acaba.» / EN "PSA 10: 60 of 1,131" → "Goldin, Nov. 2026 · $15,019 · 41 bids" → “The flame on its tail has burned since birth. If it goes out, its life ends.”
+- **Sonido:** clic de la funda; `sfx/crayon.mp3`; martillo de subasta.
 
-**ES:** Sin graduar, ronda los doscientos noventa euros. Con un diez de pe ese a, entre unos cuatrocientos ochenta y unos quinientos ochenta. Pe ese a es una empresa que mete la carta en una funda sellada y le pone nota, del uno al diez. Un diez quiere decir que no le encuentran ni un fallo. De esta carta han revisado unas mil cuatrocientas copias, y solo ciento veinte tienen un diez. Y aun así, esta es la más barata de la lista.
+**ES:** Esta copia tiene un diez de PSA. PSA es una empresa que mete la carta en una funda sellada y le pone nota, del uno al diez. Un diez quiere decir que no le encuentran ni un fallo. De esta carta han revisado mil ciento treinta y una copias, y solo sesenta tienen un diez. En noviembre de dos mil veintiséis, en la casa de subastas Goldin, esta se vendió por unos trece mil cuatrocientos euros, después de cuarenta y una pujas. Y lee su texto: dice que la llama de su cola arde desde que nace… y que, si se apaga, su vida se acaba. Acuérdate de esa llama.
 
-**EN:** Ungraded, it goes for about three hundred twenty-seven dollars. As a PSA 10, somewhere between five hundred forty and six hundred forty-five. PSA seals the card in a plastic slab and grades it from one to ten. A ten means they couldn't find a single flaw. They've graded about fourteen hundred copies of this one, and only a hundred and twenty got a ten. And still, this is the cheapest one on the list.
-
----
-
-## 3 · Nº 6 · Vapor bajo la lluvia (1:24–2:15)
-
-### 3.1 · El texto de la carta
-- **Visual:** `GRAFICO` (ranking): se desvela la fila 6. Después, `CARTA`: Charmander #46 1ª edición, Set Base (foto real de una venta PSA 10 de 130point; ⚠️ **comprobar el sello "Edition 1"**), con giro 3D; zoom al texto de abajo.
-- **Cámara:** de la tabla a la carta; recorrido lento por el texto.
-- **Rótulo:** ES "Nº 6 · Set Base 1ª edición (1999)" → "«Dicen que cuando llueve sale vapor de la punta de su cola»" / EN "No. 6 · Base Set 1st Edition (1999)" → "“If it gets caught in the rain, steam is said to spout from the tip of its tail”"
-- **Sonido:** lluvia suave de fondo; `sfx/pagina.mp3`.
-
-**ES:** Número seis: el Charmander del Set Base, el primer set que salió fuera de Japón, en mil novecientos noventa y nueve. Lee el texto de abajo. Dice que prefiere los sitios calientes, y que cuando llueve, sale vapor de la punta de su cola. Acuérdate de la lluvia: vuelve más adelante.
-
-**EN:** Number six: Charmander from Base Set, the first set released outside Japan, back in 1999. Read the text at the bottom. It says he obviously prefers hot places, and that if he gets caught in the rain, steam is said to spout from the tip of his tail. Remember the rain. It comes back later.
-
-### 3.2 · Un sello diminuto
-- **Visual:** `CARTA`: zoom al sello "Edition 1" bajo la ilustración, a la izquierda. Al lado, la misma carta sin sello (ilimitada, `cartas/base1-46-ilimitada.png`, de PriceCharting; ⚠️ comprobar que **no** lleva sello).
-- **Cámara:** acercamiento al sello; corte a las dos cartas juntas.
-- **Rótulo:** ES "1ª edición = primera tirada" → "Sin sello: <3€ · Con sello, PSA 10: ≈4.700€ (feb.) · ≈3.700-4.300€ (oct. 2026)" / EN "1st Edition = first print run" → "No stamp: ~$3 · Stamped, PSA 10: $5,255 (Feb.) · $4,148-$4,845 (Oct. 2026)"
-- **Sonido:** `sfx/crayon.mp3`.
-
-**ES:** Y lleva este sello: primera edición, la primera tirada. Sin el sello, la misma carta se encuentra por menos de tres euros. Con el sello y un diez de pe ese a, en febrero de dos mil veintiséis se pagaron unos cuatro mil setecientos euros. En octubre, las últimas se vendieron entre unos tres mil setecientos y cuatro mil trescientos. Y no es tan escasa: casi mil copias tienen ese diez. Mismo dibujo, mismo texto. La diferencia la ponen un sello diminuto… y un diez perfecto.
-
-**EN:** And it has this stamp: First Edition, the first print run. Without the stamp, the same card goes for about three dollars. With the stamp and a PSA 10, someone paid five thousand two hundred fifty-five dollars in February 2026. In October, the latest ones sold for between four thousand one hundred and four thousand eight hundred. And it isn't that scarce: almost a thousand copies have that ten. Same art, same text. The difference is one tiny stamp… and a perfect ten.
+**EN:** This copy has a PSA 10. PSA seals the card in a plastic slab and grades it from one to ten. A ten means they couldn't find a single flaw. They've graded one thousand one hundred thirty-one copies of this card, and only sixty got a ten. In November 2026, at the auction house Goldin, this one sold for fifteen thousand nineteen dollars, after forty-one bids. And read its text: the flame on its tail has burned since birth… and if it ever goes out, its life ends. Remember that flame.
 
 ---
 
-## 4 · Nº 5 · La que venía de regalo (2:15–3:17)
+## 3 · Nº 6 · La misma copia, cuatro veces más cara (1:40–2:30)
 
-### 4.1 · Dentro de la caja
-- **Visual:** `GRAFICO` (ranking): se desvela la fila 5. Después, `ILU`: una caja de cartas naranja abierta sobre una mesa de madera, con cartas de canto o boca abajo (reverso liso, sin logo; **ninguna cara de carta visible**), luz cálida de lámpara (sin logos ni manos). Después, `CARTA`: promo 044 con el sello de Pokémon Center (foto real de 130point; ⚠️ comprobar que se ve el sello).
-- **Cámara:** zoom lento a la caja; corte a la carta y acercamiento al sello.
-- **Rótulo:** ES "Nº 5 · Promo 044 · Llamas Obsidianas (2023) · sello Pokémon Center" / EN "No. 5 · Promo 044 · Obsidian Flames (2023) · Pokémon Center stamp"
-- **Sonido:** cartón que se abre; `sfx/shimmer.mp3`.
+### 3.1 · La tira de puntos
+- **Visual:** `GRAFICO` (ranking): se desvela la fila 6. Después, `CARTA`: Charmander #98 de Expedition, reverse holo, en PSA 10 (foto real, cert 44413040); zoom a la tira de puntos del borde.
+- **Cámara:** de la tabla a la carta; recorrido por la tira de puntos.
+- **Rótulo:** ES "Nº 6 · Expedition (2002) · reverse holo · Ilustración: Yuichi Sawayama" / EN "No. 6 · Expedition (2002) · reverse holo · Art: Yuichi Sawayama"
+- **Sonido:** `sfx/whoosh.mp3`; `sfx/shimmer.mp3`.
 
-**ES:** Número cinco. Y esta, en realidad, no se vendía sola: en dos mil veintitrés venía de regalo dentro de una Caja de Entrenador Élite de Llamas Obsidianas… pero solo en la versión de la tienda oficial, el Pokémon Center. Por eso lleva este sello.
+**ES:** Número seis: un Charmander de Expedition, de dos mil dos. Fue el primer set con una tira de puntos en el borde, para leer la carta con un accesorio de Game Boy Advance, el e-Reader. Es una carta común… pero esta es su versión reverse: el brillo va por toda la carta, menos por el dibujo.
 
-**EN:** Number five. And technically, this one was never sold on its own: in 2023, it came free inside an Obsidian Flames Elite Trainer Box… but only in the version sold by the official store, the Pokémon Center. That's why it has this stamp.
+**EN:** Number six: Charmander from Expedition, from 2002. It was the first set with a strip of dots along the edge, so you could scan the card with a Game Boy Advance accessory, the e-Reader. It's a common card… but this is its reverse holo version: the shine covers the whole card except the artwork.
 
-### 4.2 · Un regalo de cinco mil euros
-- **Visual:** `GRAFICO`: dos cartas juntas, sin sello y con sello, con sus precios sin graduar; después, la sellada en su funda PSA 10; debajo, ocho puntos de ventas casi a la misma altura (jun.-sept. 2026).
-- **Cámara:** recorrido de la carta sin sello a la sellada; los puntos aparecen uno a uno.
-- **Rótulo:** ES "Sin sello ≈43€ · Con sello ≈62€ · Con sello y PSA 10: ≈5.400-5.800€ (8 ventas, jun.-sept. 2026)" / EN "No stamp ~$48 · Stamped ~$70 · Stamped, PSA 10: $6,100-$6,500 (8 sales, Jun.-Sept. 2026)"
-- **Sonido:** `sfx/balanza.mp3`.
+### 3.2 · Dos veces la misma carta
+- **Visual:** `GRAFICO`: línea de precio verde de marzo a octubre de 2026, con la foto de la carta al lado y el número de certificado.
+- **Cámara:** la línea se dibuja; pausa en el salto.
+- **Rótulo:** ES "Mismo certificado · mar. 2026 ≈3.100€ → oct. 2026 ≈13.900€ (Fanatics)" → "PSA 10: 28 de 396" / EN "Same cert · Mar. 2026 $3,450 → Oct. 2026 $15,600 (Fanatics)" → "PSA 10: 28 of 396"
+- **Sonido:** nota que sube; martillo de subasta.
 
-**ES:** Sin el sello, la misma carta vale unos cuarenta y tres euros. Con el sello, sin graduar, unos sesenta. Y con un diez de pe ese a, entre junio y septiembre de dos mil veintiséis se vendieron ocho copias, todas entre unos cinco mil cuatrocientos y cinco mil ochocientos euros. Y eso que hay muchas: pe ese a tiene casi setecientas con un diez. Aun así, en esos meses se pagó casi siempre lo mismo. Bastante, para algo que venía de regalo.
+**ES:** Y su precio cuenta algo muy raro. Esta misma copia, con el mismo certificado, se vendió en marzo de dos mil veintiséis por unos tres mil cien euros. En octubre volvió a subasta, en Fanatics Collect, y se vendió por unos trece mil novecientos. La misma carta, sin cambiar nada: más de cuatro veces más en siete meses. Y perfectas hay muy pocas: PSA ha revisado trescientas noventa y seis copias, y solo veintiocho tienen un diez.
 
-**EN:** Without the stamp, the same card is worth about forty-eight dollars. With the stamp, ungraded, about seventy. And as a PSA 10, eight copies sold between June and September 2026, every one of them between six thousand one hundred and six thousand five hundred dollars. And there are plenty of them: PSA has almost seven hundred graded ten. Even so, over those months, the price barely moved. Pretty good for something that came free.
+**EN:** And its price tells a strange story. This exact copy, with the same certificate, sold in March 2026 for three thousand four hundred fifty dollars. In October it went back to auction, at Fanatics Collect, and sold for fifteen thousand six hundred. The same card, nothing changed: more than four times as much in seven months. And it isn't common in perfect shape: PSA has graded three hundred ninety-six copies, and only twenty-eight got a ten.
+
+---
+
+## 4 · Nº 5 · Un Charmander eléctrico (2:30–3:35)
+
+### 4.1 · El rayo
+- **Visual:** `GRAFICO` (ranking): se desvela la fila 5. Después, `CARTA`: Charmander δ #49 de Crystal Guardians, reverse holo (foto real); zoom al símbolo del rayo, arriba a la derecha, y al "δ Delta Species".
+- **Cámara:** de la tabla a la carta; recorrido del rayo al δ.
+- **Rótulo:** ES "Nº 5 · Crystal Guardians (2006) · especies Delta · Ilustración: Mitsuhiro Arita" / EN "No. 5 · Crystal Guardians (2006) · Delta Species · Art: Mitsuhiro Arita"
+- **Sonido:** `sfx/whoosh.mp3`; chispazo eléctrico.
+
+**ES:** Número cinco: un Charmander… de tipo eléctrico. Mira el símbolo de arriba: un rayo, no una llama. Es de Crystal Guardians, de dos mil seis, de la época de las especies Delta: Pokémon de la región de Holon con un tipo distinto al de siempre. Y otra vez lo dibujó Mitsuhiro Arita.
+
+**EN:** Number five: an Electric-type Charmander. Look at the symbol at the top: a lightning bolt, not a flame. It's from Crystal Guardians, from 2006, the era of Delta Species: Pokémon from the Holon region with a different type than usual. And once again, it was drawn by Mitsuhiro Arita.
+
+### 4.2 · Una común de treinta mil
+- **Visual:** `CARTA`: la misma carta en PSA 10, con contador de precio.
+- **Cámara:** giro 3D lento con brillo.
+- **Rótulo:** ES "PSA 10 · Fanatics Collect, 23-10-2026 · ≈33.200€ · 46 pujas" / EN "PSA 10 · Fanatics Collect, Oct. 23, 2026 · $37,200 · 46 bids"
+- **Sonido:** contador; martillo de subasta.
+
+**ES:** También es una carta común, y esta también es la versión reverse. Con un diez de PSA, el veintitrés de octubre de dos mil veintiséis, en Fanatics Collect, se vendió por unos treinta y tres mil doscientos euros, después de cuarenta y seis pujas. Por un Charmander que, en su versión normal, vale muy poco.
+
+**EN:** It's also a common card, and this one is also the reverse holo version. As a PSA 10, on October 23, 2026, at Fanatics Collect, it sold for thirty-seven thousand two hundred dollars, after forty-six bids. For a Charmander that, in its regular version, is worth very little.
 
 ### 4.3 · Un canal que se construye
-- **Visual:** `GRAFICO` (ranking): la tabla con las filas 7, 6 y 5 desveladas y el resto difuminado.
-- **Cámara:** zoom lento hacia las filas tapadas.
-- **Rótulo:** ES "👍 Me gusta · 🔔 Suscríbete" / EN "👍 Like · 🔔 Subscribe" (pequeño, abajo)
-- **Sonido:** la música baja; sin efectos.
+- **Visual:** `GRAFICO` (ranking): la tabla con las filas 7 a 5 desveladas. Después, `ILU`: ♻️ `ilustraciones/4.1.jpg` (caja abierta con sobres y cartas boca abajo).
+- **Rótulo:** ES "Me gusta · Suscríbete" / EN "Like · Subscribe"
 
 **ES:** Una pausa antes de la cuarta. Este canal es nuevo y lo estamos levantando vídeo a vídeo. Si te está gustando, un me gusta y una suscripción nos ayudan de verdad. Y nos alegran el día. Vamos con la cuarta.
 
@@ -118,31 +117,31 @@
 
 ---
 
-## 5 · Nº 4 · El diez perfecto (3:17–4:08)
+## 5 · Nº 4 · Otra común, otra vez en reverse (3:35–4:30)
 
-### 5.1 · Treinta años
-- **Visual:** `GRAFICO` (ranking): se desvela la fila 4. Después, `CARTA`: Charmander #038 First Partner Illustration en funda negra de Beckett (foto real de la venta de Goldin, 130point).
-- **Cámara:** de la tabla a la carta; giro y brillo en la etiqueta negra.
-- **Rótulo:** ES "Nº 4 · Promo 038 · 30 aniversario (2026) · Beckett 10 «Black Label»" / EN "No. 4 · Promo 038 · 30th Anniversary (2026) · Beckett 10 Black Label"
-- **Sonido:** `sfx/whoosh.mp3`; `sfx/shimmer.mp3`.
+### 5.1 · Del mismo set
+- **Visual:** `GRAFICO` (ranking): se desvela la fila 4. Después, `CARTA`: Charmander #48 de Crystal Guardians, reverse holo (foto real), con contador de precio.
+- **Cámara:** de la tabla a la carta; giro 3D lento.
+- **Rótulo:** ES "Nº 4 · Crystal Guardians (2006) · reverse holo · Ilustración: Atsuko Nishida" → "PSA 10 · Alt, 15-10-2026 · ≈37.200€" / EN "No. 4 · Crystal Guardians (2006) · reverse holo · Art: Atsuko Nishida" → "PSA 10 · Alt, Oct. 15, 2026 · $41,700"
+- **Sonido:** `sfx/whoosh.mp3`; martillo de subasta.
 
-**ES:** Número cuatro, y es de este mismo año: una promo de dos mil veintiséis, por los treinta años de Pokémon. Sin graduar, cuesta entre unos dieciocho y cuarenta euros. Pero esta copia tiene un diez perfecto de Beckett, otra empresa que gradúa cartas. Lo llaman la etiqueta negra: de unas dos mil quinientas copias que ha revisado Beckett, solo sesenta y nueve la tienen.
+**ES:** Número cuatro, del mismo set y del mismo año: el Charmander normal de Crystal Guardians, dibujado por Atsuko Nishida, la diseñadora original de Charmander. Otra carta común, otra vez en reverse. Con un diez de PSA, el quince de octubre de dos mil veintiséis, en la casa de subastas Alt, se vendió por unos treinta y siete mil doscientos euros.
 
-**EN:** Number four, and it's from this very year: a 2026 promo for Pokémon's thirtieth anniversary. Ungraded, it costs between twenty and forty-five dollars. But this copy has a perfect ten from Beckett, another grading company. They call it the Black Label: out of about twenty-five hundred copies Beckett has graded, only sixty-nine have one.
+**EN:** Number four, from the same set and the same year: the regular Crystal Guardians Charmander, drawn by Atsuko Nishida, Charmander's original designer. Another common card, another reverse holo. As a PSA 10, on October 15, 2026, at the auction house Alt, it sold for forty-one thousand seven hundred dollars.
 
-### 5.2 · Lo que sube deprisa
-- **Visual:** `GRAFICO`: línea de precio con la foto de la carta al lado, en rojo de principio a fin: 20-07 → septiembre → 25-10 → 29-10-2026.
-- **Cámara:** la línea se dibuja; pausa en el último punto.
-- **Rótulo:** ES "Julio ≈6.800€ → septiembre ≈3.100€ → 25 oct. ≈2.700€ → 29 oct. ≈2.100€ (2026)" → "No es un consejo de inversión" / EN "July $7,632 → September $3,500 → Oct. 25 $2,979 → Oct. 29 $2,372 (2026)" → "Not investment advice"
-- **Sonido:** nota descendente; `sfx/balanza.mp3`.
+### 5.2 · Las fechas
+- **Visual:** `GRAFICO`: una línea de tiempo de crayón de julio a noviembre de 2026 con las cartas del top colgadas en la fecha de su venta (nº 3 jul., nº 2 sept., nº 4 y nº 5 oct., nº 6 oct., nº 7 y nº 1 nov.).
+- **Cámara:** recorrido de izquierda a derecha.
+- **Rótulo:** ES "No es un consejo de inversión" / EN "Not investment advice"
+- **Sonido:** `sfx/crayon.mp3`; nota baja.
 
-**ES:** En julio de dos mil veintiséis, en la casa de subastas Goldin, alguien pagó por ella unos seis mil ochocientos euros, después de sesenta y tres pujas. En septiembre, otra igual se vendió por unos tres mil cien. Y a finales de octubre, por unos dos mil cien. Un sesenta y nueve por ciento menos en tres meses. Por eso, una cosa clara antes de seguir: aquí no te digo qué comprar. Esto no es un consejo de inversión. Estas cartas suben y bajan, y a veces muy deprisa.
+**ES:** ¿Tanto dinero por cartas comunes? Fíjate en las fechas: todas estas ventas son de julio a noviembre de dos mil veintiséis. En esos meses, varias cartas de Charmander se dispararon. Por eso, una cosa clara antes de seguir: aquí no te digo qué comprar. Esto no es un consejo de inversión. Estas cartas suben y bajan, y a veces muy deprisa.
 
-**EN:** In July 2026, at the auction house Goldin, someone paid seven thousand six hundred thirty-two dollars for it, after sixty-three bids. In September, another one sold for three thousand five hundred. And by the end of October, for two thousand three hundred seventy-two. Sixty-nine percent less in three months. So let me be clear before we go on: I'm not telling you what to buy. This isn't investment advice. These cards go up and down, and sometimes very fast.
+**EN:** That much money for common cards? Look at the dates: all of these sales happened between July and November 2026. In those months, several Charmander cards shot up. So let me be clear before we go on: I'm not telling you what to buy. This isn't investment advice. These cards go up and down, and sometimes very fast.
 
 ---
 
-## 6 · Las que puedes tener en casa (4:08–5:18)
+## 6 · Las que puedes tener en casa (4:30–5:25)
 
 ### 6.1 · La del dibujo entero
 - **Visual:** `ILU`: un cajón de madera entreabierto con fundas y cartas boca abajo o de canto (**ninguna cara de carta visible**), luz de tarde por una ventana (sin manos). Después, `CARTA`: Charmander 168/165, ilustración rara de 151 (`cartas/sv3pt5-168.png`, pokemontcg.io), con giro 3D; zoom al número.
@@ -170,43 +169,43 @@
 - **Rótulo:** ES "Legendary Collection (2002) · reverse holo · sin graduar ≈591€" / EN "Legendary Collection (2002) · reverse holo · raw ~$662"
 - **Sonido:** `sfx/shimmer.mp3` largo.
 
-**ES:** La segunda es más antigua: un Charmander de dos mil dos, de la expansión Legendary Collection. Tiene un brillo especial por toda la carta menos el dibujo, y los coleccionistas lo llaman fuegos artificiales. Sin graduar, ronda los quinientos noventa euros. Si el dibujo te suena, es normal: es el mismo de la número seis. Y guárdala en la memoria, porque con un diez es la número dos de esta lista.
+**ES:** La segunda es más antigua: un Charmander de dos mil dos, de la expansión Legendary Collection. Tiene un brillo especial por toda la carta menos el dibujo, y los coleccionistas lo llaman fuegos artificiales. Sin graduar, ronda los quinientos noventa euros. Si el dibujo te suena, es normal: es el mismo de la número siete. Y guárdala en la memoria, porque con un diez es la número dos de esta lista.
 
-**EN:** The second one is older: a 2002 Charmander from Legendary Collection. It has a special shine across the whole card except the artwork, and collectors call it the fireworks pattern. Ungraded, it's around six hundred sixty-two dollars. If the art looks familiar, that's because it's the same one as number six. And keep it in mind, because graded a ten, it's number two on this list.
+**EN:** The second one is older: a 2002 Charmander from Legendary Collection. It has a special shine across the whole card except the artwork, and collectors call it the fireworks pattern. Ungraded, it's around six hundred sixty-two dollars. If the art looks familiar, that's because it's the same one as number seven. And keep it in mind, because graded a ten, it's number two on this list.
 
-### 6.4 · Busca el sello
-- **Visual:** `CARTA`: tres recortes en fila, con un círculo de crayón en cada sello: "Edition 1" de la nº 6, el sello de Pokémon Center de la nº 5 y la carta sin sello tachada.
-- **Cámara:** recorrido de izquierda a derecha.
-- **Rótulo:** ES "Antes de emocionarte: busca el sello" / EN "Before you get excited: check the stamp"
+### 6.4 · Mira dónde brilla
+- **Visual:** `GRAFICO`: las cuatro reverse del top (nº 6, nº 5, nº 4 y nº 2) en fila, con un círculo de crayón en el brillo de cada una. Después, la esquina vacía de la nº 7 con un círculo.
+- **Cámara:** recorrido de izquierda a derecha; zoom a la esquina.
+- **Rótulo:** ES "Antes de emocionarte: mira dónde está el brillo" → "Japonesa antigua: mira la esquina" / EN "Before you get excited: check where the shine is" → "Old Japanese card: check the corner"
 - **Sonido:** `sfx/crayon.mp3` en cada círculo.
 
-**ES:** Y un consejo de coleccionista, que no de inversión: antes de emocionarte, busca el sello. El de primera edición en las del Set Base, el del Pokémon Center en la promo de Llamas Obsidianas. Sin sello, la misma carta vale una pequeña parte.
+**ES:** Y un consejo de coleccionista, que no de inversión: antes de emocionarte, mira dónde está el brillo. En esta lista hay cuatro reverse. La misma carta, sin ese brillo, vale una pequeña parte. Y si es japonesa y antigua, mira la esquina: sin símbolo de rareza, es de la primera tirada.
 
-**EN:** And a collector's tip, not an investment one: before you get excited, check the stamp. The First Edition stamp on Base Set cards, the Pokémon Center stamp on the Obsidian Flames promo. Without it, the same card is worth a fraction.
+**EN:** And a collector's tip, not an investment one: before you get excited, check where the shine is. There are four reverse holos on this list. The same card without that shine is worth a fraction. And if it's an old Japanese card, check the corner: no rarity symbol means first print run.
 
 ---
 
-## 7 · Nº 3 · Cartas con chicle (5:18–6:04)
+## 7 · Nº 3 · La de McDonald's (5:25–6:15)
 
-### 7.1 · Cartón azul
-- **Visual:** `GRAFICO` (ranking): se desvela la fila 3. Después, `ILU`: un montón de paquetitos de chicle de colores, cerrados (**ninguna cara de carta visible**), sobre el mostrador de una tienda japonesa de los 90 (sin personas, sin marcas legibles). Después, `CARTA`: Charmander Topsun Blue Back en PSA 10 (foto real de 130point), por delante y por detrás.
-- **Cámara:** zoom a los paquetes; corte a la carta, que gira y enseña el reverso azul.
-- **Rótulo:** ES "Nº 3 · Topsun (Japón, 1997) · reverso azul" / EN "No. 3 · Topsun (Japan, 1997) · blue back"
-- **Sonido:** `sfx/whoosh.mp3`; papel de envoltorio.
+### 7.1 · Etiqueta negra
+- **Visual:** `GRAFICO` (ranking): se desvela la fila 3. Después, `ILU` nueva: una bolsa de papel de comida para llevar, sin logos, con sobrecitos de cartas cerrados asomando (**ninguna cara de carta visible**, sin personas), sobre una bandeja. Después, `CARTA`: Charmander nº 4 de la promo japonesa de McDonald's de 2002 en Beckett 10 Black Label (foto real del lote de Fanatics, cert 0018639134); zoom a la etiqueta con las cuatro subnotas.
+- **Cámara:** zoom a la bolsa; corte a la carta; recorrido por la etiqueta.
+- **Rótulo:** ES "Nº 3 · McDonald's Japón (2002) · Beckett 10 «Black Label» (etiqueta negra)" → "Centrado 10 · Esquinas 10 · Bordes 10 · Superficie 10" / EN "No. 3 · McDonald's Japan (2002) · Beckett 10 Black Label" → "Centering 10 · Corners 10 · Edges 10 · Surface 10"
+- **Sonido:** `sfx/whoosh.mp3`; papel de bolsa.
 
-**ES:** Número tres. Esta no venía en un sobre de cartas: venía con chicles. Es de Topsun, una marca japonesa que en mil novecientos noventa y siete metía cartas de Pokémon en sus paquetes. Por detrás, cartón azul. Y, quitando la foto de la número uno, es la más escasa de la lista: pe ese a solo ha revisado doscientas setenta y ocho copias. Con un diez, trece.
+**ES:** Número tres. Esta no venía en un sobre de cartas: venía de McDonald's. En dos mil dos, los McDonald's de Japón repartían sobres de un mini set de dieciocho cartas, y esta es la número cuatro. Y esta copia tiene algo que casi nadie consigue: la etiqueta negra de Beckett, otra empresa que gradúa cartas. Solo la pone cuando el centrado, las esquinas, los bordes y la superficie sacan un diez.
 
-**EN:** Number three. This one didn't come in a pack of cards: it came with gum. It's from Topsun, a Japanese brand that slipped Pokémon cards into its packs back in 1997. On the back, blue cardboard. And apart from number one, it's the scarcest card on this list: PSA has only graded two hundred seventy-eight copies. With a ten: thirteen.
+**EN:** Number three. This one didn't come in a pack of cards: it came from McDonald's. In 2002, McDonald's in Japan handed out packs from an eighteen-card mini set, and this is number four. And this copy has something almost nobody gets: Beckett's Black Label. Beckett is another grading company, and it only gives the Black Label when the centering, corners, edges and surface all score a ten.
 
-### 7.2 · Cuesta abajo
-- **Visual:** `GRAFICO`: línea de precio con la foto de la carta al lado: verde de abril a octubre de 2025, roja hasta noviembre de 2026.
-- **Cámara:** la línea se dibuja; pausa en el pico.
-- **Rótulo:** ES "PSA 10: abr. 2025 ≈3.100€ → oct. 2025 ≈20.100€ → sept. 2026 ≈10.400€ → nov. 2026 ≈6.100€" / EN "PSA 10: Apr. 2025 $3,480 → Oct. 2025 $22,500 → Sept. 2026 $11,700 → Nov. 2026 $6,794"
-- **Sonido:** nota que sube y otra que baja.
+### 7.2 · Siete meses
+- **Visual:** `GRAFICO`: línea de precio verde con la foto de la carta al lado: dos ventas en PSA 10 y, al final, la Black Label.
+- **Cámara:** la línea se dibuja; el último punto sale disparado hacia arriba.
+- **Rótulo:** ES "PSA 10: dic. 2025 ≈1.360€ → jul. 2026 ≈6.250€ · Black Label: jul. 2026 52.800$ ≈ 47.100€ (Fanatics, 61 pujas)" / EN "PSA 10: Dec. 2025 $1,525 → Jul. 2026 $7,000 · Black Label: Jul. 2026 $52,800 (Fanatics, 61 bids)"
+- **Sonido:** nota que sube; martillo de subasta.
 
-**ES:** Su precio cuenta una historia al revés. En abril de dos mil veinticinco, una con un diez de pe ese a se vendió por unos tres mil cien euros. En octubre de ese año, alguien pagó unos veinte mil. Y desde ahí, cuesta abajo: unos diez mil cuatrocientos en septiembre de dos mil veintiséis… y unos seis mil cien a finales de noviembre.
+**ES:** En pocos meses, su precio se disparó. En diciembre de dos mil veinticinco, una con un diez de PSA se vendió por unos mil trescientos sesenta euros. En julio de dos mil veintiséis, otra igual, por unos seis mil doscientos cincuenta. Y ese mismo mes, en Fanatics Collect, la de la etiqueta negra se vendió por cincuenta y dos mil ochocientos dólares, unos cuarenta y siete mil cien euros, después de sesenta y una pujas.
 
-**EN:** Its price tells the story backwards. In April 2025, a PSA 10 sold for three thousand four hundred eighty dollars. In October that year, someone paid twenty-two thousand five hundred. And from there, all downhill: eleven thousand seven hundred in September 2026… and six thousand seven hundred ninety-four at the end of November.
+**EN:** In just a few months, its price took off. In December 2025, a PSA 10 sold for one thousand five hundred twenty-five dollars. In July 2026, another one sold for seven thousand. And that same month, at Fanatics Collect, the Black Label copy sold for fifty-two thousand eight hundred dollars, after sixty-one bids.
 
 ### 7.3 · Las dos que faltan
 - **Visual:** `GRAFICO` (ranking): la tabla con las filas 7 a 3 desveladas; las filas 2 y 1 siguen difuminadas, y la barra del nº 1 sigue saliéndose del marco.
@@ -219,7 +218,7 @@
 
 ---
 
-## 8 · Nº 2 · La roca bajo la lluvia (6:04–7:44)
+## 8 · Nº 2 · La roca bajo la lluvia (6:15–7:55)
 
 ### 8.1 · Esperando
 - **Visual:** `CLIP` (C1, 10-15 s): Charmander realista, solo, sentado en una roca en un bosque, bajo una lluvia fuerte; la llama de su cola chisporrotea y suelta vapor con cada gota; se encoge para protegerla.
@@ -234,12 +233,12 @@
 ### 8.2 · La misma idea
 - **Visual:** `CLIP`: últimos segundos de C1 (la llama aguanta). Después, `CARTA`: Legendary Collection #70 reverse holo, zoom al texto de abajo.
 - **Cámara:** corte del clip a la carta; recorrido por el texto.
-- **Rótulo:** ES "Legendary Collection (2002) · mismo dibujo y mismo texto que el Set Base" / EN "Legendary Collection (2002) · same art and text as Base Set"
+- **Rótulo:** ES "Legendary Collection (2002) · el mismo dibujo que la nº 7" / EN "Legendary Collection (2002) · same art as No. 7"
 - **Sonido:** la lluvia se apaga; `sfx/shimmer.mp3`.
 
-**ES:** Lo rescatan. Y al final del episodio, cuando su antiguo entrenador vuelve a buscarlo, Charmander lo rechaza y se va con Ash. Esa llama bajo la lluvia es justo lo que cuenta el texto de esta carta: el vapor que sale de su cola cuando llueve. Mismo dibujo y mismo texto que la número seis… pero con el brillo de fuegos artificiales.
+**ES:** Lo rescatan. Y al final del episodio, cuando su antiguo entrenador vuelve a buscarlo, Charmander lo rechaza y se va con Ash. Esa llama bajo la lluvia es justo lo que cuenta el texto de esta carta: el vapor que sale de su cola cuando llueve. Es el mismo dibujo que la número siete, la japonesa… pero con el brillo de fuegos artificiales.
 
-**EN:** They rescue him. And at the end of the episode, when Damian comes back for him, Charmander turns him down and goes with Ash. That flame in the rain is exactly what this card's text describes: the steam rising from his tail when it rains. Same art and same text as number six… but with the fireworks shine.
+**EN:** They rescue him. And at the end of the episode, when Damian comes back for him, Charmander turns him down and goes with Ash. That flame in the rain is exactly what this card's text describes: the steam rising from his tail when it rains. It's the same art as number seven, the Japanese one… but with the fireworks shine.
 
 ### 8.3 · Treinta y seis
 - **Visual:** `GRAFICO`: una cuadrícula de crayón de 1.812 puntos grises; solo 36 se encienden en dorado.
@@ -273,7 +272,7 @@
 
 ---
 
-## 9 · Nº 1 · Una foto en el volcán (7:44–9:39)
+## 9 · Nº 1 · Una foto en el volcán (7:55–9:50)
 
 ### 9.1 · Un juego sin combates
 - **Visual:** `CLIP` (C2, 10-15 s): Charmander realista en un volcán, junto a un río de lava, de noche; un Magmar se acerca y le lanza fuego; Charmander empieza a brillar con la luz blanca de la evolución.
@@ -337,12 +336,12 @@
 
 ---
 
-## 10 · Siete cartas y una pregunta (9:39–10:15)
+## 10 · Siete cartas y una pregunta (9:50–10:25)
 
 ### 10.1 · La tabla completa
 - **Visual:** `GRAFICO` (ranking): la tabla entera, nítida, del nº 1 al nº 7, con fotos y precios. La barra del nº 1 se sale del marco.
 - **Cámara:** recorrido de arriba abajo; se queda en la tabla completa.
-- **Rótulo:** ES "Nº 1 ≈1.380.000€ · Nº 2 ≈193.000€ · Nº 3 ≈20.100€ · Nº 4 ≈6.800€ · Nº 5 ≈5.800€ · Nº 6 ≈4.700€ · Nº 7 ≈576€" / EN "No. 1 $1,545,000 · No. 2 $216,000 · No. 3 $22,500 · No. 4 $7,632 · No. 5 $6,500 · No. 6 $5,255 · No. 7 $645"
+- **Rótulo:** ES "Nº 1 1.545.000$ ≈ 1.380.000€ · Nº 2 ≈193.000€ · Nº 3 ≈47.100€ · Nº 4 ≈37.200€ · Nº 5 ≈33.200€ · Nº 6 ≈13.900€ · Nº 7 ≈13.400€" / EN "No. 1 $1,545,000 · No. 2 $216,000 · No. 3 $52,800 · No. 4 $41,700 · No. 5 $37,200 · No. 6 $15,600 · No. 7 $15,019"
 - **Sonido:** música ambiental cálida; `sfx/crayon.mp3`.
 
 **ES:** Así queda la lista. Y si te fijas, en casi todas pasa lo mismo: no gana la carta más bonita. Gana la que casi nadie consiguió perfecta… o la que casi nadie tuvo.
@@ -361,34 +360,32 @@
 
 ---
 
-## Mapa minuto a minuto
+## Mapa minuto a minuto (v2, 20-12-2026)
 | Minuto | Escenas | Razón para seguir | Promesa o bucle abierto |
 |---|---|---|---|
-| 0:00-0:34 | 1.1-1.2 | **Sorpresa:** una foto de consola vendida por más de un millón; **bucle abierto:** "qué foto es, te lo cuento al final" | Gancho + mapa. El "qué" de la promesa se cumple en el segundo 15  |
-| 0:34-1:24 | 2.1-2.2 | **Dato útil:** qué es una rara secreta y qué es un PSA 10; **giro:** "y aun así, la más barata" | Primera carta completa hacia el 1:24 |
-| 1:24-2:15 | 3.1-3.2 | **Historia + giro:** el texto de la lluvia; el sello y el diez | **Bucle:** "acuérdate de la lluvia" |
-| 2:15-3:05 | 4.1-4.2 | **Sorpresa:** una carta de regalo, ~5.600 € | — |
-| 3:05-3:17 | 4.3 | Petición sincera: el canal es nuevo | "Me gusta" y suscripción |
-| 3:17-4:08 | 5.1-5.2 | **Giro honesto:** −69 % en tres meses; no es un consejo de inversión | — |
-| 4:08-5:18 | 6.1-6.4 | **Dato útil:** las que puedes tener en casa y cómo reconocerlas; 9.000 dieces | **Bucle:** "esta, con un diez, es la nº 2" |
-| 5:18-6:04 | 7.1-7.3 | **Sorpresa:** cartas de chicle; precio al revés | **Bucle abierto (~6:00, ~59 %):** "quedan dos… la otra es la foto" |
-| 6:04-7:44 | 8.1-8.5 | **Historia:** el Charmander abandonado bajo la lluvia (clip); 36 de 1.812; ×10 y −60 % | Cumple el bucle de la lluvia |
-| 7:44-8:44 | 9.1-9.3 | **Historia:** Pokémon Snap, el concurso, 15-20 copias; de 70.800 € a 572.000 € | Lleva a la cifra de la promesa |
-| 8:44-9:39 | 9.4-9.6 | **Sorpresa final:** 1,38 millones; **giro:** hay 5 copias mejores y Alt la valora en 170.000 € | **Cumple la promesa completa** |
-| 9:39-10:15 | 10.1-10.2 | **Pregunta abierta:** ¿cuál te llevarías?; Charmeleon | Necesidad nueva + suscripción |
+| 0:00-0:34 | 1.1-1.2 | **Sorpresa:** una foto de consola vendida por más de un millón; **mapa:** McDonald's, un Charmander eléctrico | **Bucle abierto:** "qué foto es, te lo cuento al final" |
+| 0:34-1:40 | 2.1-2.2 | **Dato útil:** sin símbolo de rareza = primera tirada; qué es un PSA 10; 60 de 1.131 | **Bucle:** "acuérdate de esa llama" |
+| 1:40-2:30 | 3.1-3.2 | **Giro:** la misma copia, ×4,5 en siete meses | — |
+| 2:30-3:35 | 4.1-4.3 | **Sorpresa:** un Charmander de tipo eléctrico; petición sincera de suscripción | "Me gusta" y suscripción |
+| 3:35-4:30 | 5.1-5.2 | **Giro honesto:** todas las ventas son de jul.-nov. 2026; no es un consejo de inversión | — |
+| 4:30-5:25 | 6.1-6.4 | **Dato útil:** las que puedes tener en casa; mira dónde está el brillo y la esquina | **Bucle:** "esta, con un diez, es la nº 2" |
+| 5:25-6:15 | 7.1-7.3 | **Sorpresa:** la de McDonald's, etiqueta negra, 52.800$ | **Bucle abierto:** "quedan dos… la otra es la foto" |
+| 6:15-7:55 | 8.1-8.5 | **Historia:** el Charmander bajo la lluvia (clip) cumple el bucle de la llama; 36 de 1.812; ×10 y caída | Cumple el bucle de la llama |
+| 7:55-9:50 | 9.1-9.6 | **Historia y sorpresa final:** Pokémon Snap, 1,38 millones; hay 5 copias mejores | **Cumple la promesa** |
+| 9:50-10:25 | 10.1-10.2 | **Pregunta abierta:** ¿cuál te llevarías?; Charmeleon | Necesidad nueva + suscripción |
 
 **Diferencia con #002 y #003:** formato de ranking (tabla del 7 al 1), gancho de "tabla tapada" (en #003 era una sorpresa narrada sobre una carta), bloque de asequibles a mitad del vídeo y cierre con la tabla completa, una tabla nueva vacía para Charmeleon y una pregunta de elegir carta (en #003 era el podio de la familia, la ilustración de la llama y "¿cuánto crees que pagaron?"). Capítulos con número de ranking. La petición de suscripción, la advertencia de inversión, la primera y la última frase están redactadas de nuevo.
 
 ## Resumen de producción
 
-**Ilustraciones (estilo C), pocas por el formato del ranking (BIBLIA §4, punto 5):**
+**Ilustraciones (estilo C):**
 | Escena | Qué | Estado |
 |---|---|---|
-| 4.1 | Caja de cartas naranja abierta sobre una mesa, luz de lámpara | Nueva |
-| 6.1 | Cajón de madera entreabierto con cartas y fundas, luz de tarde | Nueva |
-| 7.1 | Paquetitos de chicle con cartas en un mostrador japonés de los 90 | Nueva |
-| 1.2 (solo si no hay clip C3) | Llama de Charmander bajo la lluvia | ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` |
-Total: **3 nuevas** (~4,5 créditos) + 1 reutilizada. Fondo de volcán: no hace falta (sale en el clip).
+| 4.3 | ♻️ `4.1.jpg`: caja de cartas abierta, luz de lámpara | Hecha (v1) |
+| 6.1 | `6.1.jpg`: cajón con cartas y fundas | Hecha (v1) |
+| 7.1 | **Nueva (v2):** bolsa de papel de comida para llevar con sobrecitos cerrados, sobre una bandeja, sin logos | ~1,5 créditos |
+| 1.2 | ♻️ `videos/003-venusaur/ilustraciones/7.2.jpg` | Reutilizada |
+La `7.1.jpg` de chicles (Topsun) ya no se usa.
 
 **Clips realistas (MAGI-2):**
 | Clip | Escena | Qué | Duración |
@@ -397,18 +394,18 @@ Total: **3 nuevas** (~4,5 créditos) + 1 reutilizada. Fondo de volcán: no hace 
 | C2 ⭐ | 9.1 | Charmander en un volcán junto a la lava; un Magmar le lanza fuego; Charmander empieza a brillar (evolución); destello blanco final | 10-15 s |
 | C3 (opcional) | 1.2 | La llama de la cola se enciende en la oscuridad | 5 s |
 
-**Cartas (fotos reales, nunca IA):**
+**Cartas (fotos reales, nunca IA) · v2:**
 | Nº | Carta | Imagen |
 |---|---|---|
-| 7 | EX Dragon 98/97 | https://images.pokemontcg.io/ex3/98_hires.png |
-| 6 | Set Base #46 1ª edición, PSA 10 | foto de una venta de 130point/eBay (⚠️ comprobar sello) + ilimitada de PriceCharting |
-| 5 | Promo 044 con sello Pokémon Center, PSA 10 | foto de una venta de 130point (⚠️ comprobar sello) + https://images.pokemontcg.io/svp/44_hires.png para la versión sin sello |
-| 4 | Promo 038, BGS 10 Black Label | foto de la venta de Goldin (130point) |
-| 3 | Topsun Blue Back #4, PSA 10 | foto de una venta de 130point (delante y detrás) |
-| 2 | Legendary Collection #70 reverse holo, PSA 10 | foto de Fanatics (130point) |
-| 1 | Snap Charmander, PSA 6 | foto de Alt / PSA cert 178180805 (capturas de Vicente; mejor la imagen original de la ficha de Alt o de PSA) |
-| asequible | 151 IR 168/165 | https://images.pokemontcg.io/sv3pt5/168_hires.png |
+| 7 | Set Base japonés #4 sin símbolo, PSA 10 (cert 28737365) | foto del lote de Goldin (Muse) → `cartas/norarity-*` |
+| 6 | Expedition #98 reverse, PSA 10 (cert 44413040) | foto de la venta (Muse) → `cartas/ecard1-98-rev-*` |
+| 5 | Crystal Guardians #49 δ reverse, PSA 10 | ⏳ foto de la funda (Muse); provisional: escaneo reverse de PriceCharting `cartas/ex14-49-reverse.jpg` |
+| 4 | Crystal Guardians #48 reverse, PSA 10 | ⏳ foto de la funda (Muse); provisional: `cartas/ex14-48-reverse.jpg` |
+| 3 | McDonald's Japón 2002 #4, BGS 10 Black Label (cert 0018639134) | ⏳ foto de la funda (Muse) → `cartas/mcd2002-4-bgs10bl.jpg` |
+| 2 | Legendary Collection #70 reverse, PSA 10 | `cartas/lc70-reverse-psa10-26261188.jpg` |
+| 1 | Snap Charmander, PSA 6 | `cartas/alt-snap-psa6-cert178180805.png` |
+| asequible | 151 IR 168/165 | `cartas/sv3pt5-168.png` |
 
-**Gráficos nuevos:** tabla del ranking (fuego), 4 líneas de precio (038, Topsun, LC reverse en dos tramos, Snap en dos tramos), funda PSA, cuadrícula 1 de cada 5, cuadrícula 36 de 1.812, 7 fundas (cinco mejores), etiquetas pagado/estimado.
+**Gráficos v2:** tabla del ranking (fuego); funda PSA con la nº 7 y 60 de 1.131 (`funda004`); líneas de Expedition (`lineaExp`), McDonald's (`lineaMcd`), LC en dos tramos y Snap en dos tramos; línea de tiempo de las ventas (`fechas004`); las 4 reverse y la esquina sin símbolo (`brillo004`); cuadrículas 1 de cada 5 y 36 de 1.812; 7 fundas; pagado/estimado. Ya no se usan: `linea038`, `lineaTopsun`, `sello004`, `regalo004`, `sellos004`.
 
 **Palabras y duración:** ver el recuento de `comprobar-guion.py` y el estado.

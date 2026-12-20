@@ -42,20 +42,22 @@ export const FondoTema: React.FC = () => {
 };
 
 // ---------- Datos del ranking de cada vídeo ----------
+// Foto de la McDonald's Black Label (cert 0018639134): pendiente de Muse; mientras, la de PSA 10 si llega antes.
+export const MCD_BL = 'cartas/mcd2002-4-bgs10bl.jpg';
 export type FilaRanking = {n: number; carta: string; nombre: Record<Lang, string>; precio: Record<Lang, string>; usd: number};
 export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record<Lang, string>; filas: FilaRanking[]; siguiente?: Record<Lang, string>}> = {
 	'004': {
-		titulo: {es: 'Las 7 ventas más altas de cartas de Charmander', en: "Charmander's 7 highest-selling cards"},
+		titulo: {es: 'Las 7 cartas de Charmander mejor pagadas', en: "Charmander's 7 highest-selling cards"},
 		sub: {es: 'Su venta más alta', en: 'Highest sale'},
 		siguiente: {es: 'Siguiente: Nº 005 Charmeleon', en: 'Up next: No. 005 Charmeleon'},
 		filas: [
 			{n: 1, carta: 'cartas/alt-snap-psa6-cert178180805.png', nombre: {es: 'Snap Charmander (1999) · PSA 6', en: 'Snap Charmander (1999) · PSA 6'}, precio: {es: '1.545.000$ ≈ 1.380.000€', en: '$1,545,000'}, usd: 1545000},
 			{n: 2, carta: 'cartas/lc70-reverse-psa10-26261188.jpg', nombre: {es: 'Legendary Collection reverse (2002) · PSA 10', en: 'Legendary Collection reverse (2002) · PSA 10'}, precio: {es: '≈193.000€', en: '$216,000'}, usd: 216000},
-			{n: 3, carta: 'cartas/topsun-psa10-116387548-frente.jpg', nombre: {es: 'Topsun reverso azul (1997) · PSA 10', en: 'Topsun Blue Back (1997) · PSA 10'}, precio: {es: '≈20.100€', en: '$22,500'}, usd: 22500},
-			{n: 4, carta: 'cartas/038-bgs10bl-0020387930.jpg', nombre: {es: 'Promo 038 (2026) · Beckett 10 Black Label', en: 'Promo 038 (2026) · Beckett 10 Black Label'}, precio: {es: '≈6.800€', en: '$7,632'}, usd: 7632},
-			{n: 5, carta: 'cartas/svp44-pc-psa10-109148770.jpg', nombre: {es: 'Promo 044 sello Pokémon Center (2023) · PSA 10', en: 'Promo 044 Pokémon Center stamp (2023) · PSA 10'}, precio: {es: '≈5.800€', en: '$6,500'}, usd: 6500},
-			{n: 6, carta: 'cartas/base1-46-1ed-psa10-49292388.jpg', nombre: {es: 'Set Base 1ª edición (1999) · PSA 10', en: 'Base Set 1st Edition (1999) · PSA 10'}, precio: {es: '≈4.700€', en: '$5,255'}, usd: 5255},
-			{n: 7, carta: 'cartas/ex3-98.png', nombre: {es: 'EX Dragon 98/97 (2003) · PSA 10', en: 'EX Dragon 98/97 (2003) · PSA 10'}, precio: {es: '≈576€', en: '$645'}, usd: 645},
+			{n: 3, carta: MCD_BL, nombre: {es: "McDonald's Japón (2002) · Beckett 10 Black Label", en: "McDonald's Japan (2002) · Beckett 10 Black Label"}, precio: {es: '≈47.100€', en: '$52,800'}, usd: 52800},
+			{n: 4, carta: 'cartas/ex14-48-reverse.jpg', nombre: {es: 'Crystal Guardians reverse (2006) · PSA 10', en: 'Crystal Guardians reverse (2006) · PSA 10'}, precio: {es: '≈37.200€', en: '$41,700'}, usd: 41700},
+			{n: 5, carta: 'cartas/ex14-49-reverse.jpg', nombre: {es: 'Charmander δ eléctrico, reverse (2006) · PSA 10', en: 'Electric Charmander δ, reverse (2006) · PSA 10'}, precio: {es: '≈33.200€', en: '$37,200'}, usd: 37200},
+			{n: 6, carta: 'cartas/ecard1-98-rev-psa10-44413040-frente.jpg', nombre: {es: 'Expedition reverse (2002) · PSA 10', en: 'Expedition reverse (2002) · PSA 10'}, precio: {es: '≈13.900€', en: '$15,600'}, usd: 15600},
+			{n: 7, carta: 'cartas/norarity-psa10-28737365-frente.jpg', nombre: {es: 'Japonesa sin símbolo de rareza (1996) · PSA 10', en: 'Japanese No Rarity (1996) · PSA 10'}, precio: {es: '≈13.400€', en: '$15,019'}, usd: 15019},
 		],
 	},
 };
@@ -245,6 +247,28 @@ export const LINEAS: Record<string, LineaDef> = {
 		],
 		carta: 'cartas/topsun-psa10-116387548-frente.jpg', cartaPos: {left: 1560, top: 60, alto: 360, giro: 4},
 		tituloPos: {left: 100, top: 40},
+	},
+	lineaExp: {
+		titulo: {es: 'Expedition #98 reverse · PSA 10 · la misma copia (cert. 44413040)', en: 'Expedition #98 reverse · PSA 10 · same copy (cert 44413040)'},
+		pts: [
+			{x: 300, y: 800, fecha: {es: 'mar. 2026', en: 'Mar 2026'}, precio: {es: '≈3.100€', en: '$3,450'}},
+			{x: 1180, y: 330, fecha: {es: 'oct. 2026 · Fanatics', en: 'Oct 2026 · Fanatics'}, precio: {es: '≈13.900€', en: '$15,600'}, nota: {es: '22 pujas', en: '22 bids'}, grande: true},
+		],
+		carta: 'cartas/ecard1-98-rev-psa10-44413040-frente.jpg', cartaPos: {left: 1510, top: 110, alto: 560, giro: 4},
+		lema: {es: '×4,5 en 7 meses', en: '4.5× in 7 months'}, lemaPos: {left: 160, top: 300}, lemaColor: 'verde',
+		tituloPos: {left: 0, right: 0, bottom: 40, textAlign: 'center'},
+		ventana: [0.12, 0.4],
+	},
+	lineaMcd: {
+		titulo: {es: "McDonald's Japón 2002 · Nº 4", en: "McDonald's Japan 2002 · #4"},
+		pts: [
+			{x: 260, y: 900, fecha: {es: 'dic. 2025 · PSA 10', en: 'Dec 2025 · PSA 10'}, precio: {es: '≈1.360€', en: '$1,525'}, abajo: false, dx: 40},
+			{x: 800, y: 780, fecha: {es: 'jul. 2026 · PSA 10', en: 'Jul 2026 · PSA 10'}, precio: {es: '≈6.250€', en: '$7,000'}},
+			{x: 1180, y: 240, fecha: {es: 'jul. 2026 · Black Label', en: 'Jul 2026 · Black Label'}, precio: {es: '52.800$', en: '$52,800'}, nota: {es: '≈47.100€ · 61 pujas', en: 'Fanatics · 61 bids'}, grande: true, abajo: true, dx: -330},
+		],
+		carta: MCD_BL, cartaPos: {left: 1480, top: 90, alto: 600, giro: 4},
+		tituloPos: {left: 100, top: 40},
+		ventana: [0.08, 0.8],
 	},
 	lineaLC1: {
 		titulo: {es: 'Legendary Collection reverse · PSA 10 · 2026', en: 'Legendary Collection reverse · PSA 10 · 2026'},
@@ -450,27 +474,27 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 
 	if (nombre === 'funda004') {
 		// 2.2: la funda se cierra sobre la carta y aparece la etiqueta con el 10
-		const baja = interpolate(f, [t(0.36), t(0.44)], [-900, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.quad)});
-		const diez = interpolate(f, [t(0.46), t(0.52)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+		const baja = interpolate(f, [t(0.3), t(0.38)], [-900, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.in(Easing.quad)});
+		const diez = interpolate(f, [t(0.4), t(0.46)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 		return (
 			<Papel>
 				<div style={{position: 'absolute', left: 230, top: 150, width: 520, height: 860}}>
 					<div style={{position: 'absolute', left: 50, top: 200, width: 420, height: 586, borderRadius: 14, overflow: 'hidden', boxShadow: '0 12px 30px rgba(0,0,0,0.35)'}}>
-						<Img src={img('cartas/ex3-98.png')} style={{width: '100%', height: '100%'}} />
+						<Img src={img('cartas/norarity-carta.png')} style={{width: '100%', height: '100%'}} />
 					</div>
 					<div style={{position: 'absolute', left: 0, top: baja, width: 520, height: 860}}>
 						<div style={{position: 'absolute', inset: 0, border: `10px solid ${C.tinta}`, borderRadius: 26, filter: 'url(#rough)', background: 'rgba(200,230,255,0.18)'}} />
 						<div style={{position: 'absolute', left: 30, top: 30, right: 30, height: 140, border: `8px solid ${C.rojo}`, borderRadius: 10, background: '#fff', filter: 'url(#rough)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 30px'}}>
-							<div style={{...mano, fontSize: 40}}>EX DRAGON · 98</div>
+							<div style={{...mano, fontSize: 40}}>{es ? 'JAPÓN 1996 · Nº 4' : 'JAPAN 1996 · #4'}</div>
 							<div style={{...grande, fontSize: 110, color: C.rojo, opacity: diez, transform: `scale(${0.5 + 0.5 * diez})`}}>10</div>
 						</div>
 					</div>
 				</div>
 				<div style={{position: 'absolute', left: 860, top: 150, display: 'flex', flexDirection: 'column', gap: 46}}>
-					<Aparece inicio={t(0.03)}><div style={{...mano, fontSize: 56}}>{es ? 'Sin graduar' : 'Ungraded'}</div><div style={{...grande, fontSize: 96}}>{es ? '≈292€' : '~$327'}</div></Aparece>
-					<Aparece inicio={t(0.14)}><div style={{...mano, fontSize: 56}}>PSA 10</div><div style={{...grande, fontSize: 96, color: C.rojo}}>{es ? '≈484-576€' : '$542-$645'}</div></Aparece>
-					<Aparece inicio={t(0.5)}><div style={{...grande, fontSize: 80, color: C.verde}}>{es ? '10 = ni un fallo' : '10 = not a single flaw'}</div></Aparece>
-					<Aparece inicio={t(0.68)}><div style={{...mano, fontSize: 60}}>{es ? '≈1.400 revisadas · solo 120 con un 10' : '~1,400 graded · only 120 got a 10'}</div></Aparece>
+					<Aparece inicio={t(0.03)}><div style={{...grande, fontSize: 84}}>{es ? 'Japón, 1996' : 'Japan, 1996'}</div><div style={{...mano, fontSize: 52}}>{es ? 'sin símbolo de rareza' : 'no rarity symbol'}</div></Aparece>
+					<Aparece inicio={t(0.14)}><div style={{...mano, fontSize: 56}}>{es ? 'PSA: nota del 1 al 10' : 'PSA: graded 1 to 10'}</div></Aparece>
+					<Aparece inicio={t(0.44)}><div style={{...grande, fontSize: 80, color: C.verde}}>{es ? '10 = ni un fallo' : '10 = not a single flaw'}</div></Aparece>
+					<Aparece inicio={t(0.6)}><div style={{...mano, fontSize: 60}}>{es ? '1.131 revisadas' : '1,131 graded'}</div><div style={{...grande, fontSize: 96, color: C.rojo}}>{es ? 'solo 60 con un 10' : 'only 60 got a 10'}</div></Aparece>
 				</div>
 			</Papel>
 		);
@@ -658,6 +682,96 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 					</Aparece>
 				</div>
 			</AbsoluteFill>
+		);
+	}
+
+	if (nombre === 'fechas004') {
+		// 5.2: las ventas del top, de julio a noviembre de 2026
+		const X = (dia: number) => 200 + (dia / 152) * 1520;
+		const Y = 560;
+		const meses = es ? ['jul.', 'ago.', 'sept.', 'oct.', 'nov.'] : ['Jul', 'Aug', 'Sept', 'Oct', 'Nov'];
+		const ventas = [
+			{n: 3, dia: 11, src: MCD_BL, cx: 309, arriba: true},
+			{n: 2, dia: 82, src: 'cartas/lc70-reverse-psa10-26261188.jpg', cx: 1015, arriba: false},
+			{n: 4, dia: 106, src: 'cartas/ex14-48-reverse.jpg', cx: 1170, arriba: true},
+			{n: 5, dia: 114, src: 'cartas/ex14-49-reverse.jpg', cx: 1300, arriba: false},
+			{n: 6, dia: 117, src: 'cartas/ecard1-98-rev-psa10-44413040-frente.jpg', cx: 1400, arriba: true},
+			{n: 1, dia: 141, src: 'cartas/alt-snap-psa6-cert178180805.png', cx: 1580, arriba: false},
+			{n: 7, dia: 145, src: 'cartas/norarity-psa10-28737365-frente.jpg', cx: 1680, arriba: true},
+		];
+		const linea = interpolate(f, [t(0.03), t(0.3)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+		return (
+			<Papel>
+				<Aparece inicio={t(0.02)} style={{position: 'absolute', left: 0, right: 0, top: 30, textAlign: 'center'}}><span style={{...grande, fontSize: 72}}>{es ? 'Cuándo se vendieron · 2026' : 'When they sold · 2026'}</span></Aparece>
+				<svg width={1920} height={1080} style={{position: 'absolute', inset: 0}}>
+					<path d={`M 200 ${Y} L ${200 + 1520 * linea} ${Y}`} stroke={C.tinta} strokeWidth={10} strokeLinecap="round" filter="url(#rough)" />
+					{[0, 31, 62, 92, 123].map((d0, i) => <line key={i} x1={X(d0)} y1={Y - 22} x2={X(d0)} y2={Y + 22} stroke={C.tinta} strokeWidth={6} opacity={linea > i / 5 ? 1 : 0} />)}
+					{ventas.map((v, i) => {
+						const ini = t(0.12 + i * 0.05);
+						const o = interpolate(f, [ini, ini + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+						const y2 = v.arriba ? Y - 70 : Y + 70;
+						return <g key={i} opacity={o}><circle cx={X(v.dia)} cy={Y} r={14} fill={C.rojo} /><path d={`M ${X(v.dia)} ${Y} L ${v.cx} ${y2}`} stroke={C.rojo} strokeWidth={5} /></g>;
+					})}
+				</svg>
+				{[0, 31, 62, 92, 123].map((d0, i) => (
+					<div key={i} style={{position: 'absolute', left: X(d0) + 10, top: Y + 22, ...mano, fontSize: 40, opacity: linea > i / 5 ? 0.8 : 0}}>{meses[i]}</div>
+				))}
+				{ventas.map((v, i) => {
+					const ini = t(0.12 + i * 0.05);
+					const o = interpolate(f, [ini, ini + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+					const alto = 300;
+					return (
+						<div key={i} style={{position: 'absolute', left: v.cx - 95, top: v.arriba ? Y - 70 - alto - 56 : Y + 70, width: 190, display: 'flex', flexDirection: v.arriba ? 'column' : 'column-reverse', alignItems: 'center', gap: 6, opacity: o}}>
+							<div style={{...grande, fontSize: 46, color: C.rojo}}>{es ? `Nº ${v.n}` : `No. ${v.n}`}</div>
+							<Img src={img(v.src)} style={{height: alto, maxWidth: 190, objectFit: 'contain', borderRadius: 8, boxShadow: '0 8px 20px rgba(0,0,0,0.3)'}} />
+						</div>
+					);
+				})}
+				<Aparece inicio={t(0.62)} style={{position: 'absolute', right: 70, bottom: 36, background: papel, padding: '8px 34px 12px', filter: 'url(#rough)', boxShadow: '8px 10px 0 rgba(0,0,0,0.3)'}}><span style={{...grande, fontSize: 62, color: C.rojo}}>{es ? 'No es un consejo de inversión' : 'Not investment advice'}</span></Aparece>
+			</Papel>
+		);
+	}
+
+	if (nombre === 'brillo004') {
+		// 6.4: mira dónde está el brillo (4 reverse del top) y la esquina sin símbolo de la nº 7
+		const cartas = [
+			{src: 'cartas/ecard1-98-rev-psa10-44413040-frente.jpg', n: 6},
+			{src: 'cartas/ex14-49-reverse.jpg', n: 5},
+			{src: 'cartas/ex14-48-reverse.jpg', n: 4},
+			{src: 'cartas/lc70-reverse-psa10-26261188.jpg', n: 2},
+		];
+		const esq = interpolate(f, [t(0.6), t(0.66)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+		const circ = interpolate(f, [t(0.72), t(0.78)], [0, 100], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+		return (
+			<Papel>
+				<Aparece inicio={t(0.02)} style={{position: 'absolute', left: 0, right: 0, top: 40, textAlign: 'center'}}><span style={{...grande, fontSize: 72}}>{es ? 'Antes de emocionarte: mira dónde está el brillo' : 'Before you get excited: check where the shine is'}</span></Aparece>
+				<div style={{position: 'absolute', left: 0, right: 0, top: 170, display: 'flex', justifyContent: 'center', gap: 60, opacity: 1 - 0.6 * esq}}>
+					{cartas.map((c, i) => {
+						const ini = t(0.16 + i * 0.06);
+						const o = interpolate(f, [ini, ini + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+						return (
+							<div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12, opacity: o}}>
+								<div style={{position: 'relative', height: 470, padding: 14, border: `8px solid ${C.verde}`, borderRadius: 26, filter: 'url(#rough)'}}>
+									<Img src={img(c.src)} style={{height: '100%', borderRadius: 10, boxShadow: '0 10px 26px rgba(0,0,0,0.3)'}} />
+								</div>
+								<div style={{...grande, fontSize: 50, color: C.verde}}>{es ? `Nº ${c.n} · reverse` : `No. ${c.n} · reverse`}</div>
+							</div>
+						);
+					})}
+				</div>
+				{esq > 0 ? (
+					<div style={{position: 'absolute', left: 260, top: 300, width: 1400, opacity: esq, display: 'flex', alignItems: 'center', gap: 60, background: papel, padding: '30px 40px', boxShadow: '12px 16px 0 rgba(0,0,0,0.3)', transform: 'rotate(-1deg)'}}>
+						<div style={{position: 'relative', height: 420}}>
+							<Img src={img('cartas/norarity-esquina.png')} style={{height: '100%', borderRadius: 10}} />
+							<div style={{position: 'absolute', left: '89%', top: '83%', width: 130, height: 90, translate: '-50% -50%', border: `9px solid ${C.rojo}`, borderRadius: '50%', filter: 'url(#rough)', clipPath: `inset(0 ${100 - circ}% 0 0)`}} />
+						</div>
+						<div style={{display: 'flex', flexDirection: 'column', gap: 20}}>
+							<div style={{...grande, fontSize: 64, whiteSpace: 'pre'}}>{es ? 'Japonesa antigua:\nmira la esquina' : 'Old Japanese card:\ncheck the corner'}</div>
+							<div style={{...grande, fontSize: 54, color: C.rojo, whiteSpace: 'pre'}}>{es ? 'Sin símbolo =\nprimera tirada' : 'No symbol =\nfirst print run'}</div>
+						</div>
+					</div>
+				) : null}
+			</Papel>
 		);
 	}
 

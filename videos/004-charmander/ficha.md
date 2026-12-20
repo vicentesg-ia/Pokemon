@@ -61,19 +61,23 @@ Solo se usan si sirven a una carta (BIBLIA §4): la frase del vapor bajo la lluv
 | Charmander IR #168 | 151, 2023 (art. **miki kudo**) | La "illustration rare" más popular de Charmander | [img](https://images.pokemontcg.io/sv3pt5/168_hires.png) | pokemontcg.io |
 | Charmander #038 First Partner Illustration | Promo 30º aniversario, 2026 | Promo del aniversario; casi gratis sin graduar, miles de dólares en grado perfecto | foto de eBay/PriceCharting | [PriceCharting](https://www.pricecharting.com/game/pokemon-promo/charmander-38) |
 
-### Ranking propuesto (del 7 al 1) — precios a 18-12-2026
-| # | Carta | Estado | USD | EUR (≈) | ¿Qué la hace especial? | Fuentes | Confianza |
-|---|---|---|---|---|---|---|---|
-| 1 | **Snap Charmander** (64 Mario Stadium Best Photo #4, 1999) | PSA 8 | **640.500 $** (Goldin, subasta, 57 pujas, 10-08-2026) | ≈587.600 € | Foto hecha por un jugador en el Volcán de Pokémon Snap; 15 copias por ganador; pop. PSA muy baja | **130point (captura de Vicente)**, [ICv2](https://icv2.com/articles/news/view/63087) | ✅ |
-| 1 ⭐ | (la misma carta, **la que se cuenta como récord**) | PSA 6 (pop. 2 en PSA 6 y 5 por encima, cert. 178180805) | **1.545.000 $** (Alt, 58 pujas, vendida el 19-11-2026) | ≈1.417.000 € | Una copia **peor conservada** que la de 640.500 $ y vale más del doble | **Alt (captura de Vicente)**, [Alt](https://alt.xyz/itm/f2b64ef1-c324-4c10-a461-5e41c142470c/sold) | ✅ Señal de alerta: el "Alt Value" de esa copia es **190.130 $** (rango 116.806-309.482 $): la propia web la valora 8 veces por debajo de lo pagado |
-| 2 | Charmander #70 **reverse holo**, Legendary Collection (2002) | PSA 10 | **216.000 $** ×2 (Fanatics, 21-09-2026, 25 pujas cada una, dos copias distintas) | ≈198.200 € | Brillo "fuegos artificiales"; solo ~35 PSA 10 de 1.324 graduadas; sin graduar ~662 $ / 224 € | **130point (captura de Vicente)**, pop: [Pikawiz](https://www.pikawiz.com/cards/pop-report/legendarycollection) | ✅ |
-| 3 | Charmander #4 **Topsun Blue Back** (1997, cartas japonesas de chicle) | PSA 10 | **22.500 $** (eBay, precio fijo, 19-10-2025) | ≈20.600 € | Venían con chicles en Japón; cartón azul; existe con número y sin número | **130point (captura de Vicente)** | ✅ (ojo: las últimas, 11.700 $ y 6.794 $) |
-| 4 | Charmander #038 First Partner Illustration (promo 30º aniversario, 2026) | BGS 10 Black Label (pop. 69 en Beckett, 19-12) | **7.632 $** (Goldin, 63 pujas, 20-07-2026) | ≈7.000 € | Promo moderna que sin graduar vale 20-45 $; el "10 perfecto" la multiplica ×200. **Y ya ha caído:** 3.500 $ (09), 2.979 $ (25-10), 2.372 $ (29-10-2026) | **130point (captura de Vicente)**, [Yahoo Sports](https://sports.yahoo.com/articles/most-expensive-pok-mon-cards-174156884.html) | ✅ (la de 7.999 $ en eBay tuvo 1 sola puja: no se usa) |
-| 5 | Charmander promo **044 con sello Pokémon Center** (2023, caja ETB de Llamas Obsidianas del Pokémon Center) | PSA 10 | **6.500 $** (eBay, subasta, 30 pujas, 25-08-2026); 8 ventas entre 6.100 y 6.500 $ (06-09/2026) | ≈5.960 € | **Venía de regalo** dentro de la caja; sin graduar ~70 $; sin el sello, 48 $ / 33 € | **130point (captura de Vicente, 200 ventas)** | ✅ mercado estable y líquido |
-| 6 | Charmander #46 **1ª edición**, Set Base (1999) | PSA 10 | **5.255 $** (eBay, 68 pujas, 09-02-2026); hoy 3.800-4.850 $ (4.148 $ Goldin y 4.200 $ Fanatics, 19-10-2026) | ≈4.820 € | El sello "Edition 1"; la ilimitada sin graduar vale 3 $ | **130point (captura de Vicente, 200 ventas)** | ✅ |
-| 7 | Charmander 98/97 **secret rare**, EX Dragon (2003, art. Arita) | PSA 10 | **542-645 $** | ≈500-590 € | Numerada por encima del set (98 de 97): la carta "escondida" del sobre | [PriceCharting](https://www.pricecharting.com/game/pokemon-dragon/charmander-98), [SCI](https://www.sportscardinvestor.com/cards/charmander-pokemon/2003-ex-dragon-holo-secret-98-97) | ✅ guía (sin graduar 327 $ / 93 €) |
+### Ranking v2 (20-12-2026) — solo cartas TCG, cada carta una vez con su venta real más alta
+> **Criterio fijado por escrito (20-12-2026):** solo cartas del juego de cartas (TCG); cada carta aparece **una vez**, con **su venta real más alta** (subasta o venta cerrada con fecha, plataforma y certificado). **Nunca un precio de guía.** Fuente de la lista completa: búsqueda de Muse del 20-12 (pistas), comprobadas una a una con fuente primaria (captura de 130point de Vicente o página del lote).
+> ⛔ La v1 (18-12) estaba mal desde el nº 3: el nº 7 usaba un precio de guía de PriceCharting y faltaban 5 cartas con ventas de 15.000-53.000 $. Ver la regla nueva en la skill `investigacion`.
 
-Alternativas si alguna cae: Crystal Guardians #48 reverse holo PSA 10 (595-4.515 $ según la fuente ⚠️), McDonald's japonesa 2002 holo PSA 10 (1.520 $, eBay).
+| # | Carta | Estado | Venta más alta | EUR (≈1,12) | Fuente primaria | Confianza |
+|---|---|---|---|---|---|---|
+| 1 | Snap Charmander (concurso de Pokémon Snap, Japón, 1999) | PSA 6, cert 178180805 | **1.545.000 $** · Alt · 19-11-2026 · 58 pujas | ≈1.380.000 € | Alt (captura de Vicente, 18-12) | ✅ |
+| 2 | Legendary Collection #70 reverse holo (2002) | PSA 10, cert 26261188 | **216.000 $** ×2 · Fanatics · 21-09-2026 | ≈193.000 € | 130point (captura de Vicente, 18-12) | ✅ |
+| 3 | McDonald's Japón 2002 #4 (holo, mini set de 18 cartas) | BGS 10 Black Label, cert 0018639134 | **52.800 $** · Fanatics Collect · 12-07-2026 · 61 pujas | ≈47.100 € | ⏳ pendiente de captura de 130point | ⚠️ hasta confirmar |
+| 4 | Crystal Guardians #48 reverse holo (2006, art. Atsuko Nishida) | PSA 10, cert 68768061 | **41.700 $** · Alt · 15-10-2026 | ≈37.200 € | ⏳ pendiente de captura | ⚠️ hasta confirmar |
+| 5 | Crystal Guardians #49 Charmander δ reverse holo (2006, tipo Rayo, art. Mitsuhiro Arita) | PSA 10, cert 69362603 | **37.200 $** · Fanatics Collect · 23-10-2026 · 46 pujas | ≈33.200 € | ⏳ pendiente de captura | ⚠️ hasta confirmar |
+| 6 | Expedition #98 reverse holo (2002, art. Yuichi Sawayama) | PSA 10, cert 44413040 (pop. 28 de 396) | **15.600 $** · Fanatics Collect · 26-10-2026 · 22 pujas (la misma copia: 3.450 $ en marzo de 2026) | ≈13.900 € | ⏳ pendiente de captura | ⚠️ hasta confirmar |
+| 7 | Set Base japonés #4, sin símbolo de rareza (1996, art. Mitsuhiro Arita) | PSA 10, cert 28737365 (pop. 60 de 1.131) | **15.019 $** · Goldin · 23-11-2026 · 41 pujas | ≈13.400 € | Lote de Goldin existe (título comprobado); precio ⏳ pendiente de captura | ⚠️ hasta confirmar |
+
+**Justo por debajo del corte (según Muse, sin comprobar):** EX Power Keepers #48 reverse PSA 10 14.400 $ · EX FireRed & LeafGreen #57 reverse PSA 10 13.800 $ · Toys R Us 11.999 $ · Expedition #97 reverse PSA 10 9.250 $ · EX Dragon 98/97 PSA 10 8.500 $ · promo 038 BGS 10 BL 7.632 $ · promo 044 Pokémon Center PSA 10 6.500 $ · Set Base 1ª ed. #46 PSA 10 5.255 $. ⚠️ Las dos primeras están muy cerca del nº 7 (15.019 $): hay que confirmar con captura que no superan los 15.019 $.
+**Excluidas por el criterio (no son TCG):** Topsun Blue Back (cartas de chicle) PSA 10 22.500 $ (eBay, 19-10-2025).
+**Ventas de apoyo del nº 3:** PSA 10 1.525 $ (eBay, 17-12-2025) y 7.000 $ (julio de 2026) ⏳ pendientes de captura.
 
 ### Ventas récord (carta Snap)
 | Grado | Precio | Dónde | Fecha | Fuente |
@@ -134,6 +138,14 @@ Duración estimada: **8,5-9,5 min**.
 5. ⚠️ Venta privada de 2,57 M: grado (PSA o CGC) y si es real. Solo la cuenta Collectr. Se menciona como "se habla de", nunca como récord.
 6. ⚠️ Título latino del EP011 (WikiDex): confirmar o no decirlo.
 7. Tipo de cambio del día del guion.
+
+## Datos añadidos para el guion v2 (20-12-2026)
+- **Set Base japonés #4 (1996), sin símbolo de rareza:** ilustración de Mitsuhiro Arita (firma visible en la foto del lote). Texto de la carta, leído en la foto del lote de Goldin (cert 28737365): «生まれたときから尻尾に炎がともっている。炎が消えたとき、その命はつきてしまう。» = "Desde que nace tiene una llama encendida en la cola. Cuando la llama se apaga, su vida se acaba." Las primeras tiradas del set japonés salieron sin símbolo de rareza; después se añadió (artículo de CGC Cards sobre las "No Rarity" y guías de Elite Fourum, consultados el 20-12). Sin precio sin graduar fiable: no se dice.
+- **Expedition (2002):** primer set de la serie e-Card, con tira de puntos para el e-Reader de Game Boy Advance; #98 es común, ilustración de Yuichi Sawayama (pokemontcg.io `ecard1-98`).
+- **Crystal Guardians (2006):** #48 común, ilustración de Atsuko Nishida (pokemontcg.io `ex14-48`); #49 Charmander δ, común, tipo Rayo, ilustración de Mitsuhiro Arita (`ex14-49`). Especies Delta: Pokémon de la región de Holon con un tipo distinto del habitual (Bulbapedia, "Delta Species"). Las reverse de la época EX llevan el logo del set estampado en la ilustración (escaneos de PriceCharting).
+- **McDonald's Japón 2002:** mini set de 18 cartas ("Minimum Pack"), repartido en sobres en los McDonald's de Japón ([Serebii](https://www.serebii.net/card/mcdonaldspromos/)); el mes exacto no está claro (enero-marzo según la fuente): no se dice.
+- **Beckett Black Label:** nota 10 con las cuatro subnotas (centrado, esquinas, bordes, superficie) en 10.
+- ⏳ Población PSA de Crystal Guardians #48 y #49 reverse y de la McDonald's: pedida a Muse.
 
 ## Fuentes consultadas
 - PokeAPI (CSV), pokemontcg.io (`/v2/cards?q=name:charmander`, 46 cartas, precios TCGplayer 15-10-2026).
