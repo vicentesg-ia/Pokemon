@@ -64,6 +64,21 @@ Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o 
    - para cada carta, una **URL de imagen real** (pokemontcg.io, TCGplayer o la casa de subastas). **Nunca se generan cartas con IA.**
    - la **tendencia y revalorización** de las cartas del vídeo (ver abajo).
 
+### ⛔ Regla del ranking: lista COMPLETA y comprobada antes del guion (lección de #004, 20-12-2026)
+En #004 el top se armó con una lista parcial y con un **precio de guía** en la nº 7. Ya renderizado, una búsqueda completa demostró que faltaban 5 cartas con ventas de 15.000-53.000 $ y que el orden estaba mal desde la nº 3. **Inadmisible: no puede repetirse.** Por eso, en la fase 1, **antes de proponer el top**:
+
+1. **Un solo prompt para Muse, el primero de la fase**, que pida **todas las ventas reales** del Pokémon (cualquier carta, cualquier idioma, cualquier fecha) por encima de un umbral (≈ 500 $ o la décima venta más alta que ya conozcas, lo que sea menor). Debe pedir:
+   - **cada carta una sola vez**, con **su venta más alta**: nombre exacto, set, número, variante (reverse, 1ª edición, sello, idioma), empresa y nota, precio, **fecha**, plataforma, pujas, **nº de certificado** y enlace;
+   - que busque en **130point, Goldin, Fanatics Collect (PWCC), Heritage, Alt y eBay vendidos**, no solo en guías de precio;
+   - que **revise expresamente** las familias de variantes que suelen esconder récords: reverse holo de todas las eras (sobre todo e-Card y EX), Delta Species, promos japonesas (McDonald's, Pokémon Center, torneos), japonesas sin símbolo de rareza, 1ª edición, Shadowless, sellos (Toys R Us, prerelease, Pokémon Center), secretas, BGS Black Label y CGC Pristine;
+   - que separe **cartas del juego (TCG)** de las que no lo son (Topsun, Topps, Carddass, pegatinas) y de las cartas de otro Pokémon;
+   - que marque como dudosa toda venta borrada del historial, sin pago confirmado o con una sola puja.
+2. **El criterio del ranking se fija antes de buscar** y se escribe en la ficha: «solo TCG, cada carta una vez, su venta más alta registrada». **Nunca un precio de guía** (PriceCharting, SCI, TCGplayer) como venta.
+3. **Cada venta del top se confirma con fuente primaria:** captura de 130point o página del lote que vea yo o que me pase Vicente. Sin eso, no entra.
+4. La tabla de la ficha recoge **las 10-15 primeras**, no solo 7, para ver que el corte es real.
+5. **El guion no se escribe** hasta que Vicente aprueba esa lista completa.
+6. El agente `revisor-guion` comprueba que ninguna cifra del vídeo (incluidas las asequibles) supere la venta de la nº 7: si una carta fuera de la lista vale más que una de dentro, la lista está mal.
+
 ### Para el ranking (desde #004, notas de Vicente del 15-12-2026)
 - **Top 5-7 cartas por precio** (PSA 10 o la mejor venta verificada), con foto real de cada una y su edición comprobada.
 - Para cada carta del top, **"¿qué la hace especial?"**: su historia (momento del anime, del juego, del diseño o una curiosidad) y sus características (holo, arte, rareza, **población PSA**: total certificadas y cuántas en PSA 10). Si la población PSA no es accesible, pide a Vicente una captura de psacard.com (pop report).

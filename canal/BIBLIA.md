@@ -35,6 +35,8 @@ Los datos de #001 y #002 lo dejaron claro. YouTube enseñó Bulbasaur a miles de
 ### Formato del ranking (desde #004, notas de Vicente del 15-12-2026)
 Vicente lo dejó por escrito (`canal/notas-vicente/2026-12-15-formato-*.jpg`). **Estas piezas aparecen en todos los vídeos, sí o sí:**
 
+⛔ **Antes de escribir el guion, la lista del top tiene que ser completa y estar comprobada** (lección de #004, 20-12-2026): una búsqueda de **todas** las ventas reales del Pokémon (prompt único para Muse en la fase 1), criterio fijado por escrito («solo TCG, cada carta una vez, su venta más alta»), cada venta del top con captura o página del lote, y nunca un precio de guía como venta. Detalle en la skill `investigacion`.
+
 1. **Tabla del top 5-7 cartas** del Pokémon, de la más cara (arriba) a la menos cara (abajo). Cada fila lleva la foto de la carta a la izquierda, una barra proporcional al precio y el precio a la derecha. Al principio, **fotos y precios salen difuminados** y se van viendo nítidos a medida que se habla de cada carta. La tabla vuelve entre carta y carta con la siguiente desvelada. Se cuenta **del 7 al 1**: la más cara se guarda para el final.
 2. **"¿Qué la hace especial?"** Cada carta del top explica por qué cuesta lo que cuesta, por dos lados:
    - **su historia:** un momento de la serie (anime), del juego, del diseño o una curiosidad;
