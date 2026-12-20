@@ -28,7 +28,7 @@
 - **Tabla de M1:** fotos reales de pokemontcg.io (ex3-98, base1-46, svp-44, base6-70), muy difuminadas. Las filas 3 (Topsun) y 4 (promo 038) no tienen foto en la API: van como un rectángulo de color (azul = dorso de Topsun; dorado). Sin cifras legibles: la cifra ya va en el título.
 - **"SOLO UN 6/10"** es exacto: la copia récord tiene un PSA 6 (escenas 9.4-9.5). Contrasta con el título (1,4 M€).
 - **"HECHA EN UN JUEGO"**: la foto se hizo en Pokémon Snap (N64), escena 9.1-9.2.
-- **Ajustes de Vicente (18-12):** la flecha de la fila 1 ya no toca a Charmander; "TOP 7 · CHARMANDER" pasa a cabecera grande de la tabla y no tapa la fila 1. 20-12: la cabecera pasa a "TOP 7 · CARTAS DE CHARMANDER" / "TOP 7 · CHARMANDER CARDS" (Vicente).
+- **Ajustes de Vicente (18-12):** la flecha de la fila 1 ya no toca a Charmander; "TOP 7 · CHARMANDER" pasa a cabecera grande de la tabla y no tapa la fila 1. 20-12 (Vicente): fuera "¿CUÁL ES?" y la cabecera pequeña; arriba, en grande, "TOP 7 CARTAS DE CHARMANDER" / "TOP 7 CHARMANDER CARDS", y la tabla algo más pequeña.
 - **Charmander de referencia del vídeo:** el de M1 (`89cd0a00-b674-4bb4-8ee2-fec82cef461c`). Vicente lo prefiere: los clips realistas (C1, C2, C3) y M2 se hacen con él como referencia.
 - Comprobadas a 320×180: se leen las tres.
 - Coste: 5 imágenes ≈ 7,5 créditos.
