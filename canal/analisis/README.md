@@ -12,6 +12,9 @@ Cada informe se llama `AAAA-MM-DD.md`. Los CSV exportados de YouTube Studio van 
 |---|---|---|---|---|
 | [2026-12-13](2026-12-13.md) | 001 Bulbasaur y 002 Ivysaur | 0 / 1 | 3,0 / 1,3 | El canal pasa a girar alrededor de las cartas (desde #004); 3 miniaturas a "Probar y comparar" en los dos canales |
 
+## Próxima revisión
+- La del 20-12-2026 se **aplaza a la semana del 28-12-2026** (decisión de Vicente), para incluir el vídeo 004 Charmander y sus 2 Shorts (publicados del 20 al 26-12). Si Vicente abre un chat esa semana sin haberla hecho, recuérdasela.
+
 ## Pruebas en marcha
 - **Horario del español:** probar a las 22:00 en vez de las 23:00 (ver `canal/CALENDARIO.md`). Se decide en la revisión de las 4-6 semanas. El 13-12-2026 aún no había datos de horas.
 - **Vídeo centrado en cartas, sin bloque de presentación** (desde #004): comprobar en la curva de retención si deja de caer la audiencia entre el 0:30 y el minuto 2.
