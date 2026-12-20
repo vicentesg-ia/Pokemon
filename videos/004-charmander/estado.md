@@ -33,3 +33,9 @@
 - Voz: 15 escenas × 2 idiomas regrabadas (1.1, 1.2, 2.1-5.2, 6.3, 6.4, 7.1, 7.2, 8.2): **5.223 créditos de ElevenLabs** (quedan ~1.100 hasta el 22-12). Duración: ES 10,40 min · EN 10,44 min (con márgenes).
 - Higgsfield: ilustración nueva 7.1 (bolsa de comida para llevar), 2 intentos (el 1º tenía personas al fondo): ~3 créditos.
 - ⏳ Pendiente antes del render: foto real de la McDonald's BGS 10 Black Label (`cartas/mcd2002-4-bgs10bl.jpg` es ahora un hueco gris) y capturas de 130point de las ventas nº 3-7.
+
+### 20-12-2026 · Corrección 7.2 tras la verificación de Muse
+- Muse confirma las filas 3-7 del ranking (páginas de los lotes) y manda las fotos reales de las fundas (McDonald's BGS 10 BL, CG #48 y #49 δ).
+- La venta PSA 10 de 1.525$ (dic. 2025) **no está confirmada**: se quita de la 7.2. Nueva 7.2: PSA 10 7.000$ (eBay, 12-07-2026, 65 pujas, la más alta) frente a Black Label 52.800$ (×7,5).
+- Voz 7.2 ES + EN regrabada: 385 créditos de ElevenLabs (quedan ≈700 hasta el reinicio del 22-12).
+- Capítulos de las descripciones actualizados con los tiempos reales. Render EN + ES lanzado.
