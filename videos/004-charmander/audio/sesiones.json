@@ -1,0 +1,175 @@
+{
+ "flow_id": "NbqTNEyniyMaLin6HHWT",
+ "modelo": "eleven_v4",
+ "voz_es": "tomkxGQGz4b1kE0EM722 (Mario)",
+ "voz_en": "XA3P1cj7XJexe6Zq0ATX (Dan)",
+ "es": {
+  "1.1": "S23LzpwSMbCpJBW5whur",
+  "1.2": "tG35R5paxT6OQ7Kjd2b2",
+  "2.1": "eDW4slEqliwdVJNCGMuC",
+  "2.2": "yhwNq1yoQdoE0CmbX7v7",
+  "3.1": "Y6GyXP1yRaZATUS5U5mO",
+  "3.2": "7i7UZy95MJfsokJV3jYd",
+  "4.1": "kctRMHCP0Y6PcrG9A9fS",
+  "4.2": "IMIIfI5Od5wB8z1mMTSZ",
+  "4.3": "2CDUBaGDbvZ3Ybv9yQAD",
+  "5.1": "ZdBZmBKMTNYyqKcSMonK",
+  "5.2": "Zbstmco0vVpqe0mltYVJ",
+  "6.1": "11v6P6qL4ZWJycUmzoyj",
+  "6.2": "AuJlrOHCOAP1aQo3e76h",
+  "6.3": "0qBoFVT7XQFMlhgD40iM",
+  "6.4": "NbnYMJF4G01NUlnDBPAK",
+  "7.1": "ei4TY5pjifm41AWVmgZ8",
+  "7.2": "qOrqgKbqkxAFQALs8TaT",
+  "7.3": "A04aJL1M3JwEjbnNi5GT",
+  "8.1": "RyUcE3ZwKVz7k1jM32vX",
+  "8.2": "gIN5wRhjaieZ0ejxWhty",
+  "8.3": "hfRlNd0UYxsdyBt3HmwU",
+  "8.4": "69yAGyRIzfJ3kKov5vth",
+  "8.5": "qEAOufNH771XpJJWQWYN",
+  "9.1": "VpTEL92YJWDviQWdBjvh",
+  "9.2": "fkp3cCvEEnlNEtWQjRmC",
+  "9.3": "rRPtnxdrQSRN202nG5r8",
+  "9.4": "Kg3hNYxDQQqh8KGz4IIa",
+  "9.5": "HisUbqj7wtG0BrgR1f3A",
+  "9.6": "lyFS5Y1jieyHfGhInI6Q",
+  "10.1": "1zxrGoBICWiu5H53QV1T",
+  "10.2": "qGbW57NK8mKnkdjQufro"
+ },
+ "en": {
+  "1.1": "p85dhwBKb9hnziv0B3Pb",
+  "1.2": "hFLQrqLMf7jNZ4WepxdE",
+  "2.1": "U5yrRRX7Y8y7Z3ddxD8G",
+  "2.2": "PYKuIxQTScd06XF4UjZV",
+  "3.1": "71WjndCgmMGeCbw1DGDN",
+  "3.2": "YxyMk5wuKzEFGcz82phG",
+  "4.1": "TLJaIb0b6sUyOGJnqwsw",
+  "4.2": "xMTaXoXI3VIgCLbxS6VF",
+  "4.3": "LcpLWqNmLKMbJXat4G8g",
+  "5.1": "zxB7FlwaQ1zhFuUzeTPQ",
+  "5.2": "zeWJcw7U1Ocl6rhs8VaC",
+  "6.1": "kutx9NvFhmwWl2BNNgem",
+  "6.2": "wRUL6NbLPjkMpynIVQ4a",
+  "6.3": "gyNbCnKD0beW2JuMeFRU",
+  "6.4": "tCdC8jVbd81DV3Knjfyq",
+  "7.1": "ODhSC7JkzbFmVnwqCD0K",
+  "7.2": "jOQL3BIdxZpIHaTLXF4D",
+  "7.3": "8Wvv7E5px29NQsMg7LOh",
+  "8.1": "GrWHU0F0quC2Ram7JntV",
+  "8.2": "fEHxkaHklozCwl5QgODb",
+  "8.3": "iAxcPODXz89Whv0YeeXx",
+  "8.4": "zef3BBa4HH0VYjlZY4qb",
+  "8.5": "B6yXquGrgmTL1tcOEW5B",
+  "9.1": "VwJ301Z2RnB5PYn1vTAt",
+  "9.2": "IFFsnBt1aPcPt2yaKFMA",
+  "9.3": "xSDlEFqMB4mjNab7ou5f",
+  "9.4": "F3PEcCaVGPFVrUYpbHNI",
+  "9.5": "k5oUrUYBBKLJGToEHpPc",
+  "9.6": "fO0qLqEhZ8E1vIk8nUmK",
+  "10.1": "RWhnua6coBcywXskSXkv",
+  "10.2": "QK9mRXfqTHcu0Ox5w325"
+ },
+ "musica": {
+  "ambiental-2": "ZESOUA5Hocxwa8KiI2zW",
+  "epica-2": "V5f6f6VFClykoUkWtWT7"
+ },
+ "sfx": {
+  "martillo": [
+   "9T9QMgL0LTb1NUjEdtdg",
+   "pEOnkNvsNULMwCFgAc3e",
+   "YE79TovBUHp5SozbULW7",
+   "OttDUitpEcuLwCaff3Ze"
+  ],
+  "chispazo": [
+   "OTIZBrbBOX0sGw0jwAg7",
+   "XbxZoT7jA3Hjr1H2S6WB",
+   "bpwi1FTQlDe7JusEgpaV",
+   "Ng1trAp8W4l5urcg0OQT"
+  ],
+  "clic-funda": [
+   "HfYbP9GuOjzc9EQEYOQn",
+   "WfnfVx3cYPcg5DC4Eqj3",
+   "qLZawaA5m10v1glAhZqh",
+   "MCB6wmxEczbyUYJqo27V"
+  ],
+  "siseo-vapor": [
+   "7XcaN9VjBGGDPXCRrf7T",
+   "5WB58mHMEhDXvRdfivom",
+   "zPVPaeBcZi564gqAy4q3",
+   "aXhDrAK7zFn0khwQ480U"
+  ],
+  "lava": [
+   "1KGs8sjgJQRJAI0EhWKf",
+   "KJxTA04b4mnVA7zEI4GZ",
+   "DRSrixILTzRTzeifEz5p",
+   "81mQCYF1iuJQvQlwoc70"
+  ],
+  "cajon": [
+   "vw6QHkbr6JsPed0S6PHr",
+   "HAjLaR77FyoOtWM2Ymhi",
+   "hulJZkdoEJyRH7tcfWYj",
+   "Jg8ZbUz6C1y7gvRecaQ7"
+  ],
+  "envoltorio": [
+   "Y5Kc8KetnVqpuQiuOw3e",
+   "0yaSMKfi4YuH2qPh8MHX",
+   "yPAosghrkNvNKNiHb7tQ",
+   "kqIHxCEX0d17XWwvRJjq"
+  ],
+  "nota-baja": [
+   "P0hZ2VUEjZ2ct7yzVLTa",
+   "LZ85Xd4MIg0nWOH9f1ai",
+   "J143ruJyre3P92U6iVEB",
+   "8Fgy96yxs0NTxWMcbRco"
+  ],
+  "tintineo": [
+   "giiWWbwm2X6BBWIjxq2l",
+   "OV7GXej6yQLloI2wKtpS",
+   "4tt6wuJit8HLzSlCUAaC",
+   "zOIJiXWeIHmDZwxZAZU9"
+  ]
+ },
+ "v2_20-12": {
+  "es": {
+   "1.1": "S23LzpwSMbCpJBW5whur",
+   "1.2": "tG35R5paxT6OQ7Kjd2b2",
+   "2.1": "eDW4slEqliwdVJNCGMuC",
+   "2.2": "yhwNq1yoQdoE0CmbX7v7",
+   "3.1": "Y6GyXP1yRaZATUS5U5mO",
+   "3.2": "7i7UZy95MJfsokJV3jYd",
+   "4.1": "kctRMHCP0Y6PcrG9A9fS",
+   "4.2": "IMIIfI5Od5wB8z1mMTSZ",
+   "5.1": "ZdBZmBKMTNYyqKcSMonK",
+   "5.2": "Zbstmco0vVpqe0mltYVJ",
+   "6.3": "0qBoFVT7XQFMlhgD40iM",
+   "6.4": "NbnYMJF4G01NUlnDBPAK",
+   "7.1": "ei4TY5pjifm41AWVmgZ8",
+   "7.2": "qOrqgKbqkxAFQALs8TaT",
+   "8.2": "gIN5wRhjaieZ0ejxWhty"
+  },
+  "en": {
+   "1.1": "p85dhwBKb9hnziv0B3Pb",
+   "1.2": "hFLQrqLMf7jNZ4WepxdE",
+   "2.1": "U5yrRRX7Y8y7Z3ddxD8G",
+   "2.2": "PYKuIxQTScd06XF4UjZV",
+   "3.1": "71WjndCgmMGeCbw1DGDN",
+   "3.2": "YxyMk5wuKzEFGcz82phG",
+   "4.1": "TLJaIb0b6sUyOGJnqwsw",
+   "4.2": "xMTaXoXI3VIgCLbxS6VF",
+   "5.1": "zxB7FlwaQ1zhFuUzeTPQ",
+   "5.2": "zeWJcw7U1Ocl6rhs8VaC",
+   "6.3": "gyNbCnKD0beW2JuMeFRU",
+   "6.4": "tCdC8jVbd81DV3Knjfyq",
+   "7.1": "ODhSC7JkzbFmVnwqCD0K",
+   "7.2": "jOQL3BIdxZpIHaTLXF4D",
+   "8.2": "fEHxkaHklozCwl5QgODb"
+  }
+ },
+ "v2b_20-12": {
+  "7.2": {
+   "es": "oiGquQUp0oeRFaXVdZSv",
+   "en": "kAx44z8U98vpmYPazIkv",
+   "motivo": "quitar venta de 1.525$ no confirmada"
+  }
+ }
+}

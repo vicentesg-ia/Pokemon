@@ -1,3 +1,4 @@
 videos/*/render/
 entregas/
 .remotion/
+__pycache__/

@@ -64,6 +64,21 @@ Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o 
    - para cada carta, una **URL de imagen real** (pokemontcg.io, TCGplayer o la casa de subastas). **Nunca se generan cartas con IA.**
    - la **tendencia y revalorización** de las cartas del vídeo (ver abajo).
 
+### ⛔ Regla del ranking: lista COMPLETA y comprobada antes del guion (lección de #004, 20-12-2026)
+En #004 el top se armó con una lista parcial y con un **precio de guía** en la nº 7. Ya renderizado, una búsqueda completa demostró que faltaban 5 cartas con ventas de 15.000-53.000 $ y que el orden estaba mal desde la nº 3. **Inadmisible: no puede repetirse.** Por eso, en la fase 1, **antes de proponer el top**:
+
+1. **Un solo prompt para Muse, el primero de la fase**, que pida **todas las ventas reales** del Pokémon (cualquier carta, cualquier idioma, cualquier fecha) por encima de un umbral (≈ 500 $ o la décima venta más alta que ya conozcas, lo que sea menor). Debe pedir:
+   - **cada carta una sola vez**, con **su venta más alta**: nombre exacto, set, número, variante (reverse, 1ª edición, sello, idioma), empresa y nota, precio, **fecha**, plataforma, pujas, **nº de certificado** y enlace;
+   - que busque en **130point, Goldin, Fanatics Collect (PWCC), Heritage, Alt y eBay vendidos**, no solo en guías de precio;
+   - que **revise expresamente** las familias de variantes que suelen esconder récords: reverse holo de todas las eras (sobre todo e-Card y EX), Delta Species, promos japonesas (McDonald's, Pokémon Center, torneos), japonesas sin símbolo de rareza, 1ª edición, Shadowless, sellos (Toys R Us, prerelease, Pokémon Center), secretas, BGS Black Label y CGC Pristine;
+   - que separe **cartas del juego (TCG)** de las que no lo son (Topsun, Topps, Carddass, pegatinas) y de las cartas de otro Pokémon;
+   - que marque como dudosa toda venta borrada del historial, sin pago confirmado o con una sola puja.
+2. **El criterio del ranking se fija antes de buscar** y se escribe en la ficha: «solo TCG, cada carta una vez, su venta más alta registrada». **Nunca un precio de guía** (PriceCharting, SCI, TCGplayer) como venta.
+3. **Cada venta del top se confirma con fuente primaria:** captura de 130point o página del lote que vea yo o que me pase Vicente. Sin eso, no entra.
+4. La tabla de la ficha recoge **las 10-15 primeras**, no solo 7, para ver que el corte es real.
+5. **El guion no se escribe** hasta que Vicente aprueba esa lista completa.
+6. El agente `revisor-guion` comprueba que ninguna cifra del vídeo (incluidas las asequibles) supere la venta de la nº 7: si una carta fuera de la lista vale más que una de dentro, la lista está mal.
+
 ### Para el ranking (desde #004, notas de Vicente del 15-12-2026)
 - **Top 5-7 cartas por precio** (PSA 10 o la mejor venta verificada), con foto real de cada una y su edición comprobada.
 - Para cada carta del top, **"¿qué la hace especial?"**: su historia (momento del anime, del juego, del diseño o una curiosidad) y sus características (holo, arte, rareza, **población PSA**: total certificadas y cuántas en PSA 10). Si la población PSA no es accesible, pide a Vicente una captura de psacard.com (pop report).
@@ -78,10 +93,15 @@ Al público le interesa saber si una carta que puede tener en casa está subiend
   3. **populares y modernas** (las que más se venden): precio sin gradear y PSA 10.
 - **Evolución del precio:** precio de hace 6-12 meses, máximo reciente y precio actual, con fechas ("de ~2.400 $ en mayo a 8.500 $ en septiembre y 4.100 $ el 6 de diciembre"). Sale del historial de ventas de PriceCharting (filtra por grado en el título de cada venta) y de las casas de subastas.
 - **Población PSA** (cuántas copias hay en PSA 10) y, si se encuentra, el porcentaje de copias que sacan un 10. Es lo que explica por qué una carta barata sin gradear vale mucho en PSA 10. PSA bloquea el acceso automático: búscalo con `WebSearch` o pide una captura a Vicente. Si no se encuentra, se dice.
+- ⚠️ **Obligatorio desde #004 (lección de Vicente, 19-12-2026): población PSA de TODAS las cartas del top**, de la fuente primaria (psacard.com), no solo de 1-2. Es lo que explica el precio y lo que más curiosidad genera.
+  - PSA nos bloquea (Cloudflare, 403). **Flujo acordado con Vicente:** en la fase 1, escribe **un prompt para Muse** (el asistente de Meta, que sí entra en PSA) con todas las cartas a la vez y dáselo a Vicente en un bloque de código. Vicente se lo pasa a Muse y te devuelve la respuesta.
+  - El prompt pide, por carta: nombre tal como lo escribe PSA, total graduadas, copias en PSA 10 y PSA 9 (o en el grado máximo que exista), **enlace exacto de psacard.com** y fecha; "NO ENCONTRADO" si no está seguro, sin estimar. Indica la variante exacta (1ª edición, reverse, con sello…). Modelo: el de #004 (`videos/004-charmander/ficha.md`, sección de población).
+  - Pide a Vicente que abra 2-3 enlaces al azar para comprobar los números. Un dato sin enlace de PSA no se usa (Muse puede inventar cifras).
+  - Para cartas de Beckett (BGS), lo mismo con su pop report. Apunta en la ficha, por carta: total graduadas, cuántas en el grado máximo, cuántas por encima de la copia del récord, y fecha de consulta.
 - **Liquidez:** cuántas ventas hubo en los últimos 90 días, si el dato está.
 - **Señales de alerta**, que el vídeo debe contar: un récord muy por encima de las ventas anteriores (mercado fino o especulativo), una población enorme (miles de PSA 10) que limita el techo, una caída reciente después de un pico.
 - **Cada cifra con fecha y fuente.** Un récord solo se da por bueno si aparece en una casa de subastas, en PSA Auction Prices o en dos fuentes independientes.
-- **Datos que vienen de otra IA** (p. ej. Muse, de Meta): se tratan como pistas, nunca como fuente. Se comprueban uno a uno. Lección del 13-12-2026: Muse dio un "récord de 216.000 $" para la Charmander reverse de Legendary Collection en PSA 10, y la venta más alta que se pudo encontrar era de 22.200 $.
+- **Datos que vienen de otra IA** (p. ej. Muse, de Meta): se tratan como pistas, nunca como fuente. Se comprueban uno a uno. Lección del 13-12-2026: Muse dio un "récord de 216.000 $" para la Charmander reverse de Legendary Collection en PSA 10, y la venta más alta que se pudo encontrar era de 22.200 $. Al final, la captura de 130point de Vicente (18-12-2026) demostró que **la venta era real** (dos copias a 216.000 $ en Fanatics, 21-09-2026): las búsquedas no la encontraban. La regla es la misma en los dos sentidos: ni se da por buena ni se descarta sin una fuente primaria; si falta, se pide la captura.
 - **Sin consejos de inversión.** En la ficha y en el vídeo se cuentan datos y tendencias, nunca "compra", "vende", "zona de entrada" ni precios objetivo. Ver BIBLIA §7.
 
 ## Propuesta editorial

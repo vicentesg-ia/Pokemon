@@ -14,6 +14,21 @@ Desde el 18-12-2026 (prueba de 4 semanas, ver `canal/CALENDARIO.md`): **2 Shorts
 
 **Cuándo:** en cuanto Vicente aprueba el vídeo largo (tras el agente `revisor`), **sin que tenga que pedirlo**. Recuérdalo también si se pasa una semana sin Shorts.
 
+## Siempre: pregunta y final abierto (desde #004, pedido por Vicente el 20-12-2026)
+Cada Short busca comentarios y visitas al vídeo largo:
+- **Frase final con voz** (Mario / Dan, 1 toma, unos 75 créditos por frase): una **pregunta concreta** para comentar («¿Tú pagarías…? Te leo en los comentarios») y un **final abierto** hacia el vídeo completo («Y esta es solo la número tres. ¿Sabes cuál es la número uno? Está en el vídeo completo»).
+- En pantalla, el cartel final con la pregunta y «Vídeo completo ↓» (señala el enlace de «Vídeo relacionado», que sale encima del título).
+- Comentario fijado con la misma pregunta en `publicacion-short-<n>.txt`.
+- Iguala el volumen de la frase nueva a −18 LUFS (`loudnorm`) y quita pausas largas (>0,8 s) con `atrim`.
+
+## Formato «banda» (desde #004)
+`remotion/src/ShortBanda.tsx`: arriba el gancho fijo, en el centro las escenas del vídeo largo tal cual (`EscenaVisual` de `Video.tsx`, reducidas a 1080×608), subtítulos grandes debajo y el cartel final. No hace falta construir visuales nuevos.
+- En `short-<n>.json`: `"formato": "banda"`, `tramos` con `escena`, `desde`/`hasta` por idioma (segundos de la voz) y `ini`/`fin` (texto con el que empieza y acaba el tramo, para cortar los subtítulos exactos); `cierre` con el mp3 de la frase final y su texto; `textos.titulo`, `textos.final`, `textos.enlace`, `textos.portada` y `textos.carta` (foto de la portada).
+- Una escena puede ir dos veces para quitar una frase del medio (dos tramos con `hasta` y `desde`).
+- Composición `S<NNN>-<n>-ES/EN` en `Root.tsx` (lista de Shorts en banda). Portada: `npx remotion still … --props='{"portada":true}' --frame=30`.
+- **Lección de #004 (parpadeo negro):** dentro de la banda reducida, las cartulinas grandes con `filter: url(#rough)` salían a ratos como un rectángulo negro (el gráfico de precio de 9.4). Eran bloques negros, o trozos de imagen que desaparecían un fotograma (la carta de Beckett del Short 2): trozos que el navegador no pintaba al renderizar con varios procesos. **Renderiza los Shorts con `--concurrency=1`** (con eso salió limpio). Los fotogramas sueltos no lo muestran, así que tras el render pasa `herramientas/buscar-parpadeos.py <mp4>`: no debe imprimir nada (busca bloques negros y fotogramas sueltos que saltan).
+- El texto del enlace final ajusta su tamaño a la longitud; aun así mira el fotograma final de cada idioma.
+
 ## Paso 1. Proponer (no montar nada todavía)
 Lee el `guion.md` y `montaje/plan.json` del vídeo y propone en el chat **2 Shorts (y 1 de reserva)**:
 1. **Short 1, el récord:** la carta #1 del ranking o la venta más alta.
@@ -50,10 +65,17 @@ Reglas:
    - título `<Nombre>: <gancho> · Nº <NNN>` / `· No. <NNN>`, sin "#" en el título;
    - descripción con "No es un consejo de inversión" y el aviso de IA si hay clip;
    - `#Shorts` y 2 hashtags más;
+   - **etiquetas** ES y EN (unas 12-15, menos de 500 caracteres): Pokémon, carta y tema concreto del Short (venta, casa de subastas, nota), «Shorts» y el nombre del canal. Obligatorias (Vicente, 20-12-2026);
    - fechas del calendario;
    - "Vídeo relacionado" = el vídeo largo.
 9. Envía a Vicente los MP4, las portadas y el `.txt` con `SendUserFile`, y pega el título y la descripción en el chat.
 10. Actualiza `videos/<NNN>/estado.md` y `canal/CALENDARIO.md`, y haz commit y push.
+
+## Paso 3. Entrega a Vicente (obligatorio, desde #004: «que sea la última vez, me lo pasas todo bien hecho»)
+Nada se envía hasta que los 4 vídeos estén terminados y comprobados (`buscar-parpadeos.py` sin salida en los 4). Entonces, en `render/entrega/`, un juego por canal y Short con el mismo nombre, que lleva el idioma, el número, la fecha y el tema:
+`ES-1-jueves24-23h_Snap.mp4` / `.jpg` (portada) / `.txt` (título, descripción, etiquetas, comentario fijado, fecha y qué marcar al subir).
+Envío, **en orden de publicación** y un `SendUserFile` por Short y canal (vídeo + portada + txt juntos), con la fecha en el pie.
+En el chat, después: una tabla con las 4 publicaciones (fecha, canal, Short y archivo) y, por cada una, en el mismo orden, el título, la descripción, las etiquetas y el comentario fijado, listos para copiar. Los dos idiomas siempre. Nada de envíos sueltos ni de reenvíos a medias.
 
 ## Revisión de la prueba (mediados de enero de 2027)
 Con la skill `analisis-canal`: visualizaciones de cada Short, suscriptores que trae y visitas al vídeo largo desde el Short. Si no aportan, se baja a 1 por vídeo o se dejan.

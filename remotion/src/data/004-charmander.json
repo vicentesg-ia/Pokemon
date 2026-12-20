@@ -1,0 +1,1560 @@
+{
+ "video": "004-charmander",
+ "fps": 30,
+ "padding": 0.45,
+ "tema": "fuego",
+ "ranking": "004",
+ "notas": "Plan de montaje del primer vídeo con formato de ranking (19-12-2026). Tabla, líneas y gráficos en remotion/src/ranking.tsx.",
+ "escenas": [
+  {
+   "id": "1.1",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "intro"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.3,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 1.2,
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.18,
+     "vol": 0.4,
+     "relativo": true
+    },
+    {
+     "src": "sfx/chispazo.mp3",
+     "at": 0.8,
+     "vol": 0.7,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/1.1.mp3",
+     "dur": 26.906122
+    },
+    "en": {
+     "src": "en/1.1.mp3",
+     "dur": 29.387755
+    }
+   }
+  },
+  {
+   "id": "1.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/1.2-reuso-003-7.2.jpg",
+     "mov": "in",
+     "particulas": true
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/chispazo.mp3",
+     "at": 0.4,
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/lluvia.mp3",
+     "at": 0.0,
+     "vol": 0.35
+    }
+   ],
+   "rotulo": {
+    "tipo": "dato",
+    "at": 1.0,
+    "es": [
+     "Ventas consultadas el 20-12-2026"
+    ],
+    "en": [
+     "Sales checked Dec. 20, 2026"
+    ]
+   },
+   "voz": {
+    "es": {
+     "src": "es/1.2.mp3",
+     "dur": 11.389388
+    },
+    "en": {
+     "src": "en/1.2.mp3",
+     "dur": 10.605714
+    }
+   }
+  },
+  {
+   "id": "2.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "rev7",
+     "dur": 3.2
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/norarity-psa10-28737365-frente.jpg",
+     "foco": [
+      88,
+      93
+     ],
+     "zoom": 3.0,
+     "zoom_at": [
+      0.35,
+      0.55
+     ],
+     "etiqueta": {
+      "es": "Nº 7 · Set Base japonés (1996) · sin símbolo de rareza",
+      "en": "No. 7 · Japanese Base Set (1996) · No Rarity"
+     },
+     "notas": [
+      {
+       "t": 0.08,
+       "es": "Primer set de Japón",
+       "en": "Japan's first set",
+       "grande": true
+      },
+      {
+       "t": 0.22,
+       "es": "Ilustración: Mitsuhiro Arita",
+       "en": "Art: Mitsuhiro Arita"
+      },
+      {
+       "t": 0.5,
+       "es": "Sin símbolo de rareza",
+       "en": "No rarity symbol",
+       "grande": true,
+       "color": "rojo"
+      },
+      {
+       "t": 0.75,
+       "es": "= primera tirada",
+       "en": "= first print run",
+       "grande": true
+      }
+     ],
+     "ratio": 0.596
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 3.3,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/2.1.mp3",
+     "dur": 23.562449
+    },
+    "en": {
+     "src": "en/2.1.mp3",
+     "dur": 22.909388
+    }
+   }
+  },
+  {
+   "id": "2.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "funda004",
+     "peso": 0.47
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/norarity-psa10-28737365-frente.jpg",
+     "foco": [
+      82,
+      84
+     ],
+     "zoom": 2.4,
+     "zoom_at": [
+      0.5,
+      0.68
+     ],
+     "peso": 0.53,
+     "notas": [
+      {
+       "t": 0.02,
+       "es": "Goldin · nov. 2026",
+       "en": "Goldin · Nov 2026"
+      },
+      {
+       "t": 0.1,
+       "es": "≈13.400€",
+       "en": "$15,019",
+       "grande": true,
+       "color": "rojo"
+      },
+      {
+       "t": 0.22,
+       "es": "41 pujas",
+       "en": "41 bids"
+      },
+      {
+       "t": 0.6,
+       "es": "«Su llama arde desde que nace. Si se apaga, su vida se acaba.»",
+       "en": "“Its tail flame has burned since birth. If it goes out, its life ends.”",
+       "grande": true
+      }
+     ],
+     "ratio": 0.596
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/clic-funda.mp3",
+     "at": 0.17,
+     "vol": 0.9,
+     "relativo": true
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.03,
+     "vol": 0.4,
+     "relativo": true
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.5,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/2.2.mp3",
+     "dur": 34.690612
+    },
+    "en": {
+     "src": "en/2.2.mp3",
+     "dur": 34.76898
+    }
+   }
+  },
+  {
+   "id": "3.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "rev6",
+     "dur": 3.2
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/ecard1-98-rev-psa10-44413040-frente.jpg",
+     "foco": [
+      12,
+      70
+     ],
+     "zoom": 2.4,
+     "zoom_at": [
+      0.3,
+      0.5
+     ],
+     "brillo": true,
+     "etiqueta": {
+      "es": "Nº 6 · Expedition (2002) · reverse holo · Ilustración: Yuichi Sawayama",
+      "en": "No. 6 · Expedition (2002) · reverse holo · Art: Yuichi Sawayama"
+     },
+     "notas": [
+      {
+       "t": 0.25,
+       "es": "Tira de puntos para el e-Reader",
+       "en": "Dot strip for the e-Reader"
+      },
+      {
+       "t": 0.55,
+       "es": "Carta común…",
+       "en": "A common card…"
+      },
+      {
+       "t": 0.72,
+       "es": "…en reverse",
+       "en": "…in reverse holo",
+       "grande": true,
+       "color": "rojo"
+      }
+     ],
+     "ratio": 0.594
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.7,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/3.1.mp3",
+     "dur": 18.364082
+    },
+    "en": {
+     "src": "en/3.1.mp3",
+     "dur": 18.834286
+    }
+   }
+  },
+  {
+   "id": "3.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "linea",
+     "grafico": "lineaExp"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.4,
+     "vol": 0.7,
+     "relativo": true
+    }
+   ],
+   "rotulo": {
+    "tipo": "dato",
+    "at": 0.8,
+    "relativo": true,
+    "es": [
+     "PSA 10: 28 de 396"
+    ],
+    "en": [
+     "PSA 10: 28 of 396"
+    ]
+   },
+   "voz": {
+    "es": {
+     "src": "es/3.2.mp3",
+     "dur": 27.559184
+    },
+    "en": {
+     "src": "en/3.2.mp3",
+     "dur": 29.570612
+    }
+   }
+  },
+  {
+   "id": "4.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "rev5",
+     "dur": 3.2
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/ex14-49-rev-psa10-69362603-frente.jpg",
+     "foco": [
+      82,
+      30
+     ],
+     "zoom": 3.0,
+     "zoom_at": [
+      0.2,
+      0.4
+     ],
+     "etiqueta": {
+      "es": "Nº 5 · Crystal Guardians (2006) · especies Delta",
+      "en": "No. 5 · Crystal Guardians (2006) · Delta Species"
+     },
+     "notas": [
+      {
+       "t": 0.15,
+       "es": "Tipo eléctrico",
+       "en": "Electric type",
+       "grande": true,
+       "color": "rojo"
+      },
+      {
+       "t": 0.45,
+       "es": "Especies Delta (δ)",
+       "en": "Delta Species (δ)",
+       "grande": true
+      },
+      {
+       "t": 0.75,
+       "es": "Ilustración: Mitsuhiro Arita",
+       "en": "Art: Mitsuhiro Arita"
+      }
+     ],
+     "ratio": 0.597
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/chispazo.mp3",
+     "at": 0.35,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/4.1.mp3",
+     "dur": 17.554286
+    },
+    "en": {
+     "src": "en/4.1.mp3",
+     "dur": 18.755918
+    }
+   }
+  },
+  {
+   "id": "4.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/ex14-49-rev-psa10-69362603-frente.jpg",
+     "brillo": true,
+     "notas": [
+      {
+       "t": 0.05,
+       "es": "Común · reverse",
+       "en": "Common · reverse holo"
+      },
+      {
+       "t": 0.25,
+       "es": "PSA 10 · Fanatics · 23-10-2026",
+       "en": "PSA 10 · Fanatics · Oct 23, 2026"
+      },
+      {
+       "t": 0.38,
+       "es": "≈33.200€",
+       "en": "$37,200",
+       "grande": true,
+       "color": "rojo"
+      },
+      {
+       "t": 0.55,
+       "es": "46 pujas",
+       "en": "46 bids"
+      }
+     ],
+     "ratio": 0.597
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.38,
+     "vol": 0.7,
+     "relativo": true
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": 0.4,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/4.2.mp3",
+     "dur": 18.677551
+    },
+    "en": {
+     "src": "en/4.2.mp3",
+     "dur": 19.147755
+    }
+   }
+  },
+  {
+   "id": "4.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "hasta5",
+     "peso": 0.45
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/4.1.jpg",
+     "mov": "out",
+     "peso": 0.55
+    }
+   ],
+   "rotulo": {
+    "tipo": "dato",
+    "at": 0.5,
+    "relativo": true,
+    "es": [
+     "Me gusta · Suscríbete"
+    ],
+    "en": [
+     "Like · Subscribe"
+    ]
+   },
+   "voz": {
+    "es": {
+     "src": "es/4.3.mp3",
+     "dur": 12.199184
+    },
+    "en": {
+     "src": "en/4.3.mp3",
+     "dur": 13.087347
+    }
+   }
+  },
+  {
+   "id": "5.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "rev4",
+     "dur": 3.2
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/ex14-48-rev-psa10-68768061-frente.jpg",
+     "brillo": true,
+     "etiqueta": {
+      "es": "Nº 4 · Crystal Guardians (2006) · reverse holo",
+      "en": "No. 4 · Crystal Guardians (2006) · reverse holo"
+     },
+     "notas": [
+      {
+       "t": 0.12,
+       "es": "Ilustración: Atsuko Nishida",
+       "en": "Art: Atsuko Nishida"
+      },
+      {
+       "t": 0.4,
+       "es": "Común · reverse",
+       "en": "Common · reverse holo"
+      },
+      {
+       "t": 0.6,
+       "es": "PSA 10 · Alt · 15-10-2026",
+       "en": "PSA 10 · Alt · Oct 15, 2026"
+      },
+      {
+       "t": 0.75,
+       "es": "≈37.200€",
+       "en": "$41,700",
+       "grande": true,
+       "color": "rojo"
+      }
+     ],
+     "ratio": 0.601
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.75,
+     "vol": 0.7,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/5.1.mp3",
+     "dur": 20.610612
+    },
+    "en": {
+     "src": "en/5.1.mp3",
+     "dur": 21.080816
+    }
+   }
+  },
+  {
+   "id": "5.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "fechas004"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.05,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/nota-baja.mp3",
+     "at": 0.62,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/5.2.mp3",
+     "dur": 21.394286
+    },
+    "en": {
+     "src": "en/5.2.mp3",
+     "dur": 21.55102
+    }
+   }
+  },
+  {
+   "id": "6.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/6.1.jpg",
+     "mov": "in",
+     "peso": 0.7
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/sv3pt5-168.png",
+     "foco": [
+      24,
+      95
+     ],
+     "zoom": 2.8,
+     "zoom_at": [
+      0.35,
+      0.65
+     ],
+     "peso": 1.3,
+     "etiqueta": {
+      "es": "151 (2023) · 168/165 · Ilustración: miki kudo",
+      "en": "151 (2023) · 168/165 · Art: miki kudo"
+     },
+     "notas": [
+      {
+       "t": 0.1,
+       "es": "Ilustración rara",
+       "en": "Illustration Rare",
+       "grande": true
+      },
+      {
+       "t": 0.38,
+       "es": "168/165",
+       "en": "168/165",
+       "grande": true,
+       "color": "rojo"
+      },
+      {
+       "t": 0.75,
+       "es": "Sin graduar ≈76€",
+       "en": "Ungraded ~$85",
+       "grande": true
+      }
+     ],
+     "ratio": 0.716
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/cajon.mp3",
+     "at": 0.3,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.36,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.1.mp3",
+     "dur": 21.315918
+    },
+    "en": {
+     "src": "en/6.1.mp3",
+     "dur": 20.035918
+    }
+   }
+  },
+  {
+   "id": "6.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "cuadricula004a"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.3,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.4,
+     "vol": 0.4,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.2.mp3",
+     "dur": 18.755918
+    },
+    "en": {
+     "src": "en/6.2.mp3",
+     "dur": 19.147755
+    }
+   }
+  },
+  {
+   "id": "6.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/lc70-reverse-psa10-26261188.jpg",
+     "brillo": true,
+     "etiqueta": {
+      "es": "Legendary Collection (2002) · reverse holo",
+      "en": "Legendary Collection (2002) · reverse holo"
+     },
+     "notas": [
+      {
+       "t": 0.15,
+       "es": "Brillo de «fuegos artificiales»",
+       "en": "The “fireworks” shine",
+       "grande": true
+      },
+      {
+       "t": 0.35,
+       "es": "Sin graduar ≈590€",
+       "en": "Ungraded ~$662",
+       "grande": true
+      },
+      {
+       "t": 0.6,
+       "es": "Mismo dibujo que la nº 7",
+       "en": "Same art as No. 7"
+      },
+      {
+       "t": 0.78,
+       "es": "Con un 10: la nº 2",
+       "en": "Graded 10: No. 2",
+       "color": "rojo",
+       "grande": true
+      }
+     ],
+     "ratio": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.5,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.5,
+     "vol": 0.4,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.3.mp3",
+     "dur": 23.797551
+    },
+    "en": {
+     "src": "en/6.3.mp3",
+     "dur": 23.562449
+    }
+   }
+  },
+  {
+   "id": "6.4",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "brillo004"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.2,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.4,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.72,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/6.4.mp3",
+     "dur": 17.867755
+    },
+    "en": {
+     "src": "en/6.4.mp3",
+     "dur": 17.554286
+    }
+   }
+  },
+  {
+   "id": "7.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "rev3",
+     "dur": 3.2
+    },
+    {
+     "tipo": "ilu",
+     "src": "ilustraciones/7.1-mcd.jpg",
+     "mov": "in",
+     "dur": 4.5
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/mcd2002-4-bgs10bl.jpg",
+     "foco": [
+      50,
+      10
+     ],
+     "zoom": 2.0,
+     "zoom_at": [
+      0.6,
+      0.78
+     ],
+     "etiqueta": {
+      "es": "Nº 3 · McDonald's Japón (2002) · Beckett 10 «Black Label» (etiqueta negra)",
+      "en": "No. 3 · McDonald's Japan (2002) · Beckett 10 Black Label"
+     },
+     "notas": [
+      {
+       "t": 0.02,
+       "es": "Mini set de 18 cartas",
+       "en": "18-card mini set",
+       "grande": true
+      },
+      {
+       "t": 0.3,
+       "es": "Beckett 10 «Black Label»",
+       "en": "Beckett 10 Black Label",
+       "grande": true,
+       "color": "rojo"
+      },
+      {
+       "t": 0.62,
+       "es": "Centrado 10 · Esquinas 10",
+       "en": "Centering 10 · Corners 10"
+      },
+      {
+       "t": 0.75,
+       "es": "Bordes 10 · Superficie 10",
+       "en": "Edges 10 · Surface 10"
+      }
+     ],
+     "ratio": 0.638
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0.5,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/envoltorio.mp3",
+     "at": 3.6,
+     "vol": 0.6
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/7.1.mp3",
+     "dur": 23.797551
+    },
+    "en": {
+     "src": "en/7.1.mp3",
+     "dur": 26.044082
+    }
+   }
+  },
+  {
+   "id": "7.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "linea",
+     "grafico": "lineaMcd"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": 0.3,
+     "vol": 0.6,
+     "relativo": true
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.72,
+     "vol": 0.8,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/7.2.mp3",
+     "dur": 26.592653
+    },
+    "en": {
+     "src": "en/7.2.mp3",
+     "dur": 23.066122
+    }
+   }
+  },
+  {
+   "id": "7.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "hasta3"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/lluvia.mp3",
+     "at": 0.75,
+     "vol": 0.3,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/7.3.mp3",
+     "dur": 9.247347
+    },
+    "en": {
+     "src": "en/7.3.mp3",
+     "dur": 9.717551
+    }
+   }
+  },
+  {
+   "id": "8.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "clip",
+     "src": "clips/8.1-C1.mp4",
+     "desde": 1.0,
+     "vel": 0.75
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/lluvia.mp3",
+     "at": 0.0,
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/siseo-vapor.mp3",
+     "at": 3.0,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/siseo-vapor.mp3",
+     "at": 10.0,
+     "vol": 0.5
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/8.1.mp3",
+     "dur": 17.71102
+    },
+    "en": {
+     "src": "en/8.1.mp3",
+     "dur": 20.114286
+    }
+   }
+  },
+  {
+   "id": "8.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "clip",
+     "src": "clips/8.1-C1.mp4",
+     "desde": 11.5,
+     "vel": 0.8,
+     "dur": 4.0
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/lc70-reverse-psa10-26261188.jpg",
+     "brillo": true,
+     "etiqueta": {
+      "es": "Legendary Collection (2002) · el mismo dibujo que la nº 7",
+      "en": "Legendary Collection (2002) · same art as No. 7"
+     },
+     "notas": [
+      {
+       "t": 0.25,
+       "es": "El vapor bajo la lluvia",
+       "en": "Steam in the rain",
+       "grande": true
+      },
+      {
+       "t": 0.6,
+       "es": "…con brillo de fuegos artificiales",
+       "en": "…with the fireworks shine",
+       "color": "rojo"
+      }
+     ],
+     "ratio": 0.6
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/lluvia.mp3",
+     "at": 0.0,
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 4.2,
+     "vol": 0.6
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/8.2.mp3",
+     "dur": 19.487347
+    },
+    "en": {
+     "src": "en/8.2.mp3",
+     "dur": 19.330612
+    }
+   }
+  },
+  {
+   "id": "8.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "cuadricula004b"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.0,
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": 0.35,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": 0.41,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": 0.47,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": 0.53,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": 0.59,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": 0.65,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/8.3.mp3",
+     "dur": 9.952653
+    },
+    "en": {
+     "src": "en/8.3.mp3",
+     "dur": 10.370612
+    }
+   }
+  },
+  {
+   "id": "8.4",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "linea",
+     "grafico": "lineaLC1"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.6,
+     "vol": 0.8,
+     "relativo": true
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.64,
+     "vol": 0.8,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/8.4.mp3",
+     "dur": 24.267755
+    },
+    "en": {
+     "src": "en/8.4.mp3",
+     "dur": 23.562449
+    }
+   }
+  },
+  {
+   "id": "8.5",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "linea",
+     "grafico": "lineaLC2"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/nota-baja.mp3",
+     "at": 0.2,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/8.5.mp3",
+     "dur": 16.927347
+    },
+    "en": {
+     "src": "en/8.5.mp3",
+     "dur": 16.117551
+    }
+   }
+  },
+  {
+   "id": "9.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "clip",
+     "src": "clips/9.1-C2.mp4",
+     "desde": 0.0,
+     "vel": 0.85
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/lava.mp3",
+     "at": 0.0,
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/lava.mp3",
+     "at": 5.0,
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/llamas.mp3",
+     "at": 0.45,
+     "vol": 0.8,
+     "relativo": true
+    },
+    {
+     "src": "sfx/camara.mp3",
+     "at": -1.0,
+     "vol": 0.8
+    }
+   ],
+   "rotulo": {
+    "tipo": "dato",
+    "at": 1.5,
+    "es": [
+     "Pokémon Snap · Nintendo 64 · 1999"
+    ],
+    "en": [
+     "Pokémon Snap · Nintendo 64 · 1999"
+    ]
+   },
+   "voz": {
+    "es": {
+     "src": "es/9.1.mp3",
+     "dur": 17.162449
+    },
+    "en": {
+     "src": "en/9.1.mp3",
+     "dur": 17.162449
+    }
+   }
+  },
+  {
+   "id": "9.2",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "blanco",
+     "dur": 0.5
+    },
+    {
+     "tipo": "zoomcarta",
+     "src": "cartas/alt-snap-psa6-cert178180805.png",
+     "foco": [
+      45,
+      45
+     ],
+     "zoom": 1.5,
+     "zoom_at": [
+      0.35,
+      0.7
+     ],
+     "etiqueta": {
+      "es": "Nº 1 · Snap Charmander · Japón, 1999 · «Snap Best Photo Grand Prize»",
+      "en": "No. 1 · Snap Charmander · Japan, 1999 · “Snap Best Photo Grand Prize”"
+     },
+     "notas": [
+      {
+       "t": 0.08,
+       "es": "Concurso de fotos de Pokémon Snap",
+       "en": "Pokémon Snap photo contest",
+       "grande": true
+      },
+      {
+       "t": 0.3,
+       "es": "Unas 15 copias por ganador (¿o 20?)",
+       "en": "About 15 copies per winner (or 20?)"
+      },
+      {
+       "t": 0.62,
+       "es": "Es una foto del juego, no un dibujo",
+       "en": "It's a game photo, not a drawing",
+       "color": "rojo"
+      }
+     ],
+     "ratio": 0.508
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.6,
+     "vol": 0.6
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/9.2.mp3",
+     "dur": 20.767347
+    },
+    "en": {
+     "src": "en/9.2.mp3",
+     "dur": 18.442449
+    }
+   }
+  },
+  {
+   "id": "9.3",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "linea",
+     "grafico": "lineaSnap1"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.15,
+     "vol": 0.6,
+     "relativo": true
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.6,
+     "vol": 0.8,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/9.3.mp3",
+     "dur": 22.752653
+    },
+    "en": {
+     "src": "en/9.3.mp3",
+     "dur": 19.069388
+    }
+   }
+  },
+  {
+   "id": "9.4",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "linea",
+     "grafico": "lineaSnap2",
+     "peso": 2.2
+    },
+    {
+     "tipo": "ranking",
+     "modo": "rev1",
+     "peso": 1
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/redoble.mp3",
+     "at": 0.0,
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": 0.42,
+     "vol": 1.0,
+     "relativo": true
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": 0.43,
+     "vol": 0.8,
+     "relativo": true
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": 0.72,
+     "vol": 0.6,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/9.4.mp3",
+     "dur": 20.68898
+    },
+    "en": {
+     "src": "en/9.4.mp3",
+     "dur": 17.319184
+    }
+   }
+  },
+  {
+   "id": "9.5",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "fundas004"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.1,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.3,
+     "vol": 0.4,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/9.5.mp3",
+     "dur": 18.912653
+    },
+    "en": {
+     "src": "en/9.5.mp3",
+     "dur": 18.599184
+    }
+   }
+  },
+  {
+   "id": "9.6",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "grafico",
+     "grafico": "valor004"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.03,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/balanza.mp3",
+     "at": 0.1,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/9.6.mp3",
+     "dur": 22.83102
+    },
+    "en": {
+     "src": "en/9.6.mp3",
+     "dur": 24.685714
+    }
+   }
+  },
+  {
+   "id": "10.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "full"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.3,
+     "vol": 0.4
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/10.1.mp3",
+     "dur": 10.840816
+    },
+    "en": {
+     "src": "en/10.1.mp3",
+     "dur": 14.367347
+    }
+   }
+  },
+  {
+   "id": "10.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "modo": "next"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": 0.05,
+     "vol": 0.5,
+     "relativo": true
+    },
+    {
+     "src": "sfx/chispazo.mp3",
+     "at": 0.6,
+     "vol": 0.7,
+     "relativo": true
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": 0.63,
+     "vol": 0.5,
+     "relativo": true
+    }
+   ],
+   "voz": {
+    "es": {
+     "src": "es/10.2.mp3",
+     "dur": 14.680816
+    },
+    "en": {
+     "src": "en/10.2.mp3",
+     "dur": 14.445714
+    }
+   }
+  }
+ ],
+ "raiz": "004-charmander"
+}
