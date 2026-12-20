@@ -58,6 +58,14 @@ Vicente lo dejó por escrito (`canal/notas-vicente/2026-12-15-formato-*.jpg`). *
 
 Las asequibles van en medio a propósito: si van al final, mucha gente se va después del nº 1. Si un Pokémon tiene pocas cartas caras, el top es de 5 y el vídeo, más corto.
 
+⚠️ **Por decidir antes del guion de #005** (opinión de Vicente tras ver #004, 20-12-2026):
+- En #004, el bloque «las que puedes tener en casa» entre el nº 4 y el nº 3 quedó como un **pegote**: no había buena transición entre la lista, ese bloque y la vuelta a la lista.
+- **Propuesta de Vicente:** contar la lista entera (del 7 al 1) y después abrir un bloque propio: «Y una vez vista la lista, ¿qué podría deparar el futuro? Cartas que quizá tengas en casa y que, sin llegar a estos niveles, podrían revalorizarse».
+  - Esa segunda parte se **promete en el gancho**: «vamos a ver las 7 más caras y, además, algunas que podrías tener en casa».
+  - Así el bloque deja de ser una interrupción y es la segunda promesa del vídeo.
+- **Riesgo a vigilar:** que la gente se vaya después del nº 1. Para frenarlo, la promesa del gancho y un aviso justo después del nº 1 («y ahora, las que podrías tener tú»).
+- **Antes de escribir el guion de #005:** proponer a Vicente la estructura (esta u otra mejor) y que la apruebe. Cuando haya datos de retención de #004, mirar en qué minuto se va la gente.
+
 ### Estructura anterior (#003, sustituida por el ranking)
 
 | # | Bloque | Contenido | Peso orientativo |
