@@ -1,0 +1,109 @@
+{
+ "video": "004-charmander",
+ "nota": "Short 1 (20-12-2026): la foto de Snap de 1.545.000$. Voz de 9.1 (sin «Y llegamos a la número uno» ni la frase de Magmar), 9.2 (sin la frase de las copias), 9.4 (hasta «videojuego») y una frase final grabada para el Short.",
+ "formato": "banda",
+ "tramos": [
+  {
+   "escena": "9.1",
+   "desde": {
+    "es": 2.0,
+    "en": 2.45
+   },
+   "hasta": {
+    "es": 13.25,
+    "en": 14.55
+   },
+   "ini": {
+    "es": "1999",
+    "en": "1999"
+   },
+   "fin": {
+    "es": "Charmander.",
+    "en": "Charmander."
+   }
+  },
+  {
+   "escena": "9.2",
+   "hasta": {
+    "es": 9.0,
+    "en": 7.45
+   },
+   "fin": {
+    "es": "otra.",
+    "en": "all."
+   }
+  },
+  {
+   "escena": "9.2",
+   "desde": {
+    "es": 13.3,
+    "en": 11.15
+   },
+   "ini": {
+    "es": "Esta es una",
+    "en": "This is one"
+   }
+  },
+  {
+   "escena": "9.4",
+   "hasta": {
+    "es": 16.95,
+    "en": 12.65
+   },
+   "fin": {
+    "es": "videojuego.",
+    "en": "video game."
+   }
+  }
+ ],
+ "cierre": {
+  "src": {
+   "es": "shorts/audio/cierre-1-es.mp3",
+   "en": "shorts/audio/cierre-1-en.mp3"
+  },
+  "texto": {
+   "es": "¿Tú pagarías 1,38 millones€ por una foto? Te leo en los comentarios. Y las otras seis cartas de la lista, en el vídeo completo.",
+   "en": "Would you pay $1.5 million for a photo? Tell me in the comments. And the other six cards on the list are in the full video."
+  }
+ },
+ "final": 0.8,
+ "textos": {
+  "titulo": {
+   "es": [
+    "¿1,38 MILLONES€",
+    "por una FOTO?"
+   ],
+   "en": [
+    "$1.5 MILLION",
+    "for a PHOTO?"
+   ]
+  },
+  "final": {
+   "es": [
+    "¿Pagarías",
+    "1,38 millones€",
+    "por una foto?"
+   ],
+   "en": [
+    "Would you pay",
+    "$1.5 million",
+    "for a photo?"
+   ]
+  },
+  "enlace": {
+   "es": "Las 7 cartas: vídeo completo ↓",
+   "en": "All 7 cards: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "1.380.000€",
+    "por una foto de un videojuego"
+   ],
+   "en": [
+    "$1,545,000",
+    "for a video game photo"
+   ]
+  },
+  "carta": "cartas/alt-snap-psa6-cert178180805.png"
+ }
+}

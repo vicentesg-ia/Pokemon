@@ -1,0 +1,611 @@
+{
+ "raiz": "004-charmander",
+ "fps": 30,
+ "final": 0.8,
+ "tramos": [
+  {
+   "escena": "7.1",
+   "desde": {
+    "es": 1.15,
+    "en": 1.15
+   },
+   "hasta": {
+    "es": 9.6,
+    "en": 10.4
+   },
+   "ini": {
+    "es": "Esta no",
+    "en": "This one"
+   },
+   "fin": {
+    "es": "18 cartas",
+    "en": "mini set"
+   }
+  },
+  {
+   "escena": "7.1",
+   "desde": {
+    "es": 11.85,
+    "en": 12.95
+   },
+   "ini": {
+    "es": "Y esta copia",
+    "en": "And this copy"
+   }
+  },
+  {
+   "escena": "7.2",
+   "desde": {
+    "es": 1.85,
+    "en": 2.05
+   },
+   "ini": {
+    "es": "En julio",
+    "en": "In July"
+   }
+  }
+ ],
+ "textos": {
+  "titulo": {
+   "es": [
+    "GRATIS en McDonald's…",
+    "y vendida por 47.100€"
+   ],
+   "en": [
+    "FREE at McDonald's…",
+    "then sold for $52,800"
+   ]
+  },
+  "final": {
+   "es": [
+    "Y solo es",
+    "la Nº 3",
+    "¿Cuál es la Nº 1?"
+   ],
+   "en": [
+    "And it's only",
+    "No. 3",
+    "What's No. 1?"
+   ]
+  },
+  "enlace": {
+   "es": "Vídeo completo ↓",
+   "en": "Full video ↓"
+  },
+  "portada": {
+   "es": [
+    "47.100€",
+    "una carta de McDonald's"
+   ],
+   "en": [
+    "$52,800",
+    "a McDonald's card"
+   ]
+  },
+  "carta": "cartas/mcd2002-4-bgs10bl.jpg"
+ },
+ "es": {
+  "segs": [
+   {
+    "src": "es/7.1.mp3",
+    "desde": 1.15,
+    "dur": 8.45,
+    "inicio": 0.0
+   },
+   {
+    "src": "es/7.1.mp3",
+    "desde": 11.85,
+    "dur": 11.948,
+    "inicio": 8.7
+   },
+   {
+    "src": "es/7.2.mp3",
+    "desde": 1.85,
+    "dur": 24.743,
+    "inicio": 20.898
+   },
+   {
+    "src": "shorts/audio/cierre-2-es.mp3",
+    "desde": 0.0,
+    "dur": 8.96,
+    "inicio": 46.04,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.0,
+    "b": 0.766,
+    "t": "Esta no venía en"
+   },
+   {
+    "a": 0.766,
+    "b": 2.032,
+    "t": "un sobre de cartas:"
+   },
+   {
+    "a": 2.032,
+    "b": 3.365,
+    "t": "venía de McDonald's."
+   },
+   {
+    "a": 3.415,
+    "b": 3.953,
+    "t": "En 2002,"
+   },
+   {
+    "a": 3.953,
+    "b": 5.501,
+    "t": "los McDonald's de Japón"
+   },
+   {
+    "a": 5.501,
+    "b": 6.981,
+    "t": "repartían sobres de un"
+   },
+   {
+    "a": 6.981,
+    "b": 7.924,
+    "t": "mini set de 18"
+   },
+   {
+    "a": 7.924,
+    "b": 8.395,
+    "t": "cartas,"
+   },
+   {
+    "a": 8.7,
+    "b": 9.378,
+    "t": "Y esta copia tiene"
+   },
+   {
+    "a": 9.378,
+    "b": 10.636,
+    "t": "algo que casi nadie"
+   },
+   {
+    "a": 10.636,
+    "b": 11.232,
+    "t": "consigue:"
+   },
+   {
+    "a": 11.282,
+    "b": 12.621,
+    "t": "la etiqueta negra de"
+   },
+   {
+    "a": 12.621,
+    "b": 13.157,
+    "t": "Beckett,"
+   },
+   {
+    "a": 13.157,
+    "b": 14.697,
+    "t": "otra empresa que gradúa"
+   },
+   {
+    "a": 14.697,
+    "b": 15.166,
+    "t": "cartas."
+   },
+   {
+    "a": 15.216,
+    "b": 16.475,
+    "t": "Solo la pone cuando"
+   },
+   {
+    "a": 16.475,
+    "b": 17.271,
+    "t": "el centrado,"
+   },
+   {
+    "a": 17.271,
+    "b": 18.133,
+    "t": "las esquinas,"
+   },
+   {
+    "a": 18.183,
+    "b": 19.156,
+    "t": "los bordes y la"
+   },
+   {
+    "a": 19.156,
+    "b": 20.648,
+    "t": "superficie sacan un 10."
+   },
+   {
+    "a": 21.27,
+    "b": 22.821,
+    "t": "En julio de 2026,"
+   },
+   {
+    "a": 22.821,
+    "b": 24.006,
+    "t": "una con un 10"
+   },
+   {
+    "a": 24.006,
+    "b": 25.466,
+    "t": "de PSA se vendió"
+   },
+   {
+    "a": 25.466,
+    "b": 26.925,
+    "t": "en eBay por unos"
+   },
+   {
+    "a": 26.925,
+    "b": 27.564,
+    "t": "6.250€,"
+   },
+   {
+    "a": 27.614,
+    "b": 29.408,
+    "t": "después de 65 pujas:"
+   },
+   {
+    "a": 29.408,
+    "b": 30.754,
+    "t": "la más cara con"
+   },
+   {
+    "a": 30.754,
+    "b": 31.562,
+    "t": "esa nota."
+   },
+   {
+    "a": 31.612,
+    "b": 32.882,
+    "t": "Ese mismo mes,"
+   },
+   {
+    "a": 32.882,
+    "b": 34.696,
+    "t": "en Fanatics Collect,"
+   },
+   {
+    "a": 34.696,
+    "b": 36.238,
+    "t": "la de la etiqueta"
+   },
+   {
+    "a": 36.238,
+    "b": 37.962,
+    "t": "negra se vendió por"
+   },
+   {
+    "a": 37.962,
+    "b": 38.688,
+    "t": "52.800$,"
+   },
+   {
+    "a": 38.738,
+    "b": 39.882,
+    "t": "unos 47.100€,"
+   },
+   {
+    "a": 39.882,
+    "b": 41.643,
+    "t": "después de 61 pujas."
+   },
+   {
+    "a": 41.693,
+    "b": 43.308,
+    "t": "Más de siete veces"
+   },
+   {
+    "a": 43.308,
+    "b": 43.708,
+    "t": "más,"
+   },
+   {
+    "a": 43.666,
+    "b": 45.64,
+    "t": "solo por esa etiqueta."
+   },
+   {
+    "a": 46.04,
+    "b": 46.863,
+    "t": "Y esta es solo"
+   },
+   {
+    "a": 46.863,
+    "b": 47.745,
+    "t": "la número tres."
+   },
+   {
+    "a": 47.745,
+    "b": 48.745,
+    "t": "¿Sabes cuál es la"
+   },
+   {
+    "a": 48.745,
+    "b": 49.391,
+    "t": "número uno?"
+   },
+   {
+    "a": 49.391,
+    "b": 50.332,
+    "t": "Está en el vídeo"
+   },
+   {
+    "a": 50.332,
+    "b": 50.861,
+    "t": "completo."
+   },
+   {
+    "a": 50.861,
+    "b": 51.155,
+    "t": "Y tú,"
+   },
+   {
+    "a": 51.155,
+    "b": 52.684,
+    "t": "¿guardaste alguna carta de"
+   },
+   {
+    "a": 52.684,
+    "b": 53.33,
+    "t": "McDonald's?"
+   },
+   {
+    "a": 53.33,
+    "b": 54.095,
+    "t": "Te leo en los"
+   },
+   {
+    "a": 54.095,
+    "b": 54.8,
+    "t": "comentarios."
+   }
+  ],
+  "voz": 55.0
+ },
+ "en": {
+  "segs": [
+   {
+    "src": "en/7.1.mp3",
+    "desde": 1.15,
+    "dur": 9.25,
+    "inicio": 0.0
+   },
+   {
+    "src": "en/7.1.mp3",
+    "desde": 12.95,
+    "dur": 13.094,
+    "inicio": 9.5
+   },
+   {
+    "src": "en/7.2.mp3",
+    "desde": 2.05,
+    "dur": 21.016,
+    "inicio": 22.844
+   },
+   {
+    "src": "shorts/audio/cierre-2-en.mp3",
+    "desde": 0.0,
+    "dur": 8.516,
+    "inicio": 44.26,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.0,
+    "b": 1.314,
+    "t": "This one didn't come"
+   },
+   {
+    "a": 1.314,
+    "b": 2.192,
+    "t": "in a pack of"
+   },
+   {
+    "a": 2.192,
+    "b": 2.631,
+    "t": "cards:"
+   },
+   {
+    "a": 2.681,
+    "b": 4.311,
+    "t": "it came from McDonald's."
+   },
+   {
+    "a": 4.361,
+    "b": 4.94,
+    "t": "In 2002,"
+   },
+   {
+    "a": 4.94,
+    "b": 6.822,
+    "t": "McDonald's in Japan handed"
+   },
+   {
+    "a": 6.822,
+    "b": 8.052,
+    "t": "out packs from an"
+   },
+   {
+    "a": 8.052,
+    "b": 9.25,
+    "t": "18-card mini set,"
+   },
+   {
+    "a": 9.5,
+    "b": 9.909,
+    "t": "And this copy has"
+   },
+   {
+    "a": 9.909,
+    "b": 11.952,
+    "t": "something almost nobody gets:"
+   },
+   {
+    "a": 12.002,
+    "b": 13.493,
+    "t": "Beckett's Black Label."
+   },
+   {
+    "a": 13.543,
+    "b": 15.378,
+    "t": "Beckett is another grading"
+   },
+   {
+    "a": 15.378,
+    "b": 15.943,
+    "t": "company,"
+   },
+   {
+    "a": 15.993,
+    "b": 17.229,
+    "t": "and it only gives"
+   },
+   {
+    "a": 17.229,
+    "b": 18.684,
+    "t": "the Black Label when"
+   },
+   {
+    "a": 18.684,
+    "b": 19.702,
+    "t": "the centering,"
+   },
+   {
+    "a": 19.702,
+    "b": 20.284,
+    "t": "corners,"
+   },
+   {
+    "a": 20.334,
+    "b": 21.817,
+    "t": "edges and surface all"
+   },
+   {
+    "a": 21.817,
+    "b": 22.594,
+    "t": "score a 10."
+   },
+   {
+    "a": 23.133,
+    "b": 24.325,
+    "t": "In July 2026,"
+   },
+   {
+    "a": 24.325,
+    "b": 25.516,
+    "t": "a PSA 10 sold"
+   },
+   {
+    "a": 25.516,
+    "b": 27.258,
+    "t": "on eBay for $7,000,"
+   },
+   {
+    "a": 27.258,
+    "b": 28.541,
+    "t": "after 65 bids:"
+   },
+   {
+    "a": 28.591,
+    "b": 30.377,
+    "t": "the highest ever for"
+   },
+   {
+    "a": 30.377,
+    "b": 31.359,
+    "t": "that grade."
+   },
+   {
+    "a": 31.409,
+    "b": 32.865,
+    "t": "That same month,"
+   },
+   {
+    "a": 32.865,
+    "b": 34.684,
+    "t": "at Fanatics Collect,"
+   },
+   {
+    "a": 34.684,
+    "b": 36.504,
+    "t": "the Black Label copy"
+   },
+   {
+    "a": 36.504,
+    "b": 38.05,
+    "t": "sold for $52,800,"
+   },
+   {
+    "a": 38.1,
+    "b": 39.38,
+    "t": "after 61 bids."
+   },
+   {
+    "a": 39.38,
+    "b": 41.3,
+    "t": "More than seven times"
+   },
+   {
+    "a": 41.3,
+    "b": 42.032,
+    "t": "as much,"
+   },
+   {
+    "a": 42.032,
+    "b": 43.86,
+    "t": "just for that label."
+   },
+   {
+    "a": 44.26,
+    "b": 45.239,
+    "t": "And this is only"
+   },
+   {
+    "a": 45.239,
+    "b": 46.033,
+    "t": "number three."
+   },
+   {
+    "a": 46.033,
+    "b": 47.195,
+    "t": "Want to know number"
+   },
+   {
+    "a": 47.195,
+    "b": 47.44,
+    "t": "one?"
+   },
+   {
+    "a": 47.44,
+    "b": 48.418,
+    "t": "It's in the full"
+   },
+   {
+    "a": 48.418,
+    "b": 48.785,
+    "t": "video."
+   },
+   {
+    "a": 48.785,
+    "b": 49.763,
+    "t": "And did you ever"
+   },
+   {
+    "a": 49.763,
+    "b": 51.17,
+    "t": "keep a McDonald's card?"
+   },
+   {
+    "a": 51.17,
+    "b": 52.026,
+    "t": "Tell me in the"
+   },
+   {
+    "a": 52.026,
+    "b": 52.576,
+    "t": "comments."
+   }
+  ],
+  "voz": 52.776
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "video": "004-charmander",
+ "nota": "Short 2 (20-12-2026): la McDonald's Japón 2002 con etiqueta negra. Voz de 7.1 (sin «Número tres» ni «y esta es la número cuatro») y 7.2 (sin «Y su precio lo dice todo») y una frase final grabada para el Short.",
+ "formato": "banda",
+ "tramos": [
+  {
+   "escena": "7.1",
+   "desde": {
+    "es": 1.15,
+    "en": 1.15
+   },
+   "hasta": {
+    "es": 9.6,
+    "en": 10.4
+   },
+   "ini": {
+    "es": "Esta no",
+    "en": "This one"
+   },
+   "fin": {
+    "es": "18 cartas",
+    "en": "mini set"
+   }
+  },
+  {
+   "escena": "7.1",
+   "desde": {
+    "es": 11.85,
+    "en": 12.95
+   },
+   "ini": {
+    "es": "Y esta copia",
+    "en": "And this copy"
+   }
+  },
+  {
+   "escena": "7.2",
+   "desde": {
+    "es": 1.85,
+    "en": 2.05
+   },
+   "ini": {
+    "es": "En julio",
+    "en": "In July"
+   }
+  }
+ ],
+ "cierre": {
+  "src": {
+   "es": "shorts/audio/cierre-2-es.mp3",
+   "en": "shorts/audio/cierre-2-en.mp3"
+  },
+  "texto": {
+   "es": "Y esta es solo la número tres. ¿Sabes cuál es la número uno? Está en el vídeo completo. Y tú, ¿guardaste alguna carta de McDonald's? Te leo en los comentarios.",
+   "en": "And this is only number three. Want to know number one? It's in the full video. And did you ever keep a McDonald's card? Tell me in the comments."
+  }
+ },
+ "final": 0.8,
+ "textos": {
+  "titulo": {
+   "es": [
+    "GRATIS en McDonald's…",
+    "y vendida por 47.100€"
+   ],
+   "en": [
+    "FREE at McDonald's…",
+    "then sold for $52,800"
+   ]
+  },
+  "final": {
+   "es": [
+    "Y solo es",
+    "la Nº 3",
+    "¿Cuál es la Nº 1?"
+   ],
+   "en": [
+    "And it's only",
+    "No. 3",
+    "What's No. 1?"
+   ]
+  },
+  "enlace": {
+   "es": "Vídeo completo ↓",
+   "en": "Full video ↓"
+  },
+  "portada": {
+   "es": [
+    "47.100€",
+    "una carta de McDonald's"
+   ],
+   "en": [
+    "$52,800",
+    "a McDonald's card"
+   ]
+  },
+  "carta": "cartas/mcd2002-4-bgs10bl.jpg"
+ }
+}

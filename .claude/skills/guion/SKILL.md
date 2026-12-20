@@ -32,7 +32,9 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
 ## Formato del ranking (desde #004, BIBLIA §4, notas de Vicente del 15-12-2026)
 - El vídeo es un **top 5-7 cartas** contado **del 7 al 1**, con la tabla de precios difuminada que se va desvelando (escena `ranking`). El gancho la enseña difuminada con la cifra del nº 1 tapada.
 - **Cada carta responde "¿qué la hace especial?"** por dos lados: su historia (anime, juego, diseño o curiosidad) y la propia carta (holo, arte, rareza y población PSA: cuántas certificadas y cuántas en PSA 10).
-- **Bloque "las que puedes tener en casa"** entre el nº 4 y el nº 3: 2-3 cartas asequibles que se están calentando, cuánto valen y cómo reconocerlas. **Nunca** se recomienda comprar; se dice que no es un consejo de inversión.
+  - **La población PSA se cuenta en todas las cartas del top** (Vicente, 19-12-2026): cuántas hay graduadas y cuántas en el grado máximo, en una frase sencilla ("De unas mil trescientas, solo treinta y cinco tienen un diez"). Si la copia del récord no tiene la nota máxima, di si hay copias mejores: **si no hay ninguna mejor, esa es la razón de su precio** aunque sea un 6; si las hay (como la Snap Charmander de #004), es una señal de alerta que se cuenta.
+- ✅ **Desde #005 (aprobado por Vicente, 20-12-2026):** el bloque va **después del nº 1**, como «¿Qué podría deparar el futuro?», y el gancho lo promete: «vamos a ver las 7 más caras y, además, algunas que podrías tener tú y que podrían revalorizarse en el futuro». Justo después del nº 1, una frase de enlace. Ver BIBLIA §4.
+- **Bloque "las que puedes tener en casa"** (hasta #004 iba entre el nº 4 y el nº 3): 2-3 cartas asequibles que se están calentando, cuánto valen y cómo reconocerlas. **Nunca** se recomienda comprar; se dice que no es un consejo de inversión.
 - Cada evolución de precio va en un gráfico con la foto de la carta y tramos verdes (sube) y rojos (baja).
 - Visuales: sobre todo fotos de cartas, tabla y gráficos. Las escenas ILU de cera son pocas; los momentos de historia (anime, juego) van como CLIP o imagen realista.
 

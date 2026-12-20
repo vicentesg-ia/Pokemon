@@ -28,6 +28,11 @@ Ejecuta primero `python3 herramientas/comprobar-guion.py <NNN>-<nombre>` y revis
 8. **Reglas de la biblia**: cierre sin resumen (no empieza con "así que X es eso…") y con pregunta abierta sobre el siguiente; humor sutil; mapa en los primeros 30 s; promesa en el primer minuto.
 9. **Pronunciación** (si hay `textos.json`): siglas escritas como se leen en latino neutro: "pe ese a" + espacio + lo siguiente, sin tilde ni coma; "ve ge ce", no "uve".
 10. **ES/EN**: mismos datos en los dos idiomas.
+11. **El ranking (desde #004, lección del 20-12-2026)**: la ficha tiene la lista **completa** de ventas reales (10-15 cartas, cada una con fecha, plataforma, certificado y fuente primaria) y el criterio escrito. Comprueba que:
+   - ningún puesto del top usa un **precio de guía** (PriceCharting, SCI, TCGplayer) en vez de una venta;
+   - ninguna carta que salga en el vídeo fuera del top (asequibles, comparaciones, menciones) tenga una venta o un PSA 10 **por encima** de la nº 7;
+   - el orden de la tabla cuadra con las ventas de la ficha.
+   Si falla cualquiera de los tres, el veredicto es ❌ aunque todo lo demás esté bien.
 
 ## Formato del informe
 - **Veredicto**: ✅ Listo para producir / ❌ Hay que corregir antes de gastar créditos.

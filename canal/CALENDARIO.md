@@ -30,7 +30,7 @@ Decidido por Vicente el 29-11-2026 (2 por semana) y cambiado en la reunión del 
 | 001 | Bulbasaur | Dom 6-12-2026 | Lun 7-12-2026 | ✅ Publicado en los dos canales |
 | 002 | Ivysaur | Mié 9-12-2026 | Jue 10-12-2026 | ✅ Publicado en los dos canales |
 | 003 | Venusaur | Dom 13-12-2026 (20:00) | Lun 14-12-2026 | 🔁 Rehecho el 13-12-2026, centrado en las cartas (v2). Sale a la hora habitual |
-| 004 | Charmander | Dom 20-12-2026 (20:00) | Lun 21-12-2026 | ⬜ Movido el 15-12: primer vídeo con el formato del ranking (BIBLIA §4) |
+| 004 | Charmander | Dom 20-12-2026 (20:00) | Lun 21-12-2026 | ✅ Aprobado el 20-12 · primer vídeo con el formato del ranking (BIBLIA §4) |
 | 005 | Charmeleon | Dom 27-12-2026 | Lun 28-12-2026 | ⬜ |
 | 006 | Charizard | Dom 3-1-2027 | Lun 4-1-2027 | ⬜ |
 
@@ -49,7 +49,7 @@ Al aprobar cada vídeo, añade la fila siguiente (siguiente domingo-lunes libre)
 | 🇪🇸 ES | Lunes 23:00 | Jueves 23:00 | Sábado 23:00 |
 
 - Primero, de prueba: **un solo Short de Venusaur** (promo nº 13), que Vicente sube entre el viernes 18-12 y el sábado 19-12-2026. Venusaur no tendrá un segundo Short; los 2 por vídeo empiezan con Charmander.
-- Después, los 2 Shorts de Charmander: EN mié 23-12 y vie 25-12; ES jue 24-12 y sáb 26-12.
+- Después, los 2 Shorts de Charmander: EN mié 23-12 y vie 25-12; ES jue 24-12 y sáb 26-12. ✅ Montados el 20-12: Short 1 = la foto de Snap (mié/jue), Short 2 = la de McDonald's (vie/sáb), con pregunta y final abierto con voz.
 - Revisar a mediados de enero de 2027: visualizaciones, suscriptores que trae cada Short y visitas al vídeo largo desde el Short. Si no aportan, se baja a 1 o se dejan.
 
 ## Pendiente para la revisión del 20-12-2026

@@ -35,6 +35,8 @@ Los datos de #001 y #002 lo dejaron claro. YouTube enseñó Bulbasaur a miles de
 ### Formato del ranking (desde #004, notas de Vicente del 15-12-2026)
 Vicente lo dejó por escrito (`canal/notas-vicente/2026-12-15-formato-*.jpg`). **Estas piezas aparecen en todos los vídeos, sí o sí:**
 
+⛔ **Antes de escribir el guion, la lista del top tiene que ser completa y estar comprobada** (lección de #004, 20-12-2026): una búsqueda de **todas** las ventas reales del Pokémon (prompt único para Muse en la fase 1), criterio fijado por escrito («solo TCG, cada carta una vez, su venta más alta»), cada venta del top con captura o página del lote, y nunca un precio de guía como venta. Detalle en la skill `investigacion`.
+
 1. **Tabla del top 5-7 cartas** del Pokémon, de la más cara (arriba) a la menos cara (abajo). Cada fila lleva la foto de la carta a la izquierda, una barra proporcional al precio y el precio a la derecha. Al principio, **fotos y precios salen difuminados** y se van viendo nítidos a medida que se habla de cada carta. La tabla vuelve entre carta y carta con la siguiente desvelada. Se cuenta **del 7 al 1**: la más cara se guarda para el final.
 2. **"¿Qué la hace especial?"** Cada carta del top explica por qué cuesta lo que cuesta, por dos lados:
    - **su historia:** un momento de la serie (anime), del juego, del diseño o una curiosidad;
@@ -50,11 +52,19 @@ Vicente lo dejó por escrito (`canal/notas-vicente/2026-12-15-formato-*.jpg`). *
 | 1 | Gancho (0:00-0:30) | La tabla difuminada y la cifra del nº 1 tapada ("una de estas se vendió por…") |
 | 2 | Del 7 al 4 | Ritmo rápido: cada carta con lo que la hace especial y su precio |
 | 3 | Suscripción | Una frase corta (ver más abajo) |
-| 4 | Las que puedes tener en casa | 2-3 cartas asequibles que se están calentando, cómo reconocerlas y lo que valen |
-| 5 | Del 3 al 1 | Más tiempo: historia, rareza, población PSA y gráfico de precio |
+| 4 | Del 3 al 1 | Más tiempo: historia, rareza, población PSA y gráfico de precio |
+| 5 | ¿Qué podría deparar el futuro? (desde #005) | 2-3 cartas asequibles que podrías tener en casa y podrían revalorizarse: por qué, cómo reconocerlas y lo que valen |
 | 6 | Cierre | La tabla completa desvelada y la pregunta sobre el siguiente Pokémon |
 
-Las asequibles van en medio a propósito: si van al final, mucha gente se va después del nº 1. Si un Pokémon tiene pocas cartas caras, el top es de 5 y el vídeo, más corto.
+Hasta #004 las asequibles iban en medio para que no se fuera la gente después del nº 1; desde #005 van detrás, prometidas en el gancho (ver la nota de abajo). Si un Pokémon tiene pocas cartas caras, el top es de 5 y el vídeo, más corto.
+
+✅ **Cambio aprobado por Vicente el 20-12-2026 (desde #005): las cartas de casa van después del nº 1.**
+- En #004, el bloque «las que puedes tener en casa» entre el nº 4 y el nº 3 quedó como un **pegote**, sin buena transición.
+- **Nuevo orden:** se cuenta el top entero (del 7 al 1) y después viene un bloque propio: «Y una vez vista la lista, ¿qué podría deparar el futuro?». Son cartas que quizá tengas en casa y que, sin llegar a estos niveles, podrían revalorizarse, y se explica por qué (los motivos que sean).
+- **Promesa en el gancho**, siempre: «vamos a ver las 7 más caras y, además, algunas que podrías tener tú y que podrían revalorizarse en el futuro».
+- **Contra el abandono después del nº 1:** una frase de enlace justo después («y ahora, las que podrías tener tú»).
+- Cuando haya datos de retención, mirar en qué minuto se va la gente.
+- Sigue siendo **nunca** un consejo de inversión.
 
 ### Estructura anterior (#003, sustituida por el ranking)
 
