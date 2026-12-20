@@ -26,6 +26,8 @@ Cada Short busca comentarios y visitas al vídeo largo:
 - En `short-<n>.json`: `"formato": "banda"`, `tramos` con `escena`, `desde`/`hasta` por idioma (segundos de la voz) y `ini`/`fin` (texto con el que empieza y acaba el tramo, para cortar los subtítulos exactos); `cierre` con el mp3 de la frase final y su texto; `textos.titulo`, `textos.final`, `textos.enlace`, `textos.portada` y `textos.carta` (foto de la portada).
 - Una escena puede ir dos veces para quitar una frase del medio (dos tramos con `hasta` y `desde`).
 - Composición `S<NNN>-<n>-ES/EN` en `Root.tsx` (lista de Shorts en banda). Portada: `npx remotion still … --props='{"portada":true}' --frame=30`.
+- **Lección de #004 (parpadeo negro):** dentro de la banda reducida, las cartulinas grandes con `filter: url(#rough)` salían a ratos como un rectángulo negro (el contador de precio de 9.4). Los fotogramas sueltos no lo muestran: tras el render pasa `herramientas/buscar-parpadeos.py <mp4>` (debe salir vacío) y, si salta, quita el filtro rugoso de ese elemento.
+- El texto del enlace final ajusta su tamaño a la longitud; aun así mira el fotograma final de cada idioma.
 
 ## Paso 1. Proponer (no montar nada todavía)
 Lee el `guion.md` y `montaje/plan.json` del vídeo y propone en el chat **2 Shorts (y 1 de reserva)**:
