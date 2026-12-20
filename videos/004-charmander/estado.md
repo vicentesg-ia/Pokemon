@@ -40,3 +40,4 @@
 - Voz 7.2 ES + EN regrabada: 385 créditos de ElevenLabs (quedan ≈700 hasta el reinicio del 22-12).
 - Capítulos de las descripciones actualizados con los tiempos reales. Render EN + ES lanzado.
 - Revisor (20-12): sin nada grave. Arreglados sin créditos: 5.2 ya no destapa el top 3, funda 2.2, precio 8.5, rótulo 7.2 («récord en PSA 10»), Serebii en EN. Re-render EN + ES (10:26 / 10:25) y copias de 720p y 1080p listas a las 16:06.
+- **20-12-2026: Vicente aprueba el vídeo.** Publicación: EN dom 20-12 a las 20:00; ES lun 21-12 a las 23:00. Shorts: EN mié 23 y vie 25; ES jue 24 y sáb 26.

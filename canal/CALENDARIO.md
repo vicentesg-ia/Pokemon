@@ -30,7 +30,7 @@ Decidido por Vicente el 29-11-2026 (2 por semana) y cambiado en la reunión del 
 | 001 | Bulbasaur | Dom 6-12-2026 | Lun 7-12-2026 | ✅ Publicado en los dos canales |
 | 002 | Ivysaur | Mié 9-12-2026 | Jue 10-12-2026 | ✅ Publicado en los dos canales |
 | 003 | Venusaur | Dom 13-12-2026 (20:00) | Lun 14-12-2026 | 🔁 Rehecho el 13-12-2026, centrado en las cartas (v2). Sale a la hora habitual |
-| 004 | Charmander | Dom 20-12-2026 (20:00) | Lun 21-12-2026 | ⬜ Movido el 15-12: primer vídeo con el formato del ranking (BIBLIA §4) |
+| 004 | Charmander | Dom 20-12-2026 (20:00) | Lun 21-12-2026 | ✅ Aprobado el 20-12 · primer vídeo con el formato del ranking (BIBLIA §4) |
 | 005 | Charmeleon | Dom 27-12-2026 | Lun 28-12-2026 | ⬜ |
 | 006 | Charizard | Dom 3-1-2027 | Lun 4-1-2027 | ⬜ |
 
