@@ -68,7 +68,7 @@ const Final: React.FC<{textos: any; lang: Lang}> = ({textos, lang}) => {
 			</div>
 			<div style={{position: 'absolute', top: 1420 + bote, left: 40, right: 140, display: 'flex', justifyContent: 'center'}}>
 				<Papelito inicio={20} giro={1.5} style={{padding: '10px 34px 14px'}}>
-					<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 78, color: C.verde, filter: 'url(#wax)', whiteSpace: 'nowrap'}}>{textos.enlace[lang]}</div>
+					<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: Math.min(78, Math.floor(1800 / textos.enlace[lang].length)), color: C.verde, filter: 'url(#wax)', whiteSpace: 'nowrap'}}>{textos.enlace[lang]}</div>
 				</Papelito>
 			</div>
 		</>

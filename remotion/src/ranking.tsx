@@ -398,7 +398,7 @@ export const LineaPrecio: React.FC<{nombre: string; lang: Lang; raiz: string}> =
 				const v = L.contador!.usd * cont;
 				return (
 					<div style={{position: 'absolute', left: q.x - 640, top: q.y - 40, width: 720, textAlign: 'right'}}>
-						<div style={{display: 'inline-block', background: papel, padding: '14px 40px 20px', boxShadow: '10px 14px 0 rgba(0,0,0,0.3)', transform: 'rotate(-2deg)', filter: 'url(#rough)', textAlign: 'center'}}>
+						<div style={{display: 'inline-block', background: papel, padding: '14px 40px 20px', boxShadow: '10px 14px 0 rgba(0,0,0,0.3)', transform: 'rotate(-2deg)', textAlign: 'center'}}>
 							<div style={{fontFamily: FUENTE_MANO, fontSize: 42, color: C.tinta, whiteSpace: 'nowrap'}}>{lang === 'es' ? 'PSA 6 · Alt · 19 nov. 2026 · 58 pujas' : 'PSA 6 · Alt · Nov 19, 2026 · 58 bids'}</div>
 							<div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 120, color: C.rojo, lineHeight: 1.05, whiteSpace: 'nowrap'}}>{L.contador![lang](v)}</div>
 							{lang === 'es' ? <div style={{fontFamily: FUENTE_MANO, fontSize: 46, color: C.tinta, whiteSpace: 'nowrap', opacity: cont}}>≈1.380.000€</div> : null}

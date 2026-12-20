@@ -73,7 +73,7 @@ export const EscenaVisual: React.FC<{plan: Plan; lang: Lang; id: string}> = ({pl
 	const dur = duracionEscena(e, lang, plan);
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
-			<FiltrosCrayon />
+			
 			{repartirShots(e.shots, dur, fps).map(({shot, from: f0, dur: d0}, i) => (
 				<Sequence key={i} from={f0} durationInFrames={d0}>
 					<RenderShot s={shot} lang={lang} />
