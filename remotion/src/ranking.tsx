@@ -262,7 +262,7 @@ export const LINEAS: Record<string, LineaDef> = {
 	lineaMcd: {
 		titulo: {es: "McDonald's Japón 2002 · Nº 4 · julio de 2026", en: "McDonald's Japan 2002 · #4 · July 2026"},
 		pts: [
-			{x: 380, y: 720, dx: -80, fecha: {es: 'PSA 10 · eBay · 65 pujas', en: 'PSA 10 · eBay · 65 bids'}, precio: {es: '≈6.250€', en: '$7,000'}, nota: {es: 'la PSA 10 más cara', en: 'highest PSA 10 ever'}},
+			{x: 380, y: 720, dx: -80, fecha: {es: 'PSA 10 · eBay · 65 pujas', en: 'PSA 10 · eBay · 65 bids'}, precio: {es: '≈6.250€', en: '$7,000'}, nota: {es: 'récord en PSA 10', en: 'PSA 10 record'}},
 			{x: 1060, y: 330, fecha: {es: 'Black Label · Fanatics · 61 pujas', en: 'Black Label · Fanatics · 61 bids'}, precio: {es: '52.800$', en: '$52,800'}, nota: {es: '≈47.100€', en: ''}, grande: true, dx: -60},
 		],
 		carta: MCD_BL, cartaPos: {left: 1460, top: 90, alto: 620, giro: 4},
@@ -291,7 +291,7 @@ export const LINEAS: Record<string, LineaDef> = {
 			{x: 1000, y: 330, fecha: {es: 'sept.', en: 'Sept'}, precio: {es: '≈193.000€', en: '$216,000'}},
 			{x: 1230, y: 510, fecha: {es: 'oct.', en: 'Oct'}, precio: {es: '≈85.700€', en: '$96,000'}, abajo: true},
 			{x: 1440, y: 540, fecha: {es: 'nov.', en: 'Nov'}, precio: {es: '≈75.000€', en: '$84,000'}},
-			{x: 1650, y: 556, fecha: {es: 'nov.', en: 'Nov'}, precio: {es: '≈69.600€', en: '$78,000'}, abajo: true, grande: true},
+			{x: 1650, y: 556, fecha: {es: 'nov.', en: 'Nov'}, precio: {es: '≈69.600€', en: '$78,000'}, abajo: true, grande: true, dx: -60},
 		],
 		desde: 3,
 		carta: 'cartas/lc70-reverse-psa10-26261188.jpg', cartaPos: {left: 1600, top: 70, alto: 330, giro: 4},
@@ -485,8 +485,8 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 					<div style={{position: 'absolute', left: 0, top: baja, width: 520, height: 860}}>
 						<div style={{position: 'absolute', inset: 0, border: `10px solid ${C.tinta}`, borderRadius: 26, filter: 'url(#rough)', background: 'rgba(200,230,255,0.18)'}} />
 						<div style={{position: 'absolute', left: 30, top: 30, right: 30, height: 140, border: `8px solid ${C.rojo}`, borderRadius: 10, background: '#fff', filter: 'url(#rough)', display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 30px'}}>
-							<div style={{...mano, fontSize: 40}}>{es ? 'JAPÓN 1996 · Nº 4' : 'JAPAN 1996 · #4'}</div>
-							<div style={{...grande, fontSize: 110, color: C.rojo, opacity: diez, transform: `scale(${0.5 + 0.5 * diez})`}}>10</div>
+							<div style={{...mano, fontSize: 34, whiteSpace: 'nowrap'}}>{es ? 'JAPÓN 1996 · Nº 4' : 'JAPAN 1996 · #4'}</div>
+							<div style={{...grande, fontSize: 88, marginLeft: 16, color: C.rojo, opacity: diez, transform: `scale(${0.5 + 0.5 * diez})`}}>10</div>
 						</div>
 					</div>
 				</div>
@@ -723,7 +723,8 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 					return (
 						<div key={i} style={{position: 'absolute', left: v.cx - 95, top: v.arriba ? Y - 70 - alto - 56 : Y + 70, width: 190, display: 'flex', flexDirection: v.arriba ? 'column' : 'column-reverse', alignItems: 'center', gap: 6, opacity: o}}>
 							<div style={{...grande, fontSize: 46, color: C.rojo}}>{es ? `Nº ${v.n}` : `No. ${v.n}`}</div>
-							<Img src={img(v.src)} style={{height: alto, maxWidth: 190, objectFit: 'contain', borderRadius: 8, boxShadow: '0 8px 20px rgba(0,0,0,0.3)'}} />
+							<Img src={img(v.src)} style={{height: alto, maxWidth: 190, objectFit: 'contain', borderRadius: 8, boxShadow: '0 8px 20px rgba(0,0,0,0.3)', filter: v.n <= 3 ? 'blur(16px) saturate(0.6)' : undefined}} />
+							{v.n <= 3 && <div style={{position: 'absolute', ...(v.arriba ? {bottom: 70} : {top: 70}), left: 0, right: 0, textAlign: 'center', ...grande, fontSize: 110, color: C.tinta}}>?</div>}
 						</div>
 					);
 				})}

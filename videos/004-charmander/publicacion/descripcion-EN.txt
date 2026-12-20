@@ -18,7 +18,7 @@ Charmander's 7 highest-selling cards from the official card game, counted down f
 - Sales: Alt, Goldin, Fanatics Collect, eBay and other auctions (via 130point.com), checked on December 20, 2026. Ungraded prices: TCGplayer
 - Populations: PSA (cert 178180805 and population report) and Beckett
 - Snap Charmander and the photo contest: Wargamer · GamesRadar
-- Game and card data: PokeAPI · Bulbapedia · pokemontcg.io
+- Game and card data: PokeAPI · Bulbapedia · pokemontcg.io · Serebii
 
 ⚠️ This is not investment advice. Card prices go up and down, and past sales don't guarantee future prices.
 
