@@ -39,3 +39,4 @@
 - La venta PSA 10 de 1.525$ (dic. 2025) **no está confirmada**: se quita de la 7.2. Nueva 7.2: PSA 10 7.000$ (eBay, 12-07-2026, 65 pujas, la más alta) frente a Black Label 52.800$ (×7,5).
 - Voz 7.2 ES + EN regrabada: 385 créditos de ElevenLabs (quedan ≈700 hasta el reinicio del 22-12).
 - Capítulos de las descripciones actualizados con los tiempos reales. Render EN + ES lanzado.
+- Revisor (20-12): sin nada grave. Arreglados sin créditos: 5.2 ya no destapa el top 3, funda 2.2, precio 8.5, rótulo 7.2 («récord en PSA 10»), Serebii en EN. Re-render EN + ES (10:26 / 10:25) y copias de 720p y 1080p listas a las 16:06.
