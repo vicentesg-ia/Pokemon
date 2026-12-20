@@ -374,17 +374,16 @@
     },
     {
      "tipo": "zoomcarta",
-     "src": "cartas/ex14-49-reverse.jpg",
+     "src": "cartas/ex14-49-rev-psa10-69362603-frente.jpg",
      "foco": [
-      88,
-      6
+      82,
+      30
      ],
-     "zoom": 2.2,
+     "zoom": 3.0,
      "zoom_at": [
       0.2,
       0.4
      ],
-     "alto_carta": 760,
      "etiqueta": {
       "es": "Nº 5 · Crystal Guardians (2006) · especies Delta",
       "en": "No. 5 · Crystal Guardians (2006) · Delta Species"
@@ -409,7 +408,7 @@
        "en": "Art: Mitsuhiro Arita"
       }
      ],
-     "ratio": 0.72
+     "ratio": 0.597
     }
    ],
    "sfx": [
@@ -442,9 +441,8 @@
    "shots": [
     {
      "tipo": "zoomcarta",
-     "src": "cartas/ex14-49-reverse.jpg",
+     "src": "cartas/ex14-49-rev-psa10-69362603-frente.jpg",
      "brillo": true,
-     "alto_carta": 760,
      "notas": [
       {
        "t": 0.05,
@@ -469,7 +467,7 @@
        "en": "46 bids"
       }
      ],
-     "ratio": 0.72
+     "ratio": 0.597
     }
    ],
    "sfx": [
@@ -546,9 +544,8 @@
     },
     {
      "tipo": "zoomcarta",
-     "src": "cartas/ex14-48-reverse.jpg",
+     "src": "cartas/ex14-48-rev-psa10-68768061-frente.jpg",
      "brillo": true,
-     "alto_carta": 760,
      "etiqueta": {
       "es": "Nº 4 · Crystal Guardians (2006) · reverse holo",
       "en": "No. 4 · Crystal Guardians (2006) · reverse holo"
@@ -577,7 +574,7 @@
        "color": "rojo"
       }
      ],
-     "ratio": 0.716
+     "ratio": 0.601
     }
    ],
    "sfx": [
@@ -908,7 +905,7 @@
        "en": "Edges 10 · Surface 10"
       }
      ],
-     "ratio": 0.593
+     "ratio": 0.638
     }
    ],
    "sfx": [
@@ -960,11 +957,11 @@
    "voz": {
     "es": {
      "src": "es/7.2.mp3",
-     "dur": 25.077551
+     "dur": 26.592653
     },
     "en": {
      "src": "en/7.2.mp3",
-     "dur": 22.83102
+     "dur": 23.066122
     }
    }
   },

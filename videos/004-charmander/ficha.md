@@ -69,15 +69,15 @@ Solo se usan si sirven a una carta (BIBLIA §4): la frase del vapor bajo la lluv
 |---|---|---|---|---|---|---|
 | 1 | Snap Charmander (concurso de Pokémon Snap, Japón, 1999) | PSA 6, cert 178180805 | **1.545.000 $** · Alt · 19-11-2026 · 58 pujas | ≈1.380.000 € | Alt (captura de Vicente, 18-12) | ✅ |
 | 2 | Legendary Collection #70 reverse holo (2002) | PSA 10, cert 26261188 | **216.000 $** ×2 · Fanatics · 21-09-2026 | ≈193.000 € | 130point (captura de Vicente, 18-12) | ✅ |
-| 3 | McDonald's Japón 2002 #4 (holo, mini set de 18 cartas) | BGS 10 Black Label, cert 0018639134 | **52.800 $** · Fanatics Collect · 12-07-2026 · 61 pujas | ≈47.100 € | ⏳ pendiente de captura de 130point | ⚠️ hasta confirmar |
-| 4 | Crystal Guardians #48 reverse holo (2006, art. Atsuko Nishida) | PSA 10, cert 68768061 | **41.700 $** · Alt · 15-10-2026 | ≈37.200 € | ⏳ pendiente de captura | ⚠️ hasta confirmar |
-| 5 | Crystal Guardians #49 Charmander δ reverse holo (2006, tipo Rayo, art. Mitsuhiro Arita) | PSA 10, cert 69362603 | **37.200 $** · Fanatics Collect · 23-10-2026 · 46 pujas | ≈33.200 € | ⏳ pendiente de captura | ⚠️ hasta confirmar |
-| 6 | Expedition #98 reverse holo (2002, art. Yuichi Sawayama) | PSA 10, cert 44413040 (pop. 28 de 396) | **15.600 $** · Fanatics Collect · 26-10-2026 · 22 pujas (la misma copia: 3.450 $ en marzo de 2026) | ≈13.900 € | ⏳ pendiente de captura | ⚠️ hasta confirmar |
-| 7 | Set Base japonés #4, sin símbolo de rareza (1996, art. Mitsuhiro Arita) | PSA 10, cert 28737365 (pop. 60 de 1.131) | **15.019 $** · Goldin · 23-11-2026 · 41 pujas | ≈13.400 € | Lote de Goldin existe (título comprobado); precio ⏳ pendiente de captura | ⚠️ hasta confirmar |
+| 3 | McDonald's Japón 2002 #4 (holo, mini set de 18 cartas, «004/018») | BGS 10 Black Label (Pristine, 4 subnotas 10), cert 0018639134 | **52.800 $** · Fanatics Collect · 12-07-2026 (la página dice «SOLD Jul 13») · 61 pujas | ≈47.100 € | Página del lote de Fanatics (Muse, 20-12) + foto de la funda | ✅ |
+| 4 | Crystal Guardians #48 reverse holo (2006, art. Atsuko Nishida) | PSA 10, cert 68768061 | **41.700 $** (prima incluida) · Alt · 15-10-2026 · pujas: Alt no las publica | ≈37.200 € | Ficha de Alt (Muse, 20-12) + foto de la funda | ✅ |
+| 5 | Crystal Guardians #49 Charmander δ reverse holo (2006, tipo Rayo, art. Mitsuhiro Arita) | PSA 10, cert 69362603 | **37.200 $** · Fanatics Collect · 23-10-2026 · 46 pujas | ≈33.200 € | Página del lote de Fanatics (Muse, 20-12) + foto de la funda | ✅ |
+| 6 | Expedition #98 reverse holo (2002, art. Yuichi Sawayama) | PSA 10, cert 44413040 (pop. 28 de 396) | **15.600 $** · Fanatics Collect · 26-10-2026 · 22 pujas (la misma copia: 3.450 $ en eBay, 18-03-2026, 64 pujas) | ≈13.900 € | Lote de Fanatics y anuncio de eBay (Muse, 20-12) | ✅ |
+| 7 | Set Base japonés #4, sin símbolo de rareza (1996, art. Mitsuhiro Arita) | PSA 10, cert 28737365 (pop. 60 de 1.131) | **15.019 $** · Goldin · 23-11-2026 · 41 pujas | ≈13.400 € | Lote de Goldin (Muse, 20-12): 15.019 $ con prima, puja 12.311 $ | ✅ |
 
-**Justo por debajo del corte (según Muse, sin comprobar):** EX Power Keepers #48 reverse PSA 10 14.400 $ · EX FireRed & LeafGreen #57 reverse PSA 10 13.800 $ · Toys R Us 11.999 $ · Expedition #97 reverse PSA 10 9.250 $ · EX Dragon 98/97 PSA 10 8.500 $ · promo 038 BGS 10 BL 7.632 $ · promo 044 Pokémon Center PSA 10 6.500 $ · Set Base 1ª ed. #46 PSA 10 5.255 $. ⚠️ Las dos primeras están muy cerca del nº 7 (15.019 $): hay que confirmar con captura que no superan los 15.019 $.
+**Justo por debajo del corte (comprobado por Muse en las páginas de los lotes, 20-12):** EX Power Keepers #48 reverse PSA 10 14.400 $ (Fanatics, 12-10-2026, cert 43214440) · EX FireRed & LeafGreen #57 reverse PSA 10 13.800 $ (Fanatics, 12-10-2026, cert 60814575) · Ninguna otra carta del TCG supera los 15.019 $. Después (sin comprobar): Toys R Us 11.999 $ · Expedition #97 reverse PSA 10 9.250 $ · EX Dragon 98/97 PSA 10 8.500 $ · promo 038 BGS 10 BL 7.632 $ · promo 044 Pokémon Center PSA 10 6.500 $ · Set Base 1ª ed. #46 PSA 10 5.255 $. 
 **Excluidas por el criterio (no son TCG):** Topsun Blue Back (cartas de chicle) PSA 10 22.500 $ (eBay, 19-10-2025).
-**Ventas de apoyo del nº 3:** PSA 10 1.525 $ (eBay, 17-12-2025) y 7.000 $ (julio de 2026) ⏳ pendientes de captura.
+**Ventas de apoyo del nº 3:** PSA 10 7.000 $ (eBay, 12-07-2026, 65 pujas; la más alta en PSA 10 en 130point) ✅. ⚠️ La de 1.525 $ (17-12-2025) **NO CONFIRMADA** (eBay muestra 0,00 $): no se usa.
 
 ### Ventas récord (carta Snap)
 | Grado | Precio | Dónde | Fecha | Fuente |

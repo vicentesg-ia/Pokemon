@@ -9,7 +9,7 @@
 **Conversiones (1 € ≈ 1,12 $):** 3 $ ≈ 2,7 € · 20-45 $ ≈ 18-40 € · 48 $ ≈ 43 € · 85 $ ≈ 76 € · 327 $ ≈ 292 € · 520-660 $ ≈ 465-590 € · 542-645 $ ≈ 484-576 € · 662 $ ≈ 591 € · 2.372 $ ≈ 2.100 € · 3.480 $ ≈ 3.100 € · 4.148 $ ≈ 3.700 € · 4.845 $ ≈ 4.300 € · 5.255 $ ≈ 4.700 € · 6.100 $ ≈ 5.400 € · 6.500 $ ≈ 5.800 € · 6.794 $ ≈ 6.100 € · 7.632 $ ≈ 6.800 € · 11.700 $ ≈ 10.400 € · 22.200 $ ≈ 19.800 € · 22.500 $ ≈ 20.100 € · 36.000 $ ≈ 32.100 € · 78.000 $ ≈ 69.600 € · 79.300 $ ≈ 70.800 € · 84.000 $ ≈ 75.000 € · 96.000 $ ≈ 85.700 € · 190.130 $ ≈ 170.000 € · 216.000 $ ≈ 193.000 € · 640.500 $ ≈ 572.000 € · 1.545.000 $ ≈ 1.380.000 € · 2.570.000 $ ≈ 2.300.000 €.
 **Precios sin graduar en ES:** conversión del precio de TCGplayer (15-10-2026), no Cardmarket: los datos de Cardmarket de pokemontcg.io son de noviembre de 2025 a febrero de 2026 (antes de la subida de las LC reverse) y no casaban con los de EN (revisor, punto 8). 327 $ ≈ 292 € · 48 $ ≈ 43 € · 70 $ ≈ 62 € · 85 $ ≈ 76 € · 662 $ ≈ 591 €.
 **Criterio del ranking (v2, 20-12-2026):** solo cartas del juego de cartas (TCG); cada carta aparece una vez, con **su venta real más alta** (nunca un precio de guía). Lista completa en la ficha (top 15).
-**Conversiones v2:** 70 $ ≈ 62 € · 1.525 $ ≈ 1.360 € · 3.450 $ ≈ 3.100 € · 7.000 $ ≈ 6.250 € · 15.019 $ ≈ 13.400 € · 15.600 $ ≈ 13.900 € · 37.200 $ ≈ 33.200 € · 41.700 $ ≈ 37.200 € · 52.800 $ ≈ 47.100 €.
+**Conversiones v2:** 3.450 $ ≈ 3.100 € · 7.000 $ ≈ 6.250 € · 15.019 $ ≈ 13.400 € · 15.600 $ ≈ 13.900 € · 37.200 $ ≈ 33.200 € · 41.700 $ ≈ 37.200 € · 52.800 $ ≈ 47.100 €.
 
 ---
 
@@ -197,15 +197,15 @@
 
 **EN:** Number three. This one didn't come in a pack of cards: it came from McDonald's. In 2002, McDonald's in Japan handed out packs from an eighteen-card mini set, and this is number four. And this copy has something almost nobody gets: Beckett's Black Label. Beckett is another grading company, and it only gives the Black Label when the centering, corners, edges and surface all score a ten.
 
-### 7.2 · Siete meses
-- **Visual:** `GRAFICO`: línea de precio verde con la foto de la carta al lado: dos ventas en PSA 10 y, al final, la Black Label.
-- **Cámara:** la línea se dibuja; el último punto sale disparado hacia arriba.
-- **Rótulo:** ES "PSA 10: dic. 2025 ≈1.360€ → jul. 2026 ≈6.250€ · Black Label: jul. 2026 52.800$ ≈ 47.100€ (Fanatics, 61 pujas)" / EN "PSA 10: Dec. 2025 $1,525 → Jul. 2026 $7,000 · Black Label: Jul. 2026 $52,800 (Fanatics, 61 bids)"
+### 7.2 · Siete veces más
+- **Visual:** `GRAFICO`: línea de precio verde con la foto de la carta al lado: la PSA 10 más cara y, al lado, la Black Label.
+- **Cámara:** la línea se dibuja; el segundo punto sale disparado hacia arriba.
+- **Rótulo:** ES "PSA 10: jul. 2026 ≈6.250€ (eBay, 65 pujas) · Black Label: jul. 2026 52.800$ ≈ 47.100€ (Fanatics, 61 pujas) · ×7,5" / EN "PSA 10: Jul. 2026 $7,000 (eBay, 65 bids) · Black Label: Jul. 2026 $52,800 (Fanatics, 61 bids) · 7.5×"
 - **Sonido:** nota que sube; martillo de subasta.
 
-**ES:** En pocos meses, su precio se disparó. En diciembre de dos mil veinticinco, una con un diez de PSA se vendió por unos mil trescientos sesenta euros. En julio de dos mil veintiséis, otra igual, por unos seis mil doscientos cincuenta. Y ese mismo mes, en Fanatics Collect, la de la etiqueta negra se vendió por cincuenta y dos mil ochocientos dólares, unos cuarenta y siete mil cien euros, después de sesenta y una pujas.
+**ES:** Y su precio lo dice todo. En julio de dos mil veintiséis, una con un diez de PSA se vendió en eBay por unos seis mil doscientos cincuenta euros, después de sesenta y cinco pujas: la más cara con esa nota. Ese mismo mes, en Fanatics Collect, la de la etiqueta negra se vendió por cincuenta y dos mil ochocientos dólares, unos cuarenta y siete mil cien euros, después de sesenta y una pujas. Más de siete veces más, solo por esa etiqueta.
 
-**EN:** In just a few months, its price took off. In December 2025, a PSA 10 sold for one thousand five hundred twenty-five dollars. In July 2026, another one sold for seven thousand. And that same month, at Fanatics Collect, the Black Label copy sold for fifty-two thousand eight hundred dollars, after sixty-one bids.
+**EN:** And its price says it all. In July 2026, a PSA 10 sold on eBay for seven thousand dollars, after sixty-five bids: the highest ever for that grade. That same month, at Fanatics Collect, the Black Label copy sold for fifty-two thousand eight hundred dollars, after sixty-one bids. More than seven times as much, just for that label.
 
 ### 7.3 · Las dos que faltan
 - **Visual:** `GRAFICO` (ranking): la tabla con las filas 7 a 3 desveladas; las filas 2 y 1 siguen difuminadas, y la barra del nº 1 sigue saliéndose del marco.

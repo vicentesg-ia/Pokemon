@@ -164,5 +164,12 @@
    "7.2": "jOQL3BIdxZpIHaTLXF4D",
    "8.2": "fEHxkaHklozCwl5QgODb"
   }
+ },
+ "v2b_20-12": {
+  "7.2": {
+   "es": "oiGquQUp0oeRFaXVdZSv",
+   "en": "kAx44z8U98vpmYPazIkv",
+   "motivo": "quitar venta de 1.525$ no confirmada"
+  }
  }
 }

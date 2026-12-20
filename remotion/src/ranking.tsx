@@ -42,7 +42,7 @@ export const FondoTema: React.FC = () => {
 };
 
 // ---------- Datos del ranking de cada vídeo ----------
-// Foto de la McDonald's Black Label (cert 0018639134): pendiente de Muse; mientras, la de PSA 10 si llega antes.
+// Foto real de la McDonald's Black Label (cert 0018639134), del lote de Fanatics (Muse, 20-12-2026).
 export const MCD_BL = 'cartas/mcd2002-4-bgs10bl.jpg';
 export type FilaRanking = {n: number; carta: string; nombre: Record<Lang, string>; precio: Record<Lang, string>; usd: number};
 export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record<Lang, string>; filas: FilaRanking[]; siguiente?: Record<Lang, string>}> = {
@@ -54,8 +54,8 @@ export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record
 			{n: 1, carta: 'cartas/alt-snap-psa6-cert178180805.png', nombre: {es: 'Snap Charmander (1999) · PSA 6', en: 'Snap Charmander (1999) · PSA 6'}, precio: {es: '1.545.000$ ≈ 1.380.000€', en: '$1,545,000'}, usd: 1545000},
 			{n: 2, carta: 'cartas/lc70-reverse-psa10-26261188.jpg', nombre: {es: 'Legendary Collection reverse (2002) · PSA 10', en: 'Legendary Collection reverse (2002) · PSA 10'}, precio: {es: '≈193.000€', en: '$216,000'}, usd: 216000},
 			{n: 3, carta: MCD_BL, nombre: {es: "McDonald's Japón (2002) · Beckett 10 Black Label", en: "McDonald's Japan (2002) · Beckett 10 Black Label"}, precio: {es: '≈47.100€', en: '$52,800'}, usd: 52800},
-			{n: 4, carta: 'cartas/ex14-48-reverse.jpg', nombre: {es: 'Crystal Guardians reverse (2006) · PSA 10', en: 'Crystal Guardians reverse (2006) · PSA 10'}, precio: {es: '≈37.200€', en: '$41,700'}, usd: 41700},
-			{n: 5, carta: 'cartas/ex14-49-reverse.jpg', nombre: {es: 'Charmander δ eléctrico, reverse (2006) · PSA 10', en: 'Electric Charmander δ, reverse (2006) · PSA 10'}, precio: {es: '≈33.200€', en: '$37,200'}, usd: 37200},
+			{n: 4, carta: 'cartas/ex14-48-rev-psa10-68768061-frente.jpg', nombre: {es: 'Crystal Guardians reverse (2006) · PSA 10', en: 'Crystal Guardians reverse (2006) · PSA 10'}, precio: {es: '≈37.200€', en: '$41,700'}, usd: 41700},
+			{n: 5, carta: 'cartas/ex14-49-rev-psa10-69362603-frente.jpg', nombre: {es: 'Charmander δ eléctrico, reverse (2006) · PSA 10', en: 'Electric Charmander δ, reverse (2006) · PSA 10'}, precio: {es: '≈33.200€', en: '$37,200'}, usd: 37200},
 			{n: 6, carta: 'cartas/ecard1-98-rev-psa10-44413040-frente.jpg', nombre: {es: 'Expedition reverse (2002) · PSA 10', en: 'Expedition reverse (2002) · PSA 10'}, precio: {es: '≈13.900€', en: '$15,600'}, usd: 15600},
 			{n: 7, carta: 'cartas/norarity-psa10-28737365-frente.jpg', nombre: {es: 'Japonesa sin símbolo de rareza (1996) · PSA 10', en: 'Japanese No Rarity (1996) · PSA 10'}, precio: {es: '≈13.400€', en: '$15,019'}, usd: 15019},
 		],
@@ -260,15 +260,15 @@ export const LINEAS: Record<string, LineaDef> = {
 		ventana: [0.12, 0.4],
 	},
 	lineaMcd: {
-		titulo: {es: "McDonald's Japón 2002 · Nº 4", en: "McDonald's Japan 2002 · #4"},
+		titulo: {es: "McDonald's Japón 2002 · Nº 4 · julio de 2026", en: "McDonald's Japan 2002 · #4 · July 2026"},
 		pts: [
-			{x: 260, y: 900, fecha: {es: 'dic. 2025 · PSA 10', en: 'Dec 2025 · PSA 10'}, precio: {es: '≈1.360€', en: '$1,525'}, abajo: false, dx: 40},
-			{x: 800, y: 780, fecha: {es: 'jul. 2026 · PSA 10', en: 'Jul 2026 · PSA 10'}, precio: {es: '≈6.250€', en: '$7,000'}, abajo: true, dx: 60},
-			{x: 1180, y: 240, fecha: {es: 'jul. 2026 · Black Label', en: 'Jul 2026 · Black Label'}, precio: {es: '52.800$', en: '$52,800'}, nota: {es: '≈47.100€ · 61 pujas', en: 'Fanatics · 61 bids'}, grande: true, abajo: true, dx: -330},
+			{x: 380, y: 720, dx: -80, fecha: {es: 'PSA 10 · eBay · 65 pujas', en: 'PSA 10 · eBay · 65 bids'}, precio: {es: '≈6.250€', en: '$7,000'}, nota: {es: 'la PSA 10 más cara', en: 'highest PSA 10 ever'}},
+			{x: 1060, y: 330, fecha: {es: 'Black Label · Fanatics · 61 pujas', en: 'Black Label · Fanatics · 61 bids'}, precio: {es: '52.800$', en: '$52,800'}, nota: {es: '≈47.100€', en: ''}, grande: true, dx: -60},
 		],
-		carta: MCD_BL, cartaPos: {left: 1480, top: 90, alto: 600, giro: 4},
-		tituloPos: {left: 100, top: 40},
-		ventana: [0.08, 0.8],
+		carta: MCD_BL, cartaPos: {left: 1460, top: 90, alto: 620, giro: 4},
+		lema: {es: '×7,5 por la etiqueta', en: '7.5× for the label'}, lemaPos: {left: 860, top: 780}, lemaColor: 'verde',
+		tituloPos: {left: 0, right: 0, bottom: 40, textAlign: 'center'},
+		ventana: [0.1, 0.55],
 	},
 	lineaLC1: {
 		titulo: {es: 'Legendary Collection reverse · PSA 10 · 2026', en: 'Legendary Collection reverse · PSA 10 · 2026'},
@@ -693,8 +693,8 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 		const ventas = [
 			{n: 3, dia: 11, src: MCD_BL, cx: 309, arriba: true},
 			{n: 2, dia: 82, src: 'cartas/lc70-reverse-psa10-26261188.jpg', cx: 1015, arriba: false},
-			{n: 4, dia: 106, src: 'cartas/ex14-48-reverse.jpg', cx: 1170, arriba: true},
-			{n: 5, dia: 114, src: 'cartas/ex14-49-reverse.jpg', cx: 1300, arriba: false},
+			{n: 4, dia: 106, src: 'cartas/ex14-48-rev-psa10-68768061-frente.jpg', cx: 1170, arriba: true},
+			{n: 5, dia: 114, src: 'cartas/ex14-49-rev-psa10-69362603-frente.jpg', cx: 1300, arriba: false},
 			{n: 6, dia: 117, src: 'cartas/ecard1-98-rev-psa10-44413040-frente.jpg', cx: 1400, arriba: true},
 			{n: 1, dia: 141, src: 'cartas/alt-snap-psa6-cert178180805.png', cx: 1580, arriba: false},
 			{n: 7, dia: 145, src: 'cartas/norarity-psa10-28737365-frente.jpg', cx: 1680, arriba: true},
@@ -736,8 +736,8 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 		// 6.4: mira dónde está el brillo (4 reverse del top) y la esquina sin símbolo de la nº 7
 		const cartas = [
 			{src: 'cartas/ecard1-98-rev-psa10-44413040-frente.jpg', n: 6},
-			{src: 'cartas/ex14-49-reverse.jpg', n: 5},
-			{src: 'cartas/ex14-48-reverse.jpg', n: 4},
+			{src: 'cartas/ex14-49-rev-psa10-69362603-frente.jpg', n: 5},
+			{src: 'cartas/ex14-48-rev-psa10-68768061-frente.jpg', n: 4},
 			{src: 'cartas/lc70-reverse-psa10-26261188.jpg', n: 2},
 		];
 		const esq = interpolate(f, [t(0.6), t(0.66)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});

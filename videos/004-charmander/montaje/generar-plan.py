@@ -33,16 +33,16 @@ esc("3.1","ambiental",[rev(6),{"tipo":"zoomcarta","src":"cartas/ecard1-98-rev-ps
 esc("3.2","ambiental",[{"tipo":"linea","grafico":"lineaExp"}],
     [sfx("martillo",0.4,0.7,True)],
     {"tipo":"dato","at":0.8,"relativo":True,"es":["PSA 10: 28 de 396"],"en":["PSA 10: 28 of 396"]})
-esc("4.1","ambiental",[rev(5),{"tipo":"zoomcarta","src":"cartas/ex14-49-reverse.jpg","foco":[88,6],"zoom":2.2,"zoom_at":[0.2,0.4],"alto_carta":760,
+esc("4.1","ambiental",[rev(5),{"tipo":"zoomcarta","src":"cartas/ex14-49-rev-psa10-69362603-frente.jpg","foco":[82,30],"zoom":3.0,"zoom_at":[0.2,0.4],
     "etiqueta":et("Nº 5 · Crystal Guardians (2006) · especies Delta","No. 5 · Crystal Guardians (2006) · Delta Species"),
     "notas":[nota(0.15,"Tipo eléctrico","Electric type",grande=True,color="rojo"),nota(0.45,"Especies Delta (δ)","Delta Species (δ)",grande=True),nota(0.75,"Ilustración: Mitsuhiro Arita","Art: Mitsuhiro Arita")]}],
     [sfx("whoosh",0.5,0.5),sfx("chispazo",0.35,0.6,True)])
-esc("4.2","ambiental",[{"tipo":"zoomcarta","src":"cartas/ex14-49-reverse.jpg","brillo":True,"alto_carta":760,
+esc("4.2","ambiental",[{"tipo":"zoomcarta","src":"cartas/ex14-49-rev-psa10-69362603-frente.jpg","brillo":True,
     "notas":[nota(0.05,"Común · reverse","Common · reverse holo"),nota(0.25,"PSA 10 · Fanatics · 23-10-2026","PSA 10 · Fanatics · Oct 23, 2026"),nota(0.38,"≈33.200€","$37,200",grande=True,color="rojo"),nota(0.55,"46 pujas","46 bids")]}],
     [sfx("martillo",0.38,0.7,True),sfx("tintineo",0.4,0.5,True)])
 esc("4.3","ambiental",[{"tipo":"ranking","modo":"hasta5","peso":0.45},{"tipo":"ilu","src":"ilustraciones/4.1.jpg","mov":"out","peso":0.55}],None,
     {"tipo":"dato","at":0.5,"relativo":True,"es":["Me gusta · Suscríbete"],"en":["Like · Subscribe"]})
-esc("5.1","ambiental",[rev(4),{"tipo":"zoomcarta","src":"cartas/ex14-48-reverse.jpg","brillo":True,"alto_carta":760,
+esc("5.1","ambiental",[rev(4),{"tipo":"zoomcarta","src":"cartas/ex14-48-rev-psa10-68768061-frente.jpg","brillo":True,
     "etiqueta":et("Nº 4 · Crystal Guardians (2006) · reverse holo","No. 4 · Crystal Guardians (2006) · reverse holo"),
     "notas":[nota(0.12,"Ilustración: Atsuko Nishida","Art: Atsuko Nishida"),nota(0.4,"Común · reverse","Common · reverse holo"),nota(0.6,"PSA 10 · Alt · 15-10-2026","PSA 10 · Alt · Oct 15, 2026"),nota(0.75,"≈37.200€","$41,700",grande=True,color="rojo")]}],
     [sfx("whoosh",0.5,0.5),sfx("martillo",0.75,0.7,True)])
