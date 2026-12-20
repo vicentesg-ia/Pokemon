@@ -27,3 +27,9 @@
 
 - **Charmander realista de referencia (Vicente, 18-12):** job `89cd0a00-b674-4bb4-8ee2-fec82cef461c` (miniatura M1). Usarlo como `image_references` en todos los fotogramas de clips (fase 5). No usar el estilo de la primera M2 (`b2a658ef…`).
 - **19-12:** población PSA de todo el top (vía Muse, pop report oficial) en la ficha y en el guion (2.2, 3.2, 4.2, 5.1, 6.2, 7.1, 8.3). revisor-guion: 8 puntos, aplicados. Duración ES ~10:15 · EN ~10:20.
+
+## v2 del 20-12-2026: ranking rehecho (solo cartas TCG)
+- Guion v2 aprobado por Vicente (20-12). Revisor de guion pasado y corregido.
+- Voz: 15 escenas × 2 idiomas regrabadas (1.1, 1.2, 2.1-5.2, 6.3, 6.4, 7.1, 7.2, 8.2): **5.223 créditos de ElevenLabs** (quedan ~1.100 hasta el 22-12). Duración: ES 10,40 min · EN 10,44 min (con márgenes).
+- Higgsfield: ilustración nueva 7.1 (bolsa de comida para llevar), 2 intentos (el 1º tenía personas al fondo): ~3 créditos.
+- ⏳ Pendiente antes del render: foto real de la McDonald's BGS 10 Black Label (`cartas/mcd2002-4-bgs10bl.jpg` es ahora un hueco gris) y capturas de 130point de las ventas nº 3-7.

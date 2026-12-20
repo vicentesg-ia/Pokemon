@@ -48,7 +48,7 @@ export type FilaRanking = {n: number; carta: string; nombre: Record<Lang, string
 export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record<Lang, string>; filas: FilaRanking[]; siguiente?: Record<Lang, string>}> = {
 	'004': {
 		titulo: {es: 'Las 7 cartas de Charmander mejor pagadas', en: "Charmander's 7 highest-selling cards"},
-		sub: {es: 'Su venta más alta', en: 'Highest sale'},
+		sub: {es: 'Su venta más alta · solo TCG', en: 'Highest sale · TCG only'},
 		siguiente: {es: 'Siguiente: Nº 005 Charmeleon', en: 'Up next: No. 005 Charmeleon'},
 		filas: [
 			{n: 1, carta: 'cartas/alt-snap-psa6-cert178180805.png', nombre: {es: 'Snap Charmander (1999) · PSA 6', en: 'Snap Charmander (1999) · PSA 6'}, precio: {es: '1.545.000$ ≈ 1.380.000€', en: '$1,545,000'}, usd: 1545000},

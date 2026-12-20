@@ -14,8 +14,7 @@ def esc(id,musica,shots,sf=None,rotulo=None):
     E.append(e)
 
 esc("1.1","epica",[{"tipo":"ranking","modo":"intro"}],
-    [sfx("crayon",0.3,0.5),sfx("crayon",1.2,0.4),sfx("shimmer",0.18,0.4,True),sfx("chispazo",0.8,0.7,True)],
-    {"tipo":"dato","at":0.04,"relativo":True,"es":["Solo cartas del juego oficial (TCG)"],"en":["Official card game (TCG) only"]})
+    [sfx("crayon",0.3,0.5),sfx("crayon",1.2,0.4),sfx("shimmer",0.18,0.4,True),sfx("chispazo",0.8,0.7,True)])
 esc("1.2","ambiental",[{"tipo":"ilu","src":"ilustraciones/1.2-reuso-003-7.2.jpg","mov":"in","particulas":True}],
     [sfx("chispazo",0.4,0.7),sfx("lluvia",0.0,0.35)],
     {"tipo":"dato","at":1.0,"es":["Ventas consultadas el 20-12-2026"],"en":["Sales checked Dec. 20, 2026"]})

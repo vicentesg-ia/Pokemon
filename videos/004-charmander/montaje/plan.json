@@ -38,18 +38,7 @@
      "vol": 0.7,
      "relativo": true
     }
-   ],
-   "rotulo": {
-    "tipo": "dato",
-    "at": 0.04,
-    "relativo": true,
-    "es": [
-     "Solo cartas del juego oficial (TCG)"
-    ],
-    "en": [
-     "Official card game (TCG) only"
-    ]
-   }
+   ]
   },
   {
    "id": "1.2",
@@ -253,8 +242,7 @@
       {
        "t": 0.25,
        "es": "Tira de puntos para el e-Reader",
-       "en": "Dot strip for the e-Reader",
-       "grande": true
+       "en": "Dot strip for the e-Reader"
       },
       {
        "t": 0.55,
