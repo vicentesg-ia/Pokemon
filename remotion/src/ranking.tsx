@@ -263,7 +263,7 @@ export const LINEAS: Record<string, LineaDef> = {
 		titulo: {es: "McDonald's Japón 2002 · Nº 4", en: "McDonald's Japan 2002 · #4"},
 		pts: [
 			{x: 260, y: 900, fecha: {es: 'dic. 2025 · PSA 10', en: 'Dec 2025 · PSA 10'}, precio: {es: '≈1.360€', en: '$1,525'}, abajo: false, dx: 40},
-			{x: 800, y: 780, fecha: {es: 'jul. 2026 · PSA 10', en: 'Jul 2026 · PSA 10'}, precio: {es: '≈6.250€', en: '$7,000'}},
+			{x: 800, y: 780, fecha: {es: 'jul. 2026 · PSA 10', en: 'Jul 2026 · PSA 10'}, precio: {es: '≈6.250€', en: '$7,000'}, abajo: true, dx: 60},
 			{x: 1180, y: 240, fecha: {es: 'jul. 2026 · Black Label', en: 'Jul 2026 · Black Label'}, precio: {es: '52.800$', en: '$52,800'}, nota: {es: '≈47.100€ · 61 pujas', en: 'Fanatics · 61 bids'}, grande: true, abajo: true, dx: -330},
 		],
 		carta: MCD_BL, cartaPos: {left: 1480, top: 90, alto: 600, giro: 4},
@@ -688,7 +688,7 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 	if (nombre === 'fechas004') {
 		// 5.2: las ventas del top, de julio a noviembre de 2026
 		const X = (dia: number) => 200 + (dia / 152) * 1520;
-		const Y = 560;
+		const Y = 500;
 		const meses = es ? ['jul.', 'ago.', 'sept.', 'oct.', 'nov.'] : ['Jul', 'Aug', 'Sept', 'Oct', 'Nov'];
 		const ventas = [
 			{n: 3, dia: 11, src: MCD_BL, cx: 309, arriba: true},
@@ -719,7 +719,7 @@ export const Grafico004: React.FC<{nombre: string; lang: Lang; raiz: string}> = 
 				{ventas.map((v, i) => {
 					const ini = t(0.12 + i * 0.05);
 					const o = interpolate(f, [ini, ini + 8], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-					const alto = 300;
+					const alto = 250;
 					return (
 						<div key={i} style={{position: 'absolute', left: v.cx - 95, top: v.arriba ? Y - 70 - alto - 56 : Y + 70, width: 190, display: 'flex', flexDirection: v.arriba ? 'column' : 'column-reverse', alignItems: 'center', gap: 6, opacity: o}}>
 							<div style={{...grande, fontSize: 46, color: C.rojo}}>{es ? `Nº ${v.n}` : `No. ${v.n}`}</div>

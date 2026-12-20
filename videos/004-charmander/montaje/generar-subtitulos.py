@@ -5,6 +5,13 @@ g = open(os.path.join(D, '..', 'guion.md'), encoding='utf-8').read()
 T = {sid: {l: re.search(rf'^\*\*{l.upper()}:\*\* (.*)$', c, re.M).group(1) for l in ('es', 'en')}
      for sid, c in re.findall(r'^### (\d+\.\d+) · .+?\n(.*?)(?=^### |^## |\Z)', g, re.M | re.S)}
 ES = [
+ ('mil novecientos noventa y seis', '1996'), ('dos mil seis', '2006'),
+ ('unos trece mil cuatrocientos euros', 'unos 13.400€'), ('mil ciento treinta y una', '1.131'), ('solo sesenta tienen', 'solo 60 tienen'), ('cuarenta y una pujas', '41 pujas'),
+ ('unos trece mil novecientos', 'unos 13.900€'), ('trescientas noventa y seis', '396'), ('solo veintiocho', 'solo 28'),
+ ('el veintitrés de octubre', 'el 23 de octubre'), ('unos treinta y tres mil doscientos euros', 'unos 33.200€'), ('cuarenta y seis pujas', '46 pujas'),
+ ('el quince de octubre', 'el 15 de octubre'), ('unos treinta y siete mil doscientos euros', 'unos 37.200€'),
+ ('dieciocho cartas', '18 cartas'), ('unos mil trescientos sesenta euros', 'unos 1.360€'), ('unos seis mil doscientos cincuenta', 'unos 6.250€'),
+ ('cincuenta y dos mil ochocientos dólares, unos cuarenta y siete mil cien euros', '52.800$, unos 47.100€'), ('sesenta y una pujas', '61 pujas'),
  ('Pe ese a', 'PSA'), ('pe ese a', 'PSA'),
  ('mil novecientos noventa y nueve', '1999'), ('mil novecientos noventa y siete', '1997'),
  ('dos mil veintiséis', '2026'), ('dos mil veintitrés', '2023'), ('dos mil veinticinco', '2025'), ('dos mil tres', '2003'), ('dos mil dos', '2002'),
@@ -42,6 +49,12 @@ ES = [
  ('un siete', 'un 7'), ('un ocho', 'un 8'), ('un seis', 'un 6'), ('un nueve', 'un 9'),
 ]
 EN = [
+ ('about fifteen thousand dollars', 'about $15,000'), ('one thousand one hundred thirty-one', '1,131'), ('only sixty got', 'only 60 got'),
+ ('fifteen thousand nineteen dollars', '$15,019'), ('forty-one bids', '41 bids'), ('three thousand four hundred fifty dollars', '$3,450'),
+ ('fifteen thousand six hundred', '$15,600'), ('three hundred ninety-six', '396'), ('only twenty-eight', 'only 28'),
+ ('thirty-seven thousand two hundred dollars', '$37,200'), ('forty-six bids', '46 bids'), ('forty-one thousand seven hundred dollars', '$41,700'),
+ ('eighteen-card', '18-card'), ('one thousand five hundred twenty-five dollars', '$1,525'), ('sold for seven thousand', 'sold for $7,000'),
+ ('fifty-two thousand eight hundred dollars', '$52,800'), ('sixty-one bids', '61 bids'),
  ('about six hundred fifty dollars', 'about $650'), ('over one and a half million dollars', 'over $1.5 million'),
  ('ninety-eight out of ninety-seven', '98 out of 97'), ('one sixty-eight out of one sixty-five', '168/165'),
  ('about eighty-five dollars', 'about $85'), ('six hundred sixty-two dollars', '$662'),

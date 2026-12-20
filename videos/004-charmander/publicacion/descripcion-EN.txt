@@ -1,6 +1,6 @@
 Charmander: A 1999 Photo That Sold for $1.5 Million · No. 004
 
-Charmander's 7 highest-selling cards, counted down from seven to one. Number one never came out of a pack: it's a photo a player took in Pokémon Snap (Nintendo 64, 1999) that won a contest in Japan. On November 19, 2026, a PSA 6 copy sold at Alt for $1,545,000. Along the way: a card they gave away for free, one that went up almost tenfold and then crashed, one that came with gum… and two you might have in a drawer.
+Charmander's 7 highest-selling cards from the official card game, counted down from seven to one. Number one never came out of a pack: it's a photo a player took in Pokémon Snap (Nintendo 64, 1999) that won a contest in Japan. On November 19, 2026, a PSA 6 copy sold at Alt for $1,545,000. Along the way: the 1996 Japanese card with no rarity symbol, an Electric-type Charmander, the McDonald's Japan promo with a Beckett Black Label, one that went up almost tenfold and then crashed… and two you might have in a drawer.
 
 ⏱️ Chapters
 0:00 The photo worth over a million
@@ -15,7 +15,7 @@ Charmander's 7 highest-selling cards, counted down from seven to one. Number one
 9:52 The full list
 
 📚 Sources
-- Sales: Alt, Goldin, Fanatics Collect, eBay and other auctions (via 130point.com), checked on December 18, 2026. Reference prices: PriceCharting
+- Sales: Alt, Goldin, Fanatics Collect, eBay and other auctions (via 130point.com), checked on December 20, 2026. Ungraded prices: TCGplayer
 - Populations: PSA (cert 178180805 and population report) and Beckett
 - Snap Charmander and the photo contest: Wargamer · GamesRadar
 - Game and card data: PokeAPI · Bulbapedia · pokemontcg.io
