@@ -52,19 +52,19 @@ Vicente lo dejó por escrito (`canal/notas-vicente/2026-12-15-formato-*.jpg`). *
 | 1 | Gancho (0:00-0:30) | La tabla difuminada y la cifra del nº 1 tapada ("una de estas se vendió por…") |
 | 2 | Del 7 al 4 | Ritmo rápido: cada carta con lo que la hace especial y su precio |
 | 3 | Suscripción | Una frase corta (ver más abajo) |
-| 4 | Las que puedes tener en casa | 2-3 cartas asequibles que se están calentando, cómo reconocerlas y lo que valen |
-| 5 | Del 3 al 1 | Más tiempo: historia, rareza, población PSA y gráfico de precio |
+| 4 | Del 3 al 1 | Más tiempo: historia, rareza, población PSA y gráfico de precio |
+| 5 | ¿Qué podría deparar el futuro? (desde #005) | 2-3 cartas asequibles que podrías tener en casa y podrían revalorizarse: por qué, cómo reconocerlas y lo que valen |
 | 6 | Cierre | La tabla completa desvelada y la pregunta sobre el siguiente Pokémon |
 
-Las asequibles van en medio a propósito: si van al final, mucha gente se va después del nº 1. Si un Pokémon tiene pocas cartas caras, el top es de 5 y el vídeo, más corto.
+Hasta #004 las asequibles iban en medio para que no se fuera la gente después del nº 1; desde #005 van detrás, prometidas en el gancho (ver la nota de abajo). Si un Pokémon tiene pocas cartas caras, el top es de 5 y el vídeo, más corto.
 
-⚠️ **Por decidir antes del guion de #005** (opinión de Vicente tras ver #004, 20-12-2026):
-- En #004, el bloque «las que puedes tener en casa» entre el nº 4 y el nº 3 quedó como un **pegote**: no había buena transición entre la lista, ese bloque y la vuelta a la lista.
-- **Propuesta de Vicente:** contar la lista entera (del 7 al 1) y después abrir un bloque propio: «Y una vez vista la lista, ¿qué podría deparar el futuro? Cartas que quizá tengas en casa y que, sin llegar a estos niveles, podrían revalorizarse».
-  - Esa segunda parte se **promete en el gancho**: «vamos a ver las 7 más caras y, además, algunas que podrías tener en casa».
-  - Así el bloque deja de ser una interrupción y es la segunda promesa del vídeo.
-- **Riesgo a vigilar:** que la gente se vaya después del nº 1. Para frenarlo, la promesa del gancho y un aviso justo después del nº 1 («y ahora, las que podrías tener tú»).
-- **Antes de escribir el guion de #005:** proponer a Vicente la estructura (esta u otra mejor) y que la apruebe. Cuando haya datos de retención de #004, mirar en qué minuto se va la gente.
+✅ **Cambio aprobado por Vicente el 20-12-2026 (desde #005): las cartas de casa van después del nº 1.**
+- En #004, el bloque «las que puedes tener en casa» entre el nº 4 y el nº 3 quedó como un **pegote**, sin buena transición.
+- **Nuevo orden:** se cuenta el top entero (del 7 al 1) y después viene un bloque propio: «Y una vez vista la lista, ¿qué podría deparar el futuro?». Son cartas que quizá tengas en casa y que, sin llegar a estos niveles, podrían revalorizarse, y se explica por qué (los motivos que sean).
+- **Promesa en el gancho**, siempre: «vamos a ver las 7 más caras y, además, algunas que podrías tener tú y que podrían revalorizarse en el futuro».
+- **Contra el abandono después del nº 1:** una frase de enlace justo después («y ahora, las que podrías tener tú»).
+- Cuando haya datos de retención, mirar en qué minuto se va la gente.
+- Sigue siendo **nunca** un consejo de inversión.
 
 ### Estructura anterior (#003, sustituida por el ranking)
 
