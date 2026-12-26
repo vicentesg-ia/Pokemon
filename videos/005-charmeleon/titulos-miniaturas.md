@@ -1,0 +1,16 @@
+# Títulos y miniaturas · #005 Charmeleon
+
+> Estado: ⏳ pendiente de que Vicente elija la principal (adelantadas antes del guion a petición suya, 26-12-2026).
+> **ES:** Charmeleon: nadie lo quería y ahora va en subida libre · Nº 005
+> **EN (propuesta):** Charmeleon: Nobody Wanted Him. Now He's Skyrocketing · No. 005
+> ⚠️ 535 $ (eBay, 14-07-2025) y 43.920 $ (Goldin, 28-09-2026) dependen de la confirmación de Muse. 500€ y 41.000€ = conversión a 1,07.
+
+| # | Tipo | Texto ES / EN | Archivos | Base (job de Higgsfield) |
+|---|---|---|---|---|
+| ⭐ M1 | Mixta: crayón olvidado en un cajón frente a realista desafiante | 500€ → 41.000€ / $535 → $43,920 | `cajon_*.jpg` | crayón `1766115f-3569-4db1-8147-fab16fcb6345` + realista `929a1399-93bd-4aec-b5e8-ae3e74b2625a` |
+| M2 | Realista: rugiendo, con la línea verde que se sale del marco (decorativa, no son datos) | 41.000€ / $43,920 | `subida_*.jpg` | `877ea156-a007-4abd-ba72-6dd5ead1718f` |
+| M3 | Realista + foto real de la carta (pokemontcg.io `dp7-102`). Desvela la nº 1 | 41.000€ / $43,920 | `carta_*.jpg` | `ef03aabb-f4e4-4dd7-8d8a-83a0cb899bcb` |
+
+- Script: `herramientas/miniaturas-005.js`. Precio fuera de la esquina inferior derecha (ahí va la duración en YouTube).
+- Comprobadas a 320×180.
+- **Charmeleon realista de referencia propuesto para los clips:** `929a1399-93bd-4aec-b5e8-ae3e74b2625a` (llama azulada, como en la Pokédex).

@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-26 | Ficha lista con ranking PROVISIONAL. Falta: respuesta de Muse (`prompt-muse.md`), Fecha: Vicente mantiene dom 27 (EN) y lun 28 (ES). Promesa elegida: "nadie lo quería y ahora va en subida libre" |
 | 2. Guion | | | |
-| 3. Títulos y miniaturas | | | |
+| 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2026-12-26 | Título elegido; 3 miniaturas ES+EN hechas (4 imágenes) |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
 | 6. Audio | | | |
