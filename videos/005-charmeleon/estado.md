@@ -10,8 +10,8 @@
 | 4. Ilustraciones | ✅ Aprobadas | 2026-12-26 | 2 nuevas (9.1 y 10.2) + 1 reutilizada (1.2) |
 | 5. Clips realistas | ✅ Aprobados | 2026-12-26 | C1 (5.2) y C2 (8.1), 15 s cada uno |
 | 6. Audio | ✅ Aprobado | 2026-12-26 | 29 escenas por idioma (ES 9:27, EN 9:44), música nueva (ambiental-3 y épica-3) y 8 efectos nuevos |
-| 7. Montaje | 🔄 En curso | 2026-12-26 | |
-| 8. Revisión | | | |
+| 7. Montaje | 👀 Enviado a Vicente, pendiente de su aprobación | 2026-12-26 | EN 9:57, ES 9:40; 162 y 167 subtítulos anclados a la voz; 0 créditos |
+| 8. Revisión | ✅ Agente `revisor` pasado y correcciones aplicadas en el segundo render | 2026-12-26 | Sin fallos graves en los MP4; el grave eran los .srt desincronizados |
 | 9. Publicado | | | |
 
 ## Créditos gastados
