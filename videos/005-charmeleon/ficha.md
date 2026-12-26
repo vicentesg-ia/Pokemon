@@ -21,10 +21,10 @@ Los tres acaban con la promesa fija: las 7 más caras y, después, algunas que p
 | P2 | **Charmeleon: la carta 102 de un set de 100 · Nº 005** / **Charmeleon: Card 102 in a Set of 100 · No. 005** | Primer plano de "102/100" en la foto real, con la garra de Charmeleon señalando. "¿UN ERROR?" / "A MISTAKE?" | El misterio de las secretas; aparece desde el gancho y se resuelve en el nº 1 |
 | P3 | **Charmeleon: nadie lo quería y mira ahora sus 7 cartas · Nº 005** / **Charmeleon: Nobody Wanted Him. Now Look at His 7 Cards · No. 005** | Charmeleon realista de espaldas, con la sombra de Charizard detrás y la tabla difuminada. "¿41.000€?" / "$43,920?" | El ranking completo y la historia del ignorado |
 
-**Vicente (26-12) prefiere P3, con otro texto** ("nadie lo quería y ahora va a su aire"). Falta que elija la versión:
-- **P3-A ⭐** Charmeleon: nadie lo quería y ahora va por libre · Nº 005 / Charmeleon: Nobody Wanted Him. Now He Plays by His Own Rules · No. 005 — miniatura "41.000€" / "$43,920". "Va por libre" enlaza con el Charmeleon del anime que no obedecía a Ash.
-- **P3-B** Charmeleon: nadie lo quería y ahora vale 41.000€ · Nº 005 / Charmeleon: Nobody Wanted Him. Now He's Worth $43,920 · No. 005 — miniatura "SU VENGANZA" / "HIS REVENGE".
-- **P3-C** Charmeleon: nadie lo quería y este es su gran año · Nº 005 / Charmeleon: Nobody Wanted Him. Then Came 2026 · No. 005 — miniatura "¿41.000€?" / "$43,920?".
+**✅ Promesa elegida por Vicente (26-12), sobre la P3:**
+- **ES:** Charmeleon: nadie lo quería y ahora va en subida libre · Nº 005 — miniatura "41.000€"
+- **EN (propuesta):** Charmeleon: Nobody Wanted Him. Now He's Skyrocketing · No. 005 — miniatura "$43,920"
+- "Subida libre" (bolsa): un precio en máximos históricos, sin techo anterior por encima. El guion lo explica en una frase y dice qué cartas cumplen hoy (candidata: Legendary Collection #37 reverse, si Muse confirma los 19.950 $ pagados) y cuáles ya han corregido.
 
 Matiz obligatorio: el año es de subida, pero no todo sigue subiendo (Team Rocket Returns 16.800 $ → 9.076 $; Stormfront, estimada hoy muy por debajo del récord). No decir "sigue subiendo" en general.
 

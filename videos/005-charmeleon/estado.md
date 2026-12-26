@@ -4,7 +4,7 @@
 
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
-| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-26 | Ficha lista con ranking PROVISIONAL. Falta: respuesta de Muse (`prompt-muse.md`), elegir promesa y decidir la fecha |
+| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-26 | Ficha lista con ranking PROVISIONAL. Falta: respuesta de Muse (`prompt-muse.md`), decidir la fecha. Promesa elegida: "nadie lo quería y ahora va en subida libre" |
 | 2. Guion | | | |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |
