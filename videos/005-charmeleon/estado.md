@@ -19,7 +19,7 @@
 |---|---|---|
 | 1. Ficha | 0 | 0 |
 | 3. Miniaturas | 8 | 0 |
-| 4-5. Ilustraciones y clips | 87 | 0 |
+| 4-5. Ilustraciones y clips | 128,5 (41,5 de rehacer C1) | 0 |
 
 ## Notas
 - PriceCharting: `curl` da 403, pero las fichas de carta se leen con el agente `web-fetch` (la búsqueda sigue bloqueada). Los resúmenes no distinguen precio pagado y tachado: confirmar siempre.
