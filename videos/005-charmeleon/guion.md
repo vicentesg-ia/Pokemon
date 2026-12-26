@@ -268,7 +268,7 @@
 ### 9.1 · El fuego oscuro
 - **Visual:** `ILU` nueva: una caja de zapatos vieja, abierta en el suelo de una habitación, con cartas boca abajo y fundas (**ninguna cara de carta visible**, sin personas), luz cálida de tarde. Después, `CARTA`: Dark Charmeleon #32 de Team Rocket, 1ª edición (foto real); zoom al sello "Edition 1" y a la R.
 - **Cámara:** zoom a la caja; corte a la carta; recorrido del sello a la R.
-- **Rótulo:** ES "Dark Charmeleon · Team Rocket (2000) · 1ª edición · sin graduar ≈23€ · PSA 10: 2024 ≈230-280€ → dic. 2026 ≈2.300€ · PSA 10: 306 de 5.057" / EN "Dark Charmeleon · Team Rocket (2000) · 1st Edition · raw ~$25 · PSA 10: 2024 $250-$300 → Dec. 2026 $2,500 · PSA 10: 306 of 5,057"
+- **Rótulo:** ES "Dark Charmeleon · Team Rocket (2000) · 1ª edición · sin graduar ≈23€ · PSA 10: 2024 ≈230-280€ → dic. 2026 ≈2.300€ · Población PSA 10: 306 de 5.057" / EN "Dark Charmeleon · Team Rocket (2000) · 1st Edition · raw ~$25 · PSA 10: 2024 $250-$300 → Dec. 2026 $2,500 · PSA 10 population: 306 of 5,057"
 - **Sonido:** cartón que se abre; `sfx/shimmer.mp3`.
 
 **ES:** Ahora te toca buscar a ti. Hay tres cartas de Charmeleon que mucha gente guarda sin mirarlas. La primera, Dark Charmeleon, del año dos mil. Tiene una R de Team Rocket, y lo importante está debajo del dibujo, a la izquierda: el sello de primera edición. Sin graduar, ronda los veintitrés euros. Con un diez, en dos mil veinticuatro costaba entre unos doscientos treinta y doscientos ochenta. En diciembre de dos mil veintiséis, una se vendió por unos dos mil trescientos.
@@ -278,7 +278,7 @@
 ### 9.2 · El de Blaine
 - **Visual:** `CARTA`: Blaine's Charmeleon #31 de Gym Challenge, 1ª edición (foto real); zoom al nombre y al sello.
 - **Cámara:** giro 3D lento; recorrido del nombre al sello.
-- **Rótulo:** ES "Blaine's Charmeleon · Gym Challenge (2000) · 1ª edición · sin graduar ≈20€ · PSA 10 ≈475-630€ · PSA 10: 184 de 1.104" / EN "Blaine's Charmeleon · Gym Challenge (2000) · 1st Edition · raw ~$21 · PSA 10 $510-$675 · PSA 10: 184 of 1,104"
+- **Rótulo:** ES "Blaine's Charmeleon · Gym Challenge (2000) · 1ª edición · sin graduar ≈20€ · PSA 10 ≈475-630€ · Población PSA 10: 184 de 1.104" / EN "Blaine's Charmeleon · Gym Challenge (2000) · 1st Edition · raw ~$21 · PSA 10 $510-$675 · PSA 10 population: 184 of 1,104"
 - **Sonido:** `sfx/whoosh.mp3`; `sfx/llamas.mp3`.
 
 **ES:** La segunda lleva dueño en el nombre: Blaine, el líder del gimnasio de fuego. También es del dos mil, y también hay que mirar el sello. Sin graduar, unos veinte euros. Con un diez, entre agosto y octubre de dos mil veintiséis, de cuatrocientos setenta y cinco a seiscientos treinta. Y hay menos: ciento ochenta y cuatro, frente a las trescientas seis de la anterior.
@@ -288,7 +288,7 @@
 ### 9.3 · Al borde del acantilado
 - **Visual:** `CARTA`: Charmeleon 169/165 de 151, ilustración rara (foto real), y a su lado la 168/165 de Charmander que salió en #004; un hueco difuminado a la derecha para la tercera.
 - **Cámara:** recorrido de la 168 a la 169; se detiene en el hueco.
-- **Rótulo:** ES "151 (2023) · 169/165 · Ilustración: miki kudo · sin graduar ≈51€ · PSA 10 ≈320-445€ · PSA 10: 7.764 de 34.499" / EN "151 (2023) · 169/165 · Art: miki kudo · raw ~$54 · PSA 10 $340-$475 · PSA 10: 7,764 of 34,499"
+- **Rótulo:** ES "151 (2023) · 169/165 · Ilustración: miki kudo · sin graduar ≈51€ · PSA 10 ≈320-445€ · Población PSA 10: 7.764 de 34.499" / EN "151 (2023) · 169/165 · Art: miki kudo · raw ~$54 · PSA 10 $340-$475 · PSA 10 population: 7,764 of 34,499"
 - **Sonido:** viento suave; `sfx/shimmer.mp3`.
 
 **ES:** Y la tercera es moderna: la ciento sesenta y nueve de ciento sesenta y cinco, de la expansión 151. Charmeleon, pequeñísimo, al borde de un acantilado. Es la parte del medio de una historia: empieza con Charmander mirando al cielo y termina con Charizard volando. Sin graduar, unos cincuenta y un euros. Pero ojo: con un diez ya hay más de siete mil setecientas. Escasa, lo que se dice escasa, no es.
@@ -325,7 +325,7 @@
 - **Rótulo:** ES "Siguiente: Nº 006 Charizard" / EN "Up next: No. 006 Charizard"
 - **Sonido:** aleteo grave a lo lejos; la música se apaga.
 
-**ES:** Porque lo que viene después ya lo sabes. Si el que nadie miraba llegó a cuarenta y siete mil euros… ¿hasta dónde llega el que quería todo el mundo? Suscríbete, porque para el siguiente vamos a necesitar una tabla más grande.
+**ES:** Porque lo que viene después ya lo sabes. Si el que nadie quería llegó a cuarenta y siete mil euros… ¿hasta dónde llega el que quería todo el mundo? Suscríbete, porque para el siguiente vamos a necesitar una tabla más grande.
 
 **EN:** Because you already know who's next. If the one nobody looked at made it to fifty thousand dollars… how high does the one everybody wanted go? Subscribe, because for the next one, we're going to need a bigger chart.
 
@@ -359,8 +359,10 @@
 **Clips realistas (MAGI-2), con el Charmeleon de referencia `929a1399-93bd-4aec-b5e8-ae3e74b2625a`:**
 | Clip | Escena | Qué | Duración |
 |---|---|---|---|
-| C1 ⭐ | 5.2 | Aerodactyl lo derriba; se levanta, llama azulada, empieza a brillar | 10-15 s |
-| C2 ⭐ | 8.1 | Montaña de noche, llamas como estrellas; Charmeleon se acerca y se pone de perfil | 10-15 s |
+| C1 ⭐ | 5.2 | 4-5 s de Charmeleon solo, de espaldas, llama naranja; picado del Aerodactyl; se levanta; la llama pasa a azulada; empieza a brillar | 15 s |
+| C2 ⭐ | 8.1 | Montaña de noche, llamas como estrellas; Charmeleon se acerca y se pone de perfil. Llama naranja, no azul; cola por delante del cuerpo, llama a la izquierda | 10-15 s |
+
+La referencia tiene la llama azulada: los fotogramas de partida de los dos clips se piden con **llama naranja**.
 
 **Cartas (fotos reales, nunca IA):**
 | Nº | Carta | Imagen |
