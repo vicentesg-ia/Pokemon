@@ -169,9 +169,9 @@
 - **Rótulo:** ES "PSA 10: 46 de 1.490" → "feb. 2025 ≈1.300€ → feb. 2026 ≈5.300€ → 24 dic. 2026 19.950$ ≈ 18.600€ (eBay)" / EN "PSA 10: 46 of 1,490" → "Feb. 2025 $1,399 → Feb. 2026 $5,666 → Dec. 24, 2026 $19,950 (eBay)"
 - **Sonido:** música que crece; `sfx/martillo.mp3`.
 
-**ES:** Un diez lo tienen cuarenta y seis, de mil cuatrocientas noventa. En febrero de dos mil veinticinco, una se vendió por unos mil trescientos euros. Un año después, por unos cinco mil trescientos. Y el veinticuatro de diciembre de dos mil veintiséis, por unos dieciocho mil seiscientos: más del triple que en febrero. En bolsa, a esto lo llaman subida libre: un precio en máximos, sin ningún techo anterior por encima. Al menos, entre las ventas que pudimos confirmar. Y ojo, que es una sola venta, y muy reciente.
+**ES:** Un diez lo tienen cuarenta y seis, de mil cuatrocientas noventa. En febrero de dos mil veinticinco, una se vendió por unos mil trescientos euros. Un año después, por unos cinco mil trescientos. Y el veinticuatro de diciembre de dos mil veintiséis, por unos dieciocho mil seiscientos: más del triple en solo diez meses. En bolsa, a esto lo llaman subida libre: un precio en máximos, sin ningún techo anterior por encima. Al menos, entre las ventas que pudimos confirmar. Y ojo, que es una sola venta, y muy reciente.
 
-**EN:** Forty-six have a ten, out of one thousand four hundred ninety. In February 2025, one sold for about fourteen hundred dollars. A year later, about five thousand seven hundred. And on December 24, 2026, nineteen thousand nine hundred fifty: more than triple the February price. Traders have a name for this: blue-sky territory. An all-time high, with no old ceiling above it. At least, among the sales we could confirm. And keep in mind, it's a single, very recent sale.
+**EN:** Forty-six have a ten, out of one thousand four hundred ninety. In February 2025, one sold for about fourteen hundred dollars. A year later, about five thousand seven hundred. And on December 24, 2026, nineteen thousand nine hundred fifty: more than triple in just ten months. Traders have a name for this: blue-sky territory. An all-time high, with no old ceiling above it. At least, among the sales we could confirm. And keep in mind, it's a single, very recent sale.
 
 ### 6.3 · La venta que no contamos
 - **Visual:** `GRAFICO`: sobre la misma línea, un punto gris muy arriba, con un "?" de crayón.
@@ -259,7 +259,7 @@
 
 **ES:** Pero esta ya no va en subida libre. El veintiocho de septiembre, en Goldin, una se vendió por unos cuarenta y un mil. Cuatro días después, en eBay, otra venta, por unos treinta y seis mil cuatrocientos. Y una web que calcula su valor lo ponía en diciembre mucho más abajo: en unos trece mil seiscientos. ¿Por qué se disparó? Buscamos una explicación y no la encontramos. Preferimos decirlo así a inventarnos una.
 
-**EN:** But this one isn't in blue-sky territory anymore. On September 28, at Goldin, one sold for about forty-four thousand. Four days later, on eBay, another sale, at thirty-eight thousand nine hundred. And in December, one price-tracking site put its value far below that: around fourteen thousand five hundred. So why did it take off? We looked for an explanation and didn't find one. We'd rather tell you that than make one up.
+**EN:** But this one isn't in blue-sky territory anymore. On September 28, at Goldin, one sold for about forty-four thousand. Four days later, on eBay, another sale, at thirty-eight thousand nine hundred. And in December, one price-tracking site put its value far below that: around fourteen thousand six hundred. So why did it take off? We looked for an explanation and didn't find one. We'd rather tell you that than make one up.
 
 ---
 

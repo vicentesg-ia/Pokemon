@@ -9,7 +9,7 @@
 | 3. Títulos y miniaturas | ✅ Aprobada (cifra actualizada a 47.000€ / $50,400; 535 $ confirmados por Muse) | 2026-12-26 | Título elegido; Vicente elige 2 miniaturas para la prueba A/B: cajón (con años) y carta difuminada |
 | 4. Ilustraciones | ✅ Aprobadas | 2026-12-26 | 2 nuevas (9.1 y 10.2) + 1 reutilizada (1.2) |
 | 5. Clips realistas | ✅ Aprobados | 2026-12-26 | C1 (5.2) y C2 (8.1), 15 s cada uno |
-| 6. Audio | 🔄 En curso | 2026-12-26 | |
+| 6. Audio | 👀 Pendiente de Vicente | 2026-12-26 | 29 escenas por idioma (ES 9:27, EN 9:44), música nueva (ambiental-3 y épica-3) y 8 efectos nuevos |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
 | 9. Publicado | | | |
@@ -20,6 +20,7 @@
 | 1. Ficha | 0 | 0 |
 | 3. Miniaturas | 8 | 0 |
 | 4-5. Ilustraciones y clips | 128,5 (41,5 de rehacer C1) | 0 |
+| 6. Audio | 0 | ~10.420 |
 
 ## Notas
 - PriceCharting: `curl` da 403, pero las fichas de carta se leen con el agente `web-fetch` (la búsqueda sigue bloqueada). Los resúmenes no distinguen precio pagado y tachado: confirmar siempre.
