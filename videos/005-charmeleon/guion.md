@@ -1,6 +1,6 @@
 # Guion · #005 Charmeleon
 
-> Estado: pendiente de aprobación · Escrito el 2026-12-26 · v2 con las notas de Vicente (sin explicar PSA 10; las cartas de casa, prometidas en el gancho y con su porqué)
+> Estado: ✅ aprobado por Vicente (26-12-2026) · Escrito el 2026-12-26 · v2 con las notas de Vicente (sin explicar PSA 10; las cartas de casa, prometidas en el gancho y con su porqué)
 > Tipo de cambio usado: **1 € ≈ 1,07 $** (BCE, 24-12-2026: 1,0695).
 > Duración estimada: ver `comprobar-guion.py` y el resumen de producción.
 > **Promesa (elegida por Vicente):** "Charmeleon: nadie lo quería y ahora va en subida libre · Nº 005" + miniaturas "2025 · 500€ → 2026 · 47.000€" y carta difuminada con "47.000€".
