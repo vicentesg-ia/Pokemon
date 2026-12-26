@@ -1,0 +1,23 @@
+# Estado · #005 Charmeleon
+
+> Publicación prevista: EN dom 27-12-2026 20:00 · ES lun 28-12-2026 23:00 (`canal/CALENDARIO.md`). ⚠️ Muy justo: la ficha se empezó el 26-12.
+
+| Fase | Estado | Fecha | Notas |
+|---|---|---|---|
+| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-26 | Ficha lista con ranking PROVISIONAL. Falta: respuesta de Muse (`prompt-muse.md`), elegir promesa y decidir la fecha |
+| 2. Guion | | | |
+| 3. Títulos y miniaturas | | | |
+| 4. Ilustraciones | | | |
+| 5. Clips realistas | | | |
+| 6. Audio | | | |
+| 7. Montaje | | | |
+| 8. Revisión | | | |
+| 9. Publicado | | | |
+
+## Créditos gastados
+| Fase | Higgsfield | ElevenLabs |
+|---|---|---|
+| 1. Ficha | 0 | 0 |
+
+## Notas
+- PriceCharting: `curl` da 403, pero las fichas de carta se leen con el agente `web-fetch` (la búsqueda sigue bloqueada). Los resúmenes no distinguen precio pagado y tachado: confirmar siempre.
