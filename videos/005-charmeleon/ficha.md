@@ -1,7 +1,7 @@
 # Ficha · #005 Charmeleon (Charmeleon)
 
-> Estado: **pendiente de aprobación** · Investigado el 2026-12-26
-> ✅ Ranking comprobado con la auditoría de Muse (26-12-2026). **Falta que Vicente apruebe la lista** antes del guion.
+> Estado: ✅ aprobada (top 7 aprobado por Vicente el 26-12-2026) · Investigado el 2026-12-26
+> ✅ Ranking comprobado con la auditoría de Muse y aprobado por Vicente (26-12-2026).
 > Cambio: **1 € ≈ 1,07 $** (BCE, 24-12-2026: 1,0695, vía búsqueda). En #004 se usó 1,12.
 
 ## Ángulo del vídeo
@@ -40,6 +40,12 @@ Recomendación inicial de Claude: P1, con el gancho 1 de P2 para abrir. La cifra
 | Pokédex | "En las montañas rocosas donde viven los Charmeleon, sus colas ardientes brillan como estrellas." · "Si su enemigo es fuerte, se vuelve agresivo", y la llama se torna azulada | PokeAPI (`flavor_text`, idioma 7) |
 
 ## Historias que explican las cartas
+- ⭐ **El hilo del vídeo: la misma escena tres veces** (comprobado mirando las cartas, 26-12). La nº 5 (japonesa, 1996) y la nº 3 (Legendary Collection, 2002) llevan el mismo dibujo de Arita. La nº 1 (Stormfront, 2008) es una versión nueva del propio Arita: misma pose de perfil, mismas rocas a los lados, misma cola con la llama a la izquierda, pero de noche y pintada otra vez. Es una observación visual: no hay cita de Arita que lo explique.
+- **Arita firma cinco de las siete** (nº 7, 5, 3, 2 y 1). Sugimori, la nº 4; Midori Harada, la nº 6 (pokemontcg.io).
+- **La familia de Arita, dos veces secreta:** en EX Dragon, Charmander 98, Charmeleon 99 y Charizard 100 (de 97); en Stormfront, 101, 102 y 103 (de 100). Las seis, de Arita (pokemontcg.io).
+- **La nº 4 y la nº 7 tienen los mismos ataques** (Smokescreen 10 y Fireworks 40), con distinto dibujo (imágenes de las cartas).
+- **Crystal Guardians #30 δ:** tipo Lightning (eléctrico), ataque Thunder Jolt; en el dibujo hay chispas alrededor del cuerpo y la llama sigue en la cola.
+- **Power Keepers #28:** su primer ataque es "Scary Face"; en el dibujo sale con la boca abierta y la lengua fuera.
 - **Anime, el rebelde breve:** el Charmander de Ash evoluciona en EP043, desobedece desde EP044 y ya es Charizard en EP046, tras enfurecerse con un Aerodactyl. Fue Charmeleon solo en ese tramo — [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Ash's_Charmeleon), [Serebii](https://serebii.net/anime/epiguide/indigo/044.shtml). ⚠️ No citar títulos latinos: sin confirmar.
 - **Carta secreta:** número mayor que el total impreso del set: 99/97, 110/109 y 102/100 (pokemontcg.io, "Rare Secret").
 - **Mitsuhiro Arita** firma la del Set Base, la de Legendary Collection (mismo arte), la de EX Dragon, la δ de Crystal Guardians y la de Stormfront (pokemontcg.io). Es decir, el mismo artista a lo largo de casi diez años (1999-2008).
@@ -50,7 +56,7 @@ Recomendación inicial de Claude: P1, con el gancho 1 de P2 para abrir. La cifra
 
 ## Cartas
 
-### Ranking definitivo (pendiente de aprobación)
+### Ranking definitivo (aprobado)
 > **Criterio:** solo TCG, cada carta una vez, su venta real más alta que se pueda defender. € a 1,07, redondeado a centenas (la nº 1, a miles).
 > **Quién lo comprobó:** ✔✔ = Muse y Claude (página del lote abierta el 26-12). ✔ = solo Muse en la página original.
 
