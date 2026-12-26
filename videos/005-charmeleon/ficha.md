@@ -100,6 +100,8 @@ Recomendación inicial de Claude: P1, con el gancho 1 de P2 para abrir. La cifra
 | **Blaine's Charmeleon #31, 1ª ed.** (Gym Challenge, 2000) | 21,25 $ ≈ 20 € | 122-170 $ (primavera 2025) → ~510-675 $ (ago.-oct. 2026) | Nombre del líder de gimnasio y sello "Edition 1"; arte de Ken Sugimori |
 | **151 Illustration Rare #169/165** (2023) | 54,39 $ ≈ 51 € | 340-475 $ (nov.-dic. 2026) | Ilustración a toda carta. Es la mitad de la historia que empezó la #168 en el vídeo de Charmander |
 
+**Población PSA (Muse, web de PSA, 26-12-2026), PSA 10 / total:** Dark Charmeleon 1ª ed., 306 / 5.057 · Blaine's 1ª ed., 184 / 1.104 · 151 IR #169, 7.764 / 34.499.
+
 Imágenes candidatas: `https://images.pokemontcg.io/<set>/<nº>_hires.png` (dp7/102, ex7/110, ex3/99, ex16/28, sv3pt5/169, base5/32, gym2/31). ⚠️ No valen como reverse ni como 1ª edición sin mirarlas: para el top, foto de la funda vendida.
 
 ## Estructura propuesta (~9 min)
@@ -124,6 +126,7 @@ Montaña rocosa de noche · acantilado al amanecer · cajón con cartas olvidada
 
 ## Dudas y datos sin confirmar
 1. La venta de 535 $ (eBay, 14-07-2025) solo consta en PriceCharting: pedir captura a Vicente. Sostiene la miniatura del cajón.
+1b. Los 19.950 $ de la nº 3 coinciden con el precio **pedido** de la nº 5: pedir captura de eBay 900095220105 para descartar un cruce.
 2. El pago de las nº 3 y nº 7 no consta: decir "se vendió por", no "pagaron".
 3. Por qué subió Stormfront: ninguna fuente lo explica. El vídeo no se inventa un motivo.
 4. Precios EUR de Cardmarket: los de pokemontcg.io son incoherentes con los de TCGplayer; en ES se convierte desde dólares, como en #004.

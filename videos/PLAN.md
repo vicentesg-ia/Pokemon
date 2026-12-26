@@ -40,7 +40,7 @@ Panel de seguimiento de los dos canales (**Crónicas del Entrenador** / **Traine
 | 002 | Ivysaur |  | Planta / Veneno |  | ✅ | |
 | 003 | Venusaur |  | Planta / Veneno |  | ✅ | [carpeta](003-venusaur/) |
 | 004 | Charmander |  | Fuego |  | ✅ | |
-| 005 | Charmeleon |  | Fuego |  | 🔎 | |
+| 005 | Charmeleon |  | Fuego |  | ✍️ | |
 | 006 | Charizard |  | Fuego / Volador |  | ⬜ | |
 | 007 | Squirtle |  | Agua |  | ⬜ | |
 | 008 | Wartortle |  | Agua |  | ⬜ | |

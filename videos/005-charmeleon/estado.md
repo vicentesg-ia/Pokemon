@@ -4,8 +4,8 @@
 
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
-| 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-26 | Ranking comprobado con Muse; falta que Vicente apruebe la lista. Fecha: Vicente mantiene dom 27 (EN) y lun 28 (ES). Promesa elegida: "nadie lo quería y ahora va en subida libre" |
-| 2. Guion | | | |
+| 1. Ficha | ✅ Aprobada (top 7) | 2026-12-26 | Ranking comprobado con Muse; falta que Vicente apruebe la lista. Fecha: Vicente mantiene dom 27 (EN) y lun 28 (ES). Promesa elegida: "nadie lo quería y ahora va en subida libre" |
+| 2. Guion | ⏳ Pendiente de aprobación | 2026-12-26 | Revisado por `revisor-guion` y corregido. Antes de la voz: capturas de 535 $ y de eBay 900095220105 |
 | 3. Títulos y miniaturas | ✅ Aprobada (cifra actualizada a 47.000€ / $50,400; falta captura de los 535 $) | 2026-12-26 | Título elegido; Vicente elige 2 miniaturas para la prueba A/B: cajón (con años) y carta difuminada |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
