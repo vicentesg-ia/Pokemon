@@ -49,7 +49,7 @@ Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo q
 3. **Bucle abierto a mitad del vídeo.** Entre el 40 % y el 60 % del vídeo, una frase que recuerde lo que falta ("y lo de la foto, aún no lo he contado entero…"), para mantener el interés hasta el bloque de cartas.
 4. **Cada minuto necesita una razón para seguir:** un **giro**, una **sorpresa**, una **historia** o un **dato útil**. Si un minuto no tiene ninguno, se reescribe o se recorta.
 5. **Giros:** al menos uno por bloque, con un "pero…" o un "sin embargo…" que cambie lo que el espectador creía.
-6. **Claridad:** todo término de coleccionista o de juego (PSA 10, 1ª edición, shadowless, reverse holo, VGC, competitivo…) se explica en una frase corta **la primera vez** que sale. Mucha gente no colecciona cartas.
+6. **Claridad:** todo término de coleccionista o de juego (PSA 10, 1ª edición, shadowless, reverse holo, VGC, competitivo…) se explica en una frase corta **la primera vez** que sale. Mucha gente no colecciona cartas. **Excepción (Vicente, 26-12-2026, desde #005): qué es PSA y qué es un PSA 10 ya no se explica**; el público del canal ya lo sabe.
 7. **Sin resumen final.** Prohibido "en resumen", "para terminar", "en conclusión", "y eso es todo" o similares: le dicen al espectador que puede irse.
 8. **El cierre crea una necesidad nueva.** La pregunta final tiene que tener sentido **en los dos idiomas**: si se adapta al EN, comprueba que sigue encajando con el Pokémon (en #003, "Red or Blue?" no pegaba, porque Venusaur no sale en ninguna de esas portadas).
    - El adelanto del siguiente Pokémon es una **pregunta abierta concreta** que solo se resuelve en su vídeo ("…y su evolución esconde una carta que casi nadie sabe que existe"), no "el próximo es Ivysaur".
