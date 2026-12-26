@@ -67,17 +67,18 @@ DRA, POW, JP, TRR, LC, CG, SF = 'dragon99-psa10-42563277.jpg', 'pk28-funda.jpg',
 esc('1.1'); E[-1]['musica'] = 'epica'; E[-1]['epica_desde'] = 0
 b = A('En julio', 'In July', -0.15)
 c = A('ciento dos', 'one hundred two', -0.1)
-shot('tarjeta', C0, carta(SF, pantalla=True, velo=True, camara=[cam(C0, 77, 89, 8.5), cam(c, 76.8, 89.2, 6.2)], circulos=[cir({'es': c['es'] + .5, 'en': c['en'] + .5}, 76.8, 89.3, 10.5, 2.6)]))
+shot('tarjeta', C0, carta(SF, pantalla=True, velo=True, camara=[cam(C0, 77, 89, 8.5), cam(c, 76.8, 89.2, 6.2)], circulos=[cir(A('Y esta', 'This one', .15), 76.8, 89.3, 10.5, 2.6)]))
 shot('barras', b, {'carta': f'cartas/{SF}', 'tituloA': b, 'tituloB': A('Catorce meses', 'Fourteen months'),
     'a': {'s': A('quinientos', 'five hundred'), 'fecha': T('PSA 10 · jul. 2025', 'PSA 10 · Jul 2025'), 'precio': T('≈500€', '$535')},
     'b': {'s': A('cuarenta y siete', 'fifty thousand', -0.5), 'fecha': T('PSA 10 · sept. 2026', 'PSA 10 · Sept 2026'), 'precio': T('≈47.000€', '$50,400'), 'nota': T('50.400$', '')}})
-fx('impacto', {'es': c['es'] + .3, 'en': c['en'] + .3}, 0.8); fx('crayon', A('quinientos', 'five hundred', -.3), 0.6); fx('impacto', A('cuarenta y siete', 'fifty thousand', .5), 1.0)
+fx('crayon', A('Y esta', 'This one', .15), 0.6); fx('crayon', A('quinientos', 'five hundred', -.3), 0.6); fx('impacto', {k: D[k]['1.1'] - .05 for k in D}, 0.7)
 
 esc('1.2')
 h = A('Hoy vamos', "Today we're", -0.1); q = A('Y si te quedas', 'And if you', -0.1)
 shot('ilu', C0, src='ilustraciones/1.2.jpg', mov='in', particulas=True)
 shot('ranking', h, modo='cae')
 v = A('tres cartas de', 'three Charmeleon cards')
+v = {k: q[k] + .1 for k in q}
 shot('siluetas', q, {'s': [v, {'es': v['es'] + .25, 'en': v['en'] + .25}, {'es': v['es'] + .5, 'en': v['en'] + .5}],
     'papeles': [pap(A('en casa', 'at home', -.3), '3 cartas que quizá ya tengas en casa', '3 cards you might already have at home', 960, 850, centro=True, tam=76)]})
 fx('cajon', S(0.1), 0.5); fx('impacto', {k: h[k] + .25 for k in h}, 0.6)
@@ -152,7 +153,7 @@ fx('whoosh', t3, 0.4); fx('tintineo', A('dale a me', 'hit like'), 0.6)
 # ---------------------------------------------------------------- 5 · Nº 4
 esc('5.1')
 shot('ranking', C0, modo='rev4')
-i = A('ciento diez', 'one hundred ten', -.1); po = A('Ponla', 'Put it', -.1); mm = A('los mismos', 'same attacks', -.1); lo = A('Lo que cambia', 'What changes', -.1); son = A('media sonrisa', 'rebel', -.5)
+i = A('ciento diez', 'one hundred ten', -.1); po = A('Ponla', 'Put it', -.1); mm = A('los mismos', 'same attacks', -1.0); lo = A('Lo que cambia', 'What changes', .55); son = A('media sonrisa', 'rebel', -.5)
 if i['es'] < 2.2: i['es'] = 2.2
 if i['en'] < 2.2: i['en'] = 2.2
 shot('tarjeta', i, carta('ex7-110.png', etiqueta=T('Nº 4 · EX Team Rocket Returns (2004) · 110/109', 'No. 4 · EX Team Rocket Returns (2004) · 110/109'), camara=[cam(C0, 78, 95, 3.6), cam({k: po[k] - 1.6 for k in po}, 50, 50, 1)], circulos=[cir({k: i[k] + .3 for k in i}, 82, 96.8, 15, 3)],
@@ -168,14 +169,14 @@ esc('5.2'); E[-1]['musica'] = 'epica'; E[-1]['epica_desde'] = 24
 vel = {k: round(min(1, 14.95 / (D[k]['5.2'] + .45)), 3) for k in ('es', 'en')}
 shot('clip', C0, src='clips/5.2-C1.mp4', desde=0, vel=vel)
 Q = lambda t: {k: round(t / vel[k], 2) for k in vel}
-for s_, t_, v_ in [('chillido', .5, .55), ('aleteo', 0.1, .7), ('whoosh', 2.3, .7), ('llamas', 3.5, .8), ('chillido', 5.5, .55), ('aleteo', 5.2, .8), ('golpe-roca', 6.9, 1.0), ('retumbe', 7.0, .5), ('rugido-energia', 10.3, .8), ('shimmer', 12.6, .7), ('impacto', 14.2, .7)]: fx(s_, Q(t_), v_)
+for s_, t_, v_ in [('chillido', .5, .3), ('aleteo', 0.1, .5), ('whoosh', 2.3, .5), ('llamas', 3.5, .42), ('chillido', 5.5, .28), ('aleteo', 5.2, .5), ('golpe-roca', 6.9, .55), ('retumbe', 7.0, .5), ('rugido-energia', 10.3, .8), ('shimmer', 12.6, .7), ('impacto', 14.2, .7)]: fx(s_, Q(t_), v_)
 
 esc('5.3')
 n = A('En noviembre', 'In November', -.1); a1, a2, a3 = A('tres mil cuatrocientos', 'three thousand six'), A('quince mil', 'sixteen thousand'), A('ocho mil', 'nine thousand')
 shot('puntos', C0, {'grupos': [grupo(941, 21, S(0.2), A('veintiuna', 'twenty-one'), T('PSA ha revisado 941', 'PSA has graded 941'), T('21 con un 10', '21 got a 10'), TRR)]})
 shot('lineas', n, {'titulo': T('EX Team Rocket Returns #110 · PSA 10', 'EX Team Rocket Returns #110 · PSA 10'), 'carta': f'cartas/{TRR}', 'cartaPos': {'left': 1510, 'top': 60, 'alto': 520, 'giro': 4},
     'pts': [pt(a1, 280, 800, T('nov. 2025', 'Nov 2025'), T('≈3.400€', '$3,618'), abajo=True), pt(a2, 960, 350, T('oct. 2026 · Fanatics · 33 pujas', 'Oct 2026 · Fanatics · 33 bids'), T('≈15.700€', '$16,800'), tam=116, nota=T('16.800$', '')), pt(a3, 1290, 610, T('nov. 2026 · según CardWire', 'Nov 2026 · per CardWire'), T('≈8.500€', '$9,076'), abajo=True, tam=92)],
-    'papeles': [pap(A('Casi la mitad', 'Down almost'), 'Casi la mitad menos', 'Down almost half', 720, 850, color='rojo', tam=84)]})
+    'papeles': [pap(A('Casi la mitad', 'Down almost'), 'Casi la mitad menos', 'Down almost half', 720, 825, color='rojo', tam=84)]})
 fx('crayon', A('veintiuna', 'twenty-one'), 0.4); fx('nota-sube', {k: a2[k] - .9 for k in a2}, 0.7); fx('martillo', a2, 0.8); fx('nota-baja', a3, 0.8)
 
 # ---------------------------------------------------------------- 6 · Nº 3
@@ -196,15 +197,18 @@ esc('6.2')
 f_ = A('En febrero', 'In February', -.1); a1, a2, a3 = A('mil trescientos', 'fourteen hundred'), A('cinco mil', 'five thousand'), A('dieciocho mil', 'nineteen thousand'); sl = A('subida libre', 'blue-sky'); una = A('una sola venta', 'a single')
 shot('puntos', C0, {'grupos': [grupo(1490, 46, S(0.2), A('cuarenta y seis', 'Forty-six'), T('PSA ha revisado 1.490', 'PSA has graded 1,490'), T('46 con un 10', '46 got a 10'), LC)]})
 shot('lineas', f_, {'titulo': T('Legendary Collection #37 reverse · PSA 10', 'Legendary Collection #37 reverse · PSA 10'), 'carta': f'cartas/{LC}', 'cartaPos': {'left': 1510, 'top': 330, 'alto': 520, 'giro': 4}, 'pts': LCP(a1, a2, a3),
-    'papeles': [pap(A('más del triple', 'more than triple'), '×3 en 10 meses', '3× in 10 months', 110, 330, color='verde', tam=70), pap(sl, 'Subida libre', 'Blue-sky territory', 1170, 60, centro=True, color='verde', tam=110, giro=-2),
-                pap(una, 'Ojo: es una sola venta', "Careful: it's a single sale", 110, 500, color='rojo', tam=60)]})
+    'papeles': [pap(A('más del triple', 'more than triple'), 'Más de ×3 en 10 meses', 'Over 3× in 10 months', 110, 330, color='verde', tam=70),]})
+bo, am = A('En bolsa', 'Traders', -.1), A('Al menos', 'At least', -.1)
+shot('tarjeta', bo, carta(LC, brillo=True, camara=[cam(A('un precio', 'An all-time', -.2), 50, 48, 1.7)], notas=[nota(sl, 'Subida libre', 'Blue-sky territory', 'verde', True), nota(A('un precio', 'An all-time'), 'precio en máximos', 'all-time high'), nota(A('sin ningún', 'with no'), 'sin techo por encima', 'no ceiling above')]))
+shot('lineas', am, {'titulo': T('Legendary Collection #37 reverse · PSA 10', 'Legendary Collection #37 reverse · PSA 10'), 'carta': f'cartas/{LC}', 'cartaPos': {'left': 1510, 'top': 330, 'alto': 520, 'giro': 4}, 'pts': LCP(am, am, am, viejo=True),
+    'papeles': [pap(am, 'Ventas confirmadas', 'Confirmed sales', 110, 330, tam=60), pap(una, 'Ojo: es una sola venta', "Careful: it's a single sale", 100, 480, color='rojo', tam=60)]})
 fx('crayon', A('cuarenta y seis', 'Forty-six'), 0.4); fx('nota-sube', {k: a3[k] - .9 for k in a3}, 0.7); fx('martillo', a3, 0.8); fx('shimmer', sl, 0.6)
 
 esc('6.3')
 s1 = A('otra venta', 'another sale'); no = A('así que no', 'so it', .2)
 shot('lineas', C0, {'titulo': T('Legendary Collection #37 reverse · PSA 10', 'Legendary Collection #37 reverse · PSA 10'), 'carta': f'cartas/{LC}', 'cartaPos': {'left': 1510, 'top': 330, 'alto': 520, 'giro': 4}, 'pts': LCP(C0, C0, C0, viejo=True),
     'fantasma': {'x': 1050, 'y': 150, 's': A('treinta y ocho', 'forty-one'), 'fecha': T('¿sept. 2026?', 'Sept 2026?'), 'precio': T('≈38.300€', '$41,000')},
-    'papeles': [pap(no, 'Sin confirmar: no cuenta', "Unconfirmed: doesn't count", 90, 480, color='rojo', tam=70)]})
+    'papeles': [pap(no, 'Sin confirmar: no cuenta', "Unconfirmed: doesn't count", 70, 470, color='rojo', tam=60)]})
 fx('nota-baja', A('treinta y ocho', 'forty-one'), 0.8); fx('crayon', no, 0.5)
 
 # ---------------------------------------------------------------- 7 · Nº 2
@@ -256,7 +260,7 @@ esc('8.4'); E[-1]['musica'] = 'epica'; E[-1]['epica_desde'] = 32
 a1, a2, a3, a4 = A('quinientos', 'five hundred'), A('dos mil quinientos', 'twenty-seven hundred'), A('quince mil', 'sixteen thousand'), A('cincuenta mil', 'fifty thousand'); sie = A('Y el siete', 'And on September', -.2); x90 = A('noventa veces', 'ninety times'); fi = A('Por el Charmeleon', 'For the', -.35)
 shot('lineas', C0, {'titulo': T('Stormfront #102 · PSA 10', 'Stormfront #102 · PSA 10'), 'carta': f'cartas/{SF}', 'cartaPos': {'left': 110, 'top': 70, 'alto': 470, 'giro': -4}, 'ret': {'a': sie, 'b': {k: sie[k] + 2.2 for k in sie}, 'k': 0.56},
     'pts': [pt(a1, 260, 885, T('jul. 2025', 'Jul 2025'), T('≈500€', '$535')), pt(a2, 860, 850, T('may. 2026', 'May 2026'), T('≈2.500€', '$2,664'), dx=-130), pt(a3, 1230, 540, T('jun. 2026', 'Jun 2026'), T('≈15.000€', '$16,000'), tam=100, dx=-200), pt(a4, 1560, -420, T('', ''))],
-    'papeles': [pap({k: a4[k] + .1 for k in a4}, '50.400$', '$50,400', 1130, 60, color='rojo', tam=150, giro=-2), pap(A('unos cuarenta', 'fifty thousand', .8), '≈47.000€', 'PSA 10', 1150, 275, tam=84, giro=1),
+    'papeles': [pap({k: a4[k] + .1 for k in a4}, '50.400$', '$50,400', 1130, 60, color='rojo', tam=150, giro=-2), pap(A('unos cuarenta', 'fifty thousand', .8), '≈47.000€', 'PSA 10', 1150, 246, tam=84, giro=1),
                 pap(A('en Fanatics', 'at Fanatics'), '7 sept. 2026\nFanatics · 30 pujas', 'Sept 7, 2026\nFanatics · 30 bids', 620, 130, tam=48), pap(x90, 'Más de ×90 en 14 meses', 'Over 90× in 14 months', 70, 600, color='verde', tam=62)], 'tituloPos': {'bottom': 'auto', 'top': 50, 'left': 620, 'textAlign': 'left'}})
 shot('ranking', fi, modo='rev1')
 fx('crayon', a1, 0.4); fx('tintineo', a2, 0.5); fx('tintineo', a3, 0.6); fx('redoble', {k: a4[k] - 2.4 for k in a4}, 0.6); fx('martillo', a4, 1.0); fx('impacto', a4, 0.9); fx('impacto', {k: fi[k] + .8 for k in fi}, 0.6); fx('shimmer', {k: fi[k] + .9 for k in fi}, 0.6)
@@ -267,7 +271,7 @@ shot('lineas', C0, {'titulo': T('Stormfront #102 · PSA 10', 'Stormfront #102 ·
     'pts': [pt(C0, 230, 892, T('jul. 2025', 'Jul 2025'), viejo=True), pt(C0, 560, 868, T('may. 2026', 'May 2026'), viejo=True, dx=-110), pt(C0, 720, 725, T('jun.', 'Jun'), viejo=True, dx=-60), pt(C0, 900, 340, T('7 sept. 2026', 'Sept 7, 2026'), T('≈47.000€', '$50,400'), viejo=True),
             pt(b1, 1180, 412, T('28 sept. · Goldin · 67 pujas', 'Sept 28 · Goldin · 67 bids'), T('≈41.000€', '$43,920'), abajo=True, dx=-85, dy=14, tam=84), pt(b2, 1440, 466, T('2 oct. · eBay', 'Oct 2 · eBay'), T('≈36.400€', '$38,900'), tam=92, dx=60),
             pt(b3, 1640, 738, T('valor estimado, no venta', 'estimated value, not a sale'), T('≈13.600€', '~$14,569'), abajo=True, gris=True, dx=-40, dy=-10)],
-    'papeles': [pap(A('mucho más abajo', 'far below'), 'CardWire · 10 dic. 2026', 'CardWire · Dec 10, 2026', 1330, 905, tam=44, color='gris'), pap(A('no va en', "isn't in"), 'Ya no es subida libre', 'No longer blue-sky', 640, 40, color='rojo', tam=62, fin=A('mucho más abajo', 'far below', -.3))]})
+    'papeles': [pap(A('mucho más abajo', 'far below'), 'CardWire · 10 dic. 2026', 'CardWire · Dec 10, 2026', 1290, 905, tam=44, color='gris'), pap(A('no va en', "isn't in"), 'Ya no es subida libre', 'No longer blue-sky', 640, 40, color='rojo', tam=62, fin=A('mucho más abajo', 'far below', -.3))]})
 shot('tarjeta', pq, carta(SF, notas=[nota(pq, '¿Por qué se disparó?', 'Why did it take off?', g=True), nota(A('no la encontramos', "didn't find"), 'No lo sabemos', "We don't know", 'rojo', True)]))
 fx('nota-baja', b1, 0.7); fx('nota-baja', b2, 0.8); fx('crayon', b3, 0.5)
 
@@ -275,25 +279,28 @@ fx('nota-baja', b1, 0.7); fx('nota-baja', b2, 0.8); fx('crayon', b3, 0.5)
 esc('9.1')
 ng = A('Ninguna de', 'None of', -.1)
 shot('ilu', C0, src='ilustraciones/9.1.jpg', mov='in', particulas=True)
-shot('siluetas', ng, {'s': [ng, {k: ng[k] + .3 for k in ng}, {k: ng[k] + .6 for k in ng}], 'papeles': [pap(A('No es una', "This isn't"), 'No es una recomendación de inversión', 'Not a recommendation to invest', 960, 850, centro=True, color='rojo', tam=72)]})
+shot('siluetas', ng, {'s': [ng, {k: ng[k] + .3 for k in ng}, {k: ng[k] + .6 for k in ng}]})
+cu = A('Pero cada una', 'But each one', -.1)
+shot('fila', cu, {'alto': 680, 'gap': 80, 'arriba': 60, 'items': [carta('base5-32.png', s=cu), carta('gym2-31.png', s={k: cu[k] + .5 for k in cu}), carta('sv3pt5-169.png', s={k: cu[k] + 1 for k in cu})],
+    'papeles': [pap(A('interesante', 'interesting'), '¿Qué tiene cada una?', "What's special about each one?", 960, 850, centro=True, tam=72, fin=A('No es una', "This isn't", -.1)), pap(A('No es una', "This isn't"), 'No es una recomendación de inversión', 'Not a recommendation to invest', 960, 850, centro=True, color='rojo', tam=72)]})
 fx('caja-carton', S(0.3), 0.9)
 for i in range(3): fx('whoosh', {k: ng[k] + .3 * i for k in ng}, 0.4)
 
 esc('9.2')
-R_ = A('la erre', 'the Team', -.5); se = A('debajo del', 'just below', -.6); sg = A('Sin graduar', 'Ungraded', -.2); pq = A('Por qué mirarla', 'Why look', -.1); a1, a2, a3 = A('doscientos treinta', 'two hundred fifty'), A('novecientos', 'nine hundred'), A('dos mil trescientos', 'twenty-five hundred')
+R_ = A('la erre', 'the Team', -.5); se = A('debajo del', 'just below', -.6); sg = A('Sin graduar', 'Ungraded', -.2); pq = A('Por qué mirarla', 'Why look', .5); a1, a2, a3 = A('doscientos treinta', 'two hundred fifty'), A('novecientos', 'nine hundred'), A('dos mil trescientos', 'twenty-five hundred')
 shot('tarjeta', C0, carta('base5-32.png', etiqueta=T('1 · Dark Charmeleon · Team Rocket (2000) · 1ª edición', '1 · Dark Charmeleon · Team Rocket (2000) · 1st Edition'), camara=[cam(R_, 86, 55, 3), cam(se, 15, 55, 3), cam(sg, 50, 50, 1)],
     circulos=[cir({k: R_[k] + .7 for k in R_}, 93.2, 55, 9, 6.5, fin=se), cir({k: se[k] + .9 for k in se}, 7.6, 54.8, 12.5, 7.5)],
-    notas=[nota(A('el sello', 'the first'), 'Sello de 1ª edición', '1st Edition stamp', 'rojo', True), nota(A('los veintitrés', 'around twenty-five'), 'sin graduar', 'ungraded'), nota(A('los veintitrés', 'around twenty-five'), '≈23€', '~$25', g=True)]))
+    notas=[nota(A('el sello', 'the first'), 'Sello de 1ª edición', '1st Edition stamp', 'rojo', True), nota(sg, 'sin graduar: ≈23€', 'ungraded: ~$25', g=True)]))
 shot('lineas', pq, {'titulo': T('Dark Charmeleon #32 · 1ª edición · PSA 10', 'Dark Charmeleon #32 · 1st Edition · PSA 10'), 'carta': 'cartas/base5-32.png', 'cartaPos': {'left': 1480, 'top': 70, 'alto': 480, 'giro': 4},
     'pts': [pt(a1, 320, 780, T('2024'), T('≈230-280€', '$250-$300'), abajo=True), pt(a2, 880, 610, T('otoño de 2026', 'fall 2026'), T('≈900-2.050€', '$960-$2,200'), dx=-240), pt(a3, 1230, 380, T('dic. 2026', 'Dec 2026'), T('≈2.300€', '$2,500'), tam=116, dx=-50)]})
 fx('crayon', {k: R_[k] + .7 for k in R_}, 0.5); fx('crayon', {k: se[k] + .9 for k in se}, 0.5); fx('tintineo', a1, 0.4); fx('tintineo', a2, 0.4); fx('nota-sube', {k: a3[k] - .6 for k in a3}, 0.6)
 
 esc('9.3')
-se = A('hay que buscar', 'look for', -.3); sg = A('Sin graduar', 'Ungraded', -.2); qe = A('Qué tiene', 'What makes', -.1); ya = A('Y aun', 'And it still', -.1); a2 = A('cuatrocientos setenta', 'five hundred ten'); a1 = A('no llegaba', "it didn't", .2)
+se = A('hay que buscar', 'look for', -.3); sg = A('Sin graduar', 'Ungraded', -.2); qe = A('Qué tiene', 'What makes', .5); ya = A('Y aun', 'And it still', -.1); a2 = A('cuatrocientos setenta', 'five hundred ten'); a1 = A('no llegaba', "it didn't", .2)
 bl = A('Blaine', 'Blaine', -.6)
 shot('tarjeta', C0, carta('gym2-31.png', etiqueta=T("2 · Blaine's Charmeleon · Gym Challenge (2000) · 1ª edición", "2 · Blaine's Charmeleon · Gym Challenge (2000) · 1st Edition"), camara=[cam(bl, 42, 8, 2.1), cam(se, 15, 55, 3), cam(sg, 50, 50, 1)],
     circulos=[cir({k: bl[k] + .8 for k in bl}, 33, 7.8, 17, 5.5, fin=se), cir({k: se[k] + .9 for k in se}, 7.4, 54.8, 12.5, 7.5)],
-    notas=[nota({k: bl[k] + .8 for k in bl}, 'Blaine, líder de fuego', 'Blaine, Fire-type Leader', g=True), nota(A('el sello', 'the stamp'), 'Sello de 1ª edición', '1st Edition stamp', 'rojo', True), nota(A('unos veinte', 'about twenty-one'), 'sin graduar: ≈20€', 'ungraded: ~$21')]))
+    notas=[nota({k: bl[k] + .8 for k in bl}, 'Blaine, líder de fuego', 'Blaine, Fire-type Leader', g=True), nota(A('el sello', 'the stamp'), 'Sello de 1ª edición', '1st Edition stamp', 'rojo', True), nota(sg, 'sin graduar: ≈20€', 'ungraded: ~$21', g=True)]))
 g1, g2 = A('ciento ochenta', 'one hundred eighty-four'), A('trescientas seis', 'three hundred six')
 shot('puntos', qe, {'grupos': [grupo(184, 184, qe, g1, T("Blaine's Charmeleon"), T('184 dieces', '184 tens'), 'gym2-31.png'), grupo(306, 306, A('la anterior', 'the last'), g2, T('Dark Charmeleon'), T('306 dieces', '306 tens'), 'base5-32.png')]})
 shot('lineas', ya, {'titulo': T("Blaine's Charmeleon #31 · 1ª edición · PSA 10", "Blaine's Charmeleon #31 · 1st Edition · PSA 10"), 'carta': 'cartas/gym2-31.png', 'cartaPos': {'left': 1460, 'top': 70, 'alto': 560, 'giro': 4},

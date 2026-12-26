@@ -307,7 +307,7 @@ export const Barras: React.FC<{q: BarrasDef; lang: Lang; raiz: string}> = ({q, l
 				{q.carta ? (() => {
 					const p = interpolate(f, [s(q.a.s) - 24, s(q.a.s) - 6], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
 					const e = spring({frame: f, fps, config: {damping: 14, mass: 0.7}});
-					return <Img src={staticFile(`${raiz}/${q.carta}`)} style={{position: 'absolute', left: 690 + (380 - 690) * p, top: 60 + (1 - e) * 500, height: 820 - 210 * p, borderRadius: 14, transform: `rotate(${-3 + Math.sin(f / 30)}deg)`, boxShadow: '12px 16px 0 rgba(0,0,0,0.28)'}} />;
+					return <Img src={staticFile(`${raiz}/${q.carta}`)} style={{position: 'absolute', left: 690 + (380 - 690) * p, top: 60 + (1 - e) * 500, height: 820 - 210 * p, borderRadius: 14, filter: 'blur(13px)', transform: `rotate(${-3 + Math.sin(f / 30)}deg)`, boxShadow: '12px 16px 0 rgba(0,0,0,0.28)'}} />;
 				})() : null}
 				{etiqueta(190, q.a.fecha[lang], s(q.tituloA))}
 				{etiqueta(970, q.b.fecha[lang], s(q.tituloB))}

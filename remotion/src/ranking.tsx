@@ -45,7 +45,7 @@ export const FondoTema: React.FC = () => {
 // Foto real de la McDonald's Black Label (cert 0018639134), del lote de Fanatics (Muse, 20-12-2026).
 export const MCD_BL = 'cartas/mcd2002-4-bgs10bl.jpg';
 export type FilaRanking = {n: number; carta: string; nombre: Record<Lang, string>; precio: Record<Lang, string>; usd: number};
-export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record<Lang, string>; filas: FilaRanking[]; siguiente?: Record<Lang, string>; escala?: [number, number]}> = {
+export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record<Lang, string>; filas: FilaRanking[]; siguiente?: Record<Lang, string>; lineal?: boolean}> = {
 	'004': {
 		titulo: {es: 'Las 7 cartas de Charmander mejor pagadas', en: "Charmander's 7 highest-selling cards"},
 		sub: {es: 'Su venta más alta · solo TCG', en: 'Highest sale · TCG only'},
@@ -64,7 +64,7 @@ export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record
 		titulo: {es: 'Las 7 cartas de Charmeleon mejor pagadas', en: "Charmeleon's 7 highest-selling cards"},
 		sub: {es: 'Solo TCG · Ventas al 26-12-2026', en: 'TCG only · Sales as of Dec. 26, 2026'},
 		siguiente: {es: 'Siguiente: Nº 006 Charizard', en: 'Up next: No. 006 Charizard'},
-		escala: [3.45, 4.42],
+		lineal: true,
 		filas: [
 			{n: 1, carta: 'cartas/sf102-psa10-28699798.jpg', nombre: {es: 'Stormfront 102/100 (2008) · PSA 10', en: 'Stormfront 102/100 (2008) · PSA 10'}, precio: {es: '50.400$ ≈ 47.000€', en: '$50,400'}, usd: 50400},
 			{n: 2, carta: 'cartas/cg30-reverse-psa10-65721323.jpg', nombre: {es: 'Charmeleon δ eléctrico, Crystal Guardians reverse (2006) · PSA 10', en: 'Electric Charmeleon δ, Crystal Guardians reverse (2006) · PSA 10'}, precio: {es: '≈22.400€', en: '$24,000'}, usd: 24000},
@@ -78,7 +78,7 @@ export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record
 };
 
 // Ancho de la barra: escala logarítmica (de 200 $ a 400.000 $ = ancho completo). La del nº 1 se sale del marco.
-const anchoBarra = (usd: number, max: number, [a, b]: [number, number] = [2.3, 5.6]) => max * Math.max(0.05, (Math.log10(usd) - a) / (b - a));
+const anchoBarra = (usd: number, max: number, tope?: number) => (tope ? (max * usd) / tope : max * Math.max(0.05, (Math.log10(usd) - 2.3) / (5.6 - 2.3))); // desde #005 (tope): proporcional al precio, como pide la BIBLIA §4
 
 // modo: intro | rev<N> (desvela la fila N) | hasta<N> (filas N..7 desveladas, quieto) | full | next
 export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: string; luces?: {n: number; s: Record<Lang, number>}[]}> = ({video, modo, lang, raiz, luces}) => {
@@ -156,7 +156,7 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 				// las barras crecen de abajo arriba en la intro
 				const ini = intro ? t(0.02 + (7 - n) * 0.05) : 0;
 				const crece = intro ? interpolate(f, [ini, ini + 14], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)}) : 1;
-				const w = anchoBarra(fila.usd, BMAX, R.escala) * crece;
+				const w = anchoBarra(fila.usd, R.lineal ? 1040 : BMAX, R.lineal ? R.filas[0].usd : undefined) * crece;
 				const uno = n === 1;
 				const escondida = uno && nit < 0.5;
 				const luz = luces?.find((l) => l.n === n);

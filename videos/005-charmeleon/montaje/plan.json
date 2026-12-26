@@ -48,8 +48,8 @@
       "circulos": [
        {
         "s": {
-         "es": 4.08,
-         "en": 4.24
+         "es": 2.87,
+         "en": 2.99
         },
         "x": 76.8,
         "y": 89.3,
@@ -112,12 +112,12 @@
    ],
    "sfx": [
     {
-     "src": "sfx/impacto.mp3",
+     "src": "sfx/crayon.mp3",
      "at": {
-      "es": 3.88,
-      "en": 4.04
+      "es": 2.87,
+      "en": 2.99
      },
-     "vol": 0.8
+     "vol": 0.6
     },
     {
      "src": "sfx/crayon.mp3",
@@ -130,10 +130,10 @@
     {
      "src": "sfx/impacto.mp3",
      "at": {
-      "es": 14.42,
-      "en": 15.06
+      "es": 15.179388,
+      "en": 16.302653
      },
-     "vol": 1.0
+     "vol": 0.7
     }
    ],
    "epica_desde": 0
@@ -169,16 +169,16 @@
      "q": {
       "s": [
        {
-        "es": 1.82,
-        "en": 2.14
+        "es": 0.1,
+        "en": 0.1
        },
        {
-        "es": 2.07,
-        "en": 2.39
+        "es": 0.35,
+        "en": 0.35
        },
        {
-        "es": 2.32,
-        "en": 2.64
+        "es": 0.6,
+        "en": 0.6
        }
       ],
       "papeles": [
@@ -218,24 +218,24 @@
     {
      "src": "sfx/whoosh.mp3",
      "at": {
-      "es": 11.18,
-      "en": 12.46
+      "es": 9.46,
+      "en": 10.42
      },
      "vol": 0.4
     },
     {
      "src": "sfx/whoosh.mp3",
      "at": {
-      "es": 11.43,
-      "en": 12.71
+      "es": 9.71,
+      "en": 10.67
      },
      "vol": 0.4
     },
     {
      "src": "sfx/whoosh.mp3",
      "at": {
-      "es": 11.68,
-      "en": 12.96
+      "es": 9.96,
+      "en": 10.92
      },
      "vol": 0.4
     }
@@ -1348,8 +1348,8 @@
         "circulos": [
          {
           "s": {
-           "es": 1.92,
-           "en": 1.68
+           "es": 1.02,
+           "en": 0.78
           },
           "x": 40,
           "y": 57.4,
@@ -1358,8 +1358,8 @@
          },
          {
           "s": {
-           "es": 2.42,
-           "en": 2.18
+           "es": 1.52,
+           "en": 1.28
           },
           "x": 36,
           "y": 77.9,
@@ -1382,8 +1382,8 @@
         "circulos": [
          {
           "s": {
-           "es": 1.92,
-           "en": 1.68
+           "es": 1.02,
+           "en": 0.78
           },
           "x": 40,
           "y": 57.4,
@@ -1392,8 +1392,8 @@
          },
          {
           "s": {
-           "es": 2.42,
-           "en": 2.18
+           "es": 1.52,
+           "en": 1.28
           },
           "x": 36,
           "y": 73.4,
@@ -1406,8 +1406,8 @@
       "uniones": [
        {
         "s": {
-         "es": 2.07,
-         "en": 1.83
+         "es": 1.17,
+         "en": 0.93
         },
         "xa": 60,
         "ya": 57.4,
@@ -1416,8 +1416,8 @@
        },
        {
         "s": {
-         "es": 2.47,
-         "en": 2.23
+         "es": 1.57,
+         "en": 1.33
         },
         "xa": 53,
         "ya": 77.9,
@@ -1428,8 +1428,8 @@
       "papeles": [
        {
         "s": {
-         "es": 2.52,
-         "en": 2.28
+         "es": 1.62,
+         "en": 1.38
         },
         "es": "mismos\nataques",
         "en": "same\nattacks",
@@ -1445,8 +1445,8 @@
     {
      "tipo": "tarjeta",
      "ini": {
-      "es": 9.94,
-      "en": 10.62
+      "es": 10.59,
+      "en": 11.27
      },
      "q": {
       "src": "cartas/trr110-psa10-28889453.jpg",
@@ -1455,8 +1455,8 @@
       "camara": [
        {
         "s": {
-         "es": 0.94,
-         "en": 1.14
+         "es": 0.29,
+         "en": 0.49
         },
         "foco": [
          52,
@@ -1466,8 +1466,8 @@
        },
        {
         "s": {
-         "es": 3.64,
-         "en": 4.24
+         "es": 2.99,
+         "en": 3.59
         },
         "foco": [
          50,
@@ -1479,8 +1479,8 @@
       "notas": [
        {
         "s": {
-         "es": 2.38,
-         "en": 2.66
+         "es": 1.73,
+         "en": 2.01
         },
         "es": "Dibujo: Ken Sugimori",
         "en": "Art: Ken Sugimori",
@@ -1489,8 +1489,8 @@
        },
        {
         "s": {
-         "es": 4.24,
-         "en": 4.84
+         "es": 3.59,
+         "en": 4.19
         },
         "es": "media sonrisa de rebelde",
         "en": "that rebel half-smile"
@@ -1511,24 +1511,24 @@
     {
      "src": "sfx/crayon.mp3",
      "at": {
-      "es": 8.66,
-      "en": 9.5
+      "es": 7.76,
+      "en": 8.6
      },
      "vol": 0.5
     },
     {
      "src": "sfx/crayon.mp3",
      "at": {
-      "es": 9.16,
-      "en": 10.0
+      "es": 8.26,
+      "en": 9.1
      },
      "vol": 0.5
     },
     {
      "src": "sfx/shimmer.mp3",
      "at": {
-      "es": 9.94,
-      "en": 10.62
+      "es": 10.59,
+      "en": 11.27
      },
      "vol": 0.4
     }
@@ -1559,7 +1559,7 @@
       "es": 0.52,
       "en": 0.54
      },
-     "vol": 0.55
+     "vol": 0.3
     },
     {
      "src": "sfx/aleteo.mp3",
@@ -1567,7 +1567,7 @@
       "es": 0.1,
       "en": 0.11
      },
-     "vol": 0.7
+     "vol": 0.5
     },
     {
      "src": "sfx/whoosh.mp3",
@@ -1575,7 +1575,7 @@
       "es": 2.4,
       "en": 2.49
      },
-     "vol": 0.7
+     "vol": 0.5
     },
     {
      "src": "sfx/llamas.mp3",
@@ -1583,7 +1583,7 @@
       "es": 3.65,
       "en": 3.79
      },
-     "vol": 0.8
+     "vol": 0.42
     },
     {
      "src": "sfx/chillido.mp3",
@@ -1591,7 +1591,7 @@
       "es": 5.74,
       "en": 5.95
      },
-     "vol": 0.55
+     "vol": 0.28
     },
     {
      "src": "sfx/aleteo.mp3",
@@ -1599,7 +1599,7 @@
       "es": 5.43,
       "en": 5.63
      },
-     "vol": 0.8
+     "vol": 0.5
     },
     {
      "src": "sfx/golpe-roca.mp3",
@@ -1607,7 +1607,7 @@
       "es": 7.2,
       "en": 7.47
      },
-     "vol": 1.0
+     "vol": 0.55
     },
     {
      "src": "sfx/retumbe.mp3",
@@ -1765,7 +1765,7 @@
         "es": "Casi la mitad menos",
         "en": "Down almost half",
         "x": 720,
-        "y": 850,
+        "y": 825,
         "color": "rojo",
         "tam": 84
        }
@@ -2154,36 +2154,167 @@
          "es": 12.66,
          "en": 13.46
         },
-        "es": "×3 en 10 meses",
-        "en": "3× in 10 months",
+        "es": "Más de ×3 en 10 meses",
+        "en": "Over 3× in 10 months",
         "x": 110,
         "y": 330,
         "color": "verde",
         "tam": 70
-       },
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 19.42,
+      "en": 19.9
+     },
+     "q": {
+      "src": "cartas/lc37-reverse-psa10-65468790.jpg",
+      "ratio": 0.5913,
+      "brillo": true,
+      "camara": [
        {
         "s": {
-         "es": 17.1,
-         "en": 17.78
+         "es": 2.74,
+         "en": 3.34
+        },
+        "foco": [
+         50,
+         48
+        ],
+        "zoom": 1.7
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 1.7,
+         "en": 1.86
         },
         "es": "Subida libre",
         "en": "Blue-sky territory",
-        "x": 1170,
-        "y": 60,
-        "centro": true,
         "color": "verde",
-        "tam": 110,
-        "giro": -2
+        "grande": true
        },
        {
         "s": {
-         "es": 25.34,
-         "en": 26.42
+         "es": 2.94,
+         "en": 3.54
+        },
+        "es": "precio en máximos",
+        "en": "all-time high"
+       },
+       {
+        "s": {
+         "es": 4.18,
+         "en": 4.9
+        },
+        "es": "sin techo por encima",
+        "en": "no ceiling above"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "lineas",
+     "ini": {
+      "es": 25.66,
+      "en": 26.66
+     },
+     "q": {
+      "titulo": {
+       "es": "Legendary Collection #37 reverse · PSA 10",
+       "en": "Legendary Collection #37 reverse · PSA 10"
+      },
+      "carta": "cartas/lc37-reverse-psa10-65468790.jpg",
+      "cartaPos": {
+       "left": 1510,
+       "top": 330,
+       "alto": 520,
+       "giro": 4
+      },
+      "pts": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "x": 270,
+        "y": 893,
+        "fecha": {
+         "es": "feb. 2025",
+         "en": "Feb 2025"
+        },
+        "viejo": true,
+        "precio": {
+         "es": "≈1.300€",
+         "en": "$1,399"
+        }
+       },
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "x": 760,
+        "y": 790,
+        "fecha": {
+         "es": "feb. 2026",
+         "en": "Feb 2026"
+        },
+        "dx": -120,
+        "viejo": true,
+        "precio": {
+         "es": "≈5.300€",
+         "en": "$5,666"
+        }
+       },
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "x": 1170,
+        "y": 470,
+        "fecha": {
+         "es": "24 dic. 2026 · eBay",
+         "en": "Dec 24, 2026 · eBay"
+        },
+        "tam": 116,
+        "nota": {
+         "es": "19.950$",
+         "en": ""
+        },
+        "viejo": true,
+        "precio": {
+         "es": "≈18.600€",
+         "en": "$19,950"
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Ventas confirmadas",
+        "en": "Confirmed sales",
+        "x": 110,
+        "y": 330,
+        "tam": 60
+       },
+       {
+        "s": {
+         "es": 3.7,
+         "en": 3.74
         },
         "es": "Ojo: es una sola venta",
         "en": "Careful: it's a single sale",
-        "x": 110,
-        "y": 500,
+        "x": 100,
+        "y": 480,
         "color": "rojo",
         "tam": 60
        }
@@ -2331,10 +2462,10 @@
         },
         "es": "Sin confirmar: no cuenta",
         "en": "Unconfirmed: doesn't count",
-        "x": 90,
-        "y": 480,
+        "x": 70,
+        "y": 470,
         "color": "rojo",
-        "tam": 70
+        "tam": 60
        }
       ]
      }
@@ -3456,7 +3587,7 @@
         "es": "≈47.000€",
         "en": "PSA 10",
         "x": 1150,
-        "y": 275,
+        "y": 246,
         "tam": 84,
         "giro": 1
        },
@@ -3717,7 +3848,7 @@
         },
         "es": "CardWire · 10 dic. 2026",
         "en": "CardWire · Dec 10, 2026",
-        "x": 1330,
+        "x": 1290,
         "y": 905,
         "tam": 44,
         "color": "gris"
@@ -3835,12 +3966,66 @@
         "es": 0.6,
         "en": 0.6
        }
+      ]
+     }
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 7.74,
+      "en": 8.66
+     },
+     "q": {
+      "alto": 680,
+      "gap": 80,
+      "arriba": 60,
+      "items": [
+       {
+        "src": "cartas/base5-32.png",
+        "ratio": 0.7273,
+        "s": {
+         "es": 0,
+         "en": 0
+        }
+       },
+       {
+        "src": "cartas/gym2-31.png",
+        "ratio": 0.7273,
+        "s": {
+         "es": 0.5,
+         "en": 0.5
+        }
+       },
+       {
+        "src": "cartas/sv3pt5-169.png",
+        "ratio": 0.7158,
+        "s": {
+         "es": 1.0,
+         "en": 1.0
+        }
+       }
       ],
       "papeles": [
        {
         "s": {
-         "es": 7.54,
-         "en": 8.54
+         "es": 2.34,
+         "en": 2.58
+        },
+        "es": "¿Qué tiene cada una?",
+        "en": "What's special about each one?",
+        "x": 960,
+        "y": 850,
+        "centro": true,
+        "tam": 72,
+        "fin": {
+         "es": 4.64,
+         "en": 4.64
+        }
+       },
+       {
+        "s": {
+         "es": 4.74,
+         "en": 4.74
         },
         "es": "No es una recomendación de inversión",
         "en": "Not a recommendation to invest",
@@ -3980,19 +4165,11 @@
        },
        {
         "s": {
-         "es": 11.6,
-         "en": 11.36
+         "es": 10.2,
+         "en": 10.12
         },
-        "es": "sin graduar",
-        "en": "ungraded"
-       },
-       {
-        "s": {
-         "es": 11.6,
-         "en": 11.36
-        },
-        "es": "≈23€",
-        "en": "~$25",
+        "es": "sin graduar: ≈23€",
+        "en": "ungraded: ~$25",
         "grande": true
        }
       ]
@@ -4001,8 +4178,8 @@
     {
      "tipo": "lineas",
      "ini": {
-      "es": 13.02,
-      "en": 13.02
+      "es": 13.62,
+      "en": 13.62
      },
      "q": {
       "titulo": {
@@ -4019,8 +4196,8 @@
       "pts": [
        {
         "s": {
-         "es": 5.78,
-         "en": 4.18
+         "es": 5.18,
+         "en": 3.58
         },
         "x": 320,
         "y": 780,
@@ -4036,8 +4213,8 @@
        },
        {
         "s": {
-         "es": 10.42,
-         "en": 9.34
+         "es": 9.82,
+         "en": 8.74
         },
         "x": 880,
         "y": 610,
@@ -4053,8 +4230,8 @@
        },
        {
         "s": {
-         "es": 14.98,
-         "en": 13.94
+         "es": 14.38,
+         "en": 13.34
         },
         "x": 1230,
         "y": 380,
@@ -4216,11 +4393,12 @@
        },
        {
         "s": {
-         "es": 9.56,
-         "en": 10.16
+         "es": 8.36,
+         "en": 9.0
         },
         "es": "sin graduar: ≈20€",
-        "en": "ungraded: ~$21"
+        "en": "ungraded: ~$21",
+        "grande": true
        }
       ]
      }
@@ -4228,8 +4406,8 @@
     {
      "tipo": "puntos",
      "ini": {
-      "es": 10.94,
-      "en": 11.82
+      "es": 11.54,
+      "en": 12.42
      },
      "q": {
       "grupos": [
@@ -4241,8 +4419,8 @@
          "en": 0
         },
         "s_n": {
-         "es": 4.22,
-         "en": 3.86
+         "es": 3.62,
+         "en": 3.26
         },
         "total_txt": {
          "es": "Blaine's Charmeleon",
@@ -4258,12 +4436,12 @@
         "total": 306,
         "n": 306,
         "s_total": {
-         "es": 3.3,
-         "en": 2.86
+         "es": 2.7,
+         "en": 2.26
         },
         "s_n": {
-         "es": 5.78,
-         "en": 5.62
+         "es": 5.18,
+         "en": 5.02
         },
         "total_txt": {
          "es": "Dark Charmeleon",

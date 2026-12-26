@@ -6,6 +6,7 @@ Uso: python3 herramientas/subtitulos.py 001-bulbasaur
 Los tiempos salen del mismo cálculo que usa Remotion (voz + padding por escena), así que encajan con el render.
 Dentro de cada escena, el texto se parte en frases cortas y el tiempo se reparte según su longitud.
 """
+import difflib
 import json
 import os
 import re
@@ -38,6 +39,27 @@ def trozos(texto: str):
     return unidos
 
 
+def anclar(partes, palabras, dur_voz):
+    """Inicio y fin de cada subtítulo según la palabra que dice la voz (audio/palabras.json, desde #005).
+
+    Las cifras del texto ("$19,950") no coinciden con lo hablado ("nineteen thousand…"): se alinean por bloques.
+    """
+    norm = lambda w: re.sub(r'[^\w]', '', w.lower())
+    vistas = [norm(w) for p in partes for w in p.split()]
+    dichas = [norm(w[0]) for w in palabras]
+    pos = {}
+    for op, a0, a1, b0, b1 in difflib.SequenceMatcher(None, vistas, dichas, autojunk=False).get_opcodes():
+        for a in range(a0, a1):
+            pos[a] = b0 + (a - a0 if op == 'equal' else round((a - a0) * (b1 - b0) / (a1 - a0)))
+    ini, k = [], 0
+    for p in partes:
+        ini.append(palabras[min(pos.get(k, 0), len(palabras) - 1)][1])
+        k += len(p.split())
+    ini[0] = 0.0
+    fin = [x - 0.05 for x in ini[1:]] + [dur_voz]
+    return list(zip(ini, fin))
+
+
 def dos_lineas(t: str) -> str:
     if len(t) <= 42:
         return t
@@ -68,6 +90,8 @@ def main(video: str) -> None:
         if os.path.exists(extra):
             for sid, txt in json.load(open(extra, encoding='utf-8')).items():
                 textos[sid][lang] = txt
+    ruta_pal = os.path.join(vdir, 'audio', 'palabras.json')
+    pal = json.load(open(ruta_pal, encoding='utf-8')) if os.path.exists(ruta_pal) else None
     os.makedirs(os.path.join(vdir, 'publicacion'), exist_ok=True)
     for lang in ('es', 'en'):
         t0, n, lineas = 0.0, 1, []
@@ -77,6 +101,24 @@ def main(video: str) -> None:
             partes = trozos(textos[e['id']][lang])
             peso = sum(len(p) for p in partes)
             t = t0 + 0.05
+            if pal:
+                # una frase con muchas cifras es corta escrita y larga hablada: se parte si pasa de 6 s
+                while True:
+                    tiempos = anclar(partes, pal[lang][e['id']], dur_voz)
+                    for i, (a, b) in enumerate(tiempos):
+                        cortes = [m.end() for m in re.finditer(r'[.:;,]\s', partes[i])]
+                        cortes = [c for c in cortes if 12 < c < len(partes[i]) - 8]
+                        if b - a > 6 and cortes:
+                            c = min(cortes, key=lambda c: (abs(c - len(partes[i]) / 2) + (0 if partes[i][c - 2] == '.' else 12)))
+                            partes[i:i + 1] = [partes[i][:c].strip(), partes[i][c:].strip()]
+                            break
+                    else:
+                        break
+                for p, (a, b) in zip(partes, anclar(partes, pal[lang][e['id']], dur_voz)):
+                    lineas.append(f'{n}\n{ts(t0 + a)} --> {ts(t0 + b)}\n{dos_lineas(p)}\n')
+                    n += 1
+                t0 += total
+                continue
             for p in partes:
                 d = dur_voz * len(p) / peso
                 lineas.append(f'{n}\n{ts(t)} --> {ts(t + d - 0.05)}\n{dos_lineas(p)}\n')
