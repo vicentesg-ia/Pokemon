@@ -3,10 +3,11 @@ import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame,
 import {FiltrosCrayon, FuentesCrayon} from './estilo';
 import {Blanco, Clip, EscenaCarta, FondoCartas, EscenaRecord, Grafico, Ilustracion, Lang, Rotulo} from './componentes';
 import {Grafico004, LineaPrecio, Ranking, TEMA_ACTUAL, ZoomCarta} from './ranking';
+import {Barras, Detalles, Fila, LineaSinc, Puntos, Siluetas, T2, Tarjeta} from './sincro';
 
 // ---------- Tipos del plan (videos/<NNN>/montaje/plan.json + duraciones) ----------
-type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number; precio_at?: number; modo?: string; foco?: [number, number]; zoom?: number; zoom_at?: [number, number]; notas?: any[]; circulo?: any; dorso?: string; dorso_at?: number; dorso_fin?: number; ratio?: number; alto_carta?: number};
-type Escena = {id: string; musica: string; bloque?: boolean; shots: Shot[]; rotulo?: {tipo: string; at: number; relativo?: boolean; lado?: string; es: string[]; en: string[]}; sfx?: {src: string; at: number; relativo?: boolean; vol: number}[]; voz: Record<Lang, {src: string; dur: number}>};
+type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number | T2; precio_at?: number; modo?: string; foco?: [number, number]; zoom?: number; zoom_at?: [number, number]; notas?: any[]; circulo?: any; dorso?: string; dorso_at?: number; dorso_fin?: number; ratio?: number; alto_carta?: number; ini?: T2; q?: any; luces?: {n: number; s: T2}[]};
+type Escena = {id: string; musica: string; bloque?: boolean; shots: Shot[]; rotulo?: {tipo: string; at: number | T2; relativo?: boolean; lado?: string; fin?: T2; es: string[]; en: string[]}; epica_desde?: number; sfx?: {src: string; at: number | T2; relativo?: boolean; vol: number}[]; voz: Record<Lang, {src: string; dur: number}>};
 export type Plan = {raiz: string; fps: number; padding: number; escenas: Escena[]; tema?: string; ranking?: string};
 
 // épica bajada de 0,16 a 0,125 (unos -2 dB) tras #001: Vicente la notó demasiado fuerte
@@ -15,14 +16,20 @@ const VOL = {voz: 1, ambiental: 0.09, epica: 0.125};
 export const duracionEscena = (e: Escena, lang: Lang, plan: Plan) => Math.round((e.voz[lang].dur + plan.padding) * plan.fps);
 export const duracionTotal = (plan: Plan, lang: Lang) => plan.escenas.reduce((a, e) => a + duracionEscena(e, lang, plan), 0);
 
-const segAFrames = (at: number, relativo: boolean | undefined, total: number, fps: number) => {
+const segAFrames = (at0: number | T2, relativo: boolean | undefined, total: number, fps: number, lang: Lang) => {
+	const at = typeof at0 === 'number' ? at0 : at0[lang];
 	if (relativo) return Math.round(at * total);
 	if (at < 0) return Math.max(0, total + Math.round(at * fps));
 	return Math.round(at * fps);
 };
 
 // Reparte la duración de la escena entre sus planos: los que tienen 'dur' fija la usan; el resto se reparte por 'peso'.
-const repartirShots = (shots: Shot[], total: number, fps: number) => {
+const repartirShots = (shots: Shot[], total: number, fps: number, lang: Lang) => {
+	// Desde #005: cada plano empieza en la palabra de la voz que le toca ('ini', en segundos de escena)
+	if (shots[0].ini) {
+		const ini = shots.map((s) => Math.round((s.ini?.[lang] ?? 0) * fps));
+		return shots.map((shot, i) => ({shot, from: ini[i], dur: Math.max(1, (i + 1 < shots.length ? ini[i + 1] : total) - ini[i])}));
+	}
 	const fijos = shots.reduce((a, s) => a + (s.dur ? Math.round(s.dur * fps) : 0), 0);
 	const libres = shots.filter((s) => !s.dur);
 	const pesoTotal = libres.reduce((a, s) => a + (s.peso ?? 1), 0) || 1;
@@ -40,9 +47,16 @@ const repartirShots = (shots: Shot[], total: number, fps: number) => {
 
 const RenderShot: React.FC<{s: Shot; lang: Lang}> = ({s, lang}) => {
 	if (s.tipo === 'ilu') return <Ilustracion src={`${RAIZ.v}/${s.src}`} mov={s.mov} particulas={s.particulas} />;
-	if (s.tipo === 'clip') return <Clip src={`${RAIZ.v}/${s.src}`} desde={s.desde} vel={s.vel} />;
+	if (s.tipo === 'clip') return <Clip src={`${RAIZ.v}/${s.src}`} desde={s.desde} vel={typeof s.vel === 'object' ? s.vel[lang] : s.vel} />;
 	if (s.tipo === 'blanco') return <Blanco />;
-	if (s.tipo === 'ranking') return <Ranking video={RAIZ.ranking} modo={s.modo ?? 'full'} lang={lang} raiz={RAIZ.v} />;
+	if (s.tipo === 'ranking') return <Ranking video={RAIZ.ranking} modo={s.modo ?? 'full'} lang={lang} raiz={RAIZ.v} luces={s.luces} />;
+	if (s.tipo === 'tarjeta') return <Tarjeta q={s.q} lang={lang} raiz={RAIZ.v} />;
+	if (s.tipo === 'fila') return <Fila q={s.q} lang={lang} raiz={RAIZ.v} />;
+	if (s.tipo === 'lineas') return <ZoomLento><LineaSinc q={s.q} lang={lang} raiz={RAIZ.v} /></ZoomLento>;
+	if (s.tipo === 'puntos') return <ZoomLento><Puntos q={s.q} lang={lang} raiz={RAIZ.v} /></ZoomLento>;
+	if (s.tipo === 'barras') return <Barras q={s.q} lang={lang} raiz={RAIZ.v} />;
+	if (s.tipo === 'siluetas') return <Siluetas q={s.q} lang={lang} />;
+	if (s.tipo === 'detalles') return <Detalles q={s.q} lang={lang} raiz={RAIZ.v} />;
 	if (s.tipo === 'linea') return <ZoomLento><LineaPrecio nombre={s.grafico!} lang={lang} raiz={RAIZ.v} /></ZoomLento>;
 	if (s.tipo === 'zoomcarta') return <ZoomCarta src={`${RAIZ.v}/${s.src}`} lang={lang} foco={s.foco} zoom={s.zoom} zoomAt={s.zoom_at} etiqueta={s.etiqueta} notas={s.notas} brillo={s.brillo} alto={s.alto_carta} circulo={s.circulo} dorso={s.dorso ? `${RAIZ.v}/${s.dorso}` : undefined} dorsoAt={s.dorso_at} dorsoFin={s.dorso_fin} ratio={s.ratio} />;
 	if (s.tipo === 'grafico' && /004[ab]?$/.test(s.grafico!)) return <ZoomLento><Grafico004 nombre={s.grafico!} lang={lang} raiz={RAIZ.v} /></ZoomLento>;
@@ -74,12 +88,12 @@ export const EscenaVisual: React.FC<{plan: Plan; lang: Lang; id: string}> = ({pl
 	return (
 		<AbsoluteFill style={{backgroundColor: '#000'}}>
 			
-			{repartirShots(e.shots, dur, fps).map(({shot, from: f0, dur: d0}, i) => (
+			{repartirShots(e.shots, dur, fps, lang).map(({shot, from: f0, dur: d0}, i) => (
 				<Sequence key={i} from={f0} durationInFrames={d0}>
 					<RenderShot s={shot} lang={lang} />
 				</Sequence>
 			))}
-			{e.rotulo ? <Rotulo tipo={e.rotulo.tipo} lineas={e.rotulo[lang]} inicio={segAFrames(e.rotulo.at, e.rotulo.relativo, dur, fps)} lado={e.rotulo.lado} /> : null}
+			{e.rotulo ? <Rotulo tipo={e.rotulo.tipo} lineas={e.rotulo[lang]} inicio={segAFrames(e.rotulo.at, e.rotulo.relativo, dur, fps, lang)} lado={e.rotulo.lado} fin={e.rotulo.fin ? Math.round(e.rotulo.fin[lang] * fps) : undefined} /> : null}
 		</AbsoluteFill>
 	);
 };
@@ -99,12 +113,12 @@ export const VideoCronica: React.FC<{plan: Plan; lang: Lang}> = ({plan, lang}) =
 	});
 
 	// Música épica: un tramo por cada grupo de escenas seguidas marcadas como 'epica'.
-	const epicas: {from: number; dur: number}[] = [];
+	const epicas: {from: number; dur: number; desde?: number}[] = [];
 	tramos.forEach((t) => {
 		const ult = epicas[epicas.length - 1];
 		if (t.e.musica === 'epica') {
 			if (ult && ult.from + ult.dur === t.from) ult.dur += t.dur;
-			else epicas.push({from: t.from, dur: t.dur});
+			else epicas.push({from: t.from, dur: t.dur, desde: t.e.epica_desde});
 		}
 	});
 	// La ambiental baja con un fundido que se solapa con la entrada de la épica (sin huecos de silencio, lección de #003)
@@ -116,15 +130,15 @@ export const VideoCronica: React.FC<{plan: Plan; lang: Lang}> = ({plan, lang}) =
 			<FiltrosCrayon />
 			{tramos.map(({e, from, dur}) => (
 				<Sequence key={e.id} from={from} durationInFrames={dur} name={`Escena ${e.id}`}>
-					{repartirShots(e.shots, dur, fps).map(({shot, from: f0, dur: d0}, i) => (
+					{repartirShots(e.shots, dur, fps, lang).map(({shot, from: f0, dur: d0}, i) => (
 						<Sequence key={i} from={f0} durationInFrames={d0}>
 							<RenderShot s={shot} lang={lang} />
 						</Sequence>
 					))}
-					{e.rotulo ? <Rotulo tipo={e.rotulo.tipo} lineas={e.rotulo[lang]} inicio={segAFrames(e.rotulo.at, e.rotulo.relativo, dur, fps)} lado={e.rotulo.lado} /> : null}
+					{e.rotulo ? <Rotulo tipo={e.rotulo.tipo} lineas={e.rotulo[lang]} inicio={segAFrames(e.rotulo.at, e.rotulo.relativo, dur, fps, lang)} lado={e.rotulo.lado} fin={e.rotulo.fin ? Math.round(e.rotulo.fin[lang] * fps) : undefined} /> : null}
 					<Audio src={staticFile(`${plan.raiz}/${e.voz[lang].src}`)} volume={VOL.voz} />
 					{(e.sfx ?? []).map((x, i) => (
-						<Sequence key={`sfx${i}`} from={segAFrames(x.at, x.relativo, dur, fps)}>
+						<Sequence key={`sfx${i}`} from={segAFrames(x.at, x.relativo, dur, fps, lang)}>
 							<Audio src={staticFile(`${plan.raiz}/${x.src}`)} volume={x.vol * 0.55} />
 						</Sequence>
 					))}
@@ -140,7 +154,7 @@ export const VideoCronica: React.FC<{plan: Plan; lang: Lang}> = ({plan, lang}) =
 				<Sequence key={`epica${i}`} from={Math.max(0, x.from - 10)} durationInFrames={x.dur + 25}>
 					<Audio
 						src={staticFile(`${plan.raiz}/musica/epica.mp3`)}
-						startFrom={i === 0 || x.dur > 36 * fps ? 0 : 20 * fps} // epica.mp3 dura ~58 s audibles: los tramos largos empiezan desde 0 (lección #002)
+						startFrom={x.desde !== undefined ? Math.round(x.desde * fps) : i === 0 || x.dur > 36 * fps ? 0 : 20 * fps} // epica.mp3 dura ~58 s audibles: los tramos largos empiezan desde 0 (lección #002)
 						volume={(f) => VOL.epica * interpolate(f, [0, 15, x.dur + 5, x.dur + 25], [0, 1, 1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}
 					/>
 				</Sequence>

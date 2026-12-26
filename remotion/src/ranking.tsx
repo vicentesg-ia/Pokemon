@@ -45,7 +45,7 @@ export const FondoTema: React.FC = () => {
 // Foto real de la McDonald's Black Label (cert 0018639134), del lote de Fanatics (Muse, 20-12-2026).
 export const MCD_BL = 'cartas/mcd2002-4-bgs10bl.jpg';
 export type FilaRanking = {n: number; carta: string; nombre: Record<Lang, string>; precio: Record<Lang, string>; usd: number};
-export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record<Lang, string>; filas: FilaRanking[]; siguiente?: Record<Lang, string>}> = {
+export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record<Lang, string>; filas: FilaRanking[]; siguiente?: Record<Lang, string>; escala?: [number, number]}> = {
 	'004': {
 		titulo: {es: 'Las 7 cartas de Charmander mejor pagadas', en: "Charmander's 7 highest-selling cards"},
 		sub: {es: 'Su venta más alta · solo TCG', en: 'Highest sale · TCG only'},
@@ -60,13 +60,28 @@ export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record
 			{n: 7, carta: 'cartas/norarity-psa10-28737365-frente.jpg', nombre: {es: 'Japonesa sin símbolo de rareza (1996) · PSA 10', en: 'Japanese No Rarity (1996) · PSA 10'}, precio: {es: '≈13.400€', en: '$15,019'}, usd: 15019},
 		],
 	},
+	'005': {
+		titulo: {es: 'Las 7 cartas de Charmeleon mejor pagadas', en: "Charmeleon's 7 highest-selling cards"},
+		sub: {es: 'Solo TCG · Ventas al 26-12-2026', en: 'TCG only · Sales as of Dec. 26, 2026'},
+		siguiente: {es: 'Siguiente: Nº 006 Charizard', en: 'Up next: No. 006 Charizard'},
+		escala: [3.45, 4.42],
+		filas: [
+			{n: 1, carta: 'cartas/sf102-psa10-28699798.jpg', nombre: {es: 'Stormfront 102/100 (2008) · PSA 10', en: 'Stormfront 102/100 (2008) · PSA 10'}, precio: {es: '50.400$ ≈ 47.000€', en: '$50,400'}, usd: 50400},
+			{n: 2, carta: 'cartas/cg30-reverse-psa10-65721323.jpg', nombre: {es: 'Charmeleon δ eléctrico, Crystal Guardians reverse (2006) · PSA 10', en: 'Electric Charmeleon δ, Crystal Guardians reverse (2006) · PSA 10'}, precio: {es: '≈22.400€', en: '$24,000'}, usd: 24000},
+			{n: 3, carta: 'cartas/lc37-reverse-psa10-65468790.jpg', nombre: {es: 'Legendary Collection reverse (2002) · PSA 10', en: 'Legendary Collection reverse (2002) · PSA 10'}, precio: {es: '≈18.600€', en: '$19,950'}, usd: 19950},
+			{n: 4, carta: 'cartas/trr110-psa10-28889453.jpg', nombre: {es: 'EX Team Rocket Returns 110/109 (2004) · PSA 10', en: 'EX Team Rocket Returns 110/109 (2004) · PSA 10'}, precio: {es: '≈15.700€', en: '$16,800'}, usd: 16800},
+			{n: 5, carta: 'cartas/jp5-norarity-psa10-43788169.jpg', nombre: {es: 'Set Base japonés, sin símbolo de rareza (1996) · PSA 10', en: 'Japanese Base Set, No Rarity (1996) · PSA 10'}, precio: {es: '≈13.300€', en: '$14,250'}, usd: 14250},
+			{n: 6, carta: 'cartas/pk28-funda.jpg', nombre: {es: 'EX Power Keepers reverse (2007) · PSA 10', en: 'EX Power Keepers reverse (2007) · PSA 10'}, precio: {es: '≈7.500€', en: '$8,000'}, usd: 8000},
+			{n: 7, carta: 'cartas/dragon99-psa10-42563277.jpg', nombre: {es: 'EX Dragon 99/97 (2003) · PSA 10', en: 'EX Dragon 99/97 (2003) · PSA 10'}, precio: {es: '≈7.500€', en: '$8,000'}, usd: 8000},
+		],
+	},
 };
 
 // Ancho de la barra: escala logarítmica (de 200 $ a 400.000 $ = ancho completo). La del nº 1 se sale del marco.
-const anchoBarra = (usd: number, max: number) => max * Math.max(0.05, (Math.log10(usd) - 2.3) / (5.6 - 2.3));
+const anchoBarra = (usd: number, max: number, [a, b]: [number, number] = [2.3, 5.6]) => max * Math.max(0.05, (Math.log10(usd) - a) / (b - a));
 
 // modo: intro | rev<N> (desvela la fila N) | hasta<N> (filas N..7 desveladas, quieto) | full | next
-export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: string}> = ({video, modo, lang, raiz}) => {
+export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: string; luces?: {n: number; s: Record<Lang, number>}[]}> = ({video, modo, lang, raiz, luces}) => {
 	const f = useCurrentFrame();
 	const {durationInFrames: d, fps} = useVideoConfig();
 	const R = RANKINGS[video];
@@ -105,7 +120,11 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 	let escala = 1;
 	let ty = 0;
 	let tx = 0;
-	if (intro) {
+	if (modo === 'cae') {
+		const e = spring({frame: f, fps, config: {damping: 13, mass: 0.9}});
+		ty = (1 - e) * -1150;
+		escala = 1.02 + 0.05 * (f / d);
+	} else if (intro) {
 		const p = interpolate(f, [0, t(0.7)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.inOut(Easing.sin)});
 		escala = 1.18;
 		ty = interpolate(p, [0, 1], [-150, 120]);
@@ -137,10 +156,12 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 				// las barras crecen de abajo arriba en la intro
 				const ini = intro ? t(0.02 + (7 - n) * 0.05) : 0;
 				const crece = intro ? interpolate(f, [ini, ini + 14], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)}) : 1;
-				const w = anchoBarra(fila.usd, BMAX) * crece;
+				const w = anchoBarra(fila.usd, BMAX, R.escala) * crece;
 				const uno = n === 1;
 				const escondida = uno && nit < 0.5;
-				const brilloRev = rev === n ? interpolate(f, [Math.round(0.5 * fps), Math.round(0.9 * fps), Math.round(2.2 * fps)], [0, 1, 0.25], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
+				const luz = luces?.find((l) => l.n === n);
+				const brilloLuz = luz ? interpolate(f, [Math.round(luz.s[lang] * fps), Math.round(luz.s[lang] * fps) + 8], [0, 1.5], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
+				const brilloRev = luz ? brilloLuz : rev === n ? interpolate(f, [Math.round(0.5 * fps), Math.round(0.9 * fps), Math.round(2.2 * fps)], [0, 1, 0.25], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
 				return (
 					<div key={n} style={{position: 'absolute', left: 0, top: y, width: ANCHO - 10, height: FILA - 8, background: brilloRev > 0 ? `rgba(255,170,40,${0.28 * brilloRev})` : 'transparent', borderRadius: 14}}>
 						<div style={{position: 'absolute', left: 22, top: 6, width: 80, textAlign: 'center', fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: uno ? 92 : 76, color: uno ? '#ffd21f' : T.texto, lineHeight: 1.15, textShadow: '0 3px 0 #000'}}>{n}</div>
@@ -185,7 +206,7 @@ const TablaSiguiente: React.FC<{lang: Lang; texto: string}> = ({texto}) => {
 	const t = (x: number) => Math.round(x * d);
 	const ent = interpolate(f, [t(0.3), t(0.5)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
 	const q = interpolate(f, [t(0.62), t(0.7)], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
-	const fin = interpolate(f, [d - 40, d - 5], [1, 0.0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
+	const fin = interpolate(f, [d - 14, d - 2], [1, 0.0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'});
 	return (
 		<AbsoluteFill style={{opacity: ent * fin}}>
 			<div style={{position: 'absolute', left: 1010 + (1 - ent) * 300, top: 170, width: 820, height: 700, border: `5px dashed ${T.borde}`, borderRadius: 22, background: 'rgba(18,6,3,0.7)'}}>

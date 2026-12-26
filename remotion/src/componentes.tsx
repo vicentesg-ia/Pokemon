@@ -89,9 +89,10 @@ export const useDibujo = (inicio: number, durFrames = 14) => {
 };
 
 // ---------- Rótulos en crayón ----------
-export const Rotulo: React.FC<{tipo: string; lineas: string[]; inicio: number; lado?: string}> = ({tipo, lineas, inicio, lado}) => {
+export const Rotulo: React.FC<{tipo: string; lineas: string[]; inicio: number; lado?: string; fin?: number}> = ({tipo, lineas, inicio, lado, fin}) => {
+	const fr = useCurrentFrame();
 	const {clipPath, visible} = useDibujo(inicio);
-	if (!visible) return null;
+	if (!visible || (fin !== undefined && fr >= fin)) return null;
 	const base: React.CSSProperties = {position: 'absolute', background: C.papel, color: C.tinta, filter: 'url(#rough)', boxShadow: '8px 12px 0 rgba(0,0,0,0.28)', clipPath};
 	if (tipo === 'ficha') {
 		const [num, nombre, tipos, cat] = lineas;
@@ -124,7 +125,7 @@ export const Rotulo: React.FC<{tipo: string; lineas: string[]; inicio: number; l
 	}
 	// 'dato': tira de papel en la parte baja
 	return (
-		<div style={{...base, left: 90, bottom: 80, padding: '18px 44px 22px', transform: 'rotate(1deg)', maxWidth: 1300}}>
+		<div style={{...base, ...(lado === 'der' ? {right: 110} : {left: 90}), bottom: 80, padding: '18px 44px 22px', transform: 'rotate(1deg)', maxWidth: 1300}}>
 			<div style={{fontFamily: FUENTE_MANO, fontSize: 44, color: C.rojo, lineHeight: 1.1}}>{lineas[0]}</div>
 			{lineas[1] ? <div style={{fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 70, lineHeight: 1.1}}>{lineas[1]}</div> : null}
 		</div>
