@@ -130,8 +130,8 @@
 **EN:** Number four is another secret rare: one hundred ten out of one hundred nine, from Team Rocket Returns, from 2004. Put it next to number seven: same attacks. What changes is the art, this time by Ken Sugimori. And look at that rebel half-smile. If you watched the anime, it'll feel familiar.
 
 ### 5.2 · Unos pocos episodios
-- **Visual:** `CLIP` (C1, 15 s): cañón rocoso al atardecer; los primeros 4-5 s, Charmeleon solo, dando la espalda, con la llama naranja y sin hacer caso; después, un Aerodactyl pasa en picado y derriba a Charmeleon; Charmeleon se levanta, furioso, la llama de su cola crece y pasa de naranja a azulada, y todo su cuerpo empieza a brillar con luz blanca.
-- **Cámara:** plano bajo que sigue la caída y se acerca a la mirada.
+- **Visual:** `CLIP` (C1, 15 s): combate en un cañón rocoso al atardecer. Charmeleon, en guardia y con la llama naranja, frente a un Aerodactyl; esquiva su embestida y responde con un lanzallamas; Aerodactyl sale del humo por sorpresa y lo estampa contra la roca; Charmeleon se levanta, furioso, la llama de su cola crece y pasa de naranja a azulada, y todo su cuerpo empieza a brillar con luz blanca.
+- **Cámara:** plano bajo que sigue el combate y se acerca a la mirada.
 - **Rótulo:** —
 - **Sonido:** chillido de Aerodactyl; rocas; `sfx/llamas.mp3`; música épica.
 
@@ -369,7 +369,7 @@
 **Clips realistas (MAGI-2), con el Charmeleon de referencia `929a1399-93bd-4aec-b5e8-ae3e74b2625a`:**
 | Clip | Escena | Qué | Duración |
 |---|---|---|---|
-| C1 ⭐ | 5.2 | 4-5 s de Charmeleon solo, de espaldas, llama naranja; picado del Aerodactyl; se levanta; la llama pasa a azulada; empieza a brillar | 15 s |
+| C1 ⭐ | 5.2 | cara a cara en guardia, llama naranja; esquiva y lanzallamas; Aerodactyl sale del humo y lo estampa; se levanta; la llama pasa a azulada; empieza a brillar | 15 s |
 | C2 ⭐ | 8.1 | Montaña de noche, llamas como estrellas; Charmeleon se acerca y se pone de perfil. Llama naranja, no azul; cola por delante del cuerpo, llama a la izquierda | 10-15 s |
 
 La referencia tiene la llama azulada: los fotogramas de partida de los dos clips se piden con **llama naranja**.
