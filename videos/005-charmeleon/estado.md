@@ -5,10 +5,10 @@
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
 | 1. Ficha | ✅ Aprobada (top 7) | 2026-12-26 | Ranking comprobado con Muse; falta que Vicente apruebe la lista. Fecha: Vicente mantiene dom 27 (EN) y lun 28 (ES). Promesa elegida: "nadie lo quería y ahora va en subida libre" |
-| 2. Guion | ✅ Aprobado (v2) | 2026-12-26 | Revisado por `revisor-guion` y corregido. Antes de la voz: capturas de 535 $ y de eBay 900095220105 |
-| 3. Títulos y miniaturas | ✅ Aprobada (cifra actualizada a 47.000€ / $50,400; falta captura de los 535 $) | 2026-12-26 | Título elegido; Vicente elige 2 miniaturas para la prueba A/B: cajón (con años) y carta difuminada |
-| 4. Ilustraciones | 🔄 En curso | 2026-12-26 | 2 nuevas (9.1 y 10.2) + 1 reutilizada |
-| 5. Clips realistas | 🔄 En curso | 2026-12-26 | C1 (5.2) y C2 (8.1) |
+| 2. Guion | ✅ Aprobado (v2) | 2026-12-26 | Revisado por `revisor-guion` y corregido. Muse confirma los 535 $ y los 19.950 $. Retocados 5.3 y 6.2: por aprobar |
+| 3. Títulos y miniaturas | ✅ Aprobada (cifra actualizada a 47.000€ / $50,400; 535 $ confirmados por Muse) | 2026-12-26 | Título elegido; Vicente elige 2 miniaturas para la prueba A/B: cajón (con años) y carta difuminada |
+| 4. Ilustraciones | ⏳ Por aprobar | 2026-12-26 | 2 nuevas (9.1 y 10.2) + 1 reutilizada (1.2) |
+| 5. Clips realistas | ⏳ Por aprobar | 2026-12-26 | C1 (5.2) y C2 (8.1), 15 s cada uno |
 | 6. Audio | | | |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
@@ -19,6 +19,7 @@
 |---|---|---|
 | 1. Ficha | 0 | 0 |
 | 3. Miniaturas | 8 | 0 |
+| 4-5. Ilustraciones y clips | 87 | 0 |
 
 ## Notas
 - PriceCharting: `curl` da 403, pero las fichas de carta se leen con el agente `web-fetch` (la búsqueda sigue bloqueada). Los resúmenes no distinguen precio pagado y tachado: confirmar siempre.

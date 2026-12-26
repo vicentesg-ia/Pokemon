@@ -1,0 +1,13 @@
+{
+ "9.1": {
+  "job": "4fe28eaf-1b2b-466f-99da-6cd51f7ec91e",
+  "modelo": "nano_banana_2",
+  "escena": "Caja de zapatos abierta en el suelo de una habitación, cartas boca abajo de reverso azul liso y fundas vacías, luz cálida de tarde. Plantilla de estilo C."
+ },
+ "10.2": {
+  "job": "0b40e98c-5abc-47e2-9f5a-c3612f8e5cc7",
+  "base": "04d64d91-700c-421c-8aab-cc61860d6d7a",
+  "modelo": "nano_banana_2",
+  "escena": "Charmeleon de espaldas al amanecer; edición: la figura alada pasa a ser una sombra plana de Charizard, semitransparente, sobre la roca, unida a sus pies."
+ }
+}

@@ -7,7 +7,7 @@
 > **Criterio del ranking:** solo cartas del juego de cartas (TCG); cada carta una vez, con su venta real más alta que se puede defender.
 > Rótulo de fecha: "Ventas consultadas el 26-12-2026".
 
-**Conversiones (1 € ≈ 1,07 $):** 150 $ ≈ 140 € · 535 $ ≈ 500 € · 3.100 $ ≈ 2.900 € · 3.618 $ ≈ 3.400 € · 1.499 $ ≈ 1.400 € · 5.666 $ ≈ 5.300 € · 2.664 $ ≈ 2.500 € · 8.000 $ ≈ 7.500 € · 9.076 $ ≈ 8.500 € · 14.250 $ ≈ 13.300 € · 16.000 $ ≈ 15.000 € · 16.800 $ ≈ 15.700 € · 19.950 $ ≈ 18.600 € · 24.000 $ ≈ 22.400 € · 38.900 $ ≈ 36.400 € · 41.000 $ ≈ 38.300 € · 14.569 $ ≈ 13.600 € · 9.250 $ ≈ 8.600 € · 43.920 $ ≈ 41.000 € · 50.400 $ ≈ 47.000 €. Asequibles: 25 $ ≈ 23 € · 2.500 $ ≈ 2.300 € · 21 $ ≈ 20 € · 510-675 $ ≈ 475-630 € · 54 $ ≈ 51 € · 340-475 $ ≈ 320-445 € · 250-300 $ ≈ 230-280 € · 960-2.200 $ ≈ 900-2.050 € · 122-170 $ ≈ 115-160 €.
+**Conversiones (1 € ≈ 1,07 $):** 150 $ ≈ 140 € · 535 $ ≈ 500 € · 3.100 $ ≈ 2.900 € · 3.618 $ ≈ 3.400 € · 1.399 $ ≈ 1.300 € · 5.666 $ ≈ 5.300 € · 2.664 $ ≈ 2.500 € · 8.000 $ ≈ 7.500 € · 9.076 $ ≈ 8.500 € · 14.250 $ ≈ 13.300 € · 16.000 $ ≈ 15.000 € · 16.800 $ ≈ 15.700 € · 19.950 $ ≈ 18.600 € · 24.000 $ ≈ 22.400 € · 38.900 $ ≈ 36.400 € · 41.000 $ ≈ 38.300 € · 14.569 $ ≈ 13.600 € · 43.920 $ ≈ 41.000 € · 50.400 $ ≈ 47.000 €. Asequibles: 25 $ ≈ 23 € · 2.500 $ ≈ 2.300 € · 21 $ ≈ 20 € · 510-675 $ ≈ 475-630 € · 54 $ ≈ 51 € · 340-475 $ ≈ 320-445 € · 250-300 $ ≈ 230-280 € · 960-2.200 $ ≈ 900-2.050 € · 122-170 $ ≈ 115-160 €.
 
 ---
 
@@ -142,12 +142,12 @@
 ### 5.3 · Sube y baja
 - **Visual:** `GRAFICO`: línea de precio con la foto de la carta al lado: nov. 2025 → 12 oct. 2026 (verde) → 19 nov. 2026 (roja).
 - **Cámara:** la línea sube, se detiene y cae.
-- **Rótulo:** ES "PSA 10: 21 de 941" → "nov. 2025 ≈3.400€ → oct. 2026 16.800$ ≈ 15.700€ (Fanatics, 33 pujas) → nov. 2026 ≈8.500€" / EN "PSA 10: 21 of 941" → "Nov. 2025 $3,618 → Oct. 2026 $16,800 (Fanatics, 33 bids) → Nov. 2026 $9,076"
+- **Rótulo:** ES "PSA 10: 21 de 941" → "nov. 2025 ≈3.400€ → oct. 2026 16.800$ ≈ 15.700€ (Fanatics, 33 pujas) → nov. 2026 ≈8.500€ (según CardWire)" / EN "PSA 10: 21 of 941" → "Nov. 2025 $3,618 → Oct. 2026 $16,800 (Fanatics, 33 bids) → Nov. 2026 $9,076 (per CardWire)"
 - **Sonido:** nota que sube; `sfx/martillo.mp3`; nota que baja.
 
-**ES:** Con un diez hay veintiuna, de novecientas cuarenta y una. En noviembre de dos mil veinticinco, una se vendió por unos tres mil cuatrocientos euros. En octubre de dos mil veintiséis, en la casa de subastas Fanatics Collect, una alcanzó los quince mil setecientos. Y al mes siguiente, otra venta se quedó en unos ocho mil quinientos. Casi la mitad menos.
+**ES:** Con un diez hay veintiuna, de novecientas cuarenta y una. En noviembre de dos mil veinticinco, una se vendió por unos tres mil cuatrocientos euros. En octubre de dos mil veintiséis, en la casa de subastas Fanatics Collect, una alcanzó los quince mil setecientos. Y al mes siguiente, según la web de precios CardWire, otra se quedó en unos ocho mil quinientos. Casi la mitad menos.
 
-**EN:** There are twenty-one with a ten, out of nine hundred forty-one. In November 2025, one sold for about three thousand six hundred dollars. In October 2026, at the auction house Fanatics Collect, one reached sixteen thousand eight hundred. And the following month, one sold for about nine thousand. Down almost half.
+**EN:** There are twenty-one with a ten, out of nine hundred forty-one. In November 2025, one sold for about three thousand six hundred dollars. In October 2026, at the auction house Fanatics Collect, one reached sixteen thousand eight hundred. And the following month, according to the price site CardWire, one sold for about nine thousand. Down almost half.
 
 ---
 
@@ -164,14 +164,14 @@
 **EN:** And here, at number three, there it is again: the profile, the rocks, the flame on the left. It's the same Arita artwork, six years later, in Legendary Collection. What changes is the shine, that burst across everything but the artwork, which collectors call the fireworks pattern.
 
 ### 6.2 · Subida libre
-- **Visual:** `GRAFICO`: línea de precio verde con la foto de la carta al lado: feb. 2025 → feb. 2026 → 21 nov. 2026 → 24 dic. 2026. El último punto rompe una línea horizontal a la altura de noviembre, "máximo anterior", y por encima no hay nada.
+- **Visual:** `GRAFICO`: línea de precio verde con la foto de la carta al lado: feb. 2025 → feb. 2026 → 24 dic. 2026. Por encima del último punto no hay nada.
 - **Cámara:** la cámara sube con la línea y se queda en el espacio vacío.
-- **Rótulo:** ES "PSA 10: 46 de 1.490" → "feb. 2025 ≈1.400€ → feb. 2026 ≈5.300€ → nov. 2026 ≈8.600€ → 24 dic. 2026 19.950$ ≈ 18.600€ (eBay)" / EN "PSA 10: 46 of 1,490" → "Feb. 2025 $1,499 → Feb. 2026 $5,666 → Nov. 2026 $9,250 → Dec. 24, 2026 $19,950 (eBay)"
+- **Rótulo:** ES "PSA 10: 46 de 1.490" → "feb. 2025 ≈1.300€ → feb. 2026 ≈5.300€ → 24 dic. 2026 19.950$ ≈ 18.600€ (eBay)" / EN "PSA 10: 46 of 1,490" → "Feb. 2025 $1,399 → Feb. 2026 $5,666 → Dec. 24, 2026 $19,950 (eBay)"
 - **Sonido:** música que crece; `sfx/martillo.mp3`.
 
-**ES:** Un diez lo tienen cuarenta y seis, de mil cuatrocientas noventa. En febrero de dos mil veinticinco, una se vendió por unos mil cuatrocientos euros. Un año después, por unos cinco mil trescientos. Y el veinticuatro de diciembre de dos mil veintiséis, por unos dieciocho mil seiscientos: el doble que un mes antes. En bolsa, a esto lo llaman subida libre: un precio en máximos, sin ningún techo anterior por encima. Al menos, entre las ventas que pudimos confirmar. Y ojo, que es una sola venta, y muy reciente.
+**ES:** Un diez lo tienen cuarenta y seis, de mil cuatrocientas noventa. En febrero de dos mil veinticinco, una se vendió por unos mil trescientos euros. Un año después, por unos cinco mil trescientos. Y el veinticuatro de diciembre de dos mil veintiséis, por unos dieciocho mil seiscientos: más del triple que en febrero. En bolsa, a esto lo llaman subida libre: un precio en máximos, sin ningún techo anterior por encima. Al menos, entre las ventas que pudimos confirmar. Y ojo, que es una sola venta, y muy reciente.
 
-**EN:** Forty-six have a ten, out of one thousand four hundred ninety. In February 2025, one sold for about fifteen hundred dollars. A year later, about five thousand seven hundred. And on December 24, 2026, nineteen thousand nine hundred fifty: about double the month before. Traders have a name for this: blue-sky territory. An all-time high, with no old ceiling above it. At least, among the sales we could confirm. And keep in mind, it's a single, very recent sale.
+**EN:** Forty-six have a ten, out of one thousand four hundred ninety. In February 2025, one sold for about fourteen hundred dollars. A year later, about five thousand seven hundred. And on December 24, 2026, nineteen thousand nine hundred fifty: more than triple the February price. Traders have a name for this: blue-sky territory. An all-time high, with no old ceiling above it. At least, among the sales we could confirm. And keep in mind, it's a single, very recent sale.
 
 ### 6.3 · La venta que no contamos
 - **Visual:** `GRAFICO`: sobre la misma línea, un punto gris muy arriba, con un "?" de crayón.
@@ -390,6 +390,5 @@ La referencia tiene la llama azulada: los fotogramas de partida de los dos clips
 | 9.4 | 151 IR #169 y #168 | `https://images.pokemontcg.io/sv3pt5/169_hires.png` · `168_hires.png` |
 
 **Pendiente antes de la voz:**
-- Captura de la venta de 535 $ (14-07-2025); se dice en 1.1 y 8.4. **Plan B si no llega:** abrir con mayo de 2026 (2.664 $ ≈ 2.500 €, "casi diecinueve veces su precio en cuatro meses") y cambiar la miniatura del cajón.
-- Captura de eBay 900095220105 (19.950 $, nº 3): coincide con el precio pedido de la nº 5 y conviene descartar un cruce de datos.
+- ✅ 535 $ y 19.950 $ confirmados por Muse (26-12-2026). Fotos reales de las 7 copias vendidas en `cartas/*-psa10-*.jpg`.
 - En `textos.json`: "ciento cincuenta y uno" / "one fifty-one"; PSA como "pe ese a".

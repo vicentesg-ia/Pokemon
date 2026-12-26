@@ -85,9 +85,9 @@ Recomendación inicial de Claude: P1, con el gancho 1 de P2 para abrir. La cifra
 ### Tendencia
 | Carta | Antes → máximo → último dato | Población PSA 10 | Señal |
 |---|---|---|---|
-| Stormfront #102 | 535 $ (14-07-2025, ⚠️ solo PriceCharting) → 2.663,80 $ (09-05-2026) → 3.202,47 $ (07-06) → 16.000 $ (22-06) → **50.400 $ (07-09)** → 43.920 $ (Goldin, 28-09: 36.000 $ + 22 %, 67 pujas) → 38.900 $ (eBay, 02-10) | 34 de 887 (PSA) | **Especulativa y ya corrigiendo:** ×94 en 14 meses y tres ventas seguidas a la baja. Los valores estimados actuales son muy inferiores: 14.569 $ ([CardWire](https://cardwire.com/cards/pokemon/2008-pokemon-diamond-pearl-stormfront/charmeleon-102), 10-12-2026, vía búsqueda) y ~18.000 $ (CardTrack) |
-| Legendary Collection #37 reverse | 1.499 $ (02-2025) → 5.666 $ (02-2026) → 7.900 $ (05-2026) → 9.250 $ (21-11-2026) → **19.950 $ (24-12-2026)** | 46 de 1.490 (PSA) | **En máximo ahora mismo** entre las ventas confirmadas (la que cumple "subida libre"). No usar los 13.558,80 $: Muse no los encuentra |
-| Team Rocket Returns #110 | 1.067 $ (01-2024) → 3.618 $ (11-2025) → 7.006 $ (Goldin, 02-2026) → 16.800 $ ⚠️ (10-2026) → 9.076 $ (19-11, CardWire) | 21 de 941 (PSA) | Subida y corrección |
+| Stormfront #102 | 535 $ (13/14-07-2025, eBay, 19 pujas, cert. 47271106; PriceCharting y 130point; las otras dos de mayo-sept. 2025: 474 $ y 625,52 $) → 2.663,80 $ (09-05-2026) → 3.202,47 $ (07-06) → 16.000 $ (22-06) → **50.400 $ (07-09)** → 43.920 $ (Goldin, 28-09: 36.000 $ + 22 %, 67 pujas) → 38.900 $ (eBay, 02-10) | 34 de 887 (PSA) | **Especulativa y ya corrigiendo:** ×94 en 14 meses y tres ventas seguidas a la baja. Los valores estimados actuales son muy inferiores: 14.569 $ ([CardWire](https://cardwire.com/cards/pokemon/2008-pokemon-diamond-pearl-stormfront/charmeleon-102), 10-12-2026, vía búsqueda) y ~18.000 $ (CardTrack) |
+| Legendary Collection #37 reverse | 1.399 $ (02-2025, oferta aceptada; pedían 1.499 $) → 5.666 $ (02-2026) → 7.900 $ (05-2026) → ⚠️ 9.250 $ (21-11-2026: Muse ya no la localiza, no usar) → **19.950 $ (24-12-2026)** | 46 de 1.490 (PSA) | **En máximo ahora mismo** entre las ventas confirmadas (la que cumple "subida libre"). No usar los 13.558,80 $: Muse no los encuentra |
+| Team Rocket Returns #110 | 1.067 $ (01-2024) → 3.618 $ (11-2025) → 7.006 $ (Goldin, 02-2026) → 16.800 $ ⚠️ (10-2026) → 9.076 $ (19-11, ⚠️ solo CardWire: citar la fuente) | 21 de 941 (PSA) | Subida y corrección |
 | Power Keepers #28 reverse | 150 $ (11-2024) → 490-615 $ (verano 2025) → 3.100 $ (09-2026) → 8.000 $ (10-2026) | ⚠️ pedir | Subiendo; última venta atípica |
 | Set Base 1ª ed. #24 | 1.150-1.700 $ (primavera 2025) → 5.000 $ (10-2026) → 4.150 $ (21-12-2026) | ⚠️ pedir | La más estable: muchas ventas |
 
@@ -133,3 +133,9 @@ Montaña rocosa de noche · acantilado al amanecer · cajón con cartas olvidada
 
 ## Fuentes consultadas
 PokeAPI, pokemontcg.io (35 cartas en inglés), PriceCharting (15 fichas; bloqueadas la búsqueda y FireRed & LeafGreen #31), CardTrack, CardLadder, CardWire, Pikawiz, BankTCG, Bulbapedia, Serebii y Bleeding Cool (estos, vía búsqueda). Auditoría de Muse (130point, eBay, Goldin, Fanatics, PSA y Beckett) y 5 lotes de Fanatics abiertos por Claude. Sin acceso para Claude: 130point, PSA, Cardmarket y el lote de Goldin (la página carga sin datos).
+
+## Segunda comprobación de Muse (26-12-2026)
+- **535 $ confirmados** y en precio normal de su momento. **No hay cruce** en los 19.950 $: en Legendary es lo pagado; en la japonesa, lo pedido (se pagaron 14.250 $).
+- Confirmadas: Stormfront 2.663,80 $ y 16.000 $ (cert. 40786684; según Muse, la misma copia que luego se vendió por 38.900 $); Legendary 5.666 $; Rocket 3.617,55 $; Power Keepers 3.100 $; Dark Charmeleon 2.500 $.
+- Power Keepers 150 $: Muse no la localiza, pero consta en PriceCharting (22-11-2024, eBay).
+- Fotos frontales de las 7 copias vendidas, en `cartas/*-psa10-<certificado>.jpg`.
