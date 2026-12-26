@@ -40,7 +40,7 @@ const M={
  <div class="yr" style="right:${p.now.length>7?430:420}px;top:438px;color:#fff;-webkit-text-stroke:6px #000;paint-order:stroke fill;font-family:Anton;font-size:64px;transform:rotate(-3deg)">2026</div>
  <div class="price" style="right:56px;top:500px;font-size:${p.now.length>7?146:154}px;transform:rotate(-3deg)">${p.now}</div>`}
 };
-const P={es:{was:'500€',now:'41.000€'},en:{was:'$535',now:'$43,920'}};
+const P={es:{was:'500€',now:'47.000€'},en:{was:'$535',now:'$50,400'}};
 (async()=>{const br=await chromium.launch();await Promise.all(Object.keys(M).flatMap(k=>Object.keys(P).map(async l=>{
  const p=await br.newPage({viewport:{width:1280,height:720}});await p.setContent(M[k](P[l]),{waitUntil:'load'});await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);
  await p.screenshot({path:path.join(out,`${k}_${l}.jpg`),type:'jpeg',quality:92});})));await br.close();})();
