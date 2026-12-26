@@ -21,7 +21,14 @@ Los tres acaban con la promesa fija: las 7 más caras y, después, algunas que p
 | P2 | **Charmeleon: la carta 102 de un set de 100 · Nº 005** / **Charmeleon: Card 102 in a Set of 100 · No. 005** | Primer plano de "102/100" en la foto real, con la garra de Charmeleon señalando. "¿UN ERROR?" / "A MISTAKE?" | El misterio de las secretas; aparece desde el gancho y se resuelve en el nº 1 |
 | P3 | **Charmeleon: nadie lo quería y mira ahora sus 7 cartas · Nº 005** / **Charmeleon: Nobody Wanted Him. Now Look at His 7 Cards · No. 005** | Charmeleon realista de espaldas, con la sombra de Charizard detrás y la tabla difuminada. "¿41.000€?" / "$43,920?" | El ranking completo y la historia del ignorado |
 
-**Recomendación: P1**, con el gancho 1 de P2 para abrir. La cifra depende de confirmar el lote de Goldin.
+**Vicente (26-12) prefiere P3, con otro texto** ("nadie lo quería y ahora va a su aire"). Falta que elija la versión:
+- **P3-A ⭐** Charmeleon: nadie lo quería y ahora va por libre · Nº 005 / Charmeleon: Nobody Wanted Him. Now He Plays by His Own Rules · No. 005 — miniatura "41.000€" / "$43,920". "Va por libre" enlaza con el Charmeleon del anime que no obedecía a Ash.
+- **P3-B** Charmeleon: nadie lo quería y ahora vale 41.000€ · Nº 005 / Charmeleon: Nobody Wanted Him. Now He's Worth $43,920 · No. 005 — miniatura "SU VENGANZA" / "HIS REVENGE".
+- **P3-C** Charmeleon: nadie lo quería y este es su gran año · Nº 005 / Charmeleon: Nobody Wanted Him. Then Came 2026 · No. 005 — miniatura "¿41.000€?" / "$43,920?".
+
+Matiz obligatorio: el año es de subida, pero no todo sigue subiendo (Team Rocket Returns 16.800 $ → 9.076 $; Stormfront, estimada hoy muy por debajo del récord). No decir "sigue subiendo" en general.
+
+Recomendación inicial de Claude: P1, con el gancho 1 de P2 para abrir. La cifra depende de confirmar el lote de Goldin.
 
 ## Datos básicos (solo si sirven a una carta)
 | Campo | Valor | Fuente |
