@@ -10,12 +10,13 @@ const base=`@import url('https://fonts.googleapis.com/css2?family=Anton&family=C
 .price{position:absolute;font-family:Anton,Impact,sans-serif;line-height:1;color:#ffd21f;white-space:nowrap;-webkit-text-stroke:7px #000;paint-order:stroke fill;text-shadow:0 8px 0 #000,0 0 50px rgba(255,190,0,.6)}`;
 const M={
  carta:(p)=>`<style>${base}
- .bg{background:#101216 url('${bold}') 205px 50%/auto 108% no-repeat;filter:saturate(1.25) brightness(1.18)}
- .sh{background:linear-gradient(90deg,#0b0c10 16%,rgba(11,12,16,.55) 42%,transparent 60%)}
+ .bg{background:#0a0b10 url('${smirk}') 4px 0/auto 104% no-repeat;filter:saturate(1.25) brightness(1.15)}
+ .sh{background:linear-gradient(90deg,rgba(8,9,14,.95) 10%,rgba(8,9,14,.6) 40%,transparent 58%)}
  .gl{position:absolute;left:-60px;top:20px;width:640px;height:700px;background:radial-gradient(closest-side,rgba(255,120,20,.8),rgba(255,90,0,.25) 60%,transparent)}
- .card{position:absolute;left:62px;top:52px;height:616px;transform:rotate(-5deg);border-radius:16px;outline:7px solid #ffb21f;outline-offset:-2px;box-shadow:0 30px 60px #000,0 0 70px rgba(255,170,30,.9)}</style>
- <div class="abs bg"></div><div class="abs sh"></div><div class="gl"></div><img class="card" src="${card}">
- <div class="price" style="left:540px;top:548px;font-size:150px;transform:rotate(-3deg)">${p.now}</div>`,
+ .card{position:absolute;left:62px;top:52px;height:616px;width:448px;transform:rotate(-5deg);border-radius:18px;overflow:hidden;border:8px solid #ffb21f;box-shadow:0 30px 60px #000,0 0 70px rgba(255,170,30,.9)}
+ .card img{width:100%;height:100%;filter:blur(17px) saturate(1.2);transform:scale(1.08)}</style>
+ <div class="abs bg"></div><div class="abs sh"></div><div class="gl"></div><div class="card"><img src="${card}"></div>
+ <div class="price" style="left:530px;top:530px;font-size:150px;transform:rotate(-3deg)">${p.now}</div>`,
  subida:(p)=>`<style>${base}
  .bg{background:url('${roar}') 50% 50%/cover;filter:saturate(1.25) brightness(1.12)}
  .sh{background:linear-gradient(90deg,rgba(6,9,16,.97) 30%,rgba(6,9,16,.75) 44%,transparent 58%)}</style>
@@ -29,12 +30,14 @@ const M={
  const pts=e.map(a=>a.map(n=>n.toFixed(0)).join(' ')).join(' L');
  return `<style>${base}
  .bg{background:url('${smirk}') 20px 0/auto 104% no-repeat;filter:saturate(1.25) brightness(1.15)}
- .was{position:absolute;left:46px;top:70px;font-family:'Cabin Sketch',cursive;font-weight:700;font-size:150px;line-height:1;color:#4a4a48;-webkit-text-stroke:3px #4a4a48;transform:rotate(-4deg)}</style>
+ .yr{position:absolute;font-family:'Cabin Sketch',cursive;font-weight:700;font-size:72px;line-height:1}
+ .was{position:absolute;left:46px;top:100px;font-family:'Cabin Sketch',cursive;font-weight:700;font-size:150px;line-height:1;color:#4a4a48;-webkit-text-stroke:3px #4a4a48;transform:rotate(-4deg)}</style>
  <div class="abs" style="background:#15171c"></div><div class="abs bg"></div>
  <svg width="1280" height="720"><defs><clipPath id="c"><path d="M0 0 L${pts} L0 720Z"/></clipPath><filter id="s"><feDropShadow dx="10" dy="0" stdDeviation="9" flood-opacity=".8"/></filter></defs>
  <path d="M0 0 L${pts} L0 720Z" fill="#fffaf0" transform="translate(13 0)" filter="url(#s)"/>
  <image href="${sad}" x="-60" y="-10" width="1310" height="732" preserveAspectRatio="none" clip-path="url(#c)"/></svg>
- <div class="was">${p.was}</div>
+ <div class="yr" style="left:62px;top:34px;color:#4a4a48;-webkit-text-stroke:1.5px #4a4a48;transform:rotate(-4deg)">2025</div><div class="was">${p.was}</div>
+ <div class="yr" style="right:${p.now.length>7?430:420}px;top:438px;color:#fff;-webkit-text-stroke:6px #000;paint-order:stroke fill;font-family:Anton;font-size:64px;transform:rotate(-3deg)">2026</div>
  <div class="price" style="right:56px;top:500px;font-size:${p.now.length>7?146:154}px;transform:rotate(-3deg)">${p.now}</div>`}
 };
 const P={es:{was:'500€',now:'41.000€'},en:{was:'$535',now:'$43,920'}};

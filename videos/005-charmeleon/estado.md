@@ -6,7 +6,7 @@
 |---|---|---|---|
 | 1. Ficha | ⏳ Pendiente de aprobación | 2026-12-26 | Ficha lista con ranking PROVISIONAL. Falta: respuesta de Muse (`prompt-muse.md`), Fecha: Vicente mantiene dom 27 (EN) y lun 28 (ES). Promesa elegida: "nadie lo quería y ahora va en subida libre" |
 | 2. Guion | | | |
-| 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2026-12-26 | Título elegido; 3 miniaturas ES+EN hechas (4 imágenes) |
+| 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2026-12-26 | Título elegido; Vicente elige 2 miniaturas para la prueba A/B: cajón (con años) y carta difuminada |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
 | 6. Audio | | | |
@@ -18,6 +18,7 @@
 | Fase | Higgsfield | ElevenLabs |
 |---|---|---|
 | 1. Ficha | 0 | 0 |
+| 3. Miniaturas | 8 | 0 |
 
 ## Notas
 - PriceCharting: `curl` da 403, pero las fichas de carta se leen con el agente `web-fetch` (la búsqueda sigue bloqueada). Los resúmenes no distinguen precio pagado y tachado: confirmar siempre.
