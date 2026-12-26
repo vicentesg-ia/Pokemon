@@ -36,3 +36,5 @@ POBLACIÓN PSA
 Para cada carta de las 10 primeras, y además 151 #169 Illustration Rare en inglés, Dark Charmeleon #32 1ª edición y Blaine's Charmeleon #31 1ª edición: nombre tal como lo escribe PSA, total graduadas, copias en PSA 10 y en PSA 9, enlace exacto de psacard.com y fecha de consulta. Para las de CGC o Beckett, lo mismo con su informe de población.
 
 Si no encuentras un dato, escribe NO ENCONTRADO. No estimes nada. Termina con una tabla de las 15 primeras, de más cara a menos.
+
+Confirma también esta venta: Charmeleon Stormfront #102/100 (2008) PSA 10, 535 $, eBay, 14-07-2025. Precio pagado, enlace y nº de certificado.

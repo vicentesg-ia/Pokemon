@@ -1,6 +1,6 @@
 # Títulos y miniaturas · #005 Charmeleon
 
-> Estado: Vicente elige M1 y M3 para "Probar y comparar" (26-12-2026), con sus cambios aplicados; falta su visto bueno final.
+> Estado: Vicente elige M1 y M3 para "Probar y comparar" (26-12-2026), con sus cambios aplicados. ✅ Aprobadas el 26-12-2026.
 > **ES:** Charmeleon: nadie lo quería y ahora va en subida libre · Nº 005
 > **EN (propuesta):** Charmeleon: Nobody Wanted Him. Now He's Skyrocketing · No. 005
 > ⚠️ 535 $ (eBay, 14-07-2025) y 43.920 $ (Goldin, 28-09-2026) dependen de la confirmación de Muse. 500€ y 41.000€ = conversión a 1,07.
