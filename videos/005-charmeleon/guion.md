@@ -7,7 +7,7 @@
 > **Criterio del ranking:** solo cartas del juego de cartas (TCG); cada carta una vez, con su venta real más alta que se puede defender.
 > Rótulo de fecha: "Ventas consultadas el 26-12-2026".
 
-**Conversiones (1 € ≈ 1,07 $):** 150 $ ≈ 140 € · 535 $ ≈ 500 € · 3.100 $ ≈ 2.900 € · 3.618 $ ≈ 3.400 € · 1.499 $ ≈ 1.400 € · 5.666 $ ≈ 5.300 € · 2.664 $ ≈ 2.500 € · 8.000 $ ≈ 7.500 € · 9.076 $ ≈ 8.500 € · 14.250 $ ≈ 13.300 € · 16.000 $ ≈ 15.000 € · 16.800 $ ≈ 15.700 € · 19.950 $ ≈ 18.600 € · 24.000 $ ≈ 22.400 € · 38.900 $ ≈ 36.400 € · 41.000 $ ≈ 38.300 € · 14.569 $ ≈ 13.600 € · 9.250 $ ≈ 8.600 € · 43.920 $ ≈ 41.000 € · 50.400 $ ≈ 47.000 €. Asequibles: 25 $ ≈ 23 € · 2.500 $ ≈ 2.300 € · 21 $ ≈ 20 € · 510-675 $ ≈ 475-630 € · 54 $ ≈ 51 € · 340-475 $ ≈ 320-445 € · 960-2.200 $ ≈ 900-2.050 € · 122-170 $ ≈ 115-160 €.
+**Conversiones (1 € ≈ 1,07 $):** 150 $ ≈ 140 € · 535 $ ≈ 500 € · 3.100 $ ≈ 2.900 € · 3.618 $ ≈ 3.400 € · 1.499 $ ≈ 1.400 € · 5.666 $ ≈ 5.300 € · 2.664 $ ≈ 2.500 € · 8.000 $ ≈ 7.500 € · 9.076 $ ≈ 8.500 € · 14.250 $ ≈ 13.300 € · 16.000 $ ≈ 15.000 € · 16.800 $ ≈ 15.700 € · 19.950 $ ≈ 18.600 € · 24.000 $ ≈ 22.400 € · 38.900 $ ≈ 36.400 € · 41.000 $ ≈ 38.300 € · 14.569 $ ≈ 13.600 € · 9.250 $ ≈ 8.600 € · 43.920 $ ≈ 41.000 € · 50.400 $ ≈ 47.000 €. Asequibles: 25 $ ≈ 23 € · 2.500 $ ≈ 2.300 € · 21 $ ≈ 20 € · 510-675 $ ≈ 475-630 € · 54 $ ≈ 51 € · 340-475 $ ≈ 320-445 € · 250-300 $ ≈ 230-280 € · 960-2.200 $ ≈ 900-2.050 € · 122-170 $ ≈ 115-160 €.
 
 ---
 
@@ -29,9 +29,9 @@
 - **Rótulo:** ES "Las 7 cartas de Charmeleon mejor pagadas · solo cartas del juego (TCG) · Ventas consultadas el 26-12-2026" / EN "Charmeleon's 7 highest-selling cards · card game (TCG) only · Sales checked Dec. 26, 2026"
 - **Sonido:** madera que cruje; la música entra.
 
-**ES:** Es Charmeleon: el de en medio, el trámite antes de Charizard. Hoy vamos a ver sus siete cartas más caras, y tres de ellas esconden la misma escena. Y si te quedas hasta el final, tres cartas de Charmeleon que quizá ya tengas en casa y que podrían ser interesantes a medio o largo plazo.
+**ES:** Es Charmeleon: el de en medio, el trámite antes de Charizard. Hoy vamos a ver sus siete cartas más caras, y tres de ellas esconden la misma escena. Y si te quedas hasta el final, verás tres cartas de Charmeleon que quizá ya tengas en casa y que podrían ser interesantes a medio o largo plazo.
 
-**EN:** It's Charmeleon: the one in the middle, the wait before Charizard. Today, we're looking at his seven most expensive cards, and three of them hide the same scene. And if you stick around to the end, three Charmeleon cards you might already have at home that could get interesting down the road.
+**EN:** It's Charmeleon: the one in the middle, the wait before Charizard. Today, we're looking at his seven most expensive cards, and three of them hide the same scene. And if you stick around to the end, you'll see three Charmeleon cards you might already have at home that could get interesting down the road.
 
 ---
 
@@ -53,9 +53,9 @@
 - **Rótulo:** ES "PSA 10: 108 de 1.411" → "eBay, oct. 2026 · 8.000$ ≈ 7.500€" / EN "PSA 10: 108 of 1,411" → "eBay, Oct. 2026 · $8,000"
 - **Sonido:** clic de la funda; contador.
 
-**ES:** PSA ha revisado mil cuatrocientas once copias, y ciento ocho tienen un diez. En octubre de dos mil veintiséis, una de ellas se vendió en eBay por unos siete mil quinientos euros.
+**ES:** PSA ha revisado mil cuatrocientas once copias de esta carta, y ciento ocho tienen un diez. En octubre de dos mil veintiséis, una de ellas se vendió en eBay por unos siete mil quinientos euros.
 
-**EN:** PSA has graded one thousand four hundred eleven copies, and one hundred eight got a ten. In October 2026, one of those sold on eBay for eight thousand dollars.
+**EN:** PSA has graded one thousand four hundred eleven copies of this card, and one hundred eight got a ten. In October 2026, one of those sold on eBay for eight thousand dollars.
 
 ---
 
@@ -281,7 +281,7 @@
 - **Rótulo:** ES "Dark Charmeleon · Team Rocket (2000) · 1ª edición · sin graduar ≈23€" → "PSA 10: 2024 ≈230-280€ → otoño 2026 ≈900-2.050€ → dic. 2026 ≈2.300€" / EN "Dark Charmeleon · Team Rocket (2000) · 1st Edition · raw ~$25" → "PSA 10: 2024 $250-$300 → fall 2026 $960-$2,200 → Dec. 2026 $2,500"
 - **Sonido:** `sfx/shimmer.mp3`; `sfx/crayon.mp3`.
 
-**ES:** La primera, Dark Charmeleon, del año dos mil. Lleva la R del Team Rocket, y lo importante está debajo del dibujo, a la izquierda: el sello de primera edición. Sin graduar, ronda los veintitrés euros. ¿Por qué mirarla? Porque ya se está moviendo. Con un diez, en dos mil veinticuatro costaba entre unos doscientos treinta y doscientos ochenta. En otoño de dos mil veintiséis, de novecientos a dos mil. Y en diciembre, una se vendió por unos dos mil trescientos.
+**ES:** La primera, Dark Charmeleon, del año dos mil. Lleva la R del Team Rocket, y lo importante está debajo del dibujo, a la izquierda: el sello de primera edición. Sin graduar, ronda los veintitrés euros. ¿Por qué mirarla? Porque ya se está moviendo. Con un diez, en dos mil veinticuatro costaba entre unos doscientos treinta y doscientos ochenta. En otoño de dos mil veintiséis, de unos novecientos a unos dos mil cincuenta. Y en diciembre, una se vendió por unos dos mil trescientos.
 
 **EN:** First, Dark Charmeleon, from 2000. It has the Team Rocket R, and the key detail is just below the art, on the left: the first edition stamp. Ungraded, it's around twenty-five dollars. Why look at it? Because it's already moving. With a ten, it was two hundred fifty to three hundred in 2024. In the fall of 2026, from nine hundred sixty to twenty-two hundred. And in December, one sold for twenty-five hundred.
 
@@ -291,9 +291,9 @@
 - **Rótulo:** ES "Blaine's Charmeleon · Gym Challenge (2000) · 1ª edición · sin graduar ≈20€" → "PSA 10: primavera 2025 ≈115-160€ → ago.-oct. 2026 ≈475-630€" → "Población PSA 10: 184 (Dark: 306)" / EN "Blaine's Charmeleon · Gym Challenge (2000) · 1st Edition · raw ~$21" → "PSA 10: spring 2025 $122-$170 → Aug.-Oct. 2026 $510-$675" → "PSA 10 population: 184 (Dark: 306)"
 - **Sonido:** `sfx/whoosh.mp3`; `sfx/llamas.mp3`.
 
-**ES:** La segunda lleva dueño en el nombre: Blaine, el líder del gimnasio de fuego. También es del dos mil, y también hay que buscar el sello. Sin graduar, unos veinte euros. ¿Qué tiene de interesante? Que con un diez hay menos que de la anterior: ciento ochenta y cuatro, frente a trescientas seis. Y aun así cuesta bastante menos: entre agosto y octubre de dos mil veintiséis, de cuatrocientos setenta y cinco a seiscientos treinta. En la primavera de dos mil veinticinco, no llegaba a doscientos.
+**ES:** La segunda lleva dueño en el nombre: Blaine, el líder del gimnasio de fuego. También es del dos mil, y también hay que buscar el sello. Sin graduar, unos veinte euros. ¿Qué tiene de interesante? Que con un diez hay menos que de la anterior: ciento ochenta y cuatro, frente a trescientas seis. Y aun así suele costar bastante menos: entre agosto y octubre de dos mil veintiséis, de cuatrocientos setenta y cinco a seiscientos treinta. En la primavera de dos mil veinticinco, no llegaba a doscientos.
 
-**EN:** The second one has its owner right in the name: Blaine, the Fire-type Gym Leader. It's also from 2000, and again, look for the stamp. Ungraded, about twenty-one dollars. What makes it interesting? There are fewer tens than the last one: one hundred eighty-four, versus three hundred six. And it still costs a lot less: between August and October 2026, from five hundred ten to six hundred seventy-five. In the spring of 2025, it didn't reach two hundred.
+**EN:** The second one has its owner right in the name: Blaine, the Fire-type Gym Leader. It's also from 2000, and again, look for the stamp. Ungraded, about twenty-one dollars. What makes it interesting? It has fewer tens than the last one: one hundred eighty-four, versus three hundred six. And it still usually costs a lot less: between August and October 2026, from five hundred ten to six hundred seventy-five. In the spring of 2025, it didn't reach two hundred.
 
 ### 9.4 · Al borde del acantilado
 - **Visual:** `CARTA`: Charmeleon 169/165 de 151, ilustración rara (foto real), y a su lado la 168/165 de Charmander que salió en #004; un hueco difuminado a la derecha para la tercera.
@@ -345,8 +345,8 @@
 | Minuto | Escenas | Razón para seguir | Promesa o bucle abierto |
 |---|---|---|---|
 | 0:00-0:35 | 1.1-1.2 | **Misterio:** la carta 102 de un set de 100; de 500€ a 47.000€ | **Bucle:** tres cartas esconden la misma escena; las que podrías tener tú |
-| 0:35-1:07 | 2.1-2.2 | **Dato útil:** qué es una carta secreta (resuelve la mitad del misterio) | **Bucle:** "quédate con ese nombre" |
-| 1:07-1:50 | 3.1-3.2 | **Humor y sorpresa:** la cara de miedo; de 140€ a 7.500€ | — |
+| 0:35-1:07 | 2.1-2.2 | **Dato útil:** qué es una carta secreta (resuelve la mitad del misterio) | **Bucle:** "recuerda ese nombre" |
+| 1:07-1:50 | 3.1-3.2 | **Humor y sorpresa:** la cara que asusta; de 140€ a 7.500€ | — |
 | 1:50-2:48 | 4.1-4.3 | **Historia:** la primera vez de la escena; precio pedido frente a pagado; petición de suscripción | **Bucle:** "la vas a ver dos veces más" |
 | 2:48-3:44 | 5.1-5.3 | **Historia (clip):** el rebelde y el Aerodactyl; **giro:** cae casi a la mitad | — |
 | 3:44-4:50 | 6.1-6.3 | **Sorpresa:** la escena otra vez; qué es "subida libre"; la venta que no contamos | **Cumple el título** ("subida libre") |
