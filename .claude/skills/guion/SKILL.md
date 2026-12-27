@@ -68,6 +68,10 @@ Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo q
 - **El cierre** incluye el adelanto del siguiente Pokémon de `videos/PLAN.md` y una llamada a suscribirse, dentro de la narración.
 - **Petición a mitad del vídeo (desde #003 v2, BIBLIA §4):** hacia el minuto 2-3, justo después de la primera carta completa, una frase corta y sincera: el canal acaba de empezar, si te está gustando, un "me gusta" y suscribirte nos ayuda muchísimo. Redáctala distinta en cada vídeo; márcala en el mapa minuto a minuto.
 
+- **Notas graduadas (Vicente, 27-12-2026, desde #006):** di la frase completa, con la nota y el total: "tienen un PSA 10 treinta cartas, de las cuatrocientas cincuenta que se han enviado a gradear". No basta con "un diez lo tienen treinta". Alterna "revisadas" y "gradeadas". En EN, "a PSA 10".
+- **Nada de "la mitad menos":** se dice "casi a la mitad" o "un poco más de la mitad".
+- **Cada frase tiene que entenderse sola.** Si se guarda algo para el siguiente vídeo, se dice claro ("quien quiera ver la de Charizard, que esté atento a nuestro próximo video"), no con un argumento rebuscado.
+
 ## Formato de `guion.md`
 
 Cabecera:

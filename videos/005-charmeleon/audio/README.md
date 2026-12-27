@@ -30,3 +30,6 @@ Para el montaje: `chillido`, `chispa-electrica` y `viento-montana` vienen muy ba
 
 ## Créditos (ElevenLabs)
 Voz ~9.000 · música 1.350 · efectos ~65 → **~10.420** (contador de la cuenta tras generar todo: 10.421 de 121.419).
+
+## Cambios del 27-12-2026 (pedidos por Vicente)
+2.2, 5.3, 8.3 y 9.4 ES y 9.4 EN regrabadas: «PSA» sonaba «PS» (ahora 2.2 se escribe «Peeseá lleva»), «bajó casi a la mitad» y «la de Charizard, en nuestro próximo video». Comprobado con `herramientas/comprobar-siglas.py`. Coste con tomas de prueba: ~2.720 créditos.

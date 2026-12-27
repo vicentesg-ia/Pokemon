@@ -176,7 +176,7 @@ n = A('En noviembre', 'In November', -.1); a1, a2, a3 = A('tres mil cuatrociento
 shot('puntos', C0, {'grupos': [grupo(941, 21, S(0.2), A('veintiuna', 'twenty-one'), T('PSA ha revisado 941', 'PSA has graded 941'), T('21 con un 10', '21 got a 10'), TRR)]})
 shot('lineas', n, {'titulo': T('EX Team Rocket Returns #110 · PSA 10', 'EX Team Rocket Returns #110 · PSA 10'), 'carta': f'cartas/{TRR}', 'cartaPos': {'left': 1510, 'top': 60, 'alto': 520, 'giro': 4},
     'pts': [pt(a1, 280, 800, T('nov. 2025', 'Nov 2025'), T('≈3.400€', '$3,618'), abajo=True), pt(a2, 960, 350, T('oct. 2026 · Fanatics · 33 pujas', 'Oct 2026 · Fanatics · 33 bids'), T('≈15.700€', '$16,800'), tam=116, nota=T('16.800$', '')), pt(a3, 1290, 610, T('nov. 2026 · según CardWire', 'Nov 2026 · per CardWire'), T('≈8.500€', '$9,076'), abajo=True, tam=92)],
-    'papeles': [pap(A('Casi la mitad', 'Down almost'), 'Casi la mitad menos', 'Down almost half', 720, 825, color='rojo', tam=84)]})
+    'papeles': [pap(A('Bajó casi', 'Down almost'), 'Casi a la mitad', 'Down almost half', 720, 825, color='rojo', tam=84)]})
 fx('crayon', A('veintiuna', 'twenty-one'), 0.4); fx('nota-sube', {k: a2[k] - .9 for k in a2}, 0.7); fx('martillo', a2, 0.8); fx('nota-baja', a3, 0.8)
 
 # ---------------------------------------------------------------- 6 · Nº 3
@@ -312,7 +312,7 @@ nu = A('la ciento sesenta', 'one sixty-nine', -.5); pe = A('pequeñísimo', 'tin
 shot('tarjeta', C0, carta('sv3pt5-169.png', etiqueta=T('3 · Charmeleon · 151 (2023) · 169/165 · Ilustración: miki kudo', '3 · Charmeleon · 151 (2023) · 169/165 · Art: miki kudo'), camara=[cam(nu, 24, 94, 3.4), cam(pe, 62, 25, 2.4)], circulos=[cir({k: nu[k] + .7 for k in nu}, 21, 95.9, 14, 2.8, fin=pe), cir({k: pe[k] + .9 for k in pe}, 61, 22.5, 24, 17)],
     notas=[nota({k: nu[k] + .7 for k in nu}, '169 de 165', '169 out of 165', 'rojo', True), nota({k: pe[k] + .9 for k in pe}, 'pequeñísimo, al borde', 'tiny, at the edge')]))
 shot('fila', fa, {'alto': 720, 'gap': 70, 'arriba': 160, 'tamPie': 52, 'items': [carta('sv3pt5-168.png', s=cm, pie=T('Mira al cielo', 'Looks at the sky')), carta('sv3pt5-169.png', s=fa, pie=T('La parte del medio', 'The middle')), {'ratio': 0.716, 'hueco': True, 's': cz, 'pie': T('Vuela', 'Flies')}],
-    'papeles': [pap(A('una historia', 'a story'), 'Una historia en 3 cartas', 'One story, three cards', 960, 24, centro=True, color='verde', tam=60)]})
+    'papeles': [pap(A('una historia', 'a story'), 'Una historia en 3 cartas', 'One story, three cards', 960, 24, centro=True, color='verde', tam=60), pap(A('Quien quiera', 'Want to see'), 'En el próximo video', 'In the next video', 1545, 690, centro=True, color='rojo', tam=54)]})
 shot('tarjeta', sg, carta('sv3pt5-169.png', brillo=True, notas=[nota(A('unos cincuenta', 'about fifty-four'), 'sin graduar: ≈51€', 'ungraded: ~$54'), nota({k: A('unos cincuenta', 'about fifty-four')[k] + .8 for k in ('es', 'en')}, 'PSA 10: ≈320-445€', 'PSA 10: $340-$475'), nota(mas, '7.764 dieces', '7,764 tens', 'rojo', True), nota({k: mas[k] + 1 for k in mas}, 'de 34.499 revisadas', 'out of 34,499 graded')]))
 fx('crayon', {k: nu[k] + .7 for k in nu}, 0.5); fx('viento-montana', pe, 0.5); fx('shimmer', fa, 0.4); fx('whoosh', cz, 0.4); fx('nota-baja', mas, 0.5)
 

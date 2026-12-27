@@ -53,7 +53,7 @@
 - **Rótulo:** ES "PSA 10: 108 de 1.411" → "eBay, oct. 2026 · 8.000$ ≈ 7.500€" / EN "PSA 10: 108 of 1,411" → "eBay, Oct. 2026 · $8,000"
 - **Sonido:** clic de la funda; contador.
 
-**ES:** PSA ha revisado mil cuatrocientas once copias de esta carta, y ciento ocho tienen un diez. En octubre de dos mil veintiséis, una de ellas se vendió en eBay por unos siete mil quinientos euros.
+**ES:** PSA lleva revisadas mil cuatrocientas once copias de esta carta, y ciento ocho tienen un diez. En octubre de dos mil veintiséis, una de ellas se vendió en eBay por unos siete mil quinientos euros.
 
 **EN:** PSA has graded one thousand four hundred eleven copies of this card, and one hundred eight got a ten. In October 2026, one of those sold on eBay for eight thousand dollars.
 
@@ -145,7 +145,7 @@
 - **Rótulo:** ES "PSA 10: 21 de 941" → "nov. 2025 ≈3.400€ → oct. 2026 16.800$ ≈ 15.700€ (Fanatics, 33 pujas) → nov. 2026 ≈8.500€ (según CardWire)" / EN "PSA 10: 21 of 941" → "Nov. 2025 $3,618 → Oct. 2026 $16,800 (Fanatics, 33 bids) → Nov. 2026 $9,076 (per CardWire)"
 - **Sonido:** nota que sube; `sfx/martillo.mp3`; nota que baja.
 
-**ES:** Con un diez hay veintiuna, de novecientas cuarenta y una. En noviembre de dos mil veinticinco, una se vendió por unos tres mil cuatrocientos euros. En octubre de dos mil veintiséis, en la casa de subastas Fanatics Collect, una alcanzó los quince mil setecientos. Y al mes siguiente, según la web de precios CardWire, otra se quedó en unos ocho mil quinientos. Casi la mitad menos.
+**ES:** Hay novecientas cuarenta y una gradeadas, y solo veintiuna con un diez. En noviembre de dos mil veinticinco, una se vendió por unos tres mil cuatrocientos euros. En octubre de dos mil veintiséis, en la casa de subastas Fanatics Collect, una alcanzó los quince mil setecientos. Y al mes siguiente, según la web de precios CardWire, otra se quedó en unos ocho mil quinientos. Bajó casi a la mitad.
 
 **EN:** There are twenty-one with a ten, out of nine hundred forty-one. In November 2025, one sold for about three thousand six hundred dollars. In October 2026, at the auction house Fanatics Collect, one reached sixteen thousand eight hundred. And the following month, according to the price site CardWire, one sold for about nine thousand. Down almost half.
 
@@ -237,7 +237,7 @@
 - **Rótulo:** ES "101 · 102 · 103 de 100" → "PSA 10: 34 de 887" / EN "101 · 102 · 103 out of 100" → "PSA 10: 34 of 887"
 - **Sonido:** tres notas que suben; `sfx/crayon.mp3`.
 
-**ES:** ¿Y por qué la ciento dos? Porque las secretas de este set empiezan con la familia entera: Charmander, ciento uno; Charmeleon, ciento dos; Charizard, ciento tres. Las tres, de Arita. PSA ha revisado ochocientas ochenta y siete copias de este Charmeleon. Con un diez, treinta y cuatro.
+**ES:** ¿Y por qué la ciento dos? Porque las secretas de este set empiezan con la familia entera: Charmander, ciento uno; Charmeleon, ciento dos; Charizard, ciento tres. Las tres, de Arita. PSA lleva gradeadas ochocientas ochenta y siete copias de este Charmeleon. Con un diez, treinta y cuatro.
 
 **EN:** And why one hundred two? Because this set's secret rares open with the whole family: Charmander, one hundred one; Charmeleon, one hundred two; Charizard, one hundred three. All three by Arita. PSA has graded eight hundred eighty-seven copies of this Charmeleon. Thirty-four got a ten.
 
@@ -301,9 +301,9 @@
 - **Rótulo:** ES "151 (2023) · 169/165 · Ilustración: miki kudo · sin graduar ≈51€ · PSA 10 ≈320-445€" → "Población PSA 10: 7.764 de 34.499" / EN "151 (2023) · 169/165 · Art: miki kudo · raw ~$54 · PSA 10 $340-$475" → "PSA 10 population: 7,764 of 34,499"
 - **Sonido:** viento suave; `sfx/shimmer.mp3`.
 
-**ES:** La tercera es moderna, y más fácil de tener: la ciento sesenta y nueve de ciento sesenta y cinco, de la expansión 151. Charmeleon, pequeñísimo, al borde de un acantilado. A su favor, que es la parte del medio de una historia en tres cartas: empieza con Charmander mirando al cielo y termina con Charizard volando. Quien quiera la historia completa la necesita. Sin graduar, unos cincuenta y un euros. En contra, que con un diez ya hay más de siete mil setecientas. Si algún día es escasa, será a muy largo plazo.
+**ES:** La tercera es moderna, y más fácil de tener: la ciento sesenta y nueve de ciento sesenta y cinco, de la expansión 151. Charmeleon, pequeñísimo, al borde de un acantilado. A su favor, que es la parte del medio de una historia en tres cartas: empieza con Charmander mirando al cielo y termina con Charizard volando. Quien quiera ver la de Charizard, que esté atento a nuestro próximo video. Sin graduar, unos cincuenta y un euros. En contra, que con un diez ya hay más de siete mil setecientas. Si algún día es escasa, será a muy largo plazo.
 
-**EN:** The third one is modern, and easier to own: one sixty-nine out of one sixty-five, from the 151 set. Charmeleon, tiny, at the edge of a cliff. In its favor, it's the middle of a story told across three cards: it starts with Charmander looking up at the sky and ends with Charizard flying. Anyone who wants the full story needs this one. Ungraded, about fifty-four dollars. Against it, there are already more than seven thousand seven hundred tens. If it ever gets scarce, it'll be a very long wait.
+**EN:** The third one is modern, and easier to own: one sixty-nine out of one sixty-five, from the 151 set. Charmeleon, tiny, at the edge of a cliff. In its favor, it's the middle of a story told across three cards: it starts with Charmander looking up at the sky and ends with Charizard flying. Want to see Charizard's? Keep an eye out for our next video. Ungraded, about fifty-four dollars. Against it, there are already more than seven thousand seven hundred tens. If it ever gets scarce, it'll be a very long wait.
 
 ### 9.5 · Dónde mirar
 - **Visual:** `GRAFICO`: tres detalles ampliados: el sello "Edition 1", el número por encima del total ("169/165") y el brillo de la reverse de la nº 6.
