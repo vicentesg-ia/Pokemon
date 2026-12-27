@@ -10,7 +10,7 @@
 | 4. Ilustraciones | ✅ Aprobadas | 2026-12-26 | 2 nuevas (9.1 y 10.2) + 1 reutilizada (1.2) |
 | 5. Clips realistas | ✅ Aprobados | 2026-12-26 | C1 (5.2) y C2 (8.1), 15 s cada uno |
 | 6. Audio | ✅ Aprobado | 2026-12-26 | 29 escenas por idioma (ES 9:27, EN 9:44), música nueva (ambiental-3 y épica-3) y 8 efectos nuevos |
-| 7. Montaje | 🔄 Cambios de Vicente aplicados, renderizando la versión final | 2026-12-27 | Voz: PSA (2.2, 8.3), «casi a la mitad» (5.3) y Charizard en el próximo video (9.4 ES y EN) |
+| 7. Montaje | ✅ Versión final enviada a Vicente para subir, con sus cambios aplicados | 2026-12-27 | EN 9:58, ES 9:42 |
 | 8. Revisión | ✅ Agente `revisor` pasado y correcciones aplicadas en el segundo render | 2026-12-26 | Sin fallos graves en los MP4; el grave eran los .srt desincronizados |
 | 9. Publicado | | | |
 
