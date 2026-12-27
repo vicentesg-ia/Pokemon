@@ -1,0 +1,355 @@
+{
+ "raiz": "005-charmeleon",
+ "fps": 30,
+ "final": 0.8,
+ "tramos": [
+  {
+   "escena": "9.2",
+   "desde": {
+    "es": 0.92,
+    "en": 0.84
+   },
+   "hasta": {
+    "es": 21.1,
+    "en": 20.1
+   },
+   "ini": {
+    "es": "Dark",
+    "en": "Dark"
+   },
+   "fin": {
+    "es": "280",
+    "en": "2024."
+   }
+  }
+ ],
+ "textos": {
+  "titulo": {
+   "es": [
+    "¿Tienes esta",
+    "carta en casa?"
+   ],
+   "en": [
+    "Got this card",
+    "at home?"
+   ]
+  },
+  "final": {
+   "es": [
+    "Mira la tuya…",
+    "¿Tiene el",
+    "sello?"
+   ],
+   "en": [
+    "Check yours…",
+    "Does it have",
+    "the stamp?"
+   ]
+  },
+  "enlace": {
+   "es": "Las otras dos: vídeo completo ↓",
+   "en": "The other two: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "Mira el sello",
+    "Dark Charmeleon · 1ª edición"
+   ],
+   "en": [
+    "1st Edition?",
+    "look for the stamp"
+   ]
+  },
+  "carta": "cartas/base5-32.png"
+ },
+ "es": {
+  "segs": [
+   {
+    "src": "es/9.2.mp3",
+    "desde": 0.92,
+    "dur": 20.18,
+    "inicio": 0.0
+   },
+   {
+    "src": "shorts/audio/cierre-2-es.mp3",
+    "desde": 0.0,
+    "dur": 7.393,
+    "inicio": 20.58,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.027,
+    "b": 1.404,
+    "t": "Dark Charmeleon,"
+   },
+   {
+    "a": 1.404,
+    "b": 2.523,
+    "t": "del año 2000."
+   },
+   {
+    "a": 2.573,
+    "b": 3.448,
+    "t": "Lleva la R del"
+   },
+   {
+    "a": 3.448,
+    "b": 4.198,
+    "t": "Team Rocket,"
+   },
+   {
+    "a": 4.198,
+    "b": 5.448,
+    "t": "y lo importante está"
+   },
+   {
+    "a": 5.448,
+    "b": 6.573,
+    "t": "debajo del dibujo,"
+   },
+   {
+    "a": 6.573,
+    "b": 7.51,
+    "t": "a la izquierda:"
+   },
+   {
+    "a": 7.56,
+    "b": 8.876,
+    "t": "el sello de primera"
+   },
+   {
+    "a": 8.876,
+    "b": 9.43,
+    "t": "edición."
+   },
+   {
+    "a": 9.48,
+    "b": 10.549,
+    "t": "Sin graduar,"
+   },
+   {
+    "a": 10.549,
+    "b": 11.796,
+    "t": "ronda los 23€."
+   },
+   {
+    "a": 11.796,
+    "b": 13.31,
+    "t": "¿Por qué mirarla?"
+   },
+   {
+    "a": 13.36,
+    "b": 14.452,
+    "t": "Porque ya se está"
+   },
+   {
+    "a": 14.452,
+    "b": 15.03,
+    "t": "moviendo."
+   },
+   {
+    "a": 15.08,
+    "b": 16.201,
+    "t": "Con un 10,"
+   },
+   {
+    "a": 16.201,
+    "b": 18.556,
+    "t": "en 2024 costaba entre"
+   },
+   {
+    "a": 18.556,
+    "b": 20.18,
+    "t": "unos 230 y 280€."
+   },
+   {
+    "a": 20.58,
+    "b": 21.692,
+    "t": "¿La tuya tiene el"
+   },
+   {
+    "a": 21.692,
+    "b": 22.084,
+    "t": "sello?"
+   },
+   {
+    "a": 22.084,
+    "b": 22.672,
+    "t": "Cuéntame."
+   },
+   {
+    "a": 22.672,
+    "b": 23.588,
+    "t": "Lo que se paga"
+   },
+   {
+    "a": 23.588,
+    "b": 24.961,
+    "t": "hoy por una perfecta,"
+   },
+   {
+    "a": 24.961,
+    "b": 25.942,
+    "t": "y las otras dos"
+   },
+   {
+    "a": 25.942,
+    "b": 26.4,
+    "t": "cartas,"
+   },
+   {
+    "a": 26.4,
+    "b": 27.773,
+    "t": "en el video completo."
+   }
+  ],
+  "voz": 27.973
+ },
+ "en": {
+  "segs": [
+   {
+    "src": "en/9.2.mp3",
+    "desde": 0.84,
+    "dur": 19.26,
+    "inicio": 0.0
+   },
+   {
+    "src": "shorts/audio/cierre-2-en.mp3",
+    "desde": 0.0,
+    "dur": 7.393,
+    "inicio": 19.66,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.0,
+    "b": 1.463,
+    "t": "Dark Charmeleon,"
+   },
+   {
+    "a": 1.463,
+    "b": 2.51,
+    "t": "from 2000."
+   },
+   {
+    "a": 2.56,
+    "b": 3.606,
+    "t": "It has the Team"
+   },
+   {
+    "a": 3.606,
+    "b": 4.233,
+    "t": "Rocket R,"
+   },
+   {
+    "a": 4.233,
+    "b": 5.488,
+    "t": "and the key detail"
+   },
+   {
+    "a": 5.488,
+    "b": 6.674,
+    "t": "is just below the"
+   },
+   {
+    "a": 6.674,
+    "b": 7.074,
+    "t": "art,"
+   },
+   {
+    "a": 6.953,
+    "b": 7.79,
+    "t": "on the left:"
+   },
+   {
+    "a": 7.84,
+    "b": 9.43,
+    "t": "the first edition stamp."
+   },
+   {
+    "a": 9.48,
+    "b": 10.314,
+    "t": "Ungraded,"
+   },
+   {
+    "a": 10.314,
+    "b": 11.798,
+    "t": "it's around $25."
+   },
+   {
+    "a": 11.798,
+    "b": 13.19,
+    "t": "Why look at it?"
+   },
+   {
+    "a": 13.24,
+    "b": 15.11,
+    "t": "Because it's already moving."
+   },
+   {
+    "a": 15.16,
+    "b": 16.314,
+    "t": "With a 10,"
+   },
+   {
+    "a": 16.314,
+    "b": 17.929,
+    "t": "it was $250 to"
+   },
+   {
+    "a": 17.929,
+    "b": 19.26,
+    "t": "$300 in 2024."
+   },
+   {
+    "a": 19.66,
+    "b": 20.914,
+    "t": "Does yours have the"
+   },
+   {
+    "a": 20.914,
+    "b": 21.31,
+    "t": "stamp?"
+   },
+   {
+    "a": 21.31,
+    "b": 21.838,
+    "t": "Tell me."
+   },
+   {
+    "a": 21.838,
+    "b": 23.025,
+    "t": "What a perfect one"
+   },
+   {
+    "a": 23.025,
+    "b": 23.949,
+    "t": "sells for now,"
+   },
+   {
+    "a": 23.949,
+    "b": 25.071,
+    "t": "and the other two"
+   },
+   {
+    "a": 25.071,
+    "b": 25.467,
+    "t": "cards,"
+   },
+   {
+    "a": 25.467,
+    "b": 26.457,
+    "t": "are in the full"
+   },
+   {
+    "a": 26.457,
+    "b": 26.853,
+    "t": "video."
+   }
+  ],
+  "voz": 27.053
+ }
+}

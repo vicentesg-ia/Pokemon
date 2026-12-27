@@ -1,0 +1,413 @@
+{
+ "raiz": "005-charmeleon",
+ "fps": 30,
+ "final": 0.8,
+ "tramos": [
+  {
+   "escena": "1.1",
+   "hasta": {
+    "es": 4.7,
+    "en": 5.05
+   },
+   "fin": {
+    "es": "102.",
+    "en": "102."
+   }
+  },
+  {
+   "escena": "8.3",
+   "desde": {
+    "es": 12.08,
+    "en": 13.28
+   },
+   "ini": {
+    "es": "PSA",
+    "en": "PSA"
+   }
+  },
+  {
+   "escena": "8.4",
+   "hasta": {
+    "es": 14.78,
+    "en": 16.12
+   },
+   "fin": {
+    "es": "pujas:",
+    "en": "bids:"
+   }
+  }
+ ],
+ "textos": {
+  "titulo": {
+   "es": [
+    "De 500€ a…",
+    "¿cuánto?"
+   ],
+   "en": [
+    "From $535 to…",
+    "how much?"
+   ]
+  },
+  "final": {
+   "es": [
+    "30 pujas después…",
+    "¿Cuánto",
+    "pagaron?"
+   ],
+   "en": [
+    "After 30 bids…",
+    "How much",
+    "did it sell for?"
+   ]
+  },
+  "enlace": {
+   "es": "La respuesta: vídeo completo ↓",
+   "en": "The answer: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "102 de 100",
+    "¿cuánto pagaron por esta?"
+   ],
+   "en": [
+    "102 of 100",
+    "how much did it sell for?"
+   ]
+  },
+  "carta": "cartas/sf102-psa10-28699798.jpg"
+ },
+ "es": {
+  "segs": [
+   {
+    "src": "es/1.1.mp3",
+    "desde": 0.0,
+    "dur": 4.7,
+    "inicio": 0.0
+   },
+   {
+    "src": "es/8.3.mp3",
+    "desde": 12.08,
+    "dur": 6.676,
+    "inicio": 4.95
+   },
+   {
+    "src": "es/8.4.mp3",
+    "desde": 0.0,
+    "dur": 14.78,
+    "inicio": 11.876
+   },
+   {
+    "src": "shorts/audio/cierre-1-es.mp3",
+    "desde": 0.0,
+    "dur": 7.549,
+    "inicio": 27.056,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.0,
+    "b": 1.276,
+    "t": "El set de esta"
+   },
+   {
+    "a": 1.276,
+    "b": 3.372,
+    "t": "carta tiene 100 cartas."
+   },
+   {
+    "a": 3.372,
+    "b": 4.465,
+    "t": "Y esta es la"
+   },
+   {
+    "a": 4.465,
+    "b": 4.7,
+    "t": "102."
+   },
+   {
+    "a": 5.03,
+    "b": 7.259,
+    "t": "PSA lleva gradeadas 887"
+   },
+   {
+    "a": 7.259,
+    "b": 9.78,
+    "t": "copias de este Charmeleon."
+   },
+   {
+    "a": 9.83,
+    "b": 11.211,
+    "t": "Con un 10,"
+   },
+   {
+    "a": 11.211,
+    "b": 11.626,
+    "t": "34."
+   },
+   {
+    "a": 11.876,
+    "b": 12.88,
+    "t": "Y ahora,"
+   },
+   {
+    "a": 12.88,
+    "b": 14.011,
+    "t": "el salto."
+   },
+   {
+    "a": 14.011,
+    "b": 15.769,
+    "t": "Julio de 2025:"
+   },
+   {
+    "a": 15.769,
+    "b": 17.026,
+    "t": "unos 500€."
+   },
+   {
+    "a": 17.076,
+    "b": 18.833,
+    "t": "Mayo de 2026:"
+   },
+   {
+    "a": 18.833,
+    "b": 20.455,
+    "t": "unos 2.500€."
+   },
+   {
+    "a": 20.455,
+    "b": 21.266,
+    "t": "Junio:"
+   },
+   {
+    "a": 21.316,
+    "b": 22.283,
+    "t": "unos 15.000€."
+   },
+   {
+    "a": 22.283,
+    "b": 22.952,
+    "t": "Y el 7 de"
+   },
+   {
+    "a": 22.952,
+    "b": 23.77,
+    "t": "septiembre,"
+   },
+   {
+    "a": 23.77,
+    "b": 25.258,
+    "t": "en Fanatics Collect,"
+   },
+   {
+    "a": 25.258,
+    "b": 26.656,
+    "t": "después de 30 pujas:"
+   },
+   {
+    "a": 27.056,
+    "b": 28.609,
+    "t": "¿Cuánto crees que pagaron?"
+   },
+   {
+    "a": 28.609,
+    "b": 30.103,
+    "t": "Escríbelo antes de mirar."
+   },
+   {
+    "a": 30.103,
+    "b": 30.88,
+    "t": "La respuesta,"
+   },
+   {
+    "a": 30.88,
+    "b": 31.657,
+    "t": "y lo que pasó"
+   },
+   {
+    "a": 31.657,
+    "b": 32.912,
+    "t": "tres semanas después,"
+   },
+   {
+    "a": 32.912,
+    "b": 33.868,
+    "t": "está en el video"
+   },
+   {
+    "a": 33.868,
+    "b": 34.405,
+    "t": "completo."
+   }
+  ],
+  "voz": 34.605
+ },
+ "en": {
+  "segs": [
+   {
+    "src": "en/1.1.mp3",
+    "desde": 0.0,
+    "dur": 5.05,
+    "inicio": 0.0
+   },
+   {
+    "src": "en/8.3.mp3",
+    "desde": 13.28,
+    "dur": 6.051,
+    "inicio": 5.3
+   },
+   {
+    "src": "en/8.4.mp3",
+    "desde": 0.0,
+    "dur": 16.12,
+    "inicio": 11.601
+   },
+   {
+    "src": "shorts/audio/cierre-1-en.mp3",
+    "desde": 0.0,
+    "dur": 7.889,
+    "inicio": 28.121,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.0,
+    "b": 1.828,
+    "t": "This card's set has"
+   },
+   {
+    "a": 1.828,
+    "b": 2.79,
+    "t": "100 cards."
+   },
+   {
+    "a": 2.84,
+    "b": 4.795,
+    "t": "This one is number"
+   },
+   {
+    "a": 4.795,
+    "b": 5.05,
+    "t": "102."
+   },
+   {
+    "a": 5.38,
+    "b": 7.299,
+    "t": "PSA has graded 887"
+   },
+   {
+    "a": 7.299,
+    "b": 10.072,
+    "t": "copies of this Charmeleon."
+   },
+   {
+    "a": 10.072,
+    "b": 11.351,
+    "t": "34 got a 10."
+   },
+   {
+    "a": 11.601,
+    "b": 13.048,
+    "t": "And now,"
+   },
+   {
+    "a": 13.048,
+    "b": 14.677,
+    "t": "the jump."
+   },
+   {
+    "a": 14.677,
+    "b": 16.486,
+    "t": "July 2025:"
+   },
+   {
+    "a": 16.486,
+    "b": 17.391,
+    "t": "$535."
+   },
+   {
+    "a": 17.441,
+    "b": 18.893,
+    "t": "May 2026:"
+   },
+   {
+    "a": 18.893,
+    "b": 20.991,
+    "t": "about $2,700."
+   },
+   {
+    "a": 21.041,
+    "b": 21.991,
+    "t": "June:"
+   },
+   {
+    "a": 21.991,
+    "b": 23.511,
+    "t": "$16,000."
+   },
+   {
+    "a": 23.561,
+    "b": 24.881,
+    "t": "And on September 7,"
+   },
+   {
+    "a": 24.881,
+    "b": 26.271,
+    "t": "at Fanatics Collect,"
+   },
+   {
+    "a": 26.321,
+    "b": 27.721,
+    "t": "after 30 bids:"
+   },
+   {
+    "a": 28.121,
+    "b": 29.001,
+    "t": "How much do you"
+   },
+   {
+    "a": 29.001,
+    "b": 30.058,
+    "t": "think it sold for?"
+   },
+   {
+    "a": 30.058,
+    "b": 31.408,
+    "t": "Leave your guess before"
+   },
+   {
+    "a": 31.408,
+    "b": 31.936,
+    "t": "you look."
+   },
+   {
+    "a": 31.936,
+    "b": 32.581,
+    "t": "The answer,"
+   },
+   {
+    "a": 32.581,
+    "b": 33.931,
+    "t": "and what happened three"
+   },
+   {
+    "a": 33.931,
+    "b": 34.636,
+    "t": "weeks later,"
+   },
+   {
+    "a": 34.636,
+    "b": 35.457,
+    "t": "is in the full"
+   },
+   {
+    "a": 35.457,
+    "b": 35.81,
+    "t": "video."
+   }
+  ],
+  "voz": 36.01
+ }
+}

@@ -21,6 +21,8 @@
 | 3. Miniaturas | 8 | 0 |
 | 4-5. Ilustraciones y clips | 128,5 (41,5 de rehacer C1) | 0 |
 | 6. Audio | 0 | ~13.140 (2.720 de los cambios del 27-12: 5 escenas y las tomas de prueba de «PSA») |
+| 8b. Shorts | 0 | 250 (4 frases finales) |
 
 ## Notas
+- 27-12: Vicente aprueba los 2 Shorts (1 = récord Stormfront 102 sin decir la cifra; 2 = Dark Charmeleon, el sello).
 - PriceCharting: `curl` da 403, pero las fichas de carta se leen con el agente `web-fetch` (la búsqueda sigue bloqueada). Los resúmenes no distinguen precio pagado y tachado: confirmar siempre.

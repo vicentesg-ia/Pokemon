@@ -1,0 +1,76 @@
+{
+ "video": "005-charmeleon",
+ "formato": "banda",
+ "final": 0.8,
+ "nota": "Short 2 (27-12-2026): Dark Charmeleon 1ª edición. Voz de 9.2 (sin «La primera») hasta los precios de 2024 y frase final grabada. Los precios de 2026 se dejan para el vídeo largo.",
+ "tramos": [
+  {
+   "escena": "9.2",
+   "desde": {
+    "es": 0.92,
+    "en": 0.84
+   },
+   "hasta": {
+    "es": 21.1,
+    "en": 20.1
+   },
+   "ini": {
+    "es": "Dark",
+    "en": "Dark"
+   },
+   "fin": {
+    "es": "280",
+    "en": "2024."
+   }
+  }
+ ],
+ "cierre": {
+  "src": {
+   "es": "shorts/audio/cierre-2-es.mp3",
+   "en": "shorts/audio/cierre-2-en.mp3"
+  },
+  "texto": {
+   "es": "¿La tuya tiene el sello? Cuéntame. Lo que se paga hoy por una perfecta, y las otras dos cartas, en el video completo.",
+   "en": "Does yours have the stamp? Tell me. What a perfect one sells for now, and the other two cards, are in the full video."
+  }
+ },
+ "textos": {
+  "titulo": {
+   "es": [
+    "¿Tienes esta",
+    "carta en casa?"
+   ],
+   "en": [
+    "Got this card",
+    "at home?"
+   ]
+  },
+  "final": {
+   "es": [
+    "Mira la tuya…",
+    "¿Tiene el",
+    "sello?"
+   ],
+   "en": [
+    "Check yours…",
+    "Does it have",
+    "the stamp?"
+   ]
+  },
+  "enlace": {
+   "es": "Las otras dos: vídeo completo ↓",
+   "en": "The other two: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "Mira el sello",
+    "Dark Charmeleon · 1ª edición"
+   ],
+   "en": [
+    "1st Edition?",
+    "look for the stamp"
+   ]
+  },
+  "carta": "cartas/base5-32.png"
+ }
+}
