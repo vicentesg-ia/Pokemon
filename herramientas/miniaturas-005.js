@@ -40,7 +40,10 @@ const M={
  <div class="yr" style="right:${p.now.length>7?430:420}px;top:438px;color:#fff;-webkit-text-stroke:6px #000;paint-order:stroke fill;font-family:Anton;font-size:64px;transform:rotate(-3deg)">2026</div>
  <div class="price" style="right:56px;top:500px;font-size:${p.now.length>7?146:154}px;transform:rotate(-3deg)">${p.now}</div>`}
 };
-const P={es:{was:'500€',now:'47.000€'},en:{was:'$535',now:'$50,400'}};
+// Etiqueta roja (Vicente, 28-12-2026): anuncia las 3 cartas de casa. Solo en las versiones con 'extra'.
+const etiqueta=(txt,pos,fs)=>txt?`<div style="position:absolute;${pos};background:#e0201b;color:#fff;font:${fs}px/1 Anton,Impact,sans-serif;padding:${fs*.16}px ${fs*.28}px ${fs*.2}px;border:5px solid #fff;border-radius:12px;box-shadow:0 8px 18px rgba(0,0,0,.7);white-space:nowrap">${txt}</div>`:'';
+const POS={cajon:['left:22px;top:622px;transform:rotate(-2deg)',59],carta:['left:20px;top:34px;transform:rotate(-5deg)',62]};
+const P={es3:{was:'500€',now:'47.000€',extra:'+3 CARTAS CON POTENCIAL'},es:{was:'500€',now:'47.000€'},en:{was:'$535',now:'$50,400'}};
 (async()=>{const br=await chromium.launch();await Promise.all(Object.keys(M).flatMap(k=>Object.keys(P).map(async l=>{
- const p=await br.newPage({viewport:{width:1280,height:720}});await p.setContent(M[k](P[l]),{waitUntil:'load'});await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);
+ const p=await br.newPage({viewport:{width:1280,height:720}});await p.setContent(M[k](P[l])+(POS[k]?etiqueta(P[l].extra,...POS[k]):''),{waitUntil:'load'});await p.evaluate(()=>document.fonts.ready);await p.waitForTimeout(500);
  await p.screenshot({path:path.join(out,`${k}_${l}.jpg`),type:'jpeg',quality:92});})));await br.close();})();
