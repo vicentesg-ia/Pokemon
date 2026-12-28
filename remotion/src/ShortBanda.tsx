@@ -1,5 +1,5 @@
 import React from 'react';
-import {AbsoluteFill, Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Audio, Freeze, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, FUENTE_CRAYON, FUENTE_MANO, FiltrosCrayon, FuentesCrayon} from './estilo';
 import {FondoCartas, Lang, useDibujo} from './componentes';
 import {EscenaVisual, Plan} from './Video';
@@ -93,6 +93,12 @@ const Portada: React.FC<{raiz: string; textos: any; lang: Lang}> = ({raiz, texto
 	);
 };
 
+// Al acabar el tramo, la imagen se queda quieta: así no se adelanta la cifra que el Short deja abierta
+const Congelar: React.FC<{en: number; children: React.ReactNode}> = ({en, children}) => {
+	const f = useCurrentFrame();
+	return <Freeze frame={en} active={f > en}>{children}</Freeze>;
+};
+
 export const ShortBanda: React.FC<{data: ShortBandaData; plan: Plan; lang: Lang; portada?: boolean}> = ({data, plan, lang, portada}) => {
 	const {fps, durationInFrames} = useVideoConfig();
 	const {raiz, textos} = data;
@@ -124,12 +130,15 @@ export const ShortBanda: React.FC<{data: ShortBandaData; plan: Plan; lang: Lang;
 							<Final textos={textos} lang={lang} />
 						) : (
 							<Marco>
-								<Sequence from={-fr(s.desde)}>
-									<EscenaVisual plan={plan} lang={lang} id={data.tramos[i].escena} />
-								</Sequence>
+								<Congelar en={fr(s.dur) - 1}>
+									<Sequence from={-fr(s.desde)}>
+										<EscenaVisual plan={plan} lang={lang} id={data.tramos[i].escena} />
+									</Sequence>
+								</Congelar>
 							</Marco>
 						)}
-						<Audio src={staticFile(`${raiz}/${s.src}`)} startFrom={fr(s.desde)} />
+						{/* se corta en 'hasta': sin endAt, la pausa entre tramos dejaba oír la palabra siguiente */}
+						<Audio src={staticFile(`${raiz}/${s.src}`)} startFrom={fr(s.desde)} endAt={fr(s.desde) + fr(s.dur)} />
 					</Sequence>
 				);
 			})}

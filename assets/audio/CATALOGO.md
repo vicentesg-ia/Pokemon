@@ -12,6 +12,8 @@ La skill `audio` copia lo que haga falta a `videos/<NNN>/audio/`.
 | `musica/epica.mp3` | Escenas top: gancho, clips, récords. Tiene un pequeño coro que Vicente aceptó | 1:00 | #001 | #001, #002, #003 |
 | `musica/ambiental-2.mp3` | Fondo de la narración: arpa, pizzicato, clarinete y trompa, re mayor, toque chiptune. Prompt en `videos/004-charmander/audio/README.md` | 2:00 | #004 | #004 |
 | `musica/epica-2.mp3` | Escenas top: taiko, timbales, ostinato de cuerdas y fanfarria de metales, do menor, 120 BPM, sin coro | 1:00 | #004 | #004 |
+| `musica/ambiental-3.mp3` | Fondo de la narración: guitarra de nylon y marimba, chelo, flauta de madera, bajo chiptune, la menor → do mayor, 92 BPM. Curiosa y algo pícara. Prompt en `videos/005-charmeleon/audio/README.md` | 2:00 | #005 | #005 |
+| `musica/epica-3.mp3` | Combates y escenas top: riff de guitarra eléctrica, ostinato de chelo, toms, trompas y arpegio chiptune, mi menor, 138 BPM, sin coro | 1:00 | #005 | #005 |
 
 ## Efectos (eleven_text_to_sound_v3, unos 17 créditos cada uno)
 | Archivo | Uso | Prompt |
@@ -51,5 +53,13 @@ La skill `audio` copia lo que haga falta a `videos/<NNN>/audio/`.
 | `sfx/envoltorio.mp3` | Sobres, chicles, envoltorios | Tearing open a small foil candy wrapper, crinkly paper rustle, close-mic, short |
 | `sfx/nota-baja.mp3` | Precios que caen | Single soft descending piano note with a gentle reverb tail, melancholic, short |
 | `sfx/tintineo.mp3` | Puntos de gráfico, detalles que brillan | Small bright glass chime tinkle, single sparkle ding, short |
+| `sfx/chillido.mp3` | Aerodactyl, pterosaurios, voladores fieros | Fierce prehistoric pterosaur screech, piercing and raspy, echoing in a rocky canyon |
+| `sfx/golpe-roca.mp3` | Choques contra roca en combates | Heavy body slamming into a rock wall, stone cracking loudly, then boulders and pebbles falling |
+| `sfx/rugido-energia.mp3` | Rugido + energía de evolución | Furious roar of a medium-sized reptile monster, raspy and rising, then a magical energy surge building up |
+| `sfx/chispa-electrica.mp3` | Tipo Eléctrico | Short electric spark crackle, sharp buzzing zap, close-mic |
+| `sfx/viento-montana.mp3` | Montañas de noche | Lonely mountain wind at night, low soft howling between rocks, distant and calm, loopable |
+| `sfx/caja-carton.mp3` | Cajas de cartas antiguas | Opening the lid of an old cardboard shoebox, soft cardboard rub, close-mic, short |
+| `sfx/nota-sube.mp3` | Precios que suben | Single soft ascending piano note phrase, three quick rising notes, hopeful, gentle reverb tail, short |
+| `sfx/aleteo.mp3` | Alas grandes, Charizard | Huge leathery dragon wings flapping slowly, deep heavy whooshes, distant |
 
 Los efectos propios de cada Pokémon (ataques, gritos de animales reales, etc.) se generan en cada vídeo y se quedan en su carpeta. Si alguno sirve para otros, se añade aquí.

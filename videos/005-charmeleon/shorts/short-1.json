@@ -1,0 +1,90 @@
+{
+ "video": "005-charmeleon",
+ "formato": "banda",
+ "final": 0.8,
+ "nota": "Short 1 (27-12-2026): el récord de Stormfront 102. Voz de 1.1 (solo «ciento dos de cien»), 8.3 (población), 8.4 hasta «treinta pujas» y frase final grabada. La cifra (50.400$) NO se dice: se resuelve en el vídeo largo, minuto 6:43 ES aprox.",
+ "tramos": [
+  {
+   "escena": "1.1",
+   "hasta": {
+    "es": 4.7,
+    "en": 5.05
+   },
+   "fin": {
+    "es": "102.",
+    "en": "102."
+   }
+  },
+  {
+   "escena": "8.3",
+   "desde": {
+    "es": 12.08,
+    "en": 13.28
+   },
+   "ini": {
+    "es": "PSA",
+    "en": "PSA"
+   }
+  },
+  {
+   "escena": "8.4",
+   "hasta": {
+    "es": 14.78,
+    "en": 16.12
+   },
+   "fin": {
+    "es": "pujas:",
+    "en": "bids:"
+   }
+  }
+ ],
+ "cierre": {
+  "src": {
+   "es": "shorts/audio/cierre-1-es.mp3",
+   "en": "shorts/audio/cierre-1-en.mp3"
+  },
+  "texto": {
+   "es": "¿Cuánto crees que pagaron? Escríbelo antes de mirar. La respuesta, y lo que pasó tres semanas después, está en el video completo.",
+   "en": "How much do you think it sold for? Leave your guess before you look. The answer, and what happened three weeks later, is in the full video."
+  }
+ },
+ "textos": {
+  "titulo": {
+   "es": [
+    "De 500€ a…",
+    "¿cuánto?"
+   ],
+   "en": [
+    "From $535 to…",
+    "how much?"
+   ]
+  },
+  "final": {
+   "es": [
+    "30 pujas después…",
+    "¿Cuánto",
+    "pagaron?"
+   ],
+   "en": [
+    "After 30 bids…",
+    "How much",
+    "did it sell for?"
+   ]
+  },
+  "enlace": {
+   "es": "La respuesta: vídeo completo ↓",
+   "en": "The answer: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "102 de 100",
+    "¿cuánto pagaron por esta?"
+   ],
+   "en": [
+    "102 of 100",
+    "how much did it sell for?"
+   ]
+  },
+  "carta": "cartas/sf102-psa10-28699798.jpg"
+ }
+}

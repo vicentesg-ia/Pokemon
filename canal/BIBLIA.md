@@ -62,6 +62,7 @@ Hasta #004 las asequibles iban en medio para que no se fuera la gente después d
 - En #004, el bloque «las que puedes tener en casa» entre el nº 4 y el nº 3 quedó como un **pegote**, sin buena transición.
 - **Nuevo orden:** se cuenta el top entero (del 7 al 1) y después viene un bloque propio: «Y una vez vista la lista, ¿qué podría deparar el futuro?». Son cartas que quizá tengas en casa y que, sin llegar a estos niveles, podrían revalorizarse, y se explica por qué (los motivos que sean).
 - **Promesa en el gancho**, siempre: «vamos a ver las 7 más caras y, además, algunas que podrías tener tú y que podrían revalorizarse en el futuro».
+- **Se nota que está prometido (Vicente, 26-12-2026):** el gancho dice «si te quedas hasta el final…», se recuerda a mitad del vídeo y cada carta explica **por qué** podría ser interesante a medio o largo plazo, siempre con el aviso de que no es una recomendación de inversión.
 - **Contra el abandono después del nº 1:** una frase de enlace justo después («y ahora, las que podrías tener tú»).
 - Cuando haya datos de retención, mirar en qué minuto se va la gente.
 - Sigue siendo **nunca** un consejo de inversión.
@@ -92,7 +93,7 @@ YouTube desmonetiza los canales con vídeos que parecen hechos con plantilla: mi
 - **A mitad del vídeo:** un bucle abierto que recuerda lo que falta.
 - **Cada minuto** tiene una razón para seguir: giro, sorpresa, historia o dato útil. El guion lleva un mapa minuto a minuto.
 - **Al menos un giro por bloque** ("pero…", "sin embargo…").
-- **Términos técnicos explicados** la primera vez (PSA 10, 1ª edición…).
+- **Términos técnicos explicados** la primera vez (1ª edición, reverse…). **PSA y PSA 10 ya no se explican** (Vicente, 26-12-2026, desde #005): el público ya lo sabe.
 - **Sin resumen final.** El cierre crea una necesidad nueva con una pregunta abierta sobre el siguiente Pokémon.
 - Origen: lecciones de un creador de vídeos largos que pasó Vicente (bloques de packaging y retención).
 

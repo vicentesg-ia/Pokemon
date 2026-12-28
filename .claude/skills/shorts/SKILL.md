@@ -27,6 +27,7 @@ Cada Short busca comentarios y visitas al vídeo largo:
 - Una escena puede ir dos veces para quitar una frase del medio (dos tramos con `hasta` y `desde`).
 - Composición `S<NNN>-<n>-ES/EN` en `Root.tsx` (lista de Shorts en banda). Portada: `npx remotion still … --props='{"portada":true}' --frame=30`.
 - **Lección de #004 (parpadeo negro):** dentro de la banda reducida, las cartulinas grandes con `filter: url(#rough)` salían a ratos como un rectángulo negro (el gráfico de precio de 9.4). Eran bloques negros, o trozos de imagen que desaparecían un fotograma (la carta de Beckett del Short 2): trozos que el navegador no pintaba al renderizar con varios procesos. **Renderiza los Shorts con `--concurrency=1`** (con eso salió limpio). Los fotogramas sueltos no lo muestran, así que tras el render pasa `herramientas/buscar-parpadeos.py <mp4>`: no debe imprimir nada (busca bloques negros y fotogramas sueltos que saltan).
+- **Cortes (lección de #005):** `hasta` corta voz e imagen exactamente ahí (`endAt` y `Congelar` en `ShortBanda.tsx`). Antes seguían 0,25-0,4 s y podía oírse el principio de la cifra que se deja abierta. Mira un fotograma 0,2 s después de cada corte.
 - El texto del enlace final ajusta su tamaño a la longitud; aun así mira el fotograma final de cada idioma.
 
 ## Por qué el final abierto (lección del Short de Venusaur, 19-12-2026)

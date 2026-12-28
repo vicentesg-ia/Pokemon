@@ -24,7 +24,9 @@ Referencia completa: `videos/001-bulbasaur/audio/` (README, `textos.json`, `dura
 - Es una lista de `{"escena": "1.1", "nombre": "...", "es": "...", "en": "..."}`, una entrada por escena del guion, con el texto **ES/EN literal del guion**.
 - **ES**:
   - números y años **escritos en palabras** ("mil novecientos noventa y nueve", "setecientos mil euros");
-  - "PSA" se escribe **"pe ese a" + un espacio + lo siguiente**, sin tilde y sin coma ("pe ese a diez", "pe ese a lleva", "pe ese a ha certificado"). Regla de Vicente tras #003. Historial: en #002 se probó "pe ese á," (con tilde y coma) y metía una pausa rara; en #003, "por pe ese á lleva" (con tilde) sonó "PS… A" con un corte a mitad de frase (escena 6.12, minuto 11:49);
+  - "PSA" se escribe **"peeseá"**, todo junto y con tilde ("peeseá lleva revisadas…", "tienen un peeseá diez"). Regla desde #005, tercera queja de Vicente (sonaba "PS ha revisado"). Historial: "pe ese á," (#002) metía una pausa; "pe ese á lleva" (#003) cortaba la frase; "pe ese a ha" (#005) fundía la "a" con la vocal siguiente; "un pe ese a diez" cortaba dentro de la sigla en 4 de 4 tomas;
+  - **nunca pongas una vocal (ni "ha") justo detrás de PSA**: "PSA lleva revisadas", no "PSA ha revisado";
+  - **después de generar, obligatorio:** `python3 herramientas/comprobar-siglas.py <video>`. Dibuja cada "PSA" y avisa si la "a" no se oye o hay un corte. Regenera las que avise **antes del montaje**;
   - **después de generar**, en cada escena con siglas busca pausas a mitad de frase: `ffmpeg -i es/<escena>.mp3 -af silencedetect=n=-40dB:d=0.25 -f null - 2>&1 | grep silence_`. Una pausa de más de 0,3 s que no cae en un punto o una coma del texto es un corte: regenera esa escena **antes del montaje** (en #003, 6.12 tenía una pausa de 0,37 s justo tras "pe ese á");
   - los símbolos se leen en palabras: "809.943$" → "ochocientos nueve mil novecientos cuarenta y tres dólares".
   - Hazlo a mano: `num2words` no se instala en este entorno.

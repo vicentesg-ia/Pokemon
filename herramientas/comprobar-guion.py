@@ -97,7 +97,9 @@ def main(video: str) -> int:
         import json
         for o in json.load(open(textos, encoding='utf-8')):
             if re.search(r'pe ese á', o['es']):
-                avisos.append((o['escena'], 'PRONUNCIACIÓN', 'textos.json ES: «pe ese á» con tilde (o con coma) corta la frase; escribe «pe ese a» + espacio + lo siguiente'))
+                avisos.append((o['escena'], 'PRONUNCIACIÓN', 'textos.json ES: «pe ese á» con tilde (o con coma) corta la frase; escribe «peeseá»'))
+            for x in re.finditer(r'(?:pe ese a|peeseá|\bPSA) h?[aáeéiíoóuú]\w*', o['es'], re.I):
+                avisos.append((o['escena'], 'PRONUNCIACIÓN', f'textos.json ES: «{x.group(0)}»: la «a» de PSA se funde con la vocal siguiente y suena «PS»; pon detrás una consonante («peeseá lleva revisadas»)'))
             for x in re.finditer(r'\bdólares?\b', o['es']):
                 if not re.search(r'\beuros?\b', o['es'][x.end():x.end() + 90]):
                     avisos.append((o['escena'], 'SOLO DÓLARES', f'textos.json ES: «…{o["es"][max(0, x.start() - 50):x.end()]}» sin su conversión a euros'))
