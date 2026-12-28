@@ -10,54 +10,95 @@
     "en": 0.84
    },
    "hasta": {
-    "es": 21.1,
-    "en": 20.1
+    "es": 13.0,
+    "en": 12.9
    },
    "ini": {
     "es": "Dark",
     "en": "Dark"
    },
    "fin": {
-    "es": "280",
+    "es": "23€.",
+    "en": "$25."
+   }
+  },
+  {
+   "escena": "9.2",
+   "desde": {
+    "es": 15.95,
+    "en": 15.9
+   },
+   "hasta": {
+    "es": 21.2,
+    "en": 20.2
+   },
+   "ini": {
+    "es": "Con un 10",
+    "en": "With a 10"
+   },
+   "fin": {
+    "es": "280€.",
     "en": "2024."
+   }
+  },
+  {
+   "escena": "9.2",
+   "desde": {
+    "es": 25.98,
+    "en": 24.9
+   },
+   "ini": {
+    "es": "Y en diciembre",
+    "en": "And in December"
+   }
+  },
+  {
+   "escena": "9.3",
+   "hasta": {
+    "es": 26.4,
+    "en": 27.4
+   },
+   "fin": {
+    "es": "630€.",
+    "en": "$675."
    }
   }
  ],
  "textos": {
   "titulo": {
    "es": [
-    "¿Tienes esta",
-    "carta en casa?"
+    "¿Tienes una",
+    "de estas 2 cartas?"
    ],
    "en": [
-    "Got this card",
-    "at home?"
+    "Got one of",
+    "these 2 cards?"
    ]
   },
   "final": {
    "es": [
-    "Mira la tuya…",
-    "¿Tiene el",
-    "sello?"
+    "¿Tienes…",
+    "alguna de",
+    "las dos?"
    ],
    "en": [
-    "Check yours…",
-    "Does it have",
-    "the stamp?"
+    "Do you have…",
+    "either",
+    "one?"
    ]
   },
   "enlace": {
-   "es": "Las otras dos: vídeo completo ↓",
-   "en": "The other two: full video ↓"
+   "es": "La tercera: vídeo completo ↓",
+   "en": "The third one: full video ↓"
   },
   "portada": {
    "es": [
-    "Mira el sello",
-    "Dark Charmeleon · 1ª edición"
+    "2.300€",
+    "con un PSA 10… y hay otra más"
    ],
    "en": [
-    "1st Edition?",
-    "look for the stamp"
+    "$2,500",
+    "in a PSA 10… plus one more"
    ]
   },
   "carta": "cartas/base5-32.png"
@@ -67,14 +108,32 @@
    {
     "src": "es/9.2.mp3",
     "desde": 0.92,
-    "dur": 20.18,
+    "dur": 12.08,
     "inicio": 0.0
+   },
+   {
+    "src": "es/9.2.mp3",
+    "desde": 15.95,
+    "dur": 5.25,
+    "inicio": 12.33
+   },
+   {
+    "src": "es/9.2.mp3",
+    "desde": 25.98,
+    "dur": 3.329,
+    "inicio": 17.83
+   },
+   {
+    "src": "es/9.3.mp3",
+    "desde": 0.0,
+    "dur": 26.4,
+    "inicio": 21.409
    },
    {
     "src": "shorts/audio/cierre-2-es.mp3",
     "desde": 0.0,
-    "dur": 7.393,
-    "inicio": 20.58,
+    "dur": 8.046,
+    "inicio": 48.209,
     "cierre": true
    }
   ],
@@ -135,91 +194,214 @@
     "t": "ronda los 23€."
    },
    {
-    "a": 11.796,
-    "b": 13.31,
-    "t": "¿Por qué mirarla?"
-   },
-   {
-    "a": 13.36,
-    "b": 14.452,
-    "t": "Porque ya se está"
-   },
-   {
-    "a": 14.452,
-    "b": 15.03,
-    "t": "moviendo."
-   },
-   {
-    "a": 15.08,
-    "b": 16.201,
+    "a": 12.38,
+    "b": 13.501,
     "t": "Con un 10,"
    },
    {
-    "a": 16.201,
-    "b": 18.556,
+    "a": 13.501,
+    "b": 15.856,
     "t": "en 2024 costaba entre"
    },
    {
-    "a": 18.556,
-    "b": 20.18,
+    "a": 15.856,
+    "b": 17.58,
     "t": "unos 230 y 280€."
    },
    {
-    "a": 20.58,
-    "b": 21.692,
-    "t": "¿La tuya tiene el"
+    "a": 17.89,
+    "b": 19.004,
+    "t": "Y en diciembre,"
    },
    {
-    "a": 21.692,
-    "b": 22.084,
-    "t": "sello?"
+    "a": 19.004,
+    "b": 20.267,
+    "t": "una se vendió por"
    },
    {
-    "a": 22.084,
-    "b": 22.672,
-    "t": "Cuéntame."
+    "a": 20.267,
+    "b": 21.159,
+    "t": "unos 2.300€."
    },
    {
-    "a": 22.672,
-    "b": 23.588,
-    "t": "Lo que se paga"
+    "a": 21.41,
+    "b": 22.887,
+    "t": "La segunda lleva dueño"
    },
    {
-    "a": 23.588,
-    "b": 24.961,
-    "t": "hoy por una perfecta,"
+    "a": 22.887,
+    "b": 23.76,
+    "t": "en el nombre:"
    },
    {
-    "a": 24.961,
-    "b": 25.942,
-    "t": "y las otras dos"
+    "a": 23.81,
+    "b": 24.33,
+    "t": "Blaine,"
    },
    {
-    "a": 25.942,
-    "b": 26.4,
-    "t": "cartas,"
+    "a": 24.33,
+    "b": 25.891,
+    "t": "el líder del gimnasio"
    },
    {
-    "a": 26.4,
-    "b": 27.773,
-    "t": "en el video completo."
+    "a": 25.891,
+    "b": 26.56,
+    "t": "de fuego."
+   },
+   {
+    "a": 26.61,
+    "b": 27.859,
+    "t": "También es del 2000,"
+   },
+   {
+    "a": 27.859,
+    "b": 28.92,
+    "t": "y también hay que"
+   },
+   {
+    "a": 28.92,
+    "b": 29.92,
+    "t": "buscar el sello."
+   },
+   {
+    "a": 29.97,
+    "b": 31.358,
+    "t": "Sin graduar,"
+   },
+   {
+    "a": 31.358,
+    "b": 32.4,
+    "t": "unos 20€."
+   },
+   {
+    "a": 32.45,
+    "b": 33.92,
+    "t": "¿Qué tiene de interesante?"
+   },
+   {
+    "a": 33.97,
+    "b": 35.205,
+    "t": "Que con un 10"
+   },
+   {
+    "a": 35.205,
+    "b": 36.725,
+    "t": "hay menos que de"
+   },
+   {
+    "a": 36.725,
+    "b": 37.865,
+    "t": "la anterior:"
+   },
+   {
+    "a": 37.865,
+    "b": 38.265,
+    "t": "184,"
+   },
+   {
+    "a": 38.245,
+    "b": 39.48,
+    "t": "frente a 306."
+   },
+   {
+    "a": 39.53,
+    "b": 40.564,
+    "t": "Y aun así suele"
+   },
+   {
+    "a": 40.564,
+    "b": 42.08,
+    "t": "costar bastante menos:"
+   },
+   {
+    "a": 42.13,
+    "b": 44.985,
+    "t": "entre agosto y octubre"
+   },
+   {
+    "a": 44.985,
+    "b": 46.023,
+    "t": "de 2026,"
+   },
+   {
+    "a": 46.023,
+    "b": 47.809,
+    "t": "de 475 a 630€."
+   },
+   {
+    "a": 48.209,
+    "b": 49.354,
+    "t": "¿Tienes alguna de las"
+   },
+   {
+    "a": 49.354,
+    "b": 49.571,
+    "t": "dos?"
+   },
+   {
+    "a": 49.571,
+    "b": 50.552,
+    "t": "Si quieres ver una"
+   },
+   {
+    "a": 50.552,
+    "b": 51.751,
+    "t": "tercera con potencial,"
+   },
+   {
+    "a": 51.751,
+    "b": 52.568,
+    "t": "y por cuánto se"
+   },
+   {
+    "a": 52.568,
+    "b": 53.658,
+    "t": "venden las cartas de"
+   },
+   {
+    "a": 53.658,
+    "b": 54.802,
+    "t": "Charmeleon más caras,"
+   },
+   {
+    "a": 54.802,
+    "b": 56.055,
+    "t": "mira el video completo."
    }
   ],
-  "voz": 27.973
+  "voz": 56.255
  },
  "en": {
   "segs": [
    {
     "src": "en/9.2.mp3",
     "desde": 0.84,
-    "dur": 19.26,
+    "dur": 12.06,
     "inicio": 0.0
+   },
+   {
+    "src": "en/9.2.mp3",
+    "desde": 15.9,
+    "dur": 4.3,
+    "inicio": 12.31
+   },
+   {
+    "src": "en/9.2.mp3",
+    "desde": 24.9,
+    "dur": 3.208,
+    "inicio": 16.86
+   },
+   {
+    "src": "en/9.3.mp3",
+    "desde": 0.0,
+    "dur": 27.4,
+    "inicio": 20.318
    },
    {
     "src": "shorts/audio/cierre-2-en.mp3",
     "desde": 0.0,
-    "dur": 7.393,
-    "inicio": 19.66,
+    "dur": 9.169,
+    "inicio": 48.118,
     "cierre": true
    }
   ],
@@ -280,76 +462,176 @@
     "t": "it's around $25."
    },
    {
-    "a": 11.798,
-    "b": 13.19,
-    "t": "Why look at it?"
-   },
-   {
-    "a": 13.24,
-    "b": 15.11,
-    "t": "Because it's already moving."
-   },
-   {
-    "a": 15.16,
-    "b": 16.314,
+    "a": 12.41,
+    "b": 13.564,
     "t": "With a 10,"
    },
    {
-    "a": 16.314,
-    "b": 17.929,
+    "a": 13.564,
+    "b": 15.179,
     "t": "it was $250 to"
    },
    {
-    "a": 17.929,
-    "b": 19.26,
+    "a": 15.179,
+    "b": 16.61,
     "t": "$300 in 2024."
    },
    {
-    "a": 19.66,
-    "b": 20.914,
-    "t": "Does yours have the"
+    "a": 17.027,
+    "b": 18.378,
+    "t": "And in December,"
    },
    {
-    "a": 20.914,
-    "b": 21.31,
-    "t": "stamp?"
+    "a": 18.378,
+    "b": 20.068,
+    "t": "one sold for $2,500."
    },
    {
-    "a": 21.31,
-    "b": 21.838,
-    "t": "Tell me."
+    "a": 20.318,
+    "b": 21.418,
+    "t": "The second one has"
    },
    {
-    "a": 21.838,
-    "b": 23.025,
-    "t": "What a perfect one"
+    "a": 21.418,
+    "b": 22.518,
+    "t": "its owner right in"
    },
    {
-    "a": 23.025,
-    "b": 23.949,
-    "t": "sells for now,"
+    "a": 22.518,
+    "b": 23.068,
+    "t": "the name:"
    },
    {
-    "a": 23.949,
-    "b": 25.071,
-    "t": "and the other two"
+    "a": 23.118,
+    "b": 23.649,
+    "t": "Blaine,"
    },
    {
-    "a": 25.071,
-    "b": 25.467,
-    "t": "cards,"
+    "a": 23.649,
+    "b": 25.548,
+    "t": "the Fire-type Gym Leader."
    },
    {
-    "a": 25.467,
-    "b": 26.457,
-    "t": "are in the full"
+    "a": 25.598,
+    "b": 27.431,
+    "t": "It's also from 2000,"
    },
    {
-    "a": 26.457,
-    "b": 26.853,
-    "t": "video."
+    "a": 27.431,
+    "b": 28.348,
+    "t": "and again,"
+   },
+   {
+    "a": 28.398,
+    "b": 30.293,
+    "t": "look for the stamp."
+   },
+   {
+    "a": 30.293,
+    "b": 31.19,
+    "t": "Ungraded,"
+   },
+   {
+    "a": 31.19,
+    "b": 32.188,
+    "t": "about $21."
+   },
+   {
+    "a": 32.238,
+    "b": 33.548,
+    "t": "What makes it interesting?"
+   },
+   {
+    "a": 33.598,
+    "b": 35.485,
+    "t": "It has fewer tens"
+   },
+   {
+    "a": 35.485,
+    "b": 37.483,
+    "t": "than the last one:"
+   },
+   {
+    "a": 37.483,
+    "b": 37.927,
+    "t": "184,"
+   },
+   {
+    "a": 37.927,
+    "b": 39.148,
+    "t": "versus 306."
+   },
+   {
+    "a": 39.198,
+    "b": 40.727,
+    "t": "And it still usually"
+   },
+   {
+    "a": 40.727,
+    "b": 42.028,
+    "t": "costs a lot less:"
+   },
+   {
+    "a": 42.078,
+    "b": 45.108,
+    "t": "between August and October"
+   },
+   {
+    "a": 45.108,
+    "b": 45.69,
+    "t": "2026,"
+   },
+   {
+    "a": 45.69,
+    "b": 47.718,
+    "t": "from $510 to $675."
+   },
+   {
+    "a": 48.118,
+    "b": 49.271,
+    "t": "Do you have either"
+   },
+   {
+    "a": 49.271,
+    "b": 49.527,
+    "t": "one?"
+   },
+   {
+    "a": 49.527,
+    "b": 50.424,
+    "t": "If you want to"
+   },
+   {
+    "a": 50.424,
+    "b": 51.449,
+    "t": "see a third card"
+   },
+   {
+    "a": 51.449,
+    "b": 52.41,
+    "t": "with potential,"
+   },
+   {
+    "a": 52.41,
+    "b": 53.499,
+    "t": "and what the most"
+   },
+   {
+    "a": 53.499,
+    "b": 55.485,
+    "t": "expensive Charmeleon cards sell"
+   },
+   {
+    "a": 55.485,
+    "b": 55.741,
+    "t": "for,"
+   },
+   {
+    "a": 55.741,
+    "b": 57.087,
+    "t": "watch the full video."
    }
   ],
-  "voz": 27.053
+  "voz": 57.287
  }
 }

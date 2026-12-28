@@ -2,7 +2,7 @@
  "video": "005-charmeleon",
  "formato": "banda",
  "final": 0.8,
- "nota": "Short 2 (27-12-2026): Dark Charmeleon 1ª edición. Voz de 9.2 (sin «La primera») hasta los precios de 2024 y frase final grabada. Los precios de 2026 se dejan para el vídeo largo.",
+ "nota": "Short 2, versión 2 (28-12-2026, a petición de Vicente): dos cartas completas, con su precio actual. Dark Charmeleon (9.2, sin la frase del otoño) y Blaine (9.3, sin la primavera de 2025); frase final hacia la tercera carta y las más caras.",
  "tramos": [
   {
    "escena": "9.2",
@@ -11,16 +11,57 @@
     "en": 0.84
    },
    "hasta": {
-    "es": 21.1,
-    "en": 20.1
+    "es": 13.0,
+    "en": 12.9
    },
    "ini": {
     "es": "Dark",
     "en": "Dark"
    },
    "fin": {
-    "es": "280",
+    "es": "23€.",
+    "en": "$25."
+   }
+  },
+  {
+   "escena": "9.2",
+   "desde": {
+    "es": 15.95,
+    "en": 15.9
+   },
+   "hasta": {
+    "es": 21.2,
+    "en": 20.2
+   },
+   "ini": {
+    "es": "Con un 10",
+    "en": "With a 10"
+   },
+   "fin": {
+    "es": "280€.",
     "en": "2024."
+   }
+  },
+  {
+   "escena": "9.2",
+   "desde": {
+    "es": 25.98,
+    "en": 24.9
+   },
+   "ini": {
+    "es": "Y en diciembre",
+    "en": "And in December"
+   }
+  },
+  {
+   "escena": "9.3",
+   "hasta": {
+    "es": 26.4,
+    "en": 27.4
+   },
+   "fin": {
+    "es": "630€.",
+    "en": "$675."
    }
   }
  ],
@@ -30,45 +71,45 @@
    "en": "shorts/audio/cierre-2-en.mp3"
   },
   "texto": {
-   "es": "¿La tuya tiene el sello? Cuéntame. Lo que se paga hoy por una perfecta, y las otras dos cartas, en el video completo.",
-   "en": "Does yours have the stamp? Tell me. What a perfect one sells for now, and the other two cards, are in the full video."
+   "es": "¿Tienes alguna de las dos? Si quieres ver una tercera con potencial, y por cuánto se venden las cartas de Charmeleon más caras, mira el video completo.",
+   "en": "Do you have either one? If you want to see a third card with potential, and what the most expensive Charmeleon cards sell for, watch the full video."
   }
  },
  "textos": {
   "titulo": {
    "es": [
-    "¿Tienes esta",
-    "carta en casa?"
+    "¿Tienes una",
+    "de estas 2 cartas?"
    ],
    "en": [
-    "Got this card",
-    "at home?"
+    "Got one of",
+    "these 2 cards?"
    ]
   },
   "final": {
    "es": [
-    "Mira la tuya…",
-    "¿Tiene el",
-    "sello?"
+    "¿Tienes…",
+    "alguna de",
+    "las dos?"
    ],
    "en": [
-    "Check yours…",
-    "Does it have",
-    "the stamp?"
+    "Do you have…",
+    "either",
+    "one?"
    ]
   },
   "enlace": {
-   "es": "Las otras dos: vídeo completo ↓",
-   "en": "The other two: full video ↓"
+   "es": "La tercera: vídeo completo ↓",
+   "en": "The third one: full video ↓"
   },
   "portada": {
    "es": [
-    "Mira el sello",
-    "Dark Charmeleon · 1ª edición"
+    "2.300€",
+    "con un PSA 10… y hay otra más"
    ],
    "en": [
-    "1st Edition?",
-    "look for the stamp"
+    "$2,500",
+    "in a PSA 10… plus one more"
    ]
   },
   "carta": "cartas/base5-32.png"
