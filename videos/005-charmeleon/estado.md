@@ -24,5 +24,6 @@
 | 8b. Shorts | 0 | 250 (4 frases finales) |
 
 ## Notas
+- 28-12: Vicente pide anunciar en la miniatura las 3 cartas de casa: `cajon_potencial_*` y `carta_potencial_*` (ES y EN) con la etiqueta «+3 cartas con potencial». Descartó los diseños con las 3 cartas en grande. A mirar en la revisión: si la etiqueta sube el CTR. El EN llevaba 1 visita a las ~11 h de publicarse.
 - 27-12: Vicente aprueba los 2 Shorts (1 = récord Stormfront 102 sin decir la cifra; 2 = Dark Charmeleon, el sello).
 - PriceCharting: `curl` da 403, pero las fichas de carta se leen con el agente `web-fetch` (la búsqueda sigue bloqueada). Los resúmenes no distinguen precio pagado y tachado: confirmar siempre.
