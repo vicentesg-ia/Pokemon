@@ -28,50 +28,54 @@
   {
    "escena": "8.4",
    "hasta": {
-    "es": 14.78,
-    "en": 16.12
+    "es": 22.66,
+    "en": 22.17
    },
    "fin": {
-    "es": "pujas:",
-    "en": "bids:"
+    "es": "meses.",
+    "en": "months."
+   },
+   "congela": {
+    "es": 22.6,
+    "en": 22.0
    }
   }
  ],
  "textos": {
   "titulo": {
    "es": [
-    "De 500€ a…",
-    "¿cuánto?"
+    "De 500€ a 47.000€",
+    "en 14 meses"
    ],
    "en": [
-    "From $535 to…",
-    "how much?"
+    "$535 to $50,400",
+    "in 14 months"
    ]
   },
   "final": {
    "es": [
-    "30 pujas después…",
-    "¿Cuánto",
-    "pagaron?"
+    "Y tú…",
+    "¿la habrías",
+    "vendido?"
    ],
    "en": [
-    "After 30 bids…",
-    "How much",
-    "did it sell for?"
+    "And you…",
+    "would you",
+    "have sold it?"
    ]
   },
   "enlace": {
-   "es": "La respuesta: vídeo completo ↓",
-   "en": "The answer: full video ↓"
+   "es": "3 con potencial: vídeo completo ↓",
+   "en": "3 with potential: full video ↓"
   },
   "portada": {
    "es": [
-    "102 de 100",
-    "¿cuánto pagaron por esta?"
+    "47.000€",
+    "la carta 102 de un set de 100"
    ],
    "en": [
-    "102 of 100",
-    "how much did it sell for?"
+    "$50,400",
+    "card 102 in a 100-card set"
    ]
   },
   "carta": "cartas/sf102-psa10-28699798.jpg"
@@ -93,14 +97,14 @@
    {
     "src": "es/8.4.mp3",
     "desde": 0.0,
-    "dur": 14.78,
+    "dur": 22.66,
     "inicio": 11.876
    },
    {
     "src": "shorts/audio/cierre-1-es.mp3",
     "desde": 0.0,
-    "dur": 7.549,
-    "inicio": 27.056,
+    "dur": 7.393,
+    "inicio": 34.936,
     "cierre": true
    }
   ],
@@ -202,46 +206,71 @@
    },
    {
     "a": 25.258,
-    "b": 26.656,
+    "b": 26.746,
     "t": "después de 30 pujas:"
    },
    {
-    "a": 27.056,
-    "b": 28.609,
-    "t": "¿Cuánto crees que pagaron?"
+    "a": 26.796,
+    "b": 28.483,
+    "t": "50.400$,"
    },
    {
-    "a": 28.609,
-    "b": 30.103,
-    "t": "Escríbelo antes de mirar."
+    "a": 28.483,
+    "b": 31.226,
+    "t": "unos 47.000€."
    },
    {
-    "a": 30.103,
-    "b": 30.88,
-    "t": "La respuesta,"
+    "a": 31.276,
+    "b": 32.731,
+    "t": "Más de 90 veces"
    },
    {
-    "a": 30.88,
-    "b": 31.657,
-    "t": "y lo que pasó"
+    "a": 32.731,
+    "b": 33.701,
+    "t": "su precio,"
    },
    {
-    "a": 31.657,
-    "b": 32.912,
-    "t": "tres semanas después,"
+    "a": 33.701,
+    "b": 34.536,
+    "t": "en 14 meses."
    },
    {
-    "a": 32.912,
-    "b": 33.868,
-    "t": "está en el video"
+    "a": 34.936,
+    "b": 35.231,
+    "t": "Y tú,"
    },
    {
-    "a": 33.868,
-    "b": 34.405,
-    "t": "completo."
+    "a": 35.231,
+    "b": 36.41,
+    "t": "¿la habrías vendido?"
+   },
+   {
+    "a": 36.41,
+    "b": 37.53,
+    "t": "Si quieres ver tres"
+   },
+   {
+    "a": 37.53,
+    "b": 38.945,
+    "t": "cartas de Charmeleon que"
+   },
+   {
+    "a": 38.945,
+    "b": 40.183,
+    "t": "podrían tener un gran"
+   },
+   {
+    "a": 40.183,
+    "b": 40.773,
+    "t": "potencial,"
+   },
+   {
+    "a": 40.773,
+    "b": 42.129,
+    "t": "mira el video completo."
    }
   ],
-  "voz": 34.605
+  "voz": 42.329
  },
  "en": {
   "segs": [
@@ -260,14 +289,14 @@
    {
     "src": "en/8.4.mp3",
     "desde": 0.0,
-    "dur": 16.12,
+    "dur": 22.17,
     "inicio": 11.601
    },
    {
     "src": "shorts/audio/cierre-1-en.mp3",
     "desde": 0.0,
-    "dur": 7.889,
-    "inicio": 28.121,
+    "dur": 6.844,
+    "inicio": 34.171,
     "cierre": true
    }
   ],
@@ -359,55 +388,65 @@
    },
    {
     "a": 26.321,
-    "b": 27.721,
+    "b": 28.987,
     "t": "after 30 bids:"
    },
    {
-    "a": 28.121,
-    "b": 29.001,
-    "t": "How much do you"
+    "a": 28.987,
+    "b": 30.511,
+    "t": "$50,400."
    },
    {
-    "a": 29.001,
-    "b": 30.058,
-    "t": "think it sold for?"
+    "a": 30.561,
+    "b": 32.186,
+    "t": "More than 90 times"
    },
    {
-    "a": 30.058,
-    "b": 31.408,
-    "t": "Leave your guess before"
+    "a": 32.186,
+    "b": 33.359,
+    "t": "as much in 14"
    },
    {
-    "a": 31.408,
-    "b": 31.936,
-    "t": "you look."
+    "a": 33.359,
+    "b": 33.771,
+    "t": "months."
    },
    {
-    "a": 31.936,
-    "b": 32.581,
-    "t": "The answer,"
+    "a": 34.171,
+    "b": 35.25,
+    "t": "Would you have sold"
    },
    {
-    "a": 32.581,
-    "b": 33.931,
-    "t": "and what happened three"
+    "a": 35.25,
+    "b": 35.42,
+    "t": "it?"
    },
    {
-    "a": 33.931,
-    "b": 34.636,
-    "t": "weeks later,"
+    "a": 35.42,
+    "b": 36.272,
+    "t": "And if you want"
    },
    {
-    "a": 34.636,
-    "b": 35.457,
-    "t": "is in the full"
+    "a": 36.272,
+    "b": 37.578,
+    "t": "to see three Charmeleon"
    },
    {
-    "a": 35.457,
-    "b": 35.81,
-    "t": "video."
+    "a": 37.578,
+    "b": 38.77,
+    "t": "cards that could have"
+   },
+   {
+    "a": 38.77,
+    "b": 39.622,
+    "t": "real potential,"
+   },
+   {
+    "a": 39.622,
+    "b": 40.815,
+    "t": "watch the full video."
    }
   ],
-  "voz": 36.01
+  "voz": 41.015
  }
 }

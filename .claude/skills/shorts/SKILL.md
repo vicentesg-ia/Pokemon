@@ -14,12 +14,15 @@ Desde el 18-12-2026 (prueba de 4 semanas, ver `canal/CALENDARIO.md`): **2 Shorts
 
 **Cuándo:** en cuanto Vicente aprueba el vídeo largo (tras el agente `revisor`), **sin que tenga que pedirlo**. Recuérdalo también si se pasa una semana sin Shorts.
 
-## Siempre: pregunta y final abierto (desde #004, pedido por Vicente el 20-12-2026)
-Cada Short busca comentarios y visitas al vídeo largo:
-- **Frase final con voz** (Mario / Dan, 1 toma, unos 75 créditos por frase): una **pregunta concreta** para comentar («¿Tú pagarías…? Te leo en los comentarios») y un **final abierto** hacia el vídeo completo («Y esta es solo la número tres. ¿Sabes cuál es la número uno? Está en el vídeo completo»).
-- En pantalla, el cartel final con la pregunta y «Vídeo completo ↓» (señala el enlace de «Vídeo relacionado», que sale encima del título).
-- Comentario fijado con la misma pregunta en `publicacion-short-<n>.txt`.
-- Iguala el volumen de la frase nueva a −18 LUFS (`loudnorm`) y quita pausas largas (>0,8 s) con `atrim`.
+## Siempre: el Short vale por sí solo (regla de Vicente, 28-12-2026)
+«Los Shorts también tienen que ser una fuente de visualizaciones, no solo para llevar al vídeo principal». La versión 1 de los Shorts de #005 cortaba antes de la cifra y Vicente la rechazó: dejaba a la gente «con el culo al aire».
+- **Se cuenta lo importante:** la cifra final, el precio actual, la respuesta al gancho. **Nunca** se corta justo antes del dato que promete el título.
+- **Short 1:** la carta récord con su historia entera, precio final incluido. **Short 2:** dos de las cartas de casa, cada una con cómo reconocerla y su precio de hoy.
+- **La invitación al vídeo ofrece algo más, no lo que falta:** «Si quieres ver tres cartas que podrían tener un gran potencial, mira el video completo»; «una tercera con potencial, y por cuánto se venden las más caras».
+- **Frase final con voz** (Mario / Dan, 1 toma, unos 70 créditos): una pregunta concreta para comentar («¿la habrías vendido?») y la invitación. Sin promesas de subida («podrían tener», nunca «van a subir»).
+- En pantalla, cartel final con la pregunta y «… vídeo completo ↓» (señala el «Vídeo relacionado»).
+- Comentario fijado con la misma pregunta. Título, portada y descripción dan la cifra.
+- Duración: 40-60 s. Iguala la frase nueva a −18 LUFS (`loudnorm`) y quita pausas de más de 0,8 s.
 
 ## Formato «banda» (desde #004)
 `remotion/src/ShortBanda.tsx`: arriba el gancho fijo, en el centro las escenas del vídeo largo tal cual (`EscenaVisual` de `Video.tsx`, reducidas a 1080×608), subtítulos grandes debajo y el cartel final. No hace falta construir visuales nuevos.
@@ -27,19 +30,14 @@ Cada Short busca comentarios y visitas al vídeo largo:
 - Una escena puede ir dos veces para quitar una frase del medio (dos tramos con `hasta` y `desde`).
 - Composición `S<NNN>-<n>-ES/EN` en `Root.tsx` (lista de Shorts en banda). Portada: `npx remotion still … --props='{"portada":true}' --frame=30`.
 - **Lección de #004 (parpadeo negro):** dentro de la banda reducida, las cartulinas grandes con `filter: url(#rough)` salían a ratos como un rectángulo negro (el gráfico de precio de 9.4). Eran bloques negros, o trozos de imagen que desaparecían un fotograma (la carta de Beckett del Short 2): trozos que el navegador no pintaba al renderizar con varios procesos. **Renderiza los Shorts con `--concurrency=1`** (con eso salió limpio). Los fotogramas sueltos no lo muestran, así que tras el render pasa `herramientas/buscar-parpadeos.py <mp4>`: no debe imprimir nada (busca bloques negros y fotogramas sueltos que saltan).
-- **Cortes (lección de #005):** `hasta` corta voz e imagen exactamente ahí (`endAt` y `Congelar` en `ShortBanda.tsx`). Antes seguían 0,25-0,4 s y podía oírse el principio de la cifra que se deja abierta. Mira un fotograma 0,2 s después de cada corte.
+- `congela` (opcional, por idioma): segundo de la escena en que la imagen se queda quieta, si el plano siguiente empieza antes de que acabe la voz.
+- **Cortes (lección de #005):** `hasta` corta voz e imagen exactamente ahí (`endAt` y `Congelar` en `ShortBanda.tsx`). Antes seguían 0,25-0,4 s y podía oírse el principio de la frase siguiente. Mira un fotograma 0,2 s después de cada corte.
 - El texto del enlace final ajusta su tamaño a la longitud; aun así mira el fotograma final de cada idioma.
 
-## Por qué el final abierto (lección del Short de Venusaur, 19-12-2026)
-El primer Short (Venusaur) tuvo unas 97 visitas el primer día y, al parecer, ninguna pasó al vídeo largo: **lo contaba todo**, precio final incluido. Un Short cerrado y satisfactorio recibe un "me gusta" y la gente sigue deslizando.
-- **Es un tráiler, no un resumen:** 30-40 s de tensión y se corta **justo antes del desenlace** (la cifra, el puesto #1, la explicación clave).
-  - Mal: "…y se vendió por 427.000 $. El vídeo completo, en el canal."
-  - Bien: "…33 pujas. Y cuando cayó el martillo, la cifra dejó a todos sin palabras…" → corte.
-- **Sin despedida:** nada de "el vídeo completo en mi canal" ni "suscríbete" a secas; la promesa final dice exactamente qué hay en el vídeo largo.
-- **Bucle:** la última frase o imagen engancha con la primera, para que el Short se repita sin corte y dé tiempo a leer el enlace.
-- **Coherencia:** el título y la miniatura del vídeo largo mantienen la misma intriga, y en la propuesta se dice en qué minuto del vídeo largo se resuelve lo que el Short deja abierto.
-- **Cómo medirlo:** en el Short, las visualizaciones del vídeo relacionado y los suscriptores conseguidos; en el vídeo largo, Alcance → Fuentes de tráfico → "Shorts".
-
+## Historial: qué hemos probado
+- #003 (Venusaur): lo contaba todo y no invitaba a nada concreto; unas 97 visitas el primer día y, al parecer, ninguna pasó al vídeo largo.
+- #004 (Charmander): final abierto con voz.
+- #005 (Charmeleon): cuenta la cifra e invita con algo **adicional**. Comparar los tres en `analisis-canal`: visualizaciones, retención, suscriptores y visitas al vídeo largo (Alcance → Fuentes de tráfico → «Shorts»).
 
 ## Paso 1. Proponer (no montar nada todavía)
 Lee el `guion.md` y `montaje/plan.json` del vídeo y propone en el chat **2 Shorts (y 1 de reserva)**:
@@ -47,14 +45,14 @@ Lee el `guion.md` y `montaje/plan.json` del vídeo y propone en el chat **2 Shor
 2. **Short 2, lo cercano:** una carta asequible ("¿la tienes en casa?"), un error de imprenta o una curiosidad del anime o del juego.
 
 Para cada uno, en una tabla corta:
-- escenas que se usan (p. ej. `1.1 + 8.3 desde 1,4 s + 8.4 hasta antes de la cifra`) y duración estimada ES / EN (**30-45 s**, nunca más de 60);
-- **dónde se corta** (qué se queda sin resolver), la frase final (pregunta + final abierto) y en qué minuto del vídeo largo se resuelve;
+- escenas que se usan (p. ej. `1.1 + 8.3 desde 1,4 s + 8.4 hasta antes de la cifra`) y duración estimada ES / EN (**40-55 s**, nunca más de 60);
+- qué cifras se dan (todas las que promete el gancho), la frase final (pregunta + qué **más** hay en el vídeo largo);
 - qué frase de la voz se recorta y por qué (frases que dependen de lo anterior: "Por eso…", "Sigamos", "Ahora, el contraste");
 - el gancho de los 2 primeros segundos (texto grande arriba) y qué se ve en cada parte;
 - título ES / EN y la idea de portada.
 
 Reglas:
-- Cada Short tiene **su propio gancho y deja la historia abierta** (ver arriba). Nunca un trozo cortado sin más (política de contenido repetitivo de YouTube, BIBLIA §14).
+- Cada Short tiene **su propio gancho y cuenta la historia completa** (ver arriba). Nunca un trozo cortado sin más (política de contenido repetitivo de YouTube, BIBLIA §14).
 - Solo datos que ya están en el guion aprobado. Nada nuevo sin pasar por la ficha.
 - Precios como en el vídeo: ES en euros (récords en dólares con la conversión), EN en dólares. **La portada ES, siempre en euros.**
 - Sin la petición de suscripción de la escena del vídeo largo (el Short enlaza al vídeo con "Vídeo relacionado").

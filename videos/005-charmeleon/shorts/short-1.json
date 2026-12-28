@@ -2,7 +2,7 @@
  "video": "005-charmeleon",
  "formato": "banda",
  "final": 0.8,
- "nota": "Short 1 (27-12-2026): el récord de Stormfront 102. Voz de 1.1 (solo «ciento dos de cien»), 8.3 (población), 8.4 hasta «treinta pujas» y frase final grabada. La cifra (50.400$) NO se dice: se resuelve en el vídeo largo, minuto 6:43 ES aprox.",
+ "nota": "Short 1, versión 2 (28-12-2026, a petición de Vicente): cuenta la historia entera, con la cifra final (50.400$ ≈ 47.000€). Voz de 1.1, 8.3 (población) y 8.4 hasta «en catorce meses»; frase final hacia las 3 cartas con potencial.",
  "tramos": [
   {
    "escena": "1.1",
@@ -29,12 +29,16 @@
   {
    "escena": "8.4",
    "hasta": {
-    "es": 14.78,
-    "en": 16.12
+    "es": 22.66,
+    "en": 22.17
    },
    "fin": {
-    "es": "pujas:",
-    "en": "bids:"
+    "es": "meses.",
+    "en": "months."
+   },
+   "congela": {
+    "es": 22.6,
+    "en": 22.0
    }
   }
  ],
@@ -44,45 +48,45 @@
    "en": "shorts/audio/cierre-1-en.mp3"
   },
   "texto": {
-   "es": "¿Cuánto crees que pagaron? Escríbelo antes de mirar. La respuesta, y lo que pasó tres semanas después, está en el video completo.",
-   "en": "How much do you think it sold for? Leave your guess before you look. The answer, and what happened three weeks later, is in the full video."
+   "es": "Y tú, ¿la habrías vendido? Si quieres ver tres cartas de Charmeleon que podrían tener un gran potencial, mira el video completo.",
+   "en": "Would you have sold it? And if you want to see three Charmeleon cards that could have real potential, watch the full video."
   }
  },
  "textos": {
   "titulo": {
    "es": [
-    "De 500€ a…",
-    "¿cuánto?"
+    "De 500€ a 47.000€",
+    "en 14 meses"
    ],
    "en": [
-    "From $535 to…",
-    "how much?"
+    "$535 to $50,400",
+    "in 14 months"
    ]
   },
   "final": {
    "es": [
-    "30 pujas después…",
-    "¿Cuánto",
-    "pagaron?"
+    "Y tú…",
+    "¿la habrías",
+    "vendido?"
    ],
    "en": [
-    "After 30 bids…",
-    "How much",
-    "did it sell for?"
+    "And you…",
+    "would you",
+    "have sold it?"
    ]
   },
   "enlace": {
-   "es": "La respuesta: vídeo completo ↓",
-   "en": "The answer: full video ↓"
+   "es": "3 con potencial: vídeo completo ↓",
+   "en": "3 with potential: full video ↓"
   },
   "portada": {
    "es": [
-    "102 de 100",
-    "¿cuánto pagaron por esta?"
+    "47.000€",
+    "la carta 102 de un set de 100"
    ],
    "en": [
-    "102 of 100",
-    "how much did it sell for?"
+    "$50,400",
+    "card 102 in a 100-card set"
    ]
   },
   "carta": "cartas/sf102-psa10-28699798.jpg"
