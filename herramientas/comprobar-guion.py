@@ -9,6 +9,7 @@ Revisa guion.md (líneas **ES:** y **EN:** de cada escena) y avisa de:
   3. Fechas relativas ("hace una semana", "ago"...), que caducan: el vídeo se publica días después.
   4. Afirmaciones absolutas ("en el mundo", "único", "only"...), que hay que respaldar con la ficha.
   5. Siglas que la voz ES leerá con pausas raras ("pe ese á" con tilde o coma) o con acento de España ("uve").
+  7. Gancho largo: la primera carta (bloque 2) empieza antes del segundo 15, unas 40 palabras (desde #006).
   6. Cifras dichas solo en dólares en ES: la voz siempre dice los euros (Vicente, tras #003).
 
 No sustituye al revisor: es una red de seguridad. Cada aviso se resuelve (corrigiendo el guion)
@@ -92,6 +93,11 @@ def main(video: str) -> int:
         # 5. pronunciación
         if re.search(r'\buve\b', es):
             avisos.append((sid, 'PRONUNCIACIÓN', 'ES «uve» es de España; en latino neutro, «ve»'))
+    # 7. gancho corto (análisis del 30-12-2026)
+    for lang in ('es', 'en'):
+        n = sum(len(t[lang].split()) for sid, t in escenas(guion) if sid.startswith('1.'))
+        if n > 40:
+            avisos.append(('1.x', 'GANCHO LARGO', f'{lang.upper()}: {n} palabras (~{n / 2.6:.0f} s) antes de la primera carta; máximo ~40 (15 s)'))
     textos = os.path.join(vdir, 'audio', 'textos.json')
     if os.path.exists(textos):
         import json

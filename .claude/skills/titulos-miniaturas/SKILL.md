@@ -10,6 +10,7 @@ Requisito: `guion.md` aprobado. Lee BIBLIA §12 y `canal/ESTILO_VISUAL.md`.
 
 ## Títulos
 - **Formato obligatorio: `<Nombre>: <gancho> · Nº <NNN>`** (EN `· No. <NNN>`), con el nombre como primera palabra. **Nunca "#"**, para que no se convierta en hashtag (BIBLIA §12).
+- **Siempre "carta" / "card" y una cifra en el título** (desde #006, BIBLIA §12), en las 3 opciones. La miniatura no repite esa cifra.
 - **3 opciones** con gancho variable, cada una en ES y EN. Se adaptan a cada idioma, no se traducen.
 - Ganchos que funcionan: la cifra más llamativa (precio récord), el misterio del Pokémon y la historia emocional.
 - Hasta unos 70 caracteres. Sin clickbait falso: todo lo que promete el título tiene que estar en el vídeo.

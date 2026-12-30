@@ -25,7 +25,7 @@ Ejecuta primero `python3 herramientas/comprobar-guion.py <NNN>-<nombre>` y revis
    - los gráficos y fondos reutilizados de otros vídeos no llevan texto ni Pokémon que contradigan este (ejemplo: "según Nishida" cuando la voz decía "según Sugimori");
    - las consolas, cajas y objetos de marca se describen como genéricos (sin forma de Game Boy calcada).
 7. **Rótulos**: dicen lo mismo que la voz y, en ES, todo precio en dólares lleva su "≈ X€".
-8. **Reglas de la biblia**: cierre sin resumen (no empieza con "así que X es eso…") y con pregunta abierta sobre el siguiente; humor sutil; mapa en los primeros 30 s; promesa en el primer minuto.
+8. **Reglas de la biblia**: cierre sin resumen (no empieza con "así que X es eso…") y con pregunta abierta sobre el siguiente; humor sutil; la primera carta empieza antes del segundo 15 (unas 40 palabras de gancho como mucho) y el gancho lleva la cifra o el misterio y la promesa; el título elegido dice "carta" y una cifra.
 9. **Pronunciación** (si hay `textos.json`): siglas escritas como se leen en latino neutro: "pe ese a" + espacio + lo siguiente, sin tilde ni coma; "ve ge ce", no "uve".
 10. **ES/EN**: mismos datos en los dos idiomas.
 11. **El ranking (desde #004, lección del 20-12-2026)**: la ficha tiene la lista **completa** de ventas reales (10-15 cartas, cada una con fecha, plataforma, certificado y fuente primaria) y el criterio escrito. Comprueba que:

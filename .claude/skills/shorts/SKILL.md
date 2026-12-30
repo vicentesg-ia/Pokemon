@@ -19,7 +19,8 @@ Desde el 18-12-2026 (prueba de 4 semanas, ver `canal/CALENDARIO.md`): **2 Shorts
 - **Se cuenta lo importante:** la cifra final, el precio actual, la respuesta al gancho. **Nunca** se corta justo antes del dato que promete el título.
 - **Short 1:** la carta récord con su historia entera, precio final incluido. **Short 2:** dos de las cartas de casa, cada una con cómo reconocerla y su precio de hoy.
 - **La invitación al vídeo ofrece algo más, no lo que falta:** «Si quieres ver tres cartas que podrían tener un gran potencial, mira el video completo»; «una tercera con potencial, y por cuánto se venden las más caras».
-- **Frase final con voz** (Mario / Dan, 1 toma, unos 70 créditos): una pregunta concreta para comentar («¿la habrías vendido?») y la invitación. Sin promesas de subida («podrían tener», nunca «van a subir»).
+- **Arranque (análisis del 30-12-2026):** la **primera frase** ya dice la cifra o el misterio («El set de esta carta tiene cien cartas. Y esta es la 102»). Nada de contexto antes. El de McDonald's (#004) lo saltó el 56-59 %, pero quien se quedó vio el 80 %: fallaba la entrada. Si ninguna escena empieza así, se graba una frase de gancho (unos 50 créditos).
+- **Frase final con voz: una sola, de 5 s como mucho** (unas 12 palabras), solo con la invitación. En #005 la despedida duraba más y la curva cayó de un 35 % a un 10 % en esos segundos. La pregunta para comentar va en el cartel y en el comentario fijado, no en la voz. Sin promesas de subida («podrían tener», nunca «van a subir»).
 - En pantalla, cartel final con la pregunta y «… vídeo completo ↓» (señala el «Vídeo relacionado»).
 - Comentario fijado con la misma pregunta. Título, portada y descripción dan la cifra.
 - Duración: 40-60 s. Iguala la frase nueva a −18 LUFS (`loudnorm`) y quita pausas de más de 0,8 s.
@@ -46,7 +47,7 @@ Lee el `guion.md` y `montaje/plan.json` del vídeo y propone en el chat **2 Shor
 
 Para cada uno, en una tabla corta:
 - escenas que se usan (p. ej. `1.1 + 8.3 desde 1,4 s + 8.4 hasta antes de la cifra`) y duración estimada ES / EN (**40-55 s**, nunca más de 60);
-- qué cifras se dan (todas las que promete el gancho), la frase final (pregunta + qué **más** hay en el vídeo largo);
+- qué cifras se dan (todas las que promete el gancho), la primera frase (cifra o misterio) y la frase final (una sola: qué **más** hay en el vídeo largo);
 - qué frase de la voz se recorta y por qué (frases que dependen de lo anterior: "Por eso…", "Sigamos", "Ahora, el contraste");
 - el gancho de los 2 primeros segundos (texto grande arriba) y qué se ve en cada parte;
 - título ES / EN y la idea de portada.
@@ -87,6 +88,9 @@ Nada se envía hasta que los 4 vídeos estén terminados y comprobados (`buscar-
 `ES-1-jueves24-23h_Snap.mp4` / `.jpg` (portada) / `.txt` (título, descripción, etiquetas, comentario fijado, fecha y qué marcar al subir).
 Envío, **en orden de publicación** y un `SendUserFile` por Short y canal (vídeo + portada + txt juntos), con la fecha en el pie.
 En el chat, después: una tabla con las 4 publicaciones (fecha, canal, Short y archivo) y, por cada una, en el mismo orden, el título, la descripción, las etiquetas y el comentario fijado, listos para copiar. Los dos idiomas siempre. Nada de envíos sueltos ni de reenvíos a medias.
+
+## Shorts de rescate (desde el 4-1-2027, decidido con Vicente el 30-12-2026)
+Los vídeos que no tuvieron Shorts (Bulbasaur, Ivysaur) reciben uno cada uno, **intercalado**: como mucho 1 de rescate por semana y nunca 2 Shorts el mismo día en un canal. Huecos: EN lunes 20:00, ES martes 23:00. Fechas en `canal/CALENDARIO.md`.
 
 ## Revisión de la prueba (mediados de enero de 2027)
 Con la skill `analisis-canal`: visualizaciones de cada Short, suscriptores que trae y visitas al vídeo largo desde el Short. Si no aportan, se baja a 1 por vídeo o se dejan.
