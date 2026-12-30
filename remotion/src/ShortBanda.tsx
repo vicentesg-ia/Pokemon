@@ -10,7 +10,7 @@ import {EscenaVisual, Plan} from './Video';
 // Zona segura: YouTube tapa abajo (~380 px) y la derecha (~140 px).
 type Seg = {src: string; desde: number; dur: number; inicio: number; cierre?: boolean};
 type Cap = {a: number; b: number; t: string};
-export type ShortBandaData = {raiz: string; fps: number; final: number; tramos: {escena: string; congela?: Record<Lang, number>}[]; textos: any} & Record<Lang, {segs: Seg[]; caps: Cap[]; voz: number}>;
+export type ShortBandaData = {raiz: string; fps: number; final: number; tramos: {escena: string; congela?: Record<Lang, number>; visual?: Record<Lang, number>}[]; textos: any} & Record<Lang, {segs: Seg[]; caps: Cap[]; voz: number}>;
 
 export const duracionShortBanda = (d: ShortBandaData, lang: Lang) => Math.round((d[lang].voz + d.final) * d.fps);
 
@@ -126,12 +126,13 @@ export const ShortBanda: React.FC<{data: ShortBandaData; plan: Plan; lang: Lang;
 				const hasta = i < segs.length - 1 ? fr(segs[i + 1].inicio) : durationInFrames;
 				return (
 					<Sequence key={i} from={desde} durationInFrames={hasta - desde}>
+						{/* 'visual' (frases de gancho grabadas): segundo de la escena en que empieza la imagen */}
 						{s.cierre ? (
 							<Final textos={textos} lang={lang} />
 						) : (
 							<Marco>
-								<Congelar en={fr(Math.min(s.dur, (data.tramos[i].congela?.[lang] ?? Infinity) - s.desde)) - 1}>
-									<Sequence from={-fr(s.desde)}>
+								<Congelar en={fr(Math.min(s.dur, (data.tramos[i].congela?.[lang] ?? Infinity) - (data.tramos[i].visual?.[lang] ?? s.desde))) - 1}>
+									<Sequence from={-fr(data.tramos[i].visual?.[lang] ?? s.desde)}>
 										<EscenaVisual plan={plan} lang={lang} id={data.tramos[i].escena} />
 									</Sequence>
 								</Congelar>

@@ -11,6 +11,8 @@ import short0031 from './data/short-003-1.json';
 import {ShortBanda, ShortBandaData, duracionShortBanda} from './ShortBanda';
 import short0041 from './data/short-004-1.json';
 import short0042 from './data/short-004-2.json';
+import short0011 from './data/short-001-1.json';
+import short0021 from './data/short-002-1.json';
 import short0051 from './data/short-005-1.json';
 import short0052 from './data/short-005-2.json';
 
@@ -40,7 +42,7 @@ export const RemotionRoot: React.FC = () => (
 			)),
 		)}
 		{/* Shorts en formato banda (desde #004): escenas del vídeo largo + gancho + pregunta final */}
-		{([['004-1', short0041, plan004], ['004-2', short0042, plan004], ['005-1', short0051, plan005], ['005-2', short0052, plan005]] as [string, unknown, unknown][]).flatMap(([n, d, p]) =>
+		{([['001-1', short0011, plan001], ['002-1', short0021, plan002], ['004-1', short0041, plan004], ['004-2', short0042, plan004], ['005-1', short0051, plan005], ['005-2', short0052, plan005]] as [string, unknown, unknown][]).flatMap(([n, d, p]) =>
 			(['es', 'en'] as const).map((lang) => (
 				<Composition key={`S${n}-${lang}`} id={`S${n}-${lang.toUpperCase()}`} component={ShortBanda} durationInFrames={duracionShortBanda(d as ShortBandaData, lang)} fps={30} width={1080} height={1920} defaultProps={{data: d as ShortBandaData, plan: p as Plan, lang}} />
 			)),
