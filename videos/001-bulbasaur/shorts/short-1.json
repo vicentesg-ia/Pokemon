@@ -1,0 +1,185 @@
+{
+ "video": "001-bulbasaur",
+ "formato": "banda",
+ "final": 0.8,
+ "nota": "Short de rescate (30-12-2026): la foto de Snap de 809.943$. 1.1, frase del concurso de 6.6 y 6.7 hasta la cifra en euros (sin «récord absoluto»). Despedida de una frase.",
+ "tramos": [
+  {
+   "escena": "1.1"
+  },
+  {
+   "escena": "6.6",
+   "desde": {
+    "es": 11.85,
+    "en": 9.05
+   },
+   "hasta": {
+    "es": 16.6,
+    "en": 16.15
+   },
+   "frases": {
+    "es": [
+     [
+      11.99,
+      16.43,
+      "Los jugadores mandaban sus mejores fotos y las ganadoras se convertían en cartas de verdad."
+     ]
+    ],
+    "en": [
+     [
+      9.15,
+      16.0,
+      "CoroCoro magazine ran a contest where players sent in their best shots, and the winning photos were turned into real trading cards."
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "6.7",
+   "hasta": {
+    "es": 27.05,
+    "en": 24.05
+   },
+   "frases": {
+    "es": [
+     [
+      0,
+      1.73,
+      "En noviembre de 2023,"
+     ],
+     [
+      1.95,
+      5.71,
+      "una copia en PSA 9 se vendió por unos 70.000€."
+     ],
+     [
+      6.23,
+      7.72,
+      "En julio de 2025,"
+     ],
+     [
+      8.06,
+      11.28,
+      "otra PSA 9 subió hasta los 175.000."
+     ],
+     [
+      11.7,
+      15.1,
+      "Y en agosto de 2026, en la subasta de verano de Goldin,"
+     ],
+     [
+      15.44,
+      18.78,
+      "una copia en PSA 8, que ni siquiera es la nota más alta,"
+     ],
+     [
+      19.08,
+      23.3,
+      "se fue hasta los 809.943$"
+     ],
+     [
+      23.3,
+      24.6,
+      "tras 49 pujas."
+     ],
+     [
+      24.95,
+      26.95,
+      "Unos 700.000€."
+     ]
+    ],
+    "en": [
+     [
+      0,
+      1.6,
+      "In November 2023,"
+     ],
+     [
+      1.6,
+      5.8,
+      "a PSA 9 copy sold for about $80,000."
+     ],
+     [
+      6.2,
+      7.7,
+      "In July 2025,"
+     ],
+     [
+      7.7,
+      11.08,
+      "another PSA 9 went for $200,000."
+     ],
+     [
+      11.47,
+      14.91,
+      "And in August 2026, at Goldin's summer auction,"
+     ],
+     [
+      15.16,
+      18.26,
+      "a PSA 8 copy, not even the top grade,"
+     ],
+     [
+      18.49,
+      22.5,
+      "sold for $809,943"
+     ],
+     [
+      22.5,
+      23.95,
+      "after 49 bids."
+     ]
+    ]
+   }
+  }
+ ],
+ "cierre": {
+  "src": {
+   "es": "shorts/audio/cierre-1-es.mp3",
+   "en": "shorts/audio/cierre-1-en.mp3"
+  },
+  "texto": {
+   "es": "Y el Bulbasaur común que ronda los 14.500€, en el video completo.",
+   "en": "And the common Bulbasaur worth around $16,700? It's in the full video."
+  }
+ },
+ "textos": {
+  "titulo": {
+   "es": [
+    "700.000€",
+    "por una foto"
+   ],
+   "en": [
+    "$809,943",
+    "for a photo"
+   ]
+  },
+  "final": {
+   "es": [
+    "¿Cuál fue",
+    "tu primer",
+    "inicial?"
+   ],
+   "en": [
+    "Which one was",
+    "your first",
+    "starter?"
+   ]
+  },
+  "enlace": {
+   "es": "El de 14.500€: vídeo completo ↓",
+   "en": "The $16,700 one: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "700.000€",
+    "una foto hecha en un videojuego"
+   ],
+   "en": [
+    "$809,943",
+    "a photo taken in a video game"
+   ]
+  },
+  "carta": "cartas/snap-bulbasaur-psa8.png"
+ }
+}

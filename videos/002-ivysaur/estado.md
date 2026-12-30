@@ -23,3 +23,6 @@
 
 ## Notas
 - Calendario muy justo: la ficha se hace el 04-12 y el vídeo EN sale el 09-12.
+
+## Short de rescate (30-12-2026)
+- Montado a petición de Vicente tras el análisis del 30-12. 0 créditos de Higgsfield y 147 de ElevenLabs (frases nuevas). Textos y fechas en `shorts/publicacion-short-1.txt`.

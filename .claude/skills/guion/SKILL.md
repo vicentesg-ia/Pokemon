@@ -41,9 +41,10 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
 ## Reglas de retención (desde #002, BIBLIA §4)
 Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo que pasó Vicente).
 
-1. **Primeros 25 segundos = gancho + mapa del vídeo.** (En #001 la mitad del público se fue antes del 0:30.)
+1. **Primeros 15 segundos = gancho + promesa, y la primera carta empieza antes del segundo 15** (desde #006, análisis del 30-12-2026: la mitad del público sigue yéndose antes del 0:30).
+   - Máximo **unas 40 palabras** antes de la primera carta (`comprobar-guion.py` avisa). Las cartas de casa se prometen ahí en una frase corta y se recuerdan a mitad del vídeo.
    - Arranca con el dato o la escena de la promesa.
-   - En 1-2 frases di qué va a ver el espectador y que lo más fuerte llega al final, por ejemplo: "hoy vamos a ver por qué lo diseñaron al revés, qué pasó con el de Ash… y al final, la historia completa de esa foto".
+   - Una sola frase dice que lo más fuerte llega al final. Nada de listar lo que viene carta por carta (el 1.2 de #004 duraba 12 s).
    - Nada de presentaciones.
 2. **La primera promesa se cumple pronto.** En el **primer minuto** el espectador recibe una parte real de lo que prometen el título y la miniatura (el qué); el resto (el cómo, el porqué, el récord) se guarda para después. **Antes del minuto 2** se ha contado ya una carta entera con su historia: en #001, quien pasaba del minuto 2 se quedaba hasta el final.
 3. **Bucle abierto a mitad del vídeo.** Entre el 40 % y el 60 % del vídeo, una frase que recuerde lo que falta ("y lo de la foto, aún no lo he contado entero…"), para mantener el interés hasta el bloque de cartas.
@@ -111,7 +112,7 @@ Al final del guion van:
 **Mapa minuto a minuto** (obligatorio):
 | Minuto | Escenas | Razón para seguir (giro / sorpresa / historia / dato útil) | Promesa o bucle abierto |
 |---|---|---|---|
-| 0:00-0:30 | 1.1-1.2 | … | Gancho + mapa del vídeo |
+| 0:00-0:15 | 1.1 | … | Gancho + promesa |
 | 0:30-1:30 | … | … | Primera parte de la promesa cumplida |
 | … | … | … | … |
 Si alguna fila queda vacía, reescribe ese tramo antes de enseñar el guion.

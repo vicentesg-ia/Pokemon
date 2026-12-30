@@ -5,11 +5,15 @@ El archivo de entrada dice qué escenas se usan (y desde qué segundo de su voz)
 la salida va a remotion/src/data/short-<video>-<n>.json con los tramos de voz y los subtítulos
 cortos (3-4 palabras) sacados de los .srt del vídeo largo.
 """
-import json, re, sys
+import json, re, subprocess, sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 FPS, PADDING, HUECO = 30, 0.45, 0.25
+
+
+def duracion(p):
+    return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(p)]))
 
 
 def leer_srt(p):
@@ -54,13 +58,25 @@ def main(entrada):
         srt = leer_srt(RAIZ / f'videos/{vid}/publicacion/{vid}-{lang.upper()}.srt')
         segs, caps, cursor = [], [], 0.0
         for tr in cfg['tramos']:
+            if tr.get('src'):  # frase de gancho grabada para el Short, sobre la imagen de una escena ('visual' = segundo de esa escena)
+                src = tr['src'][lang]
+                dur = duracion(RAIZ / f'videos/{vid}/{src}')
+                for (x, y, trozo) in trocear(cursor, cursor + dur - 0.2, tr['texto'][lang]):
+                    caps.append({'a': round(x, 3), 'b': round(y, 3), 't': trozo})
+                segs.append({'src': src, 'desde': 0.0, 'dur': round(dur, 3), 'inicio': round(cursor, 3)})
+                cursor += dur + HUECO
+                continue
             esc, desde = tr['escena'], tr.get('desde', {}).get(lang, 0.0)
             hasta = tr.get('hasta', {}).get(lang, durs[lang][esc])
             a0, a1 = inicio[esc] + desde, inicio[esc] + hasta
             # 'ini' y 'fin': texto con el que empieza y acaba el tramo (los tiempos de los trozos son aproximados)
             ini, fin = tr.get('ini', {}).get(lang), tr.get('fin', {}).get(lang)
             empezado, acabado, hecho = ini is None, False, ''
-            for (a, b, txt) in srt:
+            # 'frases': subtítulos con los tiempos medidos en la voz ([inicio, fin, texto] en segundos de la escena)
+            for (x0, y0, txt) in tr.get('frases', {}).get(lang, []):
+                for (x, y, trozo) in trocear(x0, y0, txt):
+                    caps.append({'a': round(cursor + x - desde, 3), 'b': round(cursor + y - desde, 3), 't': trozo})
+            for (a, b, txt) in [] if 'frases' in tr else srt:
                 if acabado or b <= a0 - 2.5 or a >= a1 + 2.5:
                     continue
                 for (x, y, trozo) in trocear(a, b, txt):
@@ -81,9 +97,8 @@ def main(entrada):
             cursor += hasta - desde + HUECO
         ci = cfg.get('cierre')
         if ci:  # frase final grabada para el Short (pregunta + enlace al vídeo completo)
-            import subprocess
             src = ci['src'][lang]
-            dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(RAIZ / f'videos/{vid}/{src}')]))
+            dur = duracion(RAIZ / f'videos/{vid}/{src}')
             cursor += 0.15
             for (x, y, trozo) in trocear(cursor, cursor + dur - 0.2, ci['texto'][lang]):
                 caps.append({'a': round(x, 3), 'b': round(y, 3), 't': trozo})

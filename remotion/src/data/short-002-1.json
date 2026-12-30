@@ -1,0 +1,553 @@
+{
+ "raiz": "002-ivysaur",
+ "fps": 30,
+ "final": 0.8,
+ "tramos": [
+  {
+   "escena": "1.1",
+   "src": {
+    "es": "shorts/audio/gancho-1-es.mp3",
+    "en": "shorts/audio/gancho-1-en.mp3"
+   },
+   "texto": {
+    "es": "Esta carta de Ivysaur subió 13.800€ en 5 días.",
+    "en": "This Ivysaur card jumped $15,000 in 5 days."
+   },
+   "visual": {
+    "es": 0.5,
+    "en": 0.5
+   }
+  },
+  {
+   "escena": "6.8",
+   "desde": {
+    "es": 8.08,
+    "en": 7.76
+   },
+   "hasta": {
+    "es": 34.2,
+    "en": 32.4
+   },
+   "frases": {
+    "es": [
+     [
+      8.18,
+      10.4,
+      "El 18 de septiembre de 2026,"
+     ],
+     [
+      10.71,
+      12.3,
+      "la carta con el certificado"
+     ],
+     [
+      12.3,
+      15.59,
+      "41896728"
+     ],
+     [
+      15.92,
+      18.43,
+      "se vendió en eBay por 25.000$,"
+     ],
+     [
+      18.76,
+      21.18,
+      "tras aceptar una oferta sobre un precio de 50.000."
+     ],
+     [
+      21.72,
+      22.74,
+      "Cinco días después,"
+     ],
+     [
+      23.0,
+      24.18,
+      "el 23 de septiembre,"
+     ],
+     [
+      24.45,
+      26.56,
+      "la misma carta, con el mismo número,"
+     ],
+     [
+      26.84,
+      28.35,
+      "aparece vendida otra vez."
+     ],
+     [
+      28.74,
+      31.6,
+      "Por 39.999$."
+     ],
+     [
+      32.0,
+      33.99,
+      "Unos 36.700€."
+     ]
+    ],
+    "en": [
+     [
+      7.87,
+      10.14,
+      "On September 18, 2026,"
+     ],
+     [
+      10.33,
+      11.7,
+      "the card with cert number"
+     ],
+     [
+      11.7,
+      14.4,
+      "41896728"
+     ],
+     [
+      14.5,
+      17.7,
+      "sold on eBay for $25,000,"
+     ],
+     [
+      17.77,
+      21.25,
+      "after the seller accepted an offer on a $50,000 listing."
+     ],
+     [
+      21.98,
+      24.27,
+      "Five days later, on September 23,"
+     ],
+     [
+      24.54,
+      28.7,
+      "the very same card, same number, shows up as sold again."
+     ],
+     [
+      29.13,
+      32.27,
+      "For $39,999."
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "6.8",
+   "desde": {
+    "es": 37.4,
+    "en": 35.93
+   },
+   "hasta": {
+    "es": 41.25,
+    "en": 39.65
+   },
+   "visual": {
+    "es": 1.0,
+    "en": 1.0
+   },
+   "frases": {
+    "es": [
+     [
+      37.51,
+      41.04,
+      "No sabemos si alguien la revendió o si la primera venta nunca se cerró."
+     ]
+    ],
+    "en": [
+     [
+      36.03,
+      39.47,
+      "We don't know if someone flipped it or if the first sale never went through."
+     ]
+    ]
+   }
+  }
+ ],
+ "textos": {
+  "titulo": {
+   "es": [
+    "+13.800€",
+    "en 5 días"
+   ],
+   "en": [
+    "+$15,000",
+    "in 5 days"
+   ]
+  },
+  "final": {
+   "es": [
+    "¿Qué pasó?",
+    "¿Reventa",
+    "o venta fallida?"
+   ],
+   "en": [
+    "What happened?",
+    "A flip?",
+    "A failed sale?"
+   ]
+  },
+  "enlace": {
+   "es": "El que subió x10: vídeo completo ↓",
+   "en": "The one that went 10x: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "+13.800€",
+    "la misma carta, 5 días después"
+   ],
+   "en": [
+    "+$15,000",
+    "the same card, 5 days later"
+   ]
+  },
+  "carta": "cartas/lc47-psa10-41896728-slab.png"
+ },
+ "es": {
+  "segs": [
+   {
+    "src": "shorts/audio/gancho-1-es.mp3",
+    "desde": 0.0,
+    "dur": 4.754,
+    "inicio": 0.0
+   },
+   {
+    "src": "es/6.8.mp3",
+    "desde": 8.08,
+    "dur": 26.12,
+    "inicio": 5.004
+   },
+   {
+    "src": "es/6.8.mp3",
+    "desde": 37.4,
+    "dur": 3.85,
+    "inicio": 31.374
+   },
+   {
+    "src": "shorts/audio/cierre-1-es.mp3",
+    "desde": 0.0,
+    "dur": 4.911,
+    "inicio": 35.624,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.0,
+    "b": 2.174,
+    "t": "Esta carta de Ivysaur"
+   },
+   {
+    "a": 2.174,
+    "b": 4.037,
+    "t": "subió 13.800€ en 5"
+   },
+   {
+    "a": 4.037,
+    "b": 4.554,
+    "t": "días."
+   },
+   {
+    "a": 5.104,
+    "b": 6.667,
+    "t": "El 18 de septiembre"
+   },
+   {
+    "a": 6.667,
+    "b": 7.324,
+    "t": "de 2026,"
+   },
+   {
+    "a": 7.634,
+    "b": 8.552,
+    "t": "la carta con el"
+   },
+   {
+    "a": 8.552,
+    "b": 9.224,
+    "t": "certificado"
+   },
+   {
+    "a": 9.224,
+    "b": 12.514,
+    "t": "41896728"
+   },
+   {
+    "a": 12.844,
+    "b": 14.316,
+    "t": "se vendió en eBay"
+   },
+   {
+    "a": 14.316,
+    "b": 15.354,
+    "t": "por 25.000$,"
+   },
+   {
+    "a": 15.684,
+    "b": 16.844,
+    "t": "tras aceptar una oferta"
+   },
+   {
+    "a": 16.844,
+    "b": 17.751,
+    "t": "sobre un precio de"
+   },
+   {
+    "a": 17.751,
+    "b": 18.104,
+    "t": "50.000."
+   },
+   {
+    "a": 18.644,
+    "b": 19.664,
+    "t": "Cinco días después,"
+   },
+   {
+    "a": 19.924,
+    "b": 21.104,
+    "t": "el 23 de septiembre,"
+   },
+   {
+    "a": 21.374,
+    "b": 22.279,
+    "t": "la misma carta,"
+   },
+   {
+    "a": 22.279,
+    "b": 23.484,
+    "t": "con el mismo número,"
+   },
+   {
+    "a": 23.764,
+    "b": 25.274,
+    "t": "aparece vendida otra vez."
+   },
+   {
+    "a": 25.664,
+    "b": 28.524,
+    "t": "Por 39.999$."
+   },
+   {
+    "a": 28.924,
+    "b": 30.914,
+    "t": "Unos 36.700€."
+   },
+   {
+    "a": 31.484,
+    "b": 32.574,
+    "t": "No sabemos si alguien"
+   },
+   {
+    "a": 32.574,
+    "b": 33.405,
+    "t": "la revendió o si"
+   },
+   {
+    "a": 33.405,
+    "b": 34.547,
+    "t": "la primera venta nunca"
+   },
+   {
+    "a": 34.547,
+    "b": 35.014,
+    "t": "se cerró."
+   },
+   {
+    "a": 35.624,
+    "b": 36.441,
+    "t": "Y el cromo de"
+   },
+   {
+    "a": 36.441,
+    "b": 38.011,
+    "t": "Ivysaur que se multiplicó"
+   },
+   {
+    "a": 38.011,
+    "b": 38.765,
+    "t": "por 10 en un"
+   },
+   {
+    "a": 38.765,
+    "b": 39.016,
+    "t": "año,"
+   },
+   {
+    "a": 39.016,
+    "b": 40.335,
+    "t": "en el video completo."
+   }
+  ],
+  "voz": 40.535
+ },
+ "en": {
+  "segs": [
+   {
+    "src": "shorts/audio/gancho-1-en.mp3",
+    "desde": 0.0,
+    "dur": 4.911,
+    "inicio": 0.0
+   },
+   {
+    "src": "en/6.8.mp3",
+    "desde": 7.76,
+    "dur": 24.64,
+    "inicio": 5.161
+   },
+   {
+    "src": "en/6.8.mp3",
+    "desde": 35.93,
+    "dur": 3.72,
+    "inicio": 30.051
+   },
+   {
+    "src": "shorts/audio/cierre-1-en.mp3",
+    "desde": 0.0,
+    "dur": 4.911,
+    "inicio": 34.171,
+    "cierre": true
+   }
+  ],
+  "caps": [
+   {
+    "a": 0.0,
+    "b": 2.692,
+    "t": "This Ivysaur card jumped"
+   },
+   {
+    "a": 2.692,
+    "b": 4.711,
+    "t": "$15,000 in 5 days."
+   },
+   {
+    "a": 5.271,
+    "b": 7.001,
+    "t": "On September 18,"
+   },
+   {
+    "a": 7.001,
+    "b": 7.541,
+    "t": "2026,"
+   },
+   {
+    "a": 7.731,
+    "b": 8.759,
+    "t": "the card with cert"
+   },
+   {
+    "a": 8.759,
+    "b": 9.101,
+    "t": "number"
+   },
+   {
+    "a": 9.101,
+    "b": 11.801,
+    "t": "41896728"
+   },
+   {
+    "a": 11.901,
+    "b": 14.034,
+    "t": "sold on eBay for"
+   },
+   {
+    "a": 14.034,
+    "b": 15.101,
+    "t": "$25,000,"
+   },
+   {
+    "a": 15.171,
+    "b": 16.782,
+    "t": "after the seller accepted"
+   },
+   {
+    "a": 16.782,
+    "b": 17.62,
+    "t": "an offer on a"
+   },
+   {
+    "a": 17.62,
+    "b": 18.651,
+    "t": "$50,000 listing."
+   },
+   {
+    "a": 19.381,
+    "b": 20.526,
+    "t": "Five days later,"
+   },
+   {
+    "a": 20.526,
+    "b": 21.671,
+    "t": "on September 23,"
+   },
+   {
+    "a": 21.941,
+    "b": 23.432,
+    "t": "the very same card,"
+   },
+   {
+    "a": 23.432,
+    "b": 24.374,
+    "t": "same number,"
+   },
+   {
+    "a": 24.374,
+    "b": 25.63,
+    "t": "shows up as sold"
+   },
+   {
+    "a": 25.63,
+    "b": 26.101,
+    "t": "again."
+   },
+   {
+    "a": 26.531,
+    "b": 29.671,
+    "t": "For $39,999."
+   },
+   {
+    "a": 30.151,
+    "b": 30.905,
+    "t": "We don't know if"
+   },
+   {
+    "a": 30.905,
+    "b": 31.895,
+    "t": "someone flipped it or"
+   },
+   {
+    "a": 31.895,
+    "b": 32.696,
+    "t": "if the first sale"
+   },
+   {
+    "a": 32.696,
+    "b": 33.591,
+    "t": "never went through."
+   },
+   {
+    "a": 34.171,
+    "b": 35.427,
+    "t": "And the Ivysaur card"
+   },
+   {
+    "a": 35.427,
+    "b": 36.369,
+    "t": "that went up 10"
+   },
+   {
+    "a": 36.369,
+    "b": 37.5,
+    "t": "times in one year?"
+   },
+   {
+    "a": 37.5,
+    "b": 38.505,
+    "t": "It's in the full"
+   },
+   {
+    "a": 38.505,
+    "b": 38.882,
+    "t": "video."
+   }
+  ],
+  "voz": 39.082
+ }
+}

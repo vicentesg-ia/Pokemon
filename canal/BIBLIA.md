@@ -49,7 +49,7 @@ Vicente lo dejó por escrito (`canal/notas-vicente/2026-12-15-formato-*.jpg`). *
 
 | # | Bloque | Contenido |
 |---|---|---|
-| 1 | Gancho (0:00-0:30) | La tabla difuminada y la cifra del nº 1 tapada ("una de estas se vendió por…") |
+| 1 | Gancho (0:00-0:15, desde #006) | La tabla difuminada y la cifra del nº 1 tapada ("una de estas se vendió por…"), con la promesa de las cartas de casa en una frase |
 | 2 | Del 7 al 4 | Ritmo rápido: cada carta con lo que la hace especial y su precio |
 | 3 | Suscripción | Una frase corta (ver más abajo) |
 | 4 | Del 3 al 1 | Más tiempo: historia, rareza, población PSA y gráfico de precio |
@@ -88,7 +88,7 @@ YouTube desmonetiza los canales con vídeos que parecen hechos con plantilla: mi
 
 ### Packaging primero y retención (desde #002)
 - **Packaging primero:** la promesa (título + concepto de miniatura) se elige al terminar la ficha, antes del guion. El guion se escribe para cumplirla.
-- **Primeros 25 s:** gancho + mapa del vídeo (qué va a ver y que lo mejor llega al final). En #001 el gancho duraba 35 s y en #003, 50 s: demasiado.
+- **Primeros 15 s (desde #006, análisis del 30-12-2026):** gancho con la cifra o el misterio y la promesa, en 2-3 frases (unas 40 palabras). **La primera carta del top empieza antes del segundo 15.** Nada de avanzar carta por carta lo que viene. La primera carta empezaba en el segundo 24 en #003, 39 en #004 y 33 en #005, y en Venusaur ES solo el 51 % seguía en el 0:30; después la curva se queda casi plana.
 - **Primer minuto:** se cumple ya una parte real de la promesa. **Antes del minuto 2**, la primera carta completa con su historia (análisis del 13-12-2026: quien pasaba del minuto 2 se quedaba).
 - **A mitad del vídeo:** un bucle abierto que recuerda lo que falta.
 - **Cada minuto** tiene una razón para seguir: giro, sorpresa, historia o dato útil. El guion lleva un mapa minuto a minuto.
@@ -226,6 +226,7 @@ Cada vídeo lleva un comentario del propio canal, publicado y fijado por Vicente
 ### Títulos
 - **Formato fijo: `<Nombre>: <gancho> · Nº <NNN>`** (EN: `· No. <NNN>`). El nombre del Pokémon va siempre primero y el número de Pokédex al final con "Nº", **nunca con "#"**, para que YouTube no lo convierta en un hashtag que saque al espectador del vídeo. Ejemplo: "Bulbasaur: una foto suya se vendió por 700.000€ · Nº 001".
 - **Gancho variable, centrado en sus cartas (desde #004):** cada título busca la curiosidad más potente de las cartas de ese Pokémon (un precio, una subida, una carta rara, un error, la historia detrás de una ilustración). El título y el vídeo prometen lo mismo.
+- **Siempre «carta» y una cifra (desde #006, análisis del 30-12-2026):** el título dice que va de una carta ("carta" / "card") y da el dato en número (precio, subida, copias). El de Charmeleon («Nadie lo quería, y ahora va en subida libre») no decía ninguna de las dos cosas; su Short, con la cifra en el título, fue el mejor de EN en un día. La miniatura no repite esa cifra.
 - Se proponen **3 opciones** por vídeo y Vicente elige. Se adaptan a cada idioma, no se traducen palabra por palabra.
 
 ## 13. Nombre de los canales

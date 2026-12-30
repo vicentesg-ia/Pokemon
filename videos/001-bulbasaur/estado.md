@@ -24,3 +24,6 @@
 ## Notas
 - Aprobado el 2026-11-29. Única nota: la música épica sonaba demasiado fuerte; se baja unos 2 dB para los próximos vídeos (este se queda como está).
 - Primer vídeo del canal: sirve también para probar y afinar todas las skills.
+
+## Short de rescate (30-12-2026)
+- Montado a petición de Vicente tras el análisis del 30-12. 0 créditos de Higgsfield y 93 de ElevenLabs (frases nuevas). Textos y fechas en `shorts/publicacion-short-1.txt`.

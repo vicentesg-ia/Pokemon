@@ -1,0 +1,215 @@
+{
+ "video": "002-ivysaur",
+ "formato": "banda",
+ "final": 0.8,
+ "nota": "Short de rescate (30-12-2026): la misma carta vendida dos veces en 5 días. Gancho grabado, 6.8 desde «El 18 de septiembre» (sin el certificado explicado ni «la más alta que se conoce») y la duda de si la primera venta se cerró. Despedida de una frase.",
+ "tramos": [
+  {
+   "escena": "1.1",
+   "src": {
+    "es": "shorts/audio/gancho-1-es.mp3",
+    "en": "shorts/audio/gancho-1-en.mp3"
+   },
+   "texto": {
+    "es": "Esta carta de Ivysaur subió 13.800€ en 5 días.",
+    "en": "This Ivysaur card jumped $15,000 in 5 days."
+   },
+   "visual": {
+    "es": 0.5,
+    "en": 0.5
+   }
+  },
+  {
+   "escena": "6.8",
+   "desde": {
+    "es": 8.08,
+    "en": 7.76
+   },
+   "hasta": {
+    "es": 34.2,
+    "en": 32.4
+   },
+   "frases": {
+    "es": [
+     [
+      8.18,
+      10.4,
+      "El 18 de septiembre de 2026,"
+     ],
+     [
+      10.71,
+      12.3,
+      "la carta con el certificado"
+     ],
+     [
+      12.3,
+      15.59,
+      "41896728"
+     ],
+     [
+      15.92,
+      18.43,
+      "se vendió en eBay por 25.000$,"
+     ],
+     [
+      18.76,
+      21.18,
+      "tras aceptar una oferta sobre un precio de 50.000."
+     ],
+     [
+      21.72,
+      22.74,
+      "Cinco días después,"
+     ],
+     [
+      23.0,
+      24.18,
+      "el 23 de septiembre,"
+     ],
+     [
+      24.45,
+      26.56,
+      "la misma carta, con el mismo número,"
+     ],
+     [
+      26.84,
+      28.35,
+      "aparece vendida otra vez."
+     ],
+     [
+      28.74,
+      31.6,
+      "Por 39.999$."
+     ],
+     [
+      32.0,
+      33.99,
+      "Unos 36.700€."
+     ]
+    ],
+    "en": [
+     [
+      7.87,
+      10.14,
+      "On September 18, 2026,"
+     ],
+     [
+      10.33,
+      11.7,
+      "the card with cert number"
+     ],
+     [
+      11.7,
+      14.4,
+      "41896728"
+     ],
+     [
+      14.5,
+      17.7,
+      "sold on eBay for $25,000,"
+     ],
+     [
+      17.77,
+      21.25,
+      "after the seller accepted an offer on a $50,000 listing."
+     ],
+     [
+      21.98,
+      24.27,
+      "Five days later, on September 23,"
+     ],
+     [
+      24.54,
+      28.7,
+      "the very same card, same number, shows up as sold again."
+     ],
+     [
+      29.13,
+      32.27,
+      "For $39,999."
+     ]
+    ]
+   }
+  },
+  {
+   "escena": "6.8",
+   "desde": {
+    "es": 37.4,
+    "en": 35.93
+   },
+   "hasta": {
+    "es": 41.25,
+    "en": 39.65
+   },
+   "visual": {
+    "es": 1.0,
+    "en": 1.0
+   },
+   "frases": {
+    "es": [
+     [
+      37.51,
+      41.04,
+      "No sabemos si alguien la revendió o si la primera venta nunca se cerró."
+     ]
+    ],
+    "en": [
+     [
+      36.03,
+      39.47,
+      "We don't know if someone flipped it or if the first sale never went through."
+     ]
+    ]
+   }
+  }
+ ],
+ "cierre": {
+  "src": {
+   "es": "shorts/audio/cierre-1-es.mp3",
+   "en": "shorts/audio/cierre-1-en.mp3"
+  },
+  "texto": {
+   "es": "Y el cromo de Ivysaur que se multiplicó por 10 en un año, en el video completo.",
+   "en": "And the Ivysaur card that went up 10 times in one year? It's in the full video."
+  }
+ },
+ "textos": {
+  "titulo": {
+   "es": [
+    "+13.800€",
+    "en 5 días"
+   ],
+   "en": [
+    "+$15,000",
+    "in 5 days"
+   ]
+  },
+  "final": {
+   "es": [
+    "¿Qué pasó?",
+    "¿Reventa",
+    "o venta fallida?"
+   ],
+   "en": [
+    "What happened?",
+    "A flip?",
+    "A failed sale?"
+   ]
+  },
+  "enlace": {
+   "es": "El que subió x10: vídeo completo ↓",
+   "en": "The one that went 10x: full video ↓"
+  },
+  "portada": {
+   "es": [
+    "+13.800€",
+    "la misma carta, 5 días después"
+   ],
+   "en": [
+    "+$15,000",
+    "the same card, 5 days later"
+   ]
+  },
+  "carta": "cartas/lc47-psa10-41896728-slab.png"
+ }
+}

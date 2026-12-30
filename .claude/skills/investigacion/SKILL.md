@@ -108,8 +108,9 @@ Al público le interesa saber si una carta que puede tener en casa está subiend
 
 Con los datos, propón:
 - **Ángulo del vídeo:** la idea central que hace interesante a este Pokémon, en una frase.
-- **Gancho inicial:** 2-3 opciones para los primeros 30 segundos.
+- **Gancho inicial:** 2-3 opciones para los primeros 15 segundos (unas 40 palabras; BIBLIA §4).
 - **3 ideas de promesa (packaging primero):** antes del guion se decide qué promete el vídeo. Cada idea es **título + concepto de miniatura** que se complementan sin repetirse (ver la skill `titulos-miniaturas`).
+  - El título lleva siempre "carta" y una cifra (desde #006, BIBLIA §12).
   - Ejemplo: título "Bulbasaur: la foto más cara de la historia de Pokémon" y en la miniatura la carta real con "700.000€".
   - Tienen que generar curiosidad y no describir, y la promesa se tiene que poder cumplir con los datos de la ficha.
   - Vicente elige una. El guion se escribe para cumplirla, y la fase 3 parte de ella (allí se generan las imágenes y se afinan los textos).
