@@ -112,7 +112,7 @@ Al final del guion van:
 **Mapa minuto a minuto** (obligatorio):
 | Minuto | Escenas | Razón para seguir (giro / sorpresa / historia / dato útil) | Promesa o bucle abierto |
 |---|---|---|---|
-| 0:00-0:30 | 1.1-1.2 | … | Gancho + mapa del vídeo |
+| 0:00-0:15 | 1.1 | … | Gancho + promesa |
 | 0:30-1:30 | … | … | Primera parte de la promesa cumplida |
 | … | … | … | … |
 Si alguna fila queda vacía, reescribe ese tramo antes de enseñar el guion.

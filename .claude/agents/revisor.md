@@ -24,7 +24,7 @@ Lee también `canal/BIBLIA.md` y `canal/ESTILO_VISUAL.md`.
 6. **Audio**: los niveles con `ffmpeg -af volumedetect` por tramos (la voz por encima de la música) y que no haya silencios largos inesperados.
 7. **Packaging y retención** (reglas de las skills `guion` y `titulos-miniaturas`):
    - el texto de la miniatura elegida no repite el título;
-   - el gancho y el mapa del vídeo están en los primeros 30 s;
+   - la primera carta empieza antes del segundo 15 (desde #006), con el gancho y la promesa delante;
    - parte de la promesa se cumple en el primer minuto;
    - hay un bucle abierto a mitad del vídeo;
    - el mapa minuto a minuto del guion no tiene tramos vacíos;
