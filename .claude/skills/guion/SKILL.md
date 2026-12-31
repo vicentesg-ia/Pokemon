@@ -22,12 +22,12 @@ Sirve a la vez de texto para la voz (ElevenLabs) y de plan de escenas para las f
 3. **Duración:** unas **150-160 palabras por minuto** en ES (Mario ~159). En EN, Dan habla a ~157 palabras/min (medido en #003), así que las dos versiones duran casi lo mismo.
 4. **Precios:**
    - EN: dólares, tal como vienen de la fuente.
-   - ES: dólares convertidos a euros con el tipo de cambio del día, redondeados y con "unos". En las ventas récord se dicen las dos cifras (dólares y, justo después, euros).
-   - ES: **la voz siempre menciona los euros.** Nunca se dice una cifra solo en dólares, y en un "antes y después" se comparan **euros con euros** ("de unos 830 euros a unos 14.200 euros"). Fallo de #003 (6.4, 6.5, 6.6), marcado por Vicente.
+   - ES (desde #006, BIBLIA §7): **también en dólares**. Rótulo ES: "US$50.400 (≈ 47.000€)", siempre con los euros.
+   - ES: la voz dice dólares. **Los euros se dicen solo en el precio más bajo y en el más alto de una gran subida** ("de 535 dólares, unos 500 euros, a 50.400 dólares, unos 47.000 euros"). Las ventas intermedias, solo en dólares. Nunca una cifra solo en euros ni euros comparados con dólares.
    - Al principio del bloque de cartas va un rótulo con la **fecha de los precios**.
 5. **La promesa elegida en la ficha manda.** El guion existe para cumplir lo que prometen el título y la miniatura (BIBLIA §4, "Retención").
 6. **Terminología oficial de cada idioma:** movimientos, lugares, personajes (Ciudad Celeste / Cerulean City, Excavar / Dig). En ES no se citan títulos de episodios del anime si no están confirmados en el doblaje latino.
-7. **Revalorización (desde #004, BIBLIA §7):** usa la tabla "Tendencia y revalorización" de la ficha para contar cómo se ha movido el precio (ES: "en mayo se pagaban unos dos mil euros; en septiembre, más de siete mil; y la última, el 6 de diciembre, unos tres mil quinientos"; en ES siempre euros con euros, BIBLIA §7). Es un buen giro y una buena razón para seguir viendo. Pero **nunca** digas "compra", "vende", "es buena inversión" ni des precios objetivo. La primera vez que el guion hable de revalorización, el narrador añade una frase natural, redactada de nuevo en cada vídeo, de que no es un consejo de inversión, y la descripción lleva la advertencia.
+7. **Revalorización (desde #004, BIBLIA §7):** usa la tabla "Tendencia y revalorización" de la ficha para contar cómo se ha movido el precio (ES: "en mayo se pagaban unos dos mil doscientos dólares; en septiembre, más de siete mil; y la última, el 6 de diciembre, unos tres mil ochocientos"; en ES, en dólares, BIBLIA §7). Es un buen giro y una buena razón para seguir viendo. Pero **nunca** digas "compra", "vende", "es buena inversión" ni des precios objetivo. La primera vez que el guion hable de revalorización, el narrador añade una frase natural, redactada de nuevo en cada vídeo, de que no es un consejo de inversión, y la descripción lleva la advertencia.
 
 ## Formato del ranking (desde #004, BIBLIA §4, notas de Vicente del 15-12-2026)
 - El vídeo es un **top 5-7 cartas** contado **del 7 al 1**, con la tabla de precios difuminada que se va desvelando (escena `ranking`). El gancho la enseña difuminada con la cifra del nº 1 tapada.
@@ -63,7 +63,7 @@ Inspiradas en las lecciones de un creador de vídeos largos con éxito (vídeo q
 - **Humor puntual y sutil**: 1 o 2 guiños por bloque como mucho, con ironía suave. **Nada de chistes de meme ni de jerga** ("Un ídolo", "Goals"): no encajan con el tono documental (ver BIBLIA §8).
 - **Sin frases fijas** de saludo ni despedida. Se empieza directamente con el gancho.
 - Frases cortas, fáciles de decir en voz alta. Nada de paréntesis ni listas: es texto hablado.
-- Los números se escriben como se dicen cuando haya duda ("809.943 dólares", "unos 700.000 euros").
+- Los números se escriben como se dicen cuando haya duda ("50.400 dólares", "unos 47.000 euros").
 - **ES latino neutro**: nada de "vosotros" ni de expresiones de España ("guay", "flipar", "mola"). Se usa "ustedes" o se habla de tú al espectador.
 - **EN americano**: el guion se **adapta**, no se traduce. Los chistes y las expresiones se reescriben para que suenen naturales.
 - **El cierre** incluye el adelanto del siguiente Pokémon de `videos/PLAN.md` y una llamada a suscribirse, dentro de la narración.
@@ -127,8 +127,8 @@ Un **resumen de producción**:
 0. **Revisión antes de enseñarlo (obligatoria desde #003):**
    - ejecuta `python3 herramientas/comprobar-guion.py <video>` y corrige todos los avisos (o justifica por escrito en `estado.md` los que no sean fallo);
    - lanza el agente `revisor-guion` con la carpeta del vídeo y corrige todo lo que marque;
-   - comprueba tú, escena a escena, que cada `CLIP`/`ILU` muestra exactamente lo que dice la voz (forma, rival, lugar) y que cada `Rótulo` dice la misma cifra que la voz, en ES con su "≈ X€";
-   - **en un "antes y después" de precios, en ES las dos cifras van en euros** (euros con euros; los dólares solo como dato original de una venta récord, seguidos de su conversión);
+   - comprueba tú, escena a escena, que cada `CLIP`/`ILU` muestra exactamente lo que dice la voz (forma, rival, lugar) y que cada `Rótulo` dice la misma cifra que la voz, en ES en dólares ("US$") con su "≈ X€";
+   - **en un "antes y después" de precios, en ES las dos cifras van en dólares**; si es la gran subida del vídeo, cada una seguida de sus euros;
    - nada de fechas relativas ("hace una semana"): el vídeo se publica días después;
    - nada de absolutos ("en el mundo", "solo existen") si la ficha no lo dice tal cual.
 1. Guarda el guion, actualiza `estado.md` y haz commit y push.

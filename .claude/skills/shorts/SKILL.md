@@ -57,7 +57,7 @@ Para cada uno, en una tabla corta:
 Reglas:
 - Cada Short tiene **su propio gancho y cuenta la historia completa** (ver arriba). Nunca un trozo cortado sin más (política de contenido repetitivo de YouTube, BIBLIA §14).
 - Solo datos que ya están en el guion aprobado. Nada nuevo sin pasar por la ficha.
-- Precios como en el vídeo: ES en euros (récords en dólares con la conversión), EN en dólares. **La portada ES, siempre en euros.**
+- Precios como en el vídeo (BIBLIA §7): desde #006, ES en dólares ("US$50.400") con los euros debajo, y EN en dólares. **La portada ES, "US$…".** Los Shorts de #001-#005, en euros, como sus vídeos.
 - Sin la petición de suscripción de la escena del vídeo largo (el Short enlaza al vídeo con "Vídeo relacionado").
 - Los 2 Shorts no repiten la misma carta.
 
@@ -66,7 +66,7 @@ Reglas:
 ## Paso 2. Montar (cuando Vicente apruebe)
 1. Crea `videos/<NNN>/shorts/short-<n>.json` (modelo: `videos/003-venusaur/shorts/short-1.json`):
    - `tramos`: `escena`, `desde` por idioma (segundos que se recortan al principio de la voz; búscalos con `ffmpeg -af silencedetect=n=-35dB:d=0.25`), y `visual`;
-   - `textos`: título del gancho, rótulos, precio, `portada` (ES en euros) y el cartel final (pregunta + «Vídeo completo ↓», sin despedida).
+   - `textos`: título del gancho, rótulos, precio, `portada` (ES en "US$") y el cartel final (pregunta + «Vídeo completo ↓», sin despedida).
 2. `python3 herramientas/short.py videos/<NNN>/shorts/short-<n>.json` → `remotion/src/data/short-<NNN>-<n>.json`, con los tramos de voz y subtítulos cortos (3-4 palabras) sacados de los `.srt` del vídeo largo. Comprueba la duración que imprime.
 3. `remotion/src/Short.tsx`: cada `visual` es una parte de la pantalla.
    - Ya existen `gancho` (clip + carta), `nueve` (carta + dos rótulos) y `record` (funda PSA + subasta + contador). Tienen rutas y cifras de Venusaur: **generalízalas** (que lean la carta, el clip y la cifra de `textos`) antes de reutilizarlas, o añade visuales nuevos.

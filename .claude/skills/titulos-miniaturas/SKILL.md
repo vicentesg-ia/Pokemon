@@ -41,7 +41,7 @@ Basadas en las lecciones que pasó Vicente. El packaging es una **promesa**, no 
 ### Composición preferida (decidida en #001)
 - Cuando la carta más cara es el gancho: **foto real de la carta grande a la izquierda** (girada, con borde y brillo dorado), **Pokémon realista grande a la derecha** y **el precio con una flecha que señala la carta**. Es `herramientas/miniatura-carta.js`.
 - **No hace falta poner el nombre del Pokémon** en la miniatura: va en el título.
-- **ES siempre en euros** y con el símbolo pegado ("700.000€"); EN en dólares, "$809,943".
+- **Los dos en dólares (desde #006, BIBLIA §7):** miniatura ES "US$50.400", título ES "50.400 dólares"; EN "$50,400". Nunca "$" a secas en ES: en varios países son pesos. (Los ejemplos en euros de esta skill son de #001.)
 
 ### Proceso
 1. **Imágenes base sin texto**, con Nano Banana 2 (16:9, 2k, unos 1,5 créditos cada una).

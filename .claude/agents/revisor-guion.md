@@ -17,14 +17,14 @@ Ejecuta primero `python3 herramientas/comprobar-guion.py <NNN>-<nombre>` y revis
 3. **Fechas relativas**: "hace una semana", "este mes", "ago". Compáralas con la fecha de publicación de `CALENDARIO.md`. Mejor la fecha exacta.
 4. **Precios ES**:
    - las conversiones cuadran con el tipo de cambio del guion (recalcúlalas tú);
-   - la voz ES **siempre dice euros**: ninguna cifra solo en dólares, y en un "antes y después" se comparan **euros con euros** (fallo de #003 en 6.4, 6.5 y 6.6);
+   - desde #006 (BIBLIA §7), la voz ES **dice dólares**, y añade los euros solo en el precio más bajo y en el más alto de una gran subida; ninguna cifra solo en euros ni comparaciones de euros con dólares (fallo de #003 en 6.4, 6.5 y 6.6);
    - la cifra que dice la voz es la misma que pondrá el rótulo (mira la línea "Rótulo" de cada escena).
 5. **Precios EN**: siempre en dólares; mismos datos que en ES.
 6. **Lo que se ve frente a lo que se dice** (escena a escena):
    - cada `CLIP` e `ILU` muestra exactamente lo que dice la voz en ese momento: la misma forma (Mega, Gigamax, variocolor), el mismo rival y el mismo lugar. Ejemplo de #003: la voz hablaba de Mega-Venusaur contra Mega-Charizard X y el clip mostraba a los dos normales;
    - los gráficos y fondos reutilizados de otros vídeos no llevan texto ni Pokémon que contradigan este (ejemplo: "según Nishida" cuando la voz decía "según Sugimori");
    - las consolas, cajas y objetos de marca se describen como genéricos (sin forma de Game Boy calcada).
-7. **Rótulos**: dicen lo mismo que la voz y, en ES, todo precio en dólares lleva su "≈ X€".
+7. **Rótulos**: dicen lo mismo que la voz y, en ES, todo precio va como "US$…" (nunca "$" a secas) con su "≈ X€".
 8. **Reglas de la biblia**: cierre sin resumen (no empieza con "así que X es eso…") y con pregunta abierta sobre el siguiente; humor sutil; la primera carta empieza antes del segundo 15 (unas 40 palabras de gancho como mucho) y el gancho lleva la cifra o el misterio y la promesa; el título elegido dice "carta" y una cifra.
 9. **Pronunciación** (si hay `textos.json`): siglas escritas como se leen en latino neutro: "pe ese a" + espacio + lo siguiente, sin tilde ni coma; "ve ge ce", no "uve".
 10. **ES/EN**: mismos datos en los dos idiomas.

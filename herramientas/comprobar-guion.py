@@ -10,7 +10,9 @@ Revisa guion.md (líneas **ES:** y **EN:** de cada escena) y avisa de:
   4. Afirmaciones absolutas ("en el mundo", "único", "only"...), que hay que respaldar con la ficha.
   5. Siglas que la voz ES leerá con pausas raras ("pe ese á" con tilde o coma) o con acento de España ("uve").
   7. Gancho largo: la primera carta (bloque 2) empieza antes del segundo 15, unas 40 palabras (desde #006).
-  6. Cifras dichas solo en dólares en ES: la voz siempre dice los euros (Vicente, tras #003).
+  6. Moneda en ES. Hasta #005: cifras dichas solo en dólares (la voz decía siempre euros).
+     Desde #006 (BIBLIA §7): cifras dichas solo en euros, "$" a secas (en varios países son pesos)
+     y subidas "de X dólares a Y dólares" sin los euros en las dos cifras.
 
 No sustituye al revisor: es una red de seguridad. Cada aviso se resuelve (corrigiendo el guion)
 o se justifica por escrito en estado.md antes de pasar a la siguiente fase.
@@ -56,12 +58,37 @@ ABSOLUTAS = {
 }
 
 
+def en_dolares(video: str) -> bool:
+    """El canal ES va en dólares desde #006 (decidido el 31-12-2026)."""
+    return int(video[:3]) >= 6
+
+
+USD_ES = r'\bdólares?\b|US\$'
+SUBIDA = re.compile(r'\b(?:de|desde) (?:unos |casi |menos de )?(?P<a>(?:[^.;:]|\.(?=\d)){1,60}?) dólares(?P<x>(?:[^.;:]|\.(?=\d)){0,60}?),? (?:a|hasta) (?:los |unos |casi |más de )?(?P<b>(?:[^.;:,]|[.,](?=\d)){1,60}?) dólares(?P<y>(?:[^.;:]|\.(?=\d)){0,60})')
+
+
+def moneda_es(t: str):
+    """Avisos de moneda en un texto ES (cifras o palabras) con la regla de #006."""
+    out = []
+    for x in re.finditer(r'\beuros?\b|€', t):
+        ini = max(0, x.start() - 90)
+        if not re.search(USD_ES, t[ini:x.start()]):
+            out.append(('SOLO EUROS', f'«…{t[ini:x.end()]}»: di primero los dólares'))
+    if re.search(r'(?<!US)\$', t):
+        out.append(('MONEDAS', '«$» a secas en ES: escribe «US$» o «dólares» (en varios países son pesos)'))
+    for m in SUBIDA.finditer(t):
+        if not ('euro' in m['x'] and 'euro' in m['y']):
+            out.append(('SUBIDA', f'«{m.group(0)[:120]}»: si es la gran subida, di también los euros en las dos cifras; si es una intermedia, déjalo'))
+    return out
+
+
 def main(video: str) -> int:
     vdir = os.path.join(RAIZ, 'videos', video)
     guion = open(os.path.join(vdir, 'guion.md'), encoding='utf-8').read()
     m = re.search(r'1 ?€ ?≈ ?(\d+[.,]\d+) ?\$', guion)
     tipo = num(m.group(1)) if m else 1.09
     avisos = []
+    usd_es = en_dolares(video)
     for sid, t in escenas(guion):
         es, en = t['es'], t['en']
         # 1. conversiones: "<N> dólares. Unos <M> euros" o "<N>$ (≈<M>€)"
@@ -70,16 +97,18 @@ def main(video: str) -> int:
             esperado = usd / tipo
             if abs(eur - esperado) / esperado > 0.03:
                 avisos.append((sid, 'CONVERSIÓN', f'{a}$ → {b}€, pero con 1€ = {tipo}$ salen ~{esperado:,.0f}€'.replace(',', '.')))
-        # 2. mezcla de monedas en un antes/después
-        for f in frases(es):
+        if usd_es:
+            avisos += [(sid, k, m_) for k, m_ in moneda_es(es)]
+        # 2. mezcla de monedas en un antes/después (hasta #005)
+        for f in [] if usd_es else frases(es):
             if re.search(r'\beuros?\b|€', f) and re.search(r'\bdólares?\b|\$', f) and not re.search(r'\bunos\b|≈', f):
                 avisos.append((sid, 'MONEDAS', f'mezcla € y $ en la misma comparación: «{f[:110]}»'))
             if re.search(r'\bde (?:unos )?' + N + r' (?:euros|dólares) a ' + N + r' (?:euros|dólares)', f):
                 a = re.search(r'de (?:unos )?' + N + r' (euros|dólares) a ' + N + r' (euros|dólares)', f)
                 if a and a.group(2) != a.group(4):
                     avisos.append((sid, 'MONEDAS', f'«de {a.group(1)} {a.group(2)} a {a.group(3)} {a.group(4)}»: usa la misma moneda en las dos cifras'))
-        # 2b. la voz ES siempre dice euros (Vicente, tras #003): cada cifra en dólares va seguida de su conversión
-        for x in re.finditer(r'\bdólares?\b|\$', es):
+        # 2b. hasta #005, la voz ES siempre dice euros (Vicente, tras #003): cada cifra en dólares va seguida de su conversión
+        for x in [] if usd_es else re.finditer(r'\bdólares?\b|\$', es):
             if not re.search(r'\beuros?\b|€', es[x.end():x.end() + 70]):
                 ini = max(0, x.start() - 60)
                 avisos.append((sid, 'SOLO DÓLARES', f'«…{es[ini:x.end() + 10]}…»: di también los euros (y compara euros con euros)'))
@@ -106,7 +135,9 @@ def main(video: str) -> int:
                 avisos.append((o['escena'], 'PRONUNCIACIÓN', 'textos.json ES: «pe ese á» con tilde (o con coma) corta la frase; escribe «peeseá»'))
             for x in re.finditer(r'(?:pe ese a|peeseá|\bPSA) h?[aáeéiíoóuú]\w*', o['es'], re.I):
                 avisos.append((o['escena'], 'PRONUNCIACIÓN', f'textos.json ES: «{x.group(0)}»: la «a» de PSA se funde con la vocal siguiente y suena «PS»; pon detrás una consonante («peeseá lleva revisadas»)'))
-            for x in re.finditer(r'\bdólares?\b', o['es']):
+            if usd_es:
+                avisos += [(o['escena'], k, 'textos.json ES: ' + m_) for k, m_ in moneda_es(o['es'])]
+            for x in [] if usd_es else re.finditer(r'\bdólares?\b', o['es']):
                 if not re.search(r'\beuros?\b', o['es'][x.end():x.end() + 90]):
                     avisos.append((o['escena'], 'SOLO DÓLARES', f'textos.json ES: «…{o["es"][max(0, x.start() - 50):x.end()]}» sin su conversión a euros'))
             if re.search(r'\buve\b', o['es']):
