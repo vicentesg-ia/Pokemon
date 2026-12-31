@@ -131,13 +131,17 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 - **Fuentes principales:** Bulbapedia (EN) y WikiDex (ES). Se contrastan con la web oficial de Pokémon.
 - **Precios de cartas:**
   - Canal inglés: **dólares**, de **TCGplayer**.
-  - Canal español: **euros**, de **Cardmarket**.
+  - Canal español: **también dólares desde #006**, con los euros debajo (las mismas fuentes en dólares; Cardmarket ya no hace falta).
   - Siempre se incluyen las **cartas más caras** y las **ventas récord en subastas** (PSA 10, cartas graduadas), porque es lo que más llama la atención.
   - Los precios se indican con su fecha de consulta: son datos que cambian.
-  - **Canal ES, precios en dólares:** cuando la fuente da el precio en USD (ventas récord, PriceCharting, TCGplayer), se **convierte a euros** con el tipo de cambio del día del guion. Se redondea y se presenta como aproximado ("809.943 $, unos 700.000 €"). En las ventas récord se puede dar la cifra original en dólares y la conversión.
-  - **Canal ES, la voz siempre dice euros (Vicente, tras #003).** Toda cifra que se dice en dólares va seguida de su conversión ("…veinte mil dólares, unos dieciocho mil trescientos euros"). En un **antes y después**, se comparan **euros con euros**: "de unos dos mil trescientos euros a unos dieciocho mil trescientos euros", nunca "de 2.300 euros a 20.000 dólares". En #003 (escenas 6.4, 6.5 y 6.6) se comparaban euros con dólares y Vicente lo marcó como fallo.
-  - **Formato de cifras en ES (rótulos, miniaturas, títulos):** el símbolo va **pegado** al número: "809.943$", "700.000€". En EN, el formato americano: "$809,943".
-  - **Miniaturas y títulos ES: siempre en euros** ("700.000€"). Los dólares solo aparecen en ES dentro de la narración y los rótulos de ventas récord, junto a su conversión.
+  - **Canal ES en dólares (desde #006, decidido con Vicente el 31-12-2026).** La voz es latina y el dólar se entiende en todos los países. En los últimos 28 días, México 21,0 %, España 19,4 %, Argentina 4,0 %, Perú 3,8 % y Chile 3,8 % de las visualizaciones: España pesa, así que los euros se ven siempre.
+    - **Pantalla (rótulos, gráficos, tabla del ranking, precio de la carta):** dólares en grande y, debajo o al lado en pequeño, "≈ X€".
+    - **Los euros se calculan** con el tipo de cambio del día del guion, redondeados y con "≈" o "unos".
+    - **Voz:** dólares. Los euros se dicen de viva voz **solo en el precio más bajo y en el más alto de una gran subida**: "pasó de 535 dólares, unos 500 euros, a 50.400 dólares, unos 47.000 euros". Las ventas intermedias, solo en dólares. Nunca se compara una cifra en euros con otra en dólares.
+    - **Cartas para tener en casa:** dólares de TCGplayer o PriceCharting, con los euros debajo.
+    - **Lo anterior (#001-#005 y sus Shorts, incluidos los de rescate) se queda en euros.**
+  - **Formato de cifras en ES:** "US$50.400" en rótulos, gráficos y miniaturas; "50.400 dólares" en títulos, descripciones y comentarios; euros con el símbolo pegado ("47.000€"). **Nunca "$" a secas en ES**: en México, Argentina, Chile y Colombia significa pesos y una carta de miles de dólares parecería barata. En EN, "$50,400".
+  - **Miniaturas y títulos ES: en dólares**, sin euros (no caben y van en la descripción: "50.400 dólares (unos 47.000€)").
   - **Fuente de ventas reales:** 130point.com (reúne eBay, Goldin, Fanatics, Heritage…). Como 130point y Cardmarket bloquean el acceso automático (comprobado el 13-12-2026), Claude usa PriceCharting, las casas de subastas y las noticias, y pide a Vicente una captura cuando falta un dato clave.
   - **Tendencia y revalorización (desde #004, decidido con Vicente el 13-12-2026):** el vídeo cuenta cómo ha evolucionado el precio de cada carta (antes, máximo y ahora, con fechas), cuántas copias hay en PSA 10 y si la subida parece sólida o especulativa. Es el "ojo si tienes una de estas" que interesa al público.
   - **Sin consejos de inversión.** El canal informa, no recomienda: nunca "compra", "vende", "es buena inversión", "zona de entrada" ni precios objetivo. Cuando el guion habla de revalorización, el narrador lo dice una vez, con naturalidad ("esto no es un consejo de inversión: los precios de las cartas suben y bajan") y la descripción lleva la misma advertencia.

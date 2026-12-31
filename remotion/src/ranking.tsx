@@ -44,7 +44,7 @@ export const FondoTema: React.FC = () => {
 // ---------- Datos del ranking de cada vídeo ----------
 // Foto real de la McDonald's Black Label (cert 0018639134), del lote de Fanatics (Muse, 20-12-2026).
 export const MCD_BL = 'cartas/mcd2002-4-bgs10bl.jpg';
-export type FilaRanking = {n: number; carta: string; nombre: Record<Lang, string>; precio: Record<Lang, string>; usd: number};
+export type FilaRanking = {n: number; carta: string; nombre: Record<Lang, string>; precio: Record<Lang, string>; eur?: string; usd: number};
 export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record<Lang, string>; filas: FilaRanking[]; siguiente?: Record<Lang, string>; lineal?: boolean}> = {
 	'004': {
 		titulo: {es: 'Las 7 cartas de Charmander mejor pagadas', en: "Charmander's 7 highest-selling cards"},
@@ -114,7 +114,8 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 	const CAB = 96;
 	const FILA = 124;
 	const BX = 260; // inicio de la barra (dentro del panel)
-	const BMAX = 1000;
+	const conEuros = lang === 'es' && R.filas.some((x) => x.eur); // desde #006: euros en pequeño junto al precio
+	const BMAX = conEuros ? 860 : 1000;
 
 	// cámara
 	let escala = 1;
@@ -156,8 +157,9 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 				// las barras crecen de abajo arriba en la intro
 				const ini = intro ? t(0.02 + (7 - n) * 0.05) : 0;
 				const crece = intro ? interpolate(f, [ini, ini + 14], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)}) : 1;
-				const w = anchoBarra(fila.usd, R.lineal ? 1040 : BMAX, R.lineal ? R.filas[0].usd : undefined) * crece;
+				const w = anchoBarra(fila.usd, R.lineal ? (conEuros ? 900 : 1040) : BMAX, R.lineal ? R.filas[0].usd : undefined) * crece;
 				const uno = n === 1;
+				const eur = lang === 'es' && fila.eur ? <span style={{fontFamily: FUENTE_MANO, fontWeight: 400, fontSize: 40, marginLeft: 16}}>{fila.eur}</span> : null;
 				const escondida = uno && nit < 0.5;
 				const luz = luces?.find((l) => l.n === n);
 				const brilloLuz = luz ? interpolate(f, [Math.round(luz.s[lang] * fps), Math.round(luz.s[lang] * fps) + 8], [0, 1.5], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
@@ -173,9 +175,9 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 						<div style={{position: 'absolute', left: BX, top: 4, fontFamily: FUENTE_MANO, fontSize: 38, color: T.texto, whiteSpace: 'nowrap', filter: `blur(${9 * borr}px)`, opacity: 0.4 + 0.6 * nit}}>{fila.nombre[lang]}</div>
 						<div style={{position: 'absolute', left: BX, top: 58, height: 42, width: uno ? Math.min(w, 2400) : w, borderRadius: 12, background: `linear-gradient(90deg, ${T.acento}, ${T.acento2} 75%, #fff3a0)`, filter: `blur(${3 * borr}px)`, boxShadow: uno ? `0 0 30px ${T.acento2}` : 'none'}} />
 						{!uno ? (
-							<div style={{position: 'absolute', left: BX + w + 24, top: 46, fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 58, color: '#fff', whiteSpace: 'nowrap', filter: `blur(${12 * borr}px)`, textShadow: '0 3px 0 #000'}}>{fila.precio[lang]}</div>
+							<div style={{position: 'absolute', left: BX + w + 24, top: 46, fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 58, color: '#fff', whiteSpace: 'nowrap', filter: `blur(${12 * borr}px)`, textShadow: '0 3px 0 #000'}}>{fila.precio[lang]}{eur}</div>
 						) : (
-							<div style={{position: 'absolute', right: 40, top: -6, fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 66, color: '#fff', whiteSpace: 'nowrap', filter: `blur(${14 * borr}px)`, textShadow: '0 0 6px #000, 0 4px 0 #000', opacity: escondida ? 0.8 : 1}}>{escondida ? '?????' : fila.precio[lang]}</div>
+							<div style={{position: 'absolute', right: 40, top: -6, fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 66, color: '#fff', whiteSpace: 'nowrap', filter: `blur(${14 * borr}px)`, textShadow: '0 0 6px #000, 0 4px 0 #000', opacity: escondida ? 0.8 : 1}}>{escondida ? '?????' : <>{fila.precio[lang]}{eur}</>}</div>
 						)}
 					</div>
 				);

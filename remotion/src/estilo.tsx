@@ -59,5 +59,6 @@ export const FiltrosCrayon: React.FC = () => (
 export const fmtPrecio = (n: number, lang: 'es' | 'en', monedaEs: string = '€'): string => {
 	const r = Math.round(n);
 	if (lang === 'en') return '$' + r.toLocaleString('en-US');
-	return r.toLocaleString('de-DE') + monedaEs; // 809.943$ / 700.000€: símbolo pegado (BIBLIA §7)
+	const v = r.toLocaleString('de-DE');
+	return monedaEs === 'US$' ? monedaEs + v : v + monedaEs; // desde #006, US$50.400; antes, 809.943$ / 700.000€ (BIBLIA §7)
 };

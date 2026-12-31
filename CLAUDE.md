@@ -43,9 +43,10 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
 - **Sin personas** en ilustraciones ni clips (ni niños, ni entrenadores, ni manos): solo Pokémon, paisajes, objetos, sombras, huellas y luz.
 - **Cartas: siempre fotos reales** de internet, nunca generadas con IA. Comprueba la edición (1ª edición o ilimitada) antes de usar una foto.
 - **Precios:**
-  - ES en euros con el símbolo pegado ("700.000€"); los récords en dólares, con la conversión ("809.943$ ≈ 700.000€");
+  - **ES en dólares desde #006** (BIBLIA §7): "US$50.400" en pantalla, siempre con los euros debajo en pequeño ("≈ 47.000€"). La voz dice dólares, y también los euros solo en el precio más bajo y el más alto de una gran subida;
   - EN en dólares ("$809,943");
-  - las miniaturas y los títulos en ES, siempre en euros.
+  - miniaturas ES, "US$50.400"; títulos ES, "50.400 dólares". Nunca "$" a secas en ES: en México, Argentina, Chile y Colombia son pesos;
+  - #001-#005 y sus Shorts se quedan en euros.
 - **Títulos:** `<Nombre>: <gancho> · Nº <NNN>` (EN: `· No. <NNN>`), nunca con "#".
 - **Humor sutil**, de fan adulto: sin chistes de meme.
 - **Música original**, nunca la oficial de Pokémon (Content ID).

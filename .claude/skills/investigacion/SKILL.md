@@ -25,8 +25,7 @@ Si piden varios Pokémon ("fichas del 2 al 4"), haz cada uno completo y por orde
 | Terminología en español (movimientos, objetos, lugares) | WikiDex | — |
 | Anime y doblaje latino | WikiDex (secciones de anime) | Bulbapedia |
 | Cartas: listado e imágenes | `api.pokemontcg.io` (datos e imágenes oficiales de las cartas) | Bulbapedia (`<Name>_(TCG)`) |
-| Precios en USD (canal EN) | TCGplayer y PriceCharting | — |
-| Precios en EUR (canal ES) | Cardmarket | — |
+| Precios en USD (los dos canales, desde #006) | TCGplayer y PriceCharting | — |
 | Ventas récord y cartas graduadas | **130point.com** (agrega eBay, Goldin, Fanatics, Heritage…), vía captura de Vicente | PSA, Goldin, Heritage, Fanatics Collect, PriceCharting y noticias fiables si la venta fue mediática |
 | Tendencia de precio (últimos 3-12 meses) | Historial de ventas de la ficha de PriceCharting (fecha, título y precio de cada venta) | Fanatics Collect, Goldin, Heritage, capturas de 130point |
 
@@ -59,7 +58,7 @@ Bulbapedia, WikiDex, Cardmarket y PSA **bloquean el acceso automático** (403 o 
 5. **Fandom:** por qué es querido o famoso, memes, popularidad en encuestas oficiales (p. ej. Pokémon of the Year), merchandising icónico y controversias.
 6. **Cartas (lo principal del vídeo desde #004, BIBLIA §4).** Empieza por aquí: los puntos 1-5 solo se investigan para explicar las cartas. Para cada carta candidata, busca **la historia que la explica**: qué momento del anime o del juego refleja su ilustración, quién la dibujó, por qué se imprimió poco, en qué concurso o revista salió, qué error tiene, por qué subió de precio.
    - las **3-5 cartas más icónicas** (primera aparición, ilustraciones famosas, promos);
-   - las **3-5 más caras** con precio actual en **USD (TCGplayer/PriceCharting)** y en **EUR (Cardmarket)**;
+   - las **3-5 más caras** con precio actual en **USD (TCGplayer/PriceCharting)** y su **conversión a euros** con el tipo de cambio del día (apúntalo en la ficha);
    - las **ventas récord** en subasta: carta, grado, precio, casa de subastas y fecha;
    - para cada carta, una **URL de imagen real** (pokemontcg.io, TCGplayer o la casa de subastas). **Nunca se generan cartas con IA.**
    - la **tendencia y revalorización** de las cartas del vídeo (ver abajo).
@@ -111,7 +110,7 @@ Con los datos, propón:
 - **Gancho inicial:** 2-3 opciones para los primeros 15 segundos (unas 40 palabras; BIBLIA §4).
 - **3 ideas de promesa (packaging primero):** antes del guion se decide qué promete el vídeo. Cada idea es **título + concepto de miniatura** que se complementan sin repetirse (ver la skill `titulos-miniaturas`).
   - El título lleva siempre "carta" y una cifra (desde #006, BIBLIA §12).
-  - Ejemplo: título "Bulbasaur: la foto más cara de la historia de Pokémon" y en la miniatura la carta real con "700.000€".
+  - Ejemplo: título "Bulbasaur: la foto más cara de la historia de Pokémon" y en la miniatura la carta real con "US$809.943".
   - Tienen que generar curiosidad y no describir, y la promesa se tiene que poder cumplir con los datos de la ficha.
   - Vicente elige una. El guion se escribe para cumplirla, y la fase 3 parte de ella (allí se generan las imágenes y se afinan los textos).
 - **Reparto de bloques:** propón las **3-5 cartas del cuerpo del vídeo en orden de tensión creciente**, con la historia (anime, juego, diseño o la propia carta) que abre cada una, y la carta récord del final (BIBLIA §4). Sin bloque de presentación.
@@ -155,7 +154,7 @@ Con los datos, propón:
 ### Más icónicas
 | Carta | Set / año | Por qué es icónica | Imagen | Fuente |
 ### Más caras (precios a <fecha>)
-| Carta | Estado | USD (TCGplayer/PriceCharting) | EUR (Cardmarket) | Imagen | Fuentes |
+| Carta | Estado | USD (TCGplayer/PriceCharting) | ≈ EUR (conversión) | Imagen | Fuentes |
 ### Ventas récord
 | Carta | Grado | Precio | Casa de subastas | Fecha | Fuente |
 ### Tendencia y revalorización (precios a <fecha>)

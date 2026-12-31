@@ -40,7 +40,7 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
 1. Escribe `videos/<NNN>/montaje/plan.json` a partir del guion (copia el de `001-bulbasaur` como plantilla).
 2. Ejecuta `python3 herramientas/preparar-montaje.py <video>` y registra el vídeo en `Root.tsx`.
 3. Ejecuta `npx tsc --noEmit -p remotion` y `npx remotion compositions src/index.ts` (desde `remotion/`).
-3b. **Comprobación automática del plan (desde #003):** `python3 herramientas/comprobar-plan.py <video>`. Corrige cada aviso: una cifra en pantalla que la voz no dice, un precio ES en dólares sin "≈ X€" o una conversión que no cuadra. Los gráficos llevan las cifras en `componentes.tsx`: compáralos uno a uno con la voz. Un gráfico reutilizado de otro vídeo se copia con nombre nuevo (`<grafico><NNN>`) si su texto no encaja.
+3b. **Comprobación automática del plan (desde #003):** `python3 herramientas/comprobar-plan.py <video>`. Corrige cada aviso: una cifra en pantalla que la voz no dice, un precio ES con "$" a secas (es "US$"), sin "≈ X€" o una conversión que no cuadra. Los gráficos llevan las cifras en `componentes.tsx`: compáralos uno a uno con la voz. Un gráfico reutilizado de otro vídeo se copia con nombre nuevo (`<grafico><NNN>`) si su texto no encaja.
 3d. **Ranking y colores (desde #004, BIBLIA §4):** la escena de tabla del top 5-7 (foto + barra + precio, difuminados hasta que se desvelan) y la línea de los gráficos de precio con **tramos verdes si suben y rojos si bajan**. Los dos componentes están pendientes de construir antes del montaje de #004.
 3c. **Gráficos de precio (desde #003, petición de Vicente):** cada gráfico de evolución de precio (`SERIES` en `componentes.tsx`) lleva la foto de la carta de la que habla (`carta` + `cartaPos`), en un hueco que no tape la línea ni las cifras, para que el espectador la tenga presente aunque ya haya salido antes.
 3e. **Montaje anclado a la voz (desde #005):** `videos/005-charmeleon/montaje/generar-plan.py` es la plantilla: cada rótulo, gráfico y efecto se ancla a la palabra de `audio/palabras.json`. Los componentes están en `remotion/src/sincro.tsx`. Los fotogramas se sacan con `node herramientas/fotogramas.cjs <video> <ES|EN> <bundle> <salida> [escenas]` (una carpeta por idioma). `subtitulos.py` se ancla a las mismas palabras.
@@ -60,7 +60,7 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
      - El render normaliza la mezcla final a -16 LUFS.
      - Los gráficos llevan un zoom lento (`ZoomLento`) para no quedarse quietos.
      - Los destellos en blanco duran como mucho 0,6 s (`"dur": 0.6`); después va `fondo-cartas` u otro plano.
-     - Los rótulos de ventas récord en ES llevan los dólares y la conversión ("80.520$ ≈ 70.000€").
+     - **Precios ES (desde #006, BIBLIA §7):** dólares en grande y euros en pequeño. En `plan.json`, el precio lleva `"moneda_es": "US$"` y `"nota_es": "≈ 47.000€"`; en las ventas y las líneas de precio, `p`/`precio` "US$50.400" y `n`/`nota` "≈ 47.000€"; en `RANKINGS`, `precio.es` "US$50.400" y `eur` "≈ 47.000€". No copies de #001-#005 sin cambiar la moneda.
      - El rótulo `precio` acepta `"lado": "izq"` si tapa al Pokémon.
      - Los números de los Pokémon en los rótulos van como "Nº 002" / "No. 002", nunca con "#".
 6. `python3 herramientas/subtitulos.py <video>` y escribe `publicacion/descripcion-ES.txt` y `-EN.txt` con capítulos (inicio de cada bloque), fuentes, aviso de contenido generado con IA y aviso de canal de fans.
@@ -70,7 +70,7 @@ Requisitos: guion, ilustraciones, clips y audio aprobados. Lee BIBLIA §5 (estil
      - 1-3 líneas, con un emoji como mucho, en el tono del canal (humor sutil);
      - ES en **latino neutro**: "ustedes", nunca "vosotros" ("cuéntenme", no "contadme");
      - **sin** "suscríbete", sin enlaces externos y sin pedir "me gusta";
-     - ES en euros; EN en dólares; adaptado a cada idioma, no traducido literalmente.
+     - ES, "50.400 dólares (unos 47.000€)"; EN, "$50,400"; adaptado a cada idioma, no traducido literalmente.
 7. Revisa los MP4: duración, audio (ffprobe) y fotogramas sueltos. Después pasa a la fase 8 (agente `revisor`).
 8. Envía a Vicente el vídeo y actualiza `estado.md` y `PLAN.md`.
    - **Para revisar:** copia ligera en 720p (`-vf scale=1280:720 -crf 28`, unos 35 MB).
