@@ -4,7 +4,7 @@
 
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
-| 1. Ficha | ⏳ v2; top 7 pendiente de aprobar | 2027-01-01 | Auditoría de Muse hecha. Falta la edición del lote de 329.400 $ (`prompt-muse-2.md`) y el visto bueno de Vicente |
+| 1. Ficha | ⏳ v3; top 7 pendiente de aprobar | 2027-01-01 | Datos cerrados y fotos descargadas. Falta solo el visto bueno de Vicente |
 | 2. Guion | | | |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |
@@ -25,3 +25,4 @@
 - 1-1: Vicente quiere el título más potente, con la carta más cara (T1 en la ficha). Aparece una japonesa Black Label de 518.500 $: Base Set 2 baja al corte. Logan Paul: 150.000 $ por su Charizard; la compra millonaria fue un Pikachu.
 - 1-1: hallazgo de Claude en las fotos de Goldin: la japonesa sin símbolo (1.232.200 $) lleva impresos los datos de Machoke.
 - 1-1: Vicente aprueba añadir a la red del entorno 2 direcciones de Goldin (datos y fotos de lotes). Los lotes de Goldin ya se abren con Playwright.
+- 1-1: la segunda respuesta de Muse cambia el top: entran las dos Gold Star japonesas (6 y 7) y Shadowless pasa al 8.
