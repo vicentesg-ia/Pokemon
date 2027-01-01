@@ -60,8 +60,8 @@ Solo TCG publicado; cada carta (edición distinta = carta distinta) una vez; su 
 | 1ª edición PSA 10 | 162.000 $ (Heritage, sept. 2022) → 174.000 $ (mayo de 2024) → 264.000 $ (25-07-2025) → 550.000 $ (Heritage, dic. 2025) → 954.800 $ (Goldin, feb. 2026) → 480.000 $ (20-03-2026) → 504.000 $ (22-05-2026) → **1.380.000 $ (23-10-2026)** → 990.000 $ (20-11-2026) |
 | ↳ ⭐ **La misma copia, vendida 4 veces** (cert. 21501377, todas en Fanatics, certificado leído por Muse en cada foto) | **192.000 $ (26-01-2024) → 264.000 $ (25-07-2025) → 504.000 $ (22-05-2026) → 990.000 $ (20-11-2026)**. [1](https://www.fanaticscollect.com/premier/bbe53d7c-a77b-11ee-b0df-0a5180972a73) · [2](https://www.fanaticscollect.com/premier/ebed7a9a-5d58-11f0-8332-0a58a9feac02) · [3](https://www.fanaticscollect.com/premier/119ba706-3f64-11f1-94e1-06f12b6f3ead) · [4](https://www.fanaticscollect.com/premier/12484548-d7c5-11f1-a800-02ffdfc497e1) |
 | Sin símbolo | Misma funda firmada: 324.000 $ (abril de 2022 ⚠️ vía búsqueda) → 1.232.200 $. Sin firma: 264.000 $ (2022) → 300.000 $ (dic. 2023) → 641.721 $ (sept. 2025) |
-| Legendary reverse | 15.200 $ (2021) → 10.200 $ (2022) → 11.400 $ (2023) → 34.800 $ (abril de 2025) → **600.000 $ (12-10-2026)** → 576.000 $ (19-10) → 468.000 $ (23-10) → 500.200 $ (Goldin, 7-12) |
-| Gold Star inglesa | 100.000 $ (feb. 2026) → 384.000 $ (7-09) → **504.000 $ (26-10)** → 408.000 $ (2-11) |
+| Legendary reverse | 15.200 $ (julio de 2021) → 10.200 $ (junio de 2022) → 11.400 $ (2023) → 34.800 $ (abril de 2025) → **600.000 $ (12-10-2026)** → 576.000 $ (19-10) → 468.000 $ (23-10) → 500.200 $ (Goldin, 7-12) |
+| Gold Star inglesa | 100.000 $ (12-02-2026) → 384.000 $ (7-09) → **504.000 $ (26-10)** → 408.000 $ (2-11) |
 | Shadowless | 210.000 $ (23-10-2026) → **264.000 $ (8/9-11)** |
 
 ## Historias que explican las cartas
@@ -69,9 +69,9 @@ Solo TCG publicado; cada carta (edición distinta = carta distinta) una vez; su 
 - **Nº 7 y nº 6, el sello al revés:** mismo dibujo, mismo set. La normal es más escasa en lo más alto: 31 PSA 10 de 660, frente a 82 de 886 en la 1ª edición. Son dos subastas distintas: se dice "su récord es más alto", no "vale más siempre".
 - **Nº 1 y su gemela (Shadowless), el sello:** mismo dibujo y misma ausencia de sombra a la derecha del marco. La 1ª edición lleva el sello "Edition 1". Diferencia entre récords: 1.116.000 $. Shadowless se reconoce por la falta de sombra y el © "1995, 96, 98, 99" (Bulbapedia).
 - **Nº 7, 6 y 5:** Charizard negro con alas rojas, el variocolor, y aquí de tipo Oscuro. Goldin estima una Gold Star por cada dos cajas de sobres, de media. El mismo dibujo en inglés y en japonés (visto en las fotos).
-- **Nº 4:** la misma carta vale 40.800 $ en PSA 10 y 518.500 $ en Black Label: cuatro subnotas de 10.
+- **Nº 4:** la misma carta vale 40.800 $ en PSA 10 (Fanatics, 28-09-2026, Muse) y 518.500 $ en Black Label: cuatro subnotas de 10.
 - **Nº 3:** el brillo de "fuegos artificiales" en toda la carta menos el dibujo. El set vendió mal al salir ([PSA](https://www.psacard.com/articles/articleview/9582/psa-set-registry-collecting-2002-poke-mon-legendary-collection)).
-- **Nº 2:** el hallazgo de Machoke. Arita firmó la funda, no la carta. Más escasa que la 1ª edición: 1.260 graduadas frente a 5.813.
+- **Nº 2:** el hallazgo de Machoke. Arita firmó la funda, no la carta. PSA (1-1-2027, Muse): 1.260 graduadas, frente a 24.410 con símbolo (1.008 en PSA 10; [población](https://www.psacard.com/pop/tcg-cards/1996/pokemon-japanese-basic/55428)). Más escasa que la 1ª edición: 1.260 graduadas frente a 5.813.
 - **Nº 1, Logan Paul:** compró a Gary Haase una 1ª edición PSA 10 por 150.000 $ (vídeo del 14-10-2020). Contra Mayweather (6-6-2021) llevó un BGS 10 que él valoró en un millón; que sea la misma copia regraduada lo dicen fuentes secundarias. Sin venta confirmada localizada. La copia de 954.800 $ salió de un sobre en su apertura de 2021, según Goldin; **no consta quién la vendía**. Su compra millonaria fue un Pikachu.
 - **Arita:** lleva un archivador con todas sus cartas; Charizard y Pikachu están en la primera página ([entrevista](https://pokemonblog.com/2018/07/31/the-pokemon-company-interviews-pokemon-tcg-illustrator-mitsuhiro-arita/)).
 - **Texto de la carta inglesa:** "Escupe fuego tan caliente que funde las rocas. Causa incendios forestales sin querer" (PokeAPI).

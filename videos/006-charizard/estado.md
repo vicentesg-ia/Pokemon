@@ -4,8 +4,8 @@
 
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
-| 1. Ficha | ⏳ v3; top 7 pendiente de aprobar | 2027-01-01 | Datos cerrados y fotos descargadas. Falta solo el visto bueno de Vicente |
-| 2. Guion | | | |
+| 1. Ficha | ✅ Aprobada | 2027-01-01 | Top 7 aprobado por Vicente; "Disco" fuera |
+| 2. Guion | ⏳ v2, pendiente de aprobar | 2027-01-01 | `comprobar-guion.py` sin avisos; correcciones del `revisor-guion` aplicadas |
 | 3. Títulos y miniaturas | | | |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
@@ -17,7 +17,7 @@
 ## Créditos gastados
 | Fase | Higgsfield | ElevenLabs |
 |---|---|---|
-| 1. Ficha | 0 | 0 |
+| 1. Ficha | ✅ Aprobada | 2027-01-01 | Top 7 aprobado por Vicente; "Disco" fuera |
 
 ## Notas
 - 1-1: Vicente pide un vídeo muy cuidado (título, miniatura e investigación): puede ser el punto de inflexión del canal.
