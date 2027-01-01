@@ -1,113 +1,124 @@
 # Ficha · #006 Charizard (Charizard)
 
-> Estado: ⏳ pendiente de aprobación · Investigado el 2027-01-01
-> ⛔ **Ranking PROVISIONAL.** Ningún lote se ha podido abrir desde aquí: Fanatics y PriceCharting devuelven 403, y las webs de noticias están fuera de la red. Las cifras vienen de **resúmenes de búsqueda**. No se escribe el guion hasta tener la auditoría (`prompt-muse-1.md`) y el visto bueno de Vicente a la lista.
+> Estado: ⏳ pendiente de que Vicente apruebe el top 7 · Investigado el 2027-01-01 · v2, con la auditoría de Muse
 > Cambio: **1 € ≈ 1,0585 $** (BCE, 31-12-2026, vía búsqueda).
+> Certeza: ✔✔ = Muse y Claude (página del lote abierta en Goldin, o resumen del lote de Fanatics en la búsqueda) · ✔ = solo Muse en la página original.
 
 ## Ángulo del vídeo
-**El mismo dibujo, de 300 dólares a más de un millón.** Mitsuhiro Arita dibujó un Charizard en 1996 y ese dibujo se imprimió una y otra vez. Está en varias de las cartas más caras (la 1ª edición, Legendary Collection y Base Set 2; las japonesas, por comprobar en foto). Lo que cambia el precio es un detalle minúsculo: un símbolo que falta, un sello, un brillo.
+**Siete cartas y solo dos dibujos.** Todas las del top llevan el Charizard de Arita (1996) o el Charizard negro de Fukuda (2006). Lo que separa 264.000 $ de 1.380.000 $ es un detalle: un sello, un símbolo que falta, una nota perfecta. Y una de ellas lleva impresos **los datos de otro Pokémon**.
 
-## Ganchos propuestos (≤ 15 s, primera carta antes del segundo 15)
-1. ⭐ **La prueba:** "Mira estas dos cartas. El mismo dibujo, del mismo artista. Sin graduar, esta ronda los 300 dólares. Por una copia perfecta de la otra se pagó más de un millón." Después, tabla tapada y promesa.
-2. **La caja de Logan Paul:** la copia que salió de un sobre en directo y acabó en 954.800 $.
-3. **La reimpresión:** "Era la versión barata. Hace once días, una copia perfecta se vendió por 96.000 dólares."
+## ⭐ El hallazgo: la carta de 1.232.200 $ tiene los datos de Machoke
+Visto por Claude al comparar las fotos de los dos lotes de Goldin (1-1-2027):
+| | Sin símbolo (cert. 24909560) | Con símbolo (BGS 0016854421) |
+|---|---|---|
+| Categoría | かいりきポケモン (**Pokémon Superpoder**) | かえんポケモン (Pokémon Llama) |
+| Altura | **1,5 m** | 1,7 m |
+| Peso | **70,5 kg** | 90,5 kg |
+| Esquina | No. 006 | No. 006 ★ |
 
-## Ideas de promesa (título + miniatura)
-| # | Título ES / EN | Miniatura (imagen + texto ES / EN) | Qué promete y dónde se cumple |
-|---|---|---|---|
-| P1 ⭐ | **Charizard: la carta del millón de dólares y su gemela de 300 · Nº 006** / **Charizard: The $1 Million Card and Its $300 Twin · No. 006** | Dos fotos reales casi iguales, separadas por una grieta de fuego; detrás, Charizard realista mirando al espectador. "¿CUÁL TIENES?" / "WHICH IS YOURS?" | Distinguir las dos: se paga pronto con la nº 7 y se completa con la nº 2 y la nº 1 |
-| P2 | **Charizard: la carta que se copió a sí misma y llegó a 96.000 dólares · Nº 006** / **Charizard: The Reprint Card That Just Hit $96,000 · No. 006** | Cajón abierto con una carta que brilla como brasa y el ojo de Charizard en la sombra. "MIRA TU CAJÓN" / "CHECK YOUR BINDER" | La subida de Base Set 2. La más cercana a "puedo tenerla" |
-| P3 | **Charizard: 7 cartas que suman más de 3 millones de dólares · Nº 006** / **Charizard: 7 Cards Worth Over $3 Million · No. 006** | Charizard realista rugiendo y una carta difuminada ardiendo. "EL REY" / "THE KING" | El ranking completo. La más directa y la menos original |
+1,5 m, 70,5 kg y "Superpoder" son exactamente los datos de **Machoke** (PokeAPI). Los coleccionistas ya conocen un error de altura y peso en esta carta ([Elite Fourum](https://www.elitefourum.com/t/1996-no-rarity-charizard-update-5-15-26/28480)); que coincida con Machoke es comprobación nuestra. Se puede decir "son los datos de Machoke". **No** se puede decir por qué pasó.
 
-**✅ Decisión de Vicente (1-1): el título más potente, con la carta más cara.** Propuesta T1 (la cifra se fija tras la auditoría):
-- **ES:** Charizard: 1.232.200 dólares por una sola carta · Nº 006
-- **EN:** Charizard: $1,232,200 for a Single Card · No. 006
-- **Miniatura:** la carta real enorme, Charizard realista detrás y una flecha de crayón hacia la esquina sin símbolo. "¿QUÉ LE FALTA?" / "WHAT'S MISSING?"
-- Si la nº 1 pasa a ser la 1ª edición, cambian la cifra y el texto de la miniatura.
+## Promesa (Vicente, 1-1: el título más potente, con la carta más cara)
+- **ES:** Charizard: 1.380.000 dólares por una sola carta · Nº 006
+- **EN:** Charizard: $1,380,000 for a Single Card · No. 006
+- **Miniaturas para la prueba A/B (sin repetir la cifra):**
+  1. ⭐ Las dos cartas gemelas (Shadowless y 1ª edición), círculo de crayón en el sello y Charizard realista detrás. "¿VES EL SELLO?" / "SEE THE STAMP?"
+  2. La japonesa ampliada, con lupa en la franja de datos. "ESTE DATO ESTÁ MAL" / "THIS IS WRONG"
+  3. Charizard realista rugiendo con la carta en llamas. "EL REY" / "THE KING"
 
-Recomendación inicial (ya no vale): P1. Aguanta aunque cambie el orden de las nº 1 y 2, porque las dos superan o rozan el millón. Honestidad obligatoria: el vídeo dice enseguida que se compara una copia perfecta con una sin graduar, y son ediciones distintas.
-Suma de P3 con las cifras prudentes: ≈ 3,7 millones $.
+## Ganchos propuestos (≤ 15 s; primera carta antes del segundo 15)
+1. ⭐ "Estas dos cartas llevan el mismo dibujo. Una se vendió por 264.000 dólares. La otra, por más de un millón. La diferencia es este sello." + promesa de las cartas de casa.
+2. "Esta carta de Charizard costó más de un millón de dólares… y los datos que lleva impresos son de otro Pokémon."
 
 ## Criterio del ranking
-Solo TCG publicado; cada carta una vez; su **venta pública más alta que se pueda defender** (con pago no desmentido). Nunca precio de guía. Las ventas privadas se mencionan, pero no ordenan.
-**Propuesta nueva:** fuera las pruebas de imprenta ("Disco") y las Beta Presentation, porque no se publicaron. Lo decide Vicente.
+Solo TCG publicado; cada carta (edición distinta = carta distinta) una vez; su venta pública más alta con pago no desmentido. Nunca precio de guía. Las ventas privadas no ordenan. Fuera: pruebas de imprenta, Beta Presentation y playtest (nunca se publicaron).
 
-## Ranking provisional
-| # | Carta | Cifra prudente | ≈ € | Cifra mayor, en duda | PSA 10 | Dónde |
+## Ranking (todas en PSA 10 salvo la nº 4)
+| # | Carta | Venta | ≈ € | Fecha · casa | PSA 10 / total PSA | Certeza |
 |---|---|---|---|---|---|---|
-| 1 | Base Set japonés #6, **sin símbolo de rareza** (1996, Arita), PSA 10 en funda firmada por Arita | **1.232.200 $** | 1.164.000 | 1.700.000 $: ¿privada o Heritage? | 8-10 | Goldin, marzo de 2026 (fechas: 3, 5, 7 u 8) |
-| 2 | Base Set **1ª edición** #4 (1999, Arita), PSA 10 | **954.800 $** | 902.000 | 1.385.274 $ (Alt, pago sin confirmar) · 1.380.000 $ (Fanatics: unas fuentes dicen pagada, otras impagada) · 1.098.000 $ (Alt, 19-11) · 990.000 $ (Fanatics, 20-11: sin constar como pagada el 27-11) | ~125 | Goldin, 15/16-02-2026, 31 pujas |
-| 3 | Legendary Collection #3 **reverse** (2002, Arita), PSA 10 | **600.000 $** ⚠️ pago | 567.000 | 660.000 $, una sola fuente | 84-87 | Fanatics, 12-10-2026, cert. 28620375 |
-| 4 | Base Set japonés #6 **con símbolo** ⚠️ (1996, Arita), **BGS 10 Black Label** | **518.500 $** | 490.000 | — | 3 Black Label | [Goldin](https://goldin.co/item/1996-pokemon-base-set-japanese-holo-6-charizard-bgs-pristine-black-labyyff8), 9/10-08-2026, 21 pujas |
-| 5 | Dragon Frontiers #100 **Gold Star** δ (2006, Fukuda), PSA 10 | **504.000 $** | 476.000 | — | 98 | Fanatics, 26-10-2026, 44 pujas |
-| 6 | Skyridge #146/144 **Crystal** (2003, Saitou), PSA 10 | **192.000 $** | 181.000 | 288.000 $ (Fanatics, 11-10: impagada el 20-10) | ~250 | Fanatics, 20-09-2026 |
-| 7 | Neo Destiny #107/105 **Shining** 1ª ed. (2002, Yoshida), PSA 10 | **96.000 $** | 91.000 | 124.999 $ y 120.000 $ (eBay, oct. 2026) | 269 | Fanatics, 18-10-2026, 37 pujas |
-| 8 (empate con la 7) | **Base Set 2** #4/130 (2000, Arita), PSA 10 | **96.000 $** | 91.000 | — | 70 | Fanatics, 21-12-2026, 27 pujas |
+| 1 | Base Set **1ª edición** #4 (1999, Arita) | **1.380.000 $** | 1.304.000 | 23-10-2026 · Fanatics, 44 pujas, cert. 21506649 | 123 / 5.813 | ✔✔ [lote](https://www.fanaticscollect.com/premier/bd201ea0-bd94-11f1-894f-0a58a9feac02) |
+| 2 | Base Set japonés #6 **sin símbolo** (1996, Arita), funda firmada por Arita | **1.232.200 $** | 1.164.000 | 08-03-2026 UTC · Goldin, 28 pujas, cert. 24909560 | 10 / 1.260 | ✔✔ [lote](https://goldin.co/item/1996-pokemon-japanese-base-set-holo-6-charizard-no-rarity-symbol-case40u94) |
+| 3 | Legendary Collection #3 **reverse** (2002, Arita) | **600.000 $** | 567.000 | 12-10-2026 · Fanatics, 11 pujas, cert. 28620375 | 86 / 4.964 | ✔✔ [lote](https://www.fanaticscollect.com/weekly/0f5beaac-bc1c-11f1-aa32-02ffe0c2e509) |
+| 4 | Base Set japonés #6 **con símbolo** (1996, Arita), **BGS 10 Black Label** | **518.500 $** | 490.000 | 10-08-2026 UTC · Goldin, 21 pujas, cert. 0016854421 | 3 Black Label de más de 1.780 (Goldin) | ✔✔ [lote](https://goldin.co/item/1996-pokemon-base-set-japanese-holo-6-charizard-bgs-pristine-black-labyyff8) |
+| 5 | Dragon Frontiers **Gold Star** #100 δ (2006, Fukuda) | **504.000 $** | 476.000 | 26-10-2026 · Fanatics, 44 pujas, cert. 19393119 | 98 / 5.806 | ✔✔ [lote](https://www.fanaticscollect.com/weekly/b6b3b3c4-cc26-11f1-8af3-0a58a9feac02) |
+| 6 | **Gold Star japonesa** #052/068 (2006, Fukuda) ⚠️ edición | **329.400 $** o **268.400 $** | 311.000 / 254.000 | 26-10-2026 · Goldin ⚠️ sin lote / 30-11-2026 UTC · Goldin, 35 pujas, cert. 91036758 (1ª ed.) | ⚠️ pedir | ⚠️ la primera / ✔✔ la segunda ([lote](https://goldin.co/item/2006-pokemon-japanese-ex-dragon-frontiers-1st-edition-holo-052-gold-st735vq)) |
+| 7 | Base Set **Shadowless** sin 1ª edición #4 (1999, Arita) | **264.000 $** | 249.000 | 8/9-11-2026 · Fanatics, 35 pujas, cert. 42821018 | 58 / ⚠️ | ✔✔ [lote](https://www.fanaticscollect.com/weekly/efe8d12a-cd06-11f1-b9a3-0a58a9feac02) |
 
-**Pegadas al corte (pueden entrar):** Plasma Storm #136/135, 99.100 $ (eBay, 24-09-2026 ⚠️) y 90.000 $ (27-07-2026): **si los 99.100 $ son reales, entra en la nº 7** salvo que se confirme una Shining de más de 99.100 $ · Crystal Guardians #4 reverse δ, 73.810 $ (Goldin, 30-11-2026) · Blaine's 1ª ed., 16.470 $ (Goldin, 04-05-2026).
-**Sin datos:** Shadowless sin 1ª edición, EX Dragon #100, Expedition reverse, Stormfront #103, Dark Charizard 1ª ed. y japonesas de e-Card.
-**No publicadas:** "Disco" test print CGC Pristine 10, 90.000 $ (Fanatics, 23-05-2025); una web habla de 300.000 $ en octubre de 2026 ⚠️ · Beta Presentation, 99.000 $ (Fanatics, sept. 2024).
-**No TCG:** Topsun Blue Back PSA 10, 493.230 $ (Goldin, enero de 2021).
-**Descartada salvo prueba:** 1.924.572 $ en eBay (13-07-2026), una sola fuente.
+### ⛔ Cabo suelto que decide la nº 7
+PriceCharting registra 329.400 $ por una Gold Star japonesa PSA 10 (Goldin, 26-10-2026); Muse no la vio. Polkastarter la llama 1ª edición (91 pujas) y PriceCharting, normal.
+- **Si es 1ª edición:** la nº 6 sube a 329.400 $ y el top queda como está.
+- **Si es la normal:** hay dos Gold Star japonesas por encima de Shadowless (329.400 y 268.400 $), que cae al 8 por 4.400 $. Alternativa: contar las dos ediciones japonesas como una sola carta y decirlo; choca con separar Shadowless de 1ª edición, así que lo decide Vicente.
 
-Si se confirma el pago de una de las ventas de 1,38 M, **la 1ª edición pasa a ser la nº 1**.
+**Siguientes:** Expedition #6 holo, 207.400 $ (Goldin, 17-12-2026, 27 pujas ✔✔) · Skyridge #146 Crystal, 195.200 $ · Shining japonesa Neo 4, 132.000 $ · Legendary Collection holo, 102.000 $ · Plasma Storm #136, 102.000 $ · Shining 1ª ed., 96.000 $ · Base Set 2, 96.000 $ · Mysterious Mountains #089, 93.208 $ · Crystal Guardians reverse, 73.810 $ · Base ilimitada, 48.000 $ · FireRed & LeafGreen #105, 45.000 $ · japonesa con símbolo PSA 10, 40.800 $. (✔ salvo indicación)
+**No publicadas:** "Disco" CGC Pristine 10, 300.000 $ (Fanatics, 23-10-2026; **sería la nº 6 o la nº 7**) · Beta Presentation, 99.000 $ · Alpha Playtest, 67.100 $.
+**No TCG:** Topsun, 481.200 $ · Carddass, 189.100 $ · Topps Tekno, 134.200 $.
+
+**No usar:** Alt 1.385.274 $ (pago sin confirmar: si se confirma, sería la venta más alta de la misma nº 1) · 1.700.000 $ (privada, sin lote) · 6.500.000 $ (sin fuente fiable) · 1.924.572 $ en eBay · Legendary 660.000 $ (no pagada) · Skyridge 288.000 $ · Shining 124.999 $.
+**Sobre los pagos:** Muse toma la fecha "SOLD" de Fanatics como señal de pago; Goldin no lo declara. El guion dice "se vendió por", no "pagaron". En octubre varias webs dieron por impagada la venta de 1,38 M; Fanatics la mantiene como vendida.
+
+## Evolución del precio
+| Carta | Ventas |
+|---|---|
+| 1ª edición PSA 10 | 162.000 $ (Heritage, sept. 2022) → 174.000 $ (mayo de 2024) → 264.000 $ (25-07-2025) → 550.000 $ (Heritage, dic. 2025) → 954.800 $ (Goldin, feb. 2026) → 480.000 $ (20-03-2026) → 504.000 $ (22-05-2026) → **1.380.000 $ (23-10-2026)** → 990.000 $ (20-11-2026) |
+| ↳ **La misma copia** (cert. 21501377) | **264.000 $ (jul. 2025) → 990.000 $ (nov. 2026)**. ⚠️ La de 504.000 $ (mayo de 2026) parece ser también la misma: confirmar |
+| Sin símbolo | Misma funda firmada: 324.000 $ (abril de 2022 ⚠️ vía búsqueda) → 1.232.200 $. Sin firma: 264.000 $ (2022) → 300.000 $ (dic. 2023) → 641.721 $ (sept. 2025) |
+| Legendary reverse | 15.200 $ (2021) → 10.200 $ (2022) → 11.400 $ (2023) → 34.800 $ (abril de 2025) → **600.000 $ (12-10-2026)** → 576.000 $ (19-10) → 468.000 $ (23-10) → 500.200 $ (Goldin, 7-12) |
+| Gold Star inglesa | 100.000 $ (feb. 2026) → 384.000 $ (7-09) → **504.000 $ (26-10)** → 408.000 $ (2-11) |
+| Shadowless | 210.000 $ (23-10-2026) → **264.000 $ (8/9-11)** |
 
 ## Historias que explican las cartas
-- **El mismo dibujo** (comprobado mirando las imágenes): 1ª edición, Base Set 2 y Legendary Collection llevan la misma ilustración, firmada por Arita. En Evolutions (2016), la misma figura con otro fondo. La japonesa de 1996 hay que mirarla en la foto del lote.
-- **Nº 1, sin símbolo:** la primera tirada japonesa salió el 20-10-1996 sin símbolo de rareza en la esquina inferior derecha. **No se ha encontrado una explicación oficial**: no inventarla. La misma funda firmada costó **324.000 $ en abril de 2022**. Lo firmado es la funda, no la carta.
-- **Nº 2, la copia de Logan Paul:** según la descripción de Goldin citada por las fuentes, la de 954.800 $ salió de su apertura de una caja de 1ª edición en 2021. ⚠️ No confundirla con la BGS 10 que llevó colgada contra Mayweather en junio de 2021.
-- **Logan Paul (búsqueda del 1-1):** compró a Gary Haase una 1ª edición PSA 10 por **150.000 $** en efectivo; la mandó a Beckett, sacó un **BGS 10** y la llevó al cuello contra Mayweather (junio de 2021). Él la valoró en 1 millón: **es su estimación, no una venta**, y no se ha encontrado que la vendiera ([Dexerto](https://www.dexerto.com/pokemon/logan-paul-buys-pokemon-card-for-150k-from-pawn-stars-gary-1433214/), [ClutchPoints](https://clutchpoints.com/cards/logan-paul-breaks-down-risky-move-for-pokemon-charizard-card-that-paid-off-1-million)). Su gran compra fue un **Pikachu** Illustrator: 5.275.000 $, vendido por 16.492.000 $ (Goldin, 16-02-2026) ([Hypebeast](https://hypebeast.com/2026/2/logan-paul-pokemon-pikachu-illustrator-card-guinness-world-record-goldin-auctions-16-million-usd-sale)). Los "6,5 millones" de un Charizard solo salen en pokemonpricing.com y como supuesta venta privada de otra copia: **no usar**.
-- **Nº 2, montaña rusa (PSA 10):** 226.000 $ (oct. 2020) → ~399.750 $ (marzo de 2021) → 240.000 $ (ago. 2023) → 264.000 $ (jul. 2025) → 550.000 $ (Heritage, dic. 2025) → 954.800 $ (feb. 2026) → 504.000 $ (mayo de 2026) → 1,38 M ⚠️ (oct.) → 990.000 $ ⚠️ (nov.).
-- **Nº 3:** reverse con brillo de "fuegos artificiales", patrón no reutilizado después (Bulbapedia, Beckett). El set vendió mal al salir (PSA). De 99.095 $ (Alt, abril de 2026) a 600.000 $ en seis meses; 468.000 $ el 23-10.
-- **Nº 4, Black Label:** la misma carta japonesa de la nº 1, pero con símbolo; lo excepcional es la nota. Una PSA 10 normal: ~34.000 $ (Figoca).
-- **Nº 5:** el Charizard negro de alas rojas es el variocolor, y aquí es de tipo **Oscuro** (δ). De 100.000 $ (feb. 2026) a 504.000 $ (oct.) y 408.000 $ (2-11).
-- **Nº 6:** su Poké-Body "Crystal Type" le cambia el tipo según la energía que le unas. Secreta: 146 de 144.
-- **Nº 7:** otro Charizard negro, cuatro años antes que el Gold Star. Secreta: 107 de 105.
-- **Base Set 2, el giro (top o bloque de casa, según el corte):** es la reimpresión, pero hay **menos PSA 10 (70) que de la 1ª edición (~125)**. 43.200 $ (24-08) → 57.600 $ (sept.) → 96.000 $ (21-12). ~1.407 en PSA 9.
-- **Arita** (GamesRadar): dice que Charizard y Pikachu fueron muy importantes para él. Lleva un archivador con todas sus cartas, y esas dos están en la primera página (entrevista de The Pokémon Company).
-- **Pokédex:** "Escupe fuego tan caliente que funde las rocas. Causa incendios forestales sin querer" (PokeAPI): es el texto de la carta original.
+- **Nº 7 y nº 1, el sello:** mismo dibujo y misma ausencia de sombra a la derecha del marco. La 1ª edición lleva el sello "Edition 1". Diferencia entre récords: 1.116.000 $. Shadowless se reconoce por la falta de sombra y el © "1995, 96, 98, 99" (Bulbapedia).
+- **Nº 5 y 6:** Charizard negro con alas rojas, el variocolor, y aquí de tipo Oscuro. Goldin estima una Gold Star por cada dos cajas de sobres, de media. El mismo dibujo en inglés y en japonés (visto en las fotos).
+- **Nº 4:** la misma carta vale 40.800 $ en PSA 10 y 518.500 $ en Black Label: cuatro subnotas de 10.
+- **Nº 3:** el brillo de "fuegos artificiales" en toda la carta menos el dibujo. El set vendió mal al salir ([PSA](https://www.psacard.com/articles/articleview/9582/psa-set-registry-collecting-2002-poke-mon-legendary-collection)).
+- **Nº 2:** el hallazgo de Machoke. Arita firmó la funda, no la carta. Más escasa que la 1ª edición: 1.260 graduadas frente a 5.813.
+- **Nº 1, Logan Paul:** compró a Gary Haase una 1ª edición PSA 10 por 150.000 $ (vídeo del 14-10-2020). Contra Mayweather (6-6-2021) llevó un BGS 10 que él valoró en un millón; que sea la misma copia regraduada lo dicen fuentes secundarias. Sin venta confirmada localizada. La copia de 954.800 $ salió de un sobre en su apertura de 2021, según Goldin; **no consta quién la vendía**. Su compra millonaria fue un Pikachu.
+- **Arita:** lleva un archivador con todas sus cartas; Charizard y Pikachu están en la primera página ([entrevista](https://pokemonblog.com/2018/07/31/the-pokemon-company-interviews-pokemon-tcg-illustrator-mitsuhiro-arita/)).
+- **Texto de la carta inglesa:** "Escupe fuego tan caliente que funde las rocas. Causa incendios forestales sin querer" (PokeAPI).
 
 ## ¿Qué podría deparar el futuro? (las que puedes tener en casa)
-| Carta | Sin graduar | PSA 10 | Población PSA 10 | Cómo reconocerla / motivo |
+Las dos primeras siguen el hilo del dibujo de Arita. Sin graduar = mediana de ventas del 4-12-2026 al 1-1-2027 (Muse, 130point; muestra pequeña y estados mezclados).
+| Carta | Sin graduar | PSA 10 | PSA 10 / total | Motivo y cómo reconocerla |
 |---|---|---|---|---|
-| **Evolutions #11/108** (2016) | 98,62 $ (TCGplayer, 15-10-2026) | 6.260-11.978 $ según la web ⚠️ | 603 | Logo "Evolutions" sobre el dibujo. El dibujo de 1996, con otro fondo |
-| **Dark Charizard #21, no holo, 1ª ed.** (Team Rocket, 2000) | 177,63 $ (TCGplayer, 15-10-2026) | ⚠️ pedir | ⚠️ pedir | Sello "Edition 1" y símbolo de la R |
-| **151 #199/165** (2023) | 323,37 $ (TCGplayer, 15-10-2026) | ~1.000-1.175 $ (dic. 2026) | ~29.000 | **Prometida al final de #005**: cierra la historia en tres cartas. Población enorme: techo limitado |
+| **Base Set 2 #4/130** (2000) | 241 $ ≈ 228 € | **96.000 $** (Fanatics, 21-12-2026, cert. 27122194) | **70 / 25.983 (0,27 %)** | Menos dieces que la 1ª edición. Símbolo: un 2 cruzado por una Poké Ball |
+| **Evolutions #11/108** (2016) | 57 $ ≈ 54 € | ⚠️ máximo observado 18.600 $ | 600 / 54.682 (1,1 %) | Logo "Evolutions" sobre el dibujo |
+| **151 #199/165** (2023) | 255 $ ≈ 241 € | 1.176 $ ≈ 1.111 € | 29.271 / 108.924 (26,9 %) | Prometida en #005: cierra la historia en tres cartas. Con tantos dieces, el techo es otro |
 
-Base Set 2 sin graduar: 417,78 $ (TCGplayer, 15-10) y 234-312 $ en otras webs (nov.-dic.). ⚠️ El "300" del título P1 hay que fijarlo con ventas recientes. Se cuenta en el nº 7 y se recuerda aquí.
-Frase obligatoria: no es un consejo de inversión.
-
-> ⚠️ Estructura y ganchos pendientes de rehacer con el título nuevo y el ranking definitivo.
+Lección para el público: la dificultad del 10 explica el precio. Frase obligatoria: no es un consejo de inversión.
 
 ## Estructura propuesta (~10-11 min)
 | Bloque | Tiempo | Contenido |
 |---|---|---|
-| 1. Gancho | 0:00-0:13 | Las dos gemelas y la tabla tapada |
-| 2. Nº 7 | 0:13-1:30 | La reimpresión y el giro de los 70 dieces. Paga media promesa |
-| 3. Del 6 al 4 | 1:30-4:30 | Dos Charizard negros separados por el que cambia de tipo |
-| 4. Suscripción | ~4:30 | Una frase |
-| 5. Del 3 al 1 | 4:35-8:30 | Vuelve el dibujo de Arita tres veces: el brillo, el sello y el hueco. Ventas sin pagar: el vídeo lo cuenta |
-| 6. Las que puedes tener tú | 8:30-10:15 | Evolutions, Dark Charizard y 151 |
-| 7. Cierre | 10:15-10:40 | Tabla completa y pregunta sobre Squirtle |
+| 1. Gancho | 0:00-0:13 | Las gemelas y el sello; tabla tapada |
+| 2. Nº 7 | 0:13-1:20 | Shadowless: aprender a mirar |
+| 3. Nº 6 y 5 | 1:20-3:20 | El Charizard negro. Clip |
+| 4. Nº 4 y suscripción | 3:20-4:30 | Cuatro dieces |
+| 5. Nº 3 | 4:30-5:40 | De 10.200 a 600.000 $: gráfico |
+| 6. Nº 2 | 5:40-7:10 | El símbolo que falta… y los datos de Machoke |
+| 7. Nº 1 | 7:10-8:50 | Logan Paul, la copia que pasa de 264.000 a 990.000 $ y el millón. Clip |
+| 8. Las que puedes tener tú | 8:50-10:20 | Base Set 2, Evolutions y 151 |
+| 9. Cierre | 10:20-10:45 | "Siete cartas, dos dibujos" y pregunta sobre Squirtle |
 
-**Diferencia con #004 y #005:** se abre con una prueba para el espectador. ⚠️ #005 ya usó "la misma escena tres veces": aquí el hilo es **distinguir** ediciones, no el artista. Bloque nuevo: qué pasa cuando un récord no se paga.
+**Diferencia con #004 y #005:** se abre con un juego de las diferencias, el hilo es aprender a distinguir ediciones y hay un error descubierto por el canal. ⚠️ #005 usó "la misma escena tres veces": no repetir la frase.
 
 ## Momentos para clips realistas
-1. **El rey en el volcán** (10-15 s): Charizard aterriza, ruge y su fuego funde la roca (texto de la carta).
-2. **El variocolor** (10-15 s): un Charizard negro de alas rojas sale de la noche y solo se ve con su propia llama (nº 4 y nº 6).
-3. Opcional (5-10 s): vuelo sobre el volcán al atardecer, sin copiar la carta 151.
+1. **El Charizard negro** (10-15 s): sale de la noche, solo iluminado por su llama (nº 6 y 5).
+2. **El rey** (10-15 s): ruge en el volcán y su fuego funde la roca (nº 1).
 
 ## Escenas para ilustraciones (3-5)
-Bosque con brasas al anochecer · cráter · ♻️ `desvan-cajas-sobres.jpg`, `subasta-mazo-calendario-noche.jpg`, `estudio-mesa-dibujo-90s-tarde.jpg`.
+Machoke y Charizard en una balanza de crayón (nº 2) · bosque con brasas al anochecer · ♻️ `desvan-cajas-sobres.jpg`, `subasta-mazo-calendario-noche.jpg`, `estudio-mesa-dibujo-90s-tarde.jpg`.
 
-## Dudas y datos sin confirmar
-1. Pago de las ventas de 1,38 M: decide quién es la nº 1.
-2. Venta de 1,7 M: Collectr la da como privada; Toynk y Men's Journal, como Heritage.
-3. Pago de la nº 3 y de Skyridge 288.000 $.
-4. Corte del nº 7: Base Set 2 o Plasma Storm.
-5. ¿Pruebas de imprenta dentro o fuera?
-6. Población PSA de todas, de fuente primaria.
-7. Fotos reales de las copias vendidas. `cartas/ref-base1-4.png` **es 1ª edición** (se ve el sello) y `ref-base6-3.png` **no es la reverse**: no sirve para la nº 3.
+## Fotos
+- ✅ En `cartas/`, de los lotes de Goldin: nº 2, nº 4, las dos Gold Star japonesas y Expedition.
+- ⏳ **Faltan las de Fanatics** (nº 1, 3, 5, 7 y Base Set 2): pedir a Vicente o a Muse.
+- `ref-base1-4.png` **es 1ª edición**; `ref-base6-3.png` **no es la reverse**.
+
+## Dudas pendientes
+1. Edición del lote de 329.400 $.
+2. ¿La "Disco" dentro o fuera?
+3. Población de Shadowless y de las japonesas Gold Star.
+4. ¿La copia 21501377 se vendió también en mayo de 2026?
+5. PSA 10 reciente de Evolutions, con enlace.
 
 ## Fuentes consultadas (vía búsqueda, salvo las APIs)
 - APIs: [pokemontcg.io](https://api.pokemontcg.io/v2/cards?q=name:*charizard*) (109 cartas; precios TCGplayer del 15-10-2026), PokeAPI (CSV).
@@ -121,3 +132,4 @@ Bosque con brasas al anochecer · cráter · ♻️ `desvan-cajas-sobres.jpg`, `
 - Corte: [CardTrack, Plasma Storm](https://cardtrack.com/pokemon/card/plasma-storm/charizard-136/psa-10), [Dittobase](https://www.dittobase.com/tcg/cards/plasma-storm/136-charizard), [PriceCharting, Crystal Guardians](https://www.pricecharting.com/game/pokemon-crystal-guardians/charizard-reverse-holo-4), [Disco, Fanatics](https://www.fanaticscollect.com/premier/70445b30-1a4f-11f0-acca-06842178952f/1999-pokemon-base-set-shadowless-test-print-disco-holo-charizard-cgc-10-pristine)
 - Asequibles: [CardTrack, Evolutions](https://cardtrack.com/pokemon/card/evolutions/charizard-11/psa-10), [Rare Candy](https://rarecandy.com/pokemon/sets/evolutions/charizard-11/NSGBkuWWofxVVkV2), [PokeMarketCap, 151](https://pokemarketcap.com/cards/charizard-ex-199-scarlet-and-violet-151-b23b0a46/psa-10)
 - Arita: [GamesRadar](https://www.gamesradar.com/pokemon-tcg-mitsuhiro-arita-interview/), [Pokemon Blog](https://pokemonblog.com/2018/07/31/the-pokemon-company-interviews-pokemon-tcg-illustrator-mitsuhiro-arita/)
+- Auditoría de Muse del 1-1-2027 (Fanatics, Goldin, Heritage, eBay, 130point, PSA y Beckett). Claude abrió 5 lotes de Goldin el 1-1-2027.
