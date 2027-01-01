@@ -22,3 +22,4 @@
 ## Notas
 - 1-1: Vicente pide un vídeo muy cuidado (título, miniatura e investigación): puede ser el punto de inflexión del canal.
 - 1-1: PriceCharting y Fanatics dan 403 también con el agente `web-fetch` (con #005 aún se leían).
+- 1-1: Vicente quiere el título más potente, con la carta más cara (T1 en la ficha). Aparece una japonesa Black Label de 518.500 $: Base Set 2 baja al corte. Logan Paul: 150.000 $ por su Charizard; la compra millonaria fue un Pikachu.
