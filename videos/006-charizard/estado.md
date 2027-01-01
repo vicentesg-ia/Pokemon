@@ -9,7 +9,7 @@
 | 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2027-01-01 | 3 títulos y 3 miniaturas ES/EN con fotos reales, 0 créditos |
 | 4. Ilustraciones | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
 | 5. Clips realistas | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
-| 6. Audio | | | |
+| 6. Audio | ⏳ Voz hecha, pendiente de que Vicente la escuche | 2027-01-01 | ES 9:16, EN 9:28. Faltan música y efectos |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
 | 9. Publicado | | | |
@@ -17,7 +17,7 @@
 ## Créditos gastados
 | Fase | Higgsfield | ElevenLabs |
 |---|---|---|
-| 1. Ficha | ✅ Aprobada | 2027-01-01 | Top 7 aprobado por Vicente; "Disco" fuera |
+| 6. Audio (voz) | 0 | 18.205 |
 
 ## Notas
 - 1-1: Vicente pide un vídeo muy cuidado (título, miniatura e investigación): puede ser el punto de inflexión del canal.

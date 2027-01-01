@@ -38,7 +38,7 @@
 - **Rótulo:** ES "Gold Star japonesa (2006) · 052/068 · 1ª edición · Ilustración: Masakazu Fukuda" → "PSA 10: 82 de 886" → "Goldin, nov. 2026 · US$268.400 (≈ 254.000€)" / EN "Japanese Gold Star (2006) · 052/068 · 1st Edition · Art: Masakazu Fukuda" → "PSA 10: 82 of 886" → "Goldin, Nov. 2026 · $268,400"
 - **Sonido:** ambiental; shimmer en la estrella; crayón; contador.
 
-**ES:** ¿Ves la estrella dorada junto al nombre? Por eso las llaman Gold Star. Según la casa de subastas Goldin, sale una cada dos cajas de sobres, de media. Esta es japonesa, de dos mil seis, y lleva el sello de primera edición: está ahí abajo, negro sobre negro. De ochocientas ochenta y seis copias revisadas por PSA, ochenta y dos tienen un PSA 10. Una se vendió en noviembre de dos mil veintiséis por doscientos sesenta y ocho mil cuatrocientos dólares.
+**ES:** ¿Ves la estrella dorada junto al nombre? Por eso las llaman Gold Star. Según la casa de subastas Goldin, sale una cada dos cajas de sobres, de media. Esta es japonesa, de dos mil seis, y lleva el sello de primera edición: está ahí abajo, negro sobre negro. PSA lleva revisadas ochocientas ochenta y seis copias, y ochenta y dos tienen un PSA 10. Una se vendió en noviembre de dos mil veintiséis por doscientos sesenta y ocho mil cuatrocientos dólares.
 
 **EN:** See the gold star next to his name? That's why collectors call these Gold Stars. According to the auction house Goldin, you'd pull one in every two booster boxes, on average. This one is Japanese, from 2006, and it has the first edition stamp: it's down there, black on black. PSA has graded eight hundred eighty-six copies, and eighty-two are a PSA 10. One sold in November 2026 for two hundred sixty-eight thousand four hundred dollars.
 
@@ -72,7 +72,7 @@
 - **Rótulo:** ES "Nº 5 · EX Dragon Frontiers (2006) · 100/101 · Gold Star · Ilustración: Masakazu Fukuda" → "PSA 10: 98 de 5.806" / EN "No. 5 · EX Dragon Frontiers (2006) · 100/101 · Gold Star · Art: Masakazu Fukuda" → "PSA 10: 98 of 5,806"
 - **Sonido:** whoosh; clic de funda.
 
-**ES:** La quinta es el mismo Charizard negro, ahora en inglés. De esta se han enviado muchas más a gradear: PSA ha revisado cinco mil ochocientas seis. Solo noventa y ocho tienen un PSA 10. Ni dos de cada cien.
+**ES:** La quinta es el mismo Charizard negro, ahora en inglés. De esta se han enviado muchas más a gradear: PSA lleva revisadas cinco mil ochocientas seis. Solo noventa y ocho tienen un PSA 10. Ni dos de cada cien.
 
 **EN:** Number five is the same black Charizard, now in English. Far more of these have been sent in: PSA has graded five thousand eight hundred six. Ninety-eight of them are a PSA 10. That's fewer than two in a hundred.
 
@@ -126,7 +126,7 @@
 - **Rótulo:** ES "Nº 3 · Legendary Collection (2002) · reverse holo · Ilustración: Mitsuhiro Arita" → "PSA 10: 86 de 4.964" / EN "No. 3 · Legendary Collection (2002) · reverse holo · Art: Mitsuhiro Arita" → "PSA 10: 86 of 4,964"
 - **Sonido:** fuegos artificiales lejanos; shimmer.
 
-**ES:** La tercera tiene un pasado triste. Salió en dos mil dos, en Legendary Collection, un set que, según cuenta la propia PSA, se vendió mal. Hoy se busca por este brillo: un estallido que cubre toda la carta menos el dibujo. Es la versión reverse. PSA ha gradeado cuatro mil novecientas sesenta y cuatro, y ochenta y seis tienen un PSA 10.
+**ES:** La tercera tiene un pasado triste. Salió en dos mil dos, en Legendary Collection, un set que, según cuenta la propia PSA, se vendió mal. Hoy se busca por este brillo: un estallido que cubre toda la carta menos el dibujo. Es la versión reverse. PSA lleva gradeadas cuatro mil novecientas sesenta y cuatro, y ochenta y seis tienen un PSA 10.
 
 **EN:** Number three has a sad past. It came out in 2002, in Legendary Collection, a set that, according to PSA itself, didn't sell well. Today, people chase it for this shine: a burst that covers the whole card except the artwork. It's the reverse holo version. PSA has graded four thousand nine hundred sixty-four, and eighty-six are a PSA 10.
 
@@ -148,7 +148,7 @@
 - **Rótulo:** ES "Nº 2 · Base Set japonés (1996) · sin símbolo de rareza" → "Revisadas por PSA: sin ★ 1.260 · con ★ 24.410" / EN "No. 2 · Japanese Base Set (1996) · No Rarity Symbol" → "Graded by PSA: no ★ 1,260 · with ★ 24,410"
 - **Sonido:** tensión; crayón.
 
-**ES:** ¿Te acuerdas de la estrella negra? Pues a la número dos le falta. Los coleccionistas la llaman "sin símbolo de rareza", y es mucho más escasa: PSA ha revisado mil doscientas sesenta, frente a más de veinticuatro mil con estrella. Pero al poner juntas las fotos de las dos subastas vimos algo más. Mira debajo del dibujo.
+**ES:** ¿Te acuerdas de la estrella negra? Pues a la número dos le falta. Los coleccionistas la llaman "sin símbolo de rareza", y es mucho más escasa: PSA lleva revisadas mil doscientas sesenta, frente a más de veinticuatro mil con estrella. Pero al poner juntas las fotos de las dos subastas vimos algo más. Mira debajo del dibujo.
 
 **EN:** Remember the black star? Number two doesn't have it. Collectors call it the No Rarity Symbol version, and it's a lot scarcer: PSA has graded one thousand two hundred sixty, versus more than twenty-four thousand with the star. But when we put the photos from the two auctions side by side, we noticed something else. Look right below the artwork.
 
@@ -282,7 +282,7 @@
 - **Rótulo:** ES "151 (2023) · Charizard ex 199/165 · Ilustración: miki kudo" → "Sin graduar ≈ US$255 (≈ 241€) · PSA 10 ≈ US$1.176 (≈ 1.111€), dic. 2026" → "PSA 10: 29.271 de 108.924" / EN "151 (2023) · Charizard ex 199/165 · Art: miki kudo" → "Raw ~$255 · PSA 10 ~$1,176, Dec. 2026" → "PSA 10: 29,271 of 108,924"
 - **Sonido:** shimmer; viento suave.
 
-**ES:** Y la tercera la debíamos desde el vídeo de Charmeleon. Es de 151, de dos mil veintitrés: el final de una historia en tres cartas. Charmander miraba al cielo, Charmeleon se asomaba al acantilado… y Charizard, por fin, vuela. Sin graduar, unos doscientos cincuenta y cinco dólares. ¿El problema? Que salió demasiado bien: más de veintinueve mil copias tienen un PSA 10, más de una de cada cuatro. Preciosa, sí. Rara, no.
+**ES:** Y la tercera la debíamos desde el video de Charmeleon. Es de 151, de dos mil veintitrés: el final de una historia en tres cartas. Charmander miraba al cielo, Charmeleon se asomaba al acantilado… y Charizard, por fin, vuela. Sin graduar, unos doscientos cincuenta y cinco dólares. ¿El problema? Que salió demasiado bien: más de veintinueve mil copias tienen un PSA 10, más de una de cada cuatro. Preciosa, sí. Rara, no.
 
 **EN:** And the third one, we've owed you since the Charmeleon video. It's from 151, from 2023: the end of a story told across three cards. Charmander was looking up at the sky, Charmeleon was peering over the edge of a cliff… and Charizard, finally, flies. Ungraded, about two hundred fifty-five dollars. The catch? Too many came out perfect: more than twenty-nine thousand copies are a PSA 10, more than one in four. Gorgeous, yes. Rare, no.
 
