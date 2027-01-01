@@ -23,10 +23,10 @@
 ## 2 · Nº 7 · El Charizard negro (0:15–1:02)
 
 ### 2.1 · Una sombra con fuego
-- **Visual:** `CLIP` (C1, 10 s), sin Pokémon: desfiladero de noche; una llama se enciende en la oscuridad y una ráfaga de fuego ilumina las paredes de roca y levanta ceniza. Después, `CARTA`: el dibujo de la Gold Star japonesa (foto real), con la luz recorriendo el holo.
-- **Cámara:** la propia del clip.
+- **Visual:** `CARTA`: Gold Star inglesa (cert. 19393119), a pantalla completa: sale de la oscuridad por partes, primero el fuego, luego las alas rojas y al final el símbolo de tipo Oscuro.
+- **Cámara:** tres primeros planos lentos; una luz cálida recorre el holo; termina en plano entero.
 - **Rótulo:** ES "Nº 7" / EN "No. 7"
-- **Sonido:** épica; llama que se enciende; aleteo; llamarada.
+- **Sonido:** épica; llama que se enciende; llamarada; shimmer.
 
 **ES:** De las siete cartas de Charizard más caras, la séptima es negra, con las alas rojas. Es su versión variocolor, la que tantos jugadores han buscado durante horas. Y aquí, además, no es de tipo Fuego. Es de tipo Oscuro.
 
@@ -163,10 +163,10 @@
 **EN:** The one with the star says: Flame Pokémon, one point seven meters, ninety and a half kilos. Correct, that's Charizard. The other one says: Superpower Pokémon, one and a half meters, seventy and a half kilos. That's not Charizard. Those are, line by line, the stats of… Machoke.
 
 ### 7.3 · Veinte kilos de diferencia
-- **Visual:** `CLIP` (C3, 10 s), sin Pokémon: una balanza antigua de latón sobre una roca, al atardecer; en un plato cae una pesa grande, en el otro una menor, y se inclina de golpe entre polvo. Después, `GRAFICO`: dos fichas de texto, "Charizard 1,7 m · 90,5 kg" y "Machoke 1,5 m · 70,5 kg".
-- **Cámara:** la propia del clip.
+- **Visual:** `CARTA`: Machoke #34/102 del Base Set (`ref-base1-34.png`, **1ª edición**): zoom al cinturón y a su franja de datos (4'11", 155 lbs = 1,5 m y 70,5 kg). Después, a su lado, la franja de la Charizard sin símbolo; una línea une altura, peso y categoría.
+- **Cámara:** zoom al cinturón; barrido a la franja; pantalla partida.
 - **Rótulo:** ES "Machoke: Pokémon Superpoder · 1,5 m · 70,5 kg" / EN "Machoke: Superpower Pokémon · 1.5 m · 70.5 kg"
-- **Sonido:** esfuerzo de Machoke; aleteo; golpe en la arena.
+- **Sonido:** golpe suave; crayón en cada línea; tintineo.
 
 **ES:** Sí, el forzudo del cinturón. Los coleccionistas ya sabían que la altura y el peso estaban mal; nosotros solo buscamos de quién eran. ¿Cómo acabaron ahí? Para nosotros, sigue siendo un misterio. Pero durante un tiempo, uno de los Pokémon más queridos llevó el carnet de otro.
 
@@ -185,10 +185,10 @@
 ## 8 · Nº 1 · El sello del millón (5:40–7:51)
 
 ### 8.1 · Fuego que funde la roca
-- **Visual:** `CLIP` (C2, 15 s), sin Pokémon: volcán al anochecer; un chorro de fuego golpea un peñasco, la roca se pone roja, blanca y se derrite en lava. Después, `CARTA`: zoom al texto inferior de la 1ª edición (foto real).
-- **Cámara:** la propia del clip.
+- **Visual:** `CARTA`: Charizard de Expedition (cert. 28590739), primer plano del dibujo volando. Después, la 1ª edición (cert. 21506649): zoom al texto de abajo, que se subraya al leerlo.
+- **Cámara:** acercamiento al dibujo; fundido a la 1ª edición y recorrido por el texto.
 - **Rótulo:** —
-- **Sonido:** épica; lava; llamarada; rugido.
+- **Sonido:** épica; lava; llamarada.
 
 **ES:** "Escupe un fuego tan caliente que funde las rocas. Provoca incendios forestales sin querer." Eso dice, abajo del todo, la carta número uno.
 
@@ -205,8 +205,8 @@
 **EN:** And here are the two from the beginning. Base Set, in English, 1999. Did you spot the difference? It's on the left, under the artwork: the first edition stamp. A tiny bit of black ink. The one without it misses this list, at number eight. The one with it is number one.
 
 ### 8.3 · Logan Paul
-- **Visual:** `ILU` nueva: un ring de boxeo vacío, iluminado por focos, **sin personas**; sobre la lona, una cadena de oro con una funda de carta boca abajo. Después, `GRAFICO`: línea de tiempo, oct. 2020 → jun. 2021.
-- **Cámara:** acercamiento lento a la cadena; corte a la línea.
+- **Visual:** `CARTA`: la 1ª edición, recortada sin etiqueta, girando despacio bajo un foco. Después, `GRAFICO`: línea de tiempo, oct. 2020 → jun. 2021.
+- **Cámara:** giro lento en 3D; corte a la línea.
 - **Rótulo:** ES "Oct. 2020: Logan Paul compra una PSA 10 · US$150.000 (≈ 142.000€)" → "Jun. 2021: pelea contra Mayweather con un Charizard que él valora en US$1.000.000 (≈ 945.000€)" / EN "Oct. 2020: Logan Paul buys a PSA 10 · $150,000" → "Jun. 2021: fights Mayweather wearing a Charizard he values at $1,000,000"
 - **Sonido:** campana de ring lejana; público apagado.
 
@@ -299,8 +299,8 @@
 **EN:** Seven spots, and just two pieces of art. Most of us had one of these cards nearby: in our binder, in our cousin's, or with that kid who would never trade it. What happened to yours? Tell me in the comments, even if it hurts.
 
 ### 10.2 · El que apaga incendios
-- **Visual:** `ILU` nueva, sin Pokémon: ladera quemada con brasas, de noche, en crayón; en primer plano, un charco que refleja las brasas y unas burbujas que suben.
-- **Cámara:** descenso lento desde las brasas hasta el charco.
+- **Visual:** `CARTA`: Squirtle #63/102 del Base Set (`ref-base1-63.png`, **1ª edición**), casi a oscuras; un fundido azul tapa el naranja y se ven primero las burbujas del dibujo y después Squirtle.
+- **Cámara:** zoom lento desde las burbujas hasta la carta entera.
 - **Rótulo:** ES "Siguiente: Nº 007 Squirtle" / EN "Up next: No. 007 Squirtle"
 - **Sonido:** brasas; una gota; la música se corta con la gota.
 
@@ -312,24 +312,20 @@
 | Minuto | Escenas | Razón para seguir | Promesa o bucle abierto |
 |---|---|---|---|
 | 0:00-0:15 | 1.1 | **Juego:** ¿ves la diferencia? | **Bucle:** el sello; las tres de casa |
-| 0:15-1:02 | 2.1-2.2 | **Clip y sorpresa:** un Charizard negro; el sello, negro sobre negro | Primera carta antes del segundo 15 |
+| 0:15-1:02 | 2.1-2.2 | **Sorpresa:** un Charizard negro; el sello, negro sobre negro | Primera carta antes del segundo 15 |
 | 1:02-1:37 | 3.1-3.2 | **Giro:** sin sello cuesta más | **Bucle:** en la nº 1 el sello cuenta otra historia |
 | 1:37-2:39 | 4.1-4.3 | **Subida y caída:** ×5 en ocho meses; suscripción | Recuerda las tres de casa |
 | 2:39-3:26 | 5.1-5.2 | **Sorpresa:** cuatro dieces, doce veces más | **Bucle:** la estrella negra |
 | 3:26-4:19 | 6.1-6.2 | **Historia:** el set que vendió mal; casi ×60 | — |
-| 4:19-5:40 | 7.1-7.4 | **Bombazo:** los datos de Machoke. Clip | Cierra el bucle de la estrella |
-| 5:40-7:51 | 8.1-8.6 | **Clímax:** el sello, Logan Paul, la misma copia cuatro veces y el récord. Clip | **Cumple el título y la miniatura** |
+| 4:19-5:40 | 7.1-7.4 | **Bombazo:** los datos de Machoke | Cierra el bucle de la estrella |
+| 5:40-7:51 | 8.1-8.6 | **Clímax:** el sello, Logan Paul, la misma copia cuatro veces y el récord | **Cumple el título y la miniatura** |
 | 7:51-9:43 | 9.1-9.4 | **Dato útil:** tres cartas de casa y cómo reconocerlas | **Cumple la promesa del gancho** y la de #005 |
 | 9:43-10:13 | 10.1-10.2 | **Nostalgia:** ¿qué pasó con la tuya? | Necesidad nueva: Squirtle |
 
 **Diferencia con #004 y #005:** se abre con un juego de las diferencias; el hilo es aprender a mirar un detalle (sello, estrella, franja de datos); hay un hallazgo propio; la pregunta final es un recuerdo personal, no elegir carta ni versión.
 
 ## Resumen de producción
-⚠️ Desde la fase 3: **no se generan Pokémon** (personajes con copyright). Charizard sale solo en las fotos reales de las cartas; los clips y las ilustraciones son escenas originales.
-
-**Ilustraciones (estilo C):** 8.3 ring vacío con cadena y funda boca abajo (nueva) · 10.2 brasas, charco y burbujas (nueva) · 9.1 ♻️ `desvan-cajas-sobres.jpg`.
-
-**Clips realistas (MAGI-2), sin Pokémon:** C1 (2.1) fuego en el desfiladero, 10 s · C2 (8.1) fuego que funde la roca, 15 s · C3 (7.3) balanza que se inclina, 10 s.
+✅ **Decidido por Vicente (1-1-2027):** solo cartas reales. Sin clips ni ilustraciones generados: 0 créditos de Higgsfield. Único fondo de la biblioteca: 9.1 ♻️ `desvan-cajas-sobres.jpg`.
 
 **Cartas (fotos reales, todas en `cartas/`):** ver la sección "Fotos" de la ficha. Faltan por copiar de #004 y #005 las 151 #168 y #169.
 

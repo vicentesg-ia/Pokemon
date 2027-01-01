@@ -112,6 +112,8 @@ Machoke y Charizard en una balanza de crayón (nº 2) · bosque con brasas al an
 ✅ Todas en `cartas/`, con el certificado comprobado en la etiqueta: `base-1ed-…21506649`, `norarity-…24909560` (⚠️ la firma de la funda tapa parte del texto), `legendary-reverse-…28620375`, `japonesa-bgs10bl-…`, `goldstar-…19393119`, `goldstar-jp-…30328844` (normal), `goldstar-jp-1ed-…91036758`, `shadowless-…42821018`, `baseset2-…27122194`. Evolutions normal: `evolutions-normal-tcgplayer.jpg` (`ref-xy12-11-PRERELEASE.png` **no es la normal**). 151: `ref-sv3pt5-199.png`.
 `ref-base1-4.png` **es 1ª edición**; `ref-base6-3.png` **no es la reverse**.
 
+- Escenas de apoyo: `ref-base1-34.png` (Machoke #34, 4'11" y 155 lbs: coincide con 1,5 m y 70,5 kg) y `ref-base1-63.png` (Squirtle #63). **Las dos son 1ª edición** (sello visible).
+
 ## Dudas pendientes
 1. Visto bueno de Vicente al top 7 y a dejar fuera la "Disco" (300.000 $, prueba de imprenta).
 2. Evolutions: no usar los 15.738 $ de Goldin (24-08-2026; etiqueta equivocada) ni los 24.999 $ de eBay (republicada).

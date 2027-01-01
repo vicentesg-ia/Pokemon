@@ -7,8 +7,8 @@
 | 1. Ficha | ✅ Aprobada | 2027-01-01 | Top 7 aprobado por Vicente; "Disco" fuera |
 | 2. Guion | ✅ Aprobado | 2027-01-01 | v2; `comprobar-guion.py` sin avisos y revisor aplicado |
 | 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2027-01-01 | 3 títulos y 3 miniaturas ES/EN con fotos reales, 0 créditos |
-| 4. Ilustraciones | | | |
-| 5. Clips realistas | | | |
+| 4. Ilustraciones | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
+| 5. Clips realistas | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
 | 6. Audio | | | |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
@@ -26,4 +26,4 @@
 - 1-1: hallazgo de Claude en las fotos de Goldin: la japonesa sin símbolo (1.232.200 $) lleva impresos los datos de Machoke.
 - 1-1: Vicente aprueba añadir a la red del entorno 2 direcciones de Goldin (datos y fotos de lotes). Los lotes de Goldin ya se abren con Playwright.
 - 1-1: la segunda respuesta de Muse cambia el top: entran las dos Gold Star japonesas (6 y 7) y Shadowless pasa al 8.
-- 1-1: **Vicente: no gastar en clips ni ilustraciones sin Pokémon.** Nada generado, 0 créditos. Miniaturas: se rehacen el 2-1 ("super top y visual"). Pendiente de que decida cómo cubrir las escenas 2.1, 7.3, 8.1, 8.3 y 10.2.
+- 1-1: **Vicente: no gastar en clips ni ilustraciones sin Pokémon.** Nada generado, 0 créditos. Miniaturas: se rehacen el 2-1 ("super top y visual"). Las escenas 2.1, 7.3, 8.1, 8.3 y 10.2 van con cartas reales.
