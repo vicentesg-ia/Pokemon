@@ -1,6 +1,6 @@
 # Ficha · #006 Charizard (Charizard)
 
-> Estado: ⏳ pendiente de que Vicente apruebe el top 7 · Investigado el 2027-01-01 · v3, con las dos respuestas de Muse
+> Estado: ✅ aprobada por Vicente (1-1-2027; "Disco" fuera) · Investigado el 2027-01-01 · v3, con las dos respuestas de Muse
 > Cambio: **1 € ≈ 1,0585 $** (BCE, 31-12-2026, vía búsqueda).
 > Certeza: ✔✔ = Muse y Claude (página del lote abierta en Goldin, o resumen del lote de Fanatics en la búsqueda) · ✔ = solo Muse en la página original.
 
@@ -65,6 +65,7 @@ Solo TCG publicado; cada carta (edición distinta = carta distinta) una vez; su 
 | Shadowless | 210.000 $ (23-10-2026) → **264.000 $ (8/9-11)** |
 
 ## Historias que explican las cartas
+- **El sello japonés** (visto en la foto del lote): un "1 EDITION" negro sobre fondo negro, abajo a la izquierda. Casi no se ve.
 - **Nº 7 y nº 6, el sello al revés:** mismo dibujo, mismo set. La normal es más escasa en lo más alto: 31 PSA 10 de 660, frente a 82 de 886 en la 1ª edición. Son dos subastas distintas: se dice "su récord es más alto", no "vale más siempre".
 - **Nº 1 y su gemela (Shadowless), el sello:** mismo dibujo y misma ausencia de sombra a la derecha del marco. La 1ª edición lleva el sello "Edition 1". Diferencia entre récords: 1.116.000 $. Shadowless se reconoce por la falta de sombra y el © "1995, 96, 98, 99" (Bulbapedia).
 - **Nº 7, 6 y 5:** Charizard negro con alas rojas, el variocolor, y aquí de tipo Oscuro. Goldin estima una Gold Star por cada dos cajas de sobres, de media. El mismo dibujo en inglés y en japonés (visto en las fotos).
@@ -80,7 +81,7 @@ Las dos primeras siguen el hilo del dibujo de Arita. Sin graduar = mediana de ve
 | Carta | Sin graduar | PSA 10 | PSA 10 / total | Motivo y cómo reconocerla |
 |---|---|---|---|---|
 | **Base Set 2 #4/130** (2000) | 241 $ ≈ 228 € | **96.000 $** (Fanatics, 21-12-2026, cert. 27122194) | **70 / 25.983 (0,27 %)** | Menos dieces que la 1ª edición. Símbolo: un 2 cruzado por una Poké Ball |
-| **Evolutions #11/108** (2016) | 57 $ ≈ 54 € | **9.150 $** ≈ 8.644 € (eBay, subasta, 34 pujas, 23-12-2026, cert. 54144177) | 600 / 54.682 (1,1 %) | Logo "Evolutions" sobre el dibujo |
+| **Evolutions #11/108** (2016) | 57 $ ≈ 54 € (mediana, estados mezclados); casi nueva, 105 $ ≈ 99 € en [TCGplayer](https://www.tcgplayer.com/product/124026/pokemon-xy-evolutions-charizard), 1-1-2027 | **9.150 $** ≈ 8.644 € (eBay, subasta, 34 pujas, 23-12-2026, cert. 54144177) | 600 / 54.682 (1,1 %) Homenaje al dibujo de Arita. Se reconoce por 11/108, © 2016 y 150 HP (la de 1999, 120). ⚠️ Con el logo "Evolutions" estampado sobre el dibujo es la **prerelease**, otra carta (375-499 $ sin graduar, oct. 2025-ene. 2026, PriceCharting) |
 | **151 #199/165** (2023) | 255 $ ≈ 241 € | 1.176 $ ≈ 1.111 € | 29.271 / 108.924 (26,9 %) | Prometida en #005: cierra la historia en tres cartas. Con tantos dieces, el techo es otro |
 
 Lección para el público: la dificultad del 10 explica el precio. Frase obligatoria: no es un consejo de inversión.
@@ -108,7 +109,7 @@ Lección para el público: la dificultad del 10 explica el precio. Frase obligat
 Machoke y Charizard en una balanza de crayón (nº 2) · bosque con brasas al anochecer · ♻️ `desvan-cajas-sobres.jpg`, `subasta-mazo-calendario-noche.jpg`, `estudio-mesa-dibujo-90s-tarde.jpg`.
 
 ## Fotos
-✅ Todas en `cartas/`, con el certificado comprobado en la etiqueta: `base-1ed-…21506649`, `norarity-…24909560` (⚠️ la firma de la funda tapa parte del texto), `legendary-reverse-…28620375`, `japonesa-bgs10bl-…`, `goldstar-…19393119`, `goldstar-jp-…30328844` (normal), `goldstar-jp-1ed-…91036758`, `shadowless-…42821018`, `baseset2-…27122194`. Evolutions y 151: imágenes `ref-`.
+✅ Todas en `cartas/`, con el certificado comprobado en la etiqueta: `base-1ed-…21506649`, `norarity-…24909560` (⚠️ la firma de la funda tapa parte del texto), `legendary-reverse-…28620375`, `japonesa-bgs10bl-…`, `goldstar-…19393119`, `goldstar-jp-…30328844` (normal), `goldstar-jp-1ed-…91036758`, `shadowless-…42821018`, `baseset2-…27122194`. Evolutions normal: `evolutions-normal-tcgplayer.jpg` (`ref-xy12-11-PRERELEASE.png` **no es la normal**). 151: `ref-sv3pt5-199.png`.
 `ref-base1-4.png` **es 1ª edición**; `ref-base6-3.png` **no es la reverse**.
 
 ## Dudas pendientes
