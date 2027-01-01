@@ -5,8 +5,8 @@
 | Fase | Estado | Fecha | Notas |
 |---|---|---|---|
 | 1. Ficha | ✅ Aprobada | 2027-01-01 | Top 7 aprobado por Vicente; "Disco" fuera |
-| 2. Guion | ⏳ v2, pendiente de aprobar | 2027-01-01 | `comprobar-guion.py` sin avisos; correcciones del `revisor-guion` aplicadas |
-| 3. Títulos y miniaturas | | | |
+| 2. Guion | ✅ Aprobado | 2027-01-01 | v2; `comprobar-guion.py` sin avisos y revisor aplicado |
+| 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2027-01-01 | 3 títulos y 3 miniaturas ES/EN con fotos reales, 0 créditos |
 | 4. Ilustraciones | | | |
 | 5. Clips realistas | | | |
 | 6. Audio | | | |

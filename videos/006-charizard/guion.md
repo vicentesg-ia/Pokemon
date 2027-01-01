@@ -1,6 +1,6 @@
 # Guion · #006 Charizard
 
-> Estado: pendiente de aprobación · v2, con las correcciones del revisor · Escrito el 2027-01-01
+> Estado: ✅ aprobado por Vicente (1-1-2027) · v2 · Escrito el 2027-01-01
 > Tipo de cambio usado: **1 € ≈ 1,0585 $** (BCE, 31-12-2026).
 > Duración estimada: ES ~10:13 (1.585 palabras) · EN ~9:35 (1.504 palabras).
 
@@ -23,7 +23,7 @@
 ## 2 · Nº 7 · El Charizard negro (0:15–1:02)
 
 ### 2.1 · Una sombra con fuego
-- **Visual:** `CLIP` (C1, 15 s): noche cerrada, desfiladero. Se enciende una llama en la oscuridad: la punta de una cola. La luz descubre a un Charizard variocolor, **cuerpo negro y alas rojas por dentro**; ruge, despega y lanza una llamarada que ilumina las paredes de roca.
+- **Visual:** `CLIP` (C1, 10 s), sin Pokémon: desfiladero de noche; una llama se enciende en la oscuridad y una ráfaga de fuego ilumina las paredes de roca y levanta ceniza. Después, `CARTA`: el dibujo de la Gold Star japonesa (foto real), con la luz recorriendo el holo.
 - **Cámara:** la propia del clip.
 - **Rótulo:** ES "Nº 7" / EN "No. 7"
 - **Sonido:** épica; llama que se enciende; aleteo; llamarada.
@@ -163,7 +163,7 @@
 **EN:** The one with the star says: Flame Pokémon, one point seven meters, ninety and a half kilos. Correct, that's Charizard. The other one says: Superpower Pokémon, one and a half meters, seventy and a half kilos. That's not Charizard. Those are, line by line, the stats of… Machoke.
 
 ### 7.3 · Veinte kilos de diferencia
-- **Visual:** `CLIP` (C3, 10-15 s): arena rocosa al atardecer. Machoke, con su cinturón dorado y algo más bajo que Charizard, agarra a Charizard (naranja) por la cintura e intenta levantarlo; lo separa apenas del suelo, le tiemblan los brazos; Charizard lo mira de reojo, despliega las alas y de un aleteo lo sienta en la arena entre polvo.
+- **Visual:** `CLIP` (C3, 10 s), sin Pokémon: una balanza antigua de latón sobre una roca, al atardecer; en un plato cae una pesa grande, en el otro una menor, y se inclina de golpe entre polvo. Después, `GRAFICO`: dos fichas de texto, "Charizard 1,7 m · 90,5 kg" y "Machoke 1,5 m · 70,5 kg".
 - **Cámara:** la propia del clip.
 - **Rótulo:** ES "Machoke: Pokémon Superpoder · 1,5 m · 70,5 kg" / EN "Machoke: Superpower Pokémon · 1.5 m · 70.5 kg"
 - **Sonido:** esfuerzo de Machoke; aleteo; golpe en la arena.
@@ -185,7 +185,7 @@
 ## 8 · Nº 1 · El sello del millón (5:40–7:51)
 
 ### 8.1 · Fuego que funde la roca
-- **Visual:** `CLIP` (C2, 15 s): Charizard naranja en la cima de un volcán, al anochecer. Inspira, el pecho se le ilumina y lanza un chorro de fuego contra un peñasco: la roca se pone roja, blanca y se derrite. Termina como en la carta de Arita: cuerpo de tres cuartos, agachado, cabeza de perfil hacia la izquierda, boca muy abierta y las dos alas levantadas.
+- **Visual:** `CLIP` (C2, 15 s), sin Pokémon: volcán al anochecer; un chorro de fuego golpea un peñasco, la roca se pone roja, blanca y se derrite en lava. Después, `CARTA`: zoom al texto inferior de la 1ª edición (foto real).
 - **Cámara:** la propia del clip.
 - **Rótulo:** —
 - **Sonido:** épica; lava; llamarada; rugido.
@@ -299,7 +299,7 @@
 **EN:** Seven spots, and just two pieces of art. Most of us had one of these cards nearby: in our binder, in our cousin's, or with that kid who would never trade it. What happened to yours? Tell me in the comments, even if it hurts.
 
 ### 10.2 · El que apaga incendios
-- **Visual:** `ILU` nueva: ladera quemada con brasas, de noche, en crayón; en primer plano, un charco que refleja las brasas… y unas burbujas que suben. Al final asoma la cola enroscada de Squirtle.
+- **Visual:** `ILU` nueva, sin Pokémon: ladera quemada con brasas, de noche, en crayón; en primer plano, un charco que refleja las brasas y unas burbujas que suben.
 - **Cámara:** descenso lento desde las brasas hasta el charco.
 - **Rótulo:** ES "Siguiente: Nº 007 Squirtle" / EN "Up next: No. 007 Squirtle"
 - **Sonido:** brasas; una gota; la música se corta con la gota.
@@ -325,14 +325,11 @@
 **Diferencia con #004 y #005:** se abre con un juego de las diferencias; el hilo es aprender a mirar un detalle (sello, estrella, franja de datos); hay un hallazgo propio; la pregunta final es un recuerdo personal, no elegir carta ni versión.
 
 ## Resumen de producción
-**Ilustraciones (estilo C):** 8.3 ring vacío con cadena (nueva) · 10.2 brasas, charco y cola de Squirtle (nueva) · 9.1 ♻️ `desvan-cajas-sobres.jpg`.
+⚠️ Desde la fase 3: **no se generan Pokémon** (personajes con copyright). Charizard sale solo en las fotos reales de las cartas; los clips y las ilustraciones son escenas originales.
 
-**Clips realistas (MAGI-2):**
-| Clip | Escena | Qué | Duración |
-|---|---|---|---|
-| C1 ⭐ | 2.1 | Charizard negro de alas rojas, de noche | 15 s |
-| C2 ⭐ | 8.1 | Charizard funde una roca en el volcán | 15 s |
-| C3 | 7.3 | Machoke intenta levantar a Charizard | 10-15 s |
+**Ilustraciones (estilo C):** 8.3 ring vacío con cadena y funda boca abajo (nueva) · 10.2 brasas, charco y burbujas (nueva) · 9.1 ♻️ `desvan-cajas-sobres.jpg`.
+
+**Clips realistas (MAGI-2), sin Pokémon:** C1 (2.1) fuego en el desfiladero, 10 s · C2 (8.1) fuego que funde la roca, 15 s · C3 (7.3) balanza que se inclina, 10 s.
 
 **Cartas (fotos reales, todas en `cartas/`):** ver la sección "Fotos" de la ficha. Faltan por copiar de #004 y #005 las 151 #168 y #169.
 
