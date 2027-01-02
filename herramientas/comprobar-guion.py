@@ -9,6 +9,7 @@ Revisa guion.md (líneas **ES:** y **EN:** de cada escena) y avisa de:
   3. Fechas relativas ("hace una semana", "ago"...), que caducan: el vídeo se publica días después.
   4. Afirmaciones absolutas ("en el mundo", "único", "only"...), que hay que respaldar con la ficha.
   5. Siglas que la voz ES leerá con pausas raras ("pe ese á" con tilde o coma) o con acento de España ("uve").
+  8. Siglas en la voz ES (PSA, BGS, CGC…): prohibidas desde #006.
   7. Gancho largo: la primera carta (bloque 2) empieza antes del segundo 15, unas 40 palabras (desde #006).
   6. Moneda en ES. Hasta #005: cifras dichas solo en dólares (la voz decía siempre euros).
      Desde #006 (BIBLIA §7): cifras dichas solo en euros, "$" a secas (en varios países son pesos)
@@ -82,6 +83,15 @@ def moneda_es(t: str):
     return out
 
 
+SIGLA_ES = re.compile(r'\b(?:PSA|BGS|CGC|SGC|TCG)\b|\bpe+ ?ese ?[aá]\b|\bpeese[aá]\b', re.I)
+
+
+def sigla_es(t: str):
+    """Desde #006 la voz ES no dice siglas: «PSA» ha salido mal en #002, #003, #005 y #006 («piseá»)."""
+    return [('SIGLA EN VOZ', f'«…{t[max(0, x.start() - 40):x.end() + 15]}…»: la voz ES no dice siglas. Di «un diez» o «la nota máxima» y pon «PSA 10» en el rótulo')
+            for x in SIGLA_ES.finditer(t)]
+
+
 def main(video: str) -> int:
     vdir = os.path.join(RAIZ, 'videos', video)
     guion = open(os.path.join(vdir, 'guion.md'), encoding='utf-8').read()
@@ -98,7 +108,7 @@ def main(video: str) -> int:
             if abs(eur - esperado) / esperado > 0.03:
                 avisos.append((sid, 'CONVERSIÓN', f'{a}$ → {b}€, pero con 1€ = {tipo}$ salen ~{esperado:,.0f}€'.replace(',', '.')))
         if usd_es:
-            avisos += [(sid, k, m_) for k, m_ in moneda_es(es)]
+            avisos += [(sid, k, m_) for k, m_ in moneda_es(es) + sigla_es(es)]
         # 2. mezcla de monedas en un antes/después (hasta #005)
         for f in [] if usd_es else frases(es):
             if re.search(r'\beuros?\b|€', f) and re.search(r'\bdólares?\b|\$', f) and not re.search(r'\bunos\b|≈', f):
@@ -136,7 +146,7 @@ def main(video: str) -> int:
             for x in re.finditer(r'(?:pe ese a|peeseá|\bPSA) h?[aáeéiíoóuú]\w*', o['es'], re.I):
                 avisos.append((o['escena'], 'PRONUNCIACIÓN', f'textos.json ES: «{x.group(0)}»: la «a» de PSA se funde con la vocal siguiente y suena «PS»; pon detrás una consonante («peeseá lleva revisadas»)'))
             if usd_es:
-                avisos += [(o['escena'], k, 'textos.json ES: ' + m_) for k, m_ in moneda_es(o['es'])]
+                avisos += [(o['escena'], k, 'textos.json ES: ' + m_) for k, m_ in moneda_es(o['es']) + sigla_es(o['es'])]
             for x in [] if usd_es else re.finditer(r'\bdólares?\b', o['es']):
                 if not re.search(r'\beuros?\b', o['es'][x.end():x.end() + 90]):
                     avisos.append((o['escena'], 'SOLO DÓLARES', f'textos.json ES: «…{o["es"][max(0, x.start() - 50):x.end()]}» sin su conversión a euros'))

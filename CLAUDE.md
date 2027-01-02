@@ -48,6 +48,7 @@ Vicente abre un chat y dice, por ejemplo, **"hacemos el 2"**. Busca el Pokémon 
   - miniaturas ES, "US$50.400"; títulos ES, "50.400 dólares". Nunca "$" a secas en ES: en México, Argentina, Chile y Colombia son pesos;
   - #001-#005 y sus Shorts se quedan en euros.
 - **Títulos:** `<Nombre>: <gancho> · Nº <NNN>` (EN: `· No. <NNN>`), nunca con "#".
+- **La voz en español nunca dice «PSA»** ni otras siglas (desde #006): «un diez» o «la nota máxima», y «PSA 10» en el rótulo.
 - **Humor sutil**, de fan adulto: sin chistes de meme.
 - **Música original**, nunca la oficial de Pokémon (Content ID).
 - **Datos dudosos** (marcados ⚠️ en la ficha): no se presentan como seguros.

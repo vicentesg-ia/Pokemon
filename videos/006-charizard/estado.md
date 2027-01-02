@@ -27,3 +27,4 @@
 - 1-1: Vicente aprueba añadir a la red del entorno 2 direcciones de Goldin (datos y fotos de lotes). Los lotes de Goldin ya se abren con Playwright.
 - 1-1: la segunda respuesta de Muse cambia el top: entran las dos Gold Star japonesas (6 y 7) y Shadowless pasa al 8.
 - 1-1: **Vicente: no gastar en clips ni ilustraciones sin Pokémon.** Nada generado, 0 créditos. Miniaturas: se rehacen el 2-1 ("super top y visual"). Las escenas 2.1, 7.3, 8.1, 8.3 y 10.2 van con cartas reales.
+- 2-1: **Vicente rechaza la voz ES: «PSA» suena «piseá» (4.1).** Desde ahora la voz ES no dice siglas; bloqueado en `comprobar-guion.py`. Textos nuevos de 12 escenas en `audio/propuesta-sin-psa.json`, pendientes de su visto bueno. Nada regrabado.
