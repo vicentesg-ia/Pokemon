@@ -5,7 +5,7 @@ Lienzo de ElevenLabs: flow `lo6Mh7WEaooHuU6PFQ2V` (ids en `sesiones.json`).
 ## Voces (eleven_v4, 1 toma por escena)
 | Idioma | Voz | Escenas | Duración |
 |---|---|---|---|
-| ES | Mario `tomkxGQGz4b1kE0EM722` | 28 (`es/`) | 9:16 |
+| ES | Mario `tomkxGQGz4b1kE0EM722` | 28 (`es/`) | 9:25 |
 | EN | Dan `XA3P1cj7XJexe6Zq0ATX` | 28 (`en/`) | 9:28 |
 
 - Textos en `textos.json`, duraciones en `duraciones.json` y tiempo de cada palabra en `palabras.json`.

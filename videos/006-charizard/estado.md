@@ -9,7 +9,7 @@
 | 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2027-01-01 | 3 títulos y 3 miniaturas ES/EN con fotos reales, 0 créditos |
 | 4. Ilustraciones | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
 | 5. Clips realistas | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
-| 6. Audio | ⏳ Voz hecha, pendiente de que Vicente la escuche | 2027-01-01 | ES 9:16, EN 9:28. Faltan música y efectos |
+| 6. Audio | ⏳ Voz hecha, pendiente de que Vicente la escuche | 2027-01-01 | ES 9:25, EN 9:28. Faltan música y efectos |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
 | 9. Publicado | | | |
@@ -28,3 +28,4 @@
 - 1-1: la segunda respuesta de Muse cambia el top: entran las dos Gold Star japonesas (6 y 7) y Shadowless pasa al 8.
 - 1-1: **Vicente: no gastar en clips ni ilustraciones sin Pokémon.** Nada generado, 0 créditos. Miniaturas: se rehacen el 2-1 ("super top y visual"). Las escenas 2.1, 7.3, 8.1, 8.3 y 10.2 van con cartas reales.
 - **2-1-2027 · PSA en la voz ES:** Vicente oyó «piseá» en la 4.1 y pide que se diga «PE-ESE-Á» (no quitar la sigla). Las 16 menciones medían 0,28-0,44 s. Grafía nueva «pe-ese-á» en `textos.json`; `comprobar-siglas.py` mide ahora duración y «pe» (aprueba #005, suspende las 16). Muestra: `audio/pruebas/ES-4.1-corregida.mp3`, pendiente de su visto bueno. Pruebas: 1.424 créditos de ElevenLabs.
+- **2-1-2027 · PSA arreglado:** Vicente pide regrabar las 12 frases. Las 16 menciones pasan `comprobar-siglas.py`. 7.4 usa el final de la 2.2; 5.2, 9.2 y 9.3 van aceleradas un 8-15 %. 1.511 créditos de ElevenLabs. Pendiente: que Vicente las escuche.
