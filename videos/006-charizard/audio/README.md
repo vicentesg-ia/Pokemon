@@ -17,3 +17,13 @@ Pendientes.
 
 ## Créditos (ElevenLabs)
 Voz 17.376 + 3 tomas de prueba 829 = **18.205** (1 crédito por carácter).
+
+## Música (2-1-2027, eleven_music_v2_5, instrumental)
+| Archivo | Biblioteca | Duración | Prompt |
+|---|---|---|---|
+| `musica/ambiental.mp3` | `ambiental-4.mp3` + `ambiental.mp3` (#001), fundidas | 3:56 (en bucle) | Instrumental soft orchestral fantasy underscore with a sense of wonder and quiet mystery, around 84 BPM in D minor: warm piano and celesta motif, muted French horn, gentle low strings, light harp, subtle retro chiptune bell notes. Steady, intimate and low-key throughout, no drums, no climax, even ending. No vocals, no choir |
+| `musica/epica.mp3` | `epica-4.mp3` | 1:00 | Instrumental majestic fantasy orchestral cue in D minor, 100 BPM half-time feel: deep low brass and contrabass ostinato, huge slow war drums, soaring violins and solo trumpet carrying a proud heroic melody, glittering retro chiptune arpeggio underneath. Opens immediately with a powerful brass hit, builds in waves, reaches a triumphant D major peak at two thirds and ends on a massive sustained chord. No vocals, no choir |
+
+## Efectos (`sfx/`)
+20 de la biblioteca y 4 nuevos: `campana-ring` (8.3), `brasas` (8.6 y 10.2), `gota-brasa` (10.2), `golpe-suelo` (7.3). Público apagado de 8.3: va dentro de `campana-ring`.
+Coste de música y efectos: 1.868 créditos.
