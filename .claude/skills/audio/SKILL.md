@@ -24,10 +24,10 @@ Referencia completa: `videos/001-bulbasaur/audio/` (README, `textos.json`, `dura
 - Es una lista de `{"escena": "1.1", "nombre": "...", "es": "...", "en": "..."}`, una entrada por escena del guion, con el texto **ES/EN literal del guion**.
 - **ES**:
   - números y años **escritos en palabras** ("mil novecientos noventa y nueve", "setecientos mil euros");
-  - ⛔ **La voz ES nunca dice «PSA» ni otra sigla (BGS, CGC…). Regla desde #006, innegociable.** Dice «un diez», «la nota máxima» o «la empresa que les pone nota», y «PSA 10» va en el rótulo. Ninguna forma de escribirla fue fiable: «pe ese á» (#002, #003) cortaba la frase, «pe ese a» (#005) se fundía con lo siguiente y «peeseá» (#006) sonó «piseá». `comprobar-guion.py` lo bloquea: con un aviso SIGLA EN VOZ **no se genera**;
-  - **si un comprobador avisa, no se descarta el aviso por cuenta propia** (error de #006: avisó en 14 de 16 y se dio por falso);
-  - **muestra antes del lote:** si hay una palabra que nunca se ha probado, genera primero UNA escena corta que la lleve, envíasela a Vicente y espera su visto bueno antes de generar el resto;
-  - **después de generar**, en cada escena busca pausas a mitad de frase: `ffmpeg -i es/<escena>.mp3 -af silencedetect=n=-40dB:d=0.25 -f null - 2>&1 | grep silence_`. Una pausa de más de 0,3 s que no cae en un punto o una coma del texto es un corte: regenera esa escena **antes del montaje** (en #003, 6.12 tenía una pausa de 0,37 s justo tras "pe ese á");
+  - "PSA" se escribe **"peeseá"**, todo junto y con tilde ("peeseá lleva revisadas…", "tienen un peeseá diez"). Regla desde #005, tercera queja de Vicente (sonaba "PS ha revisado"). Historial: "pe ese á," (#002) metía una pausa; "pe ese á lleva" (#003) cortaba la frase; "pe ese a ha" (#005) fundía la "a" con la vocal siguiente; "un pe ese a diez" cortaba dentro de la sigla en 4 de 4 tomas;
+  - **nunca pongas una vocal (ni "ha") justo detrás de PSA**: "PSA lleva revisadas", no "PSA ha revisado";
+  - **después de generar, obligatorio:** `python3 herramientas/comprobar-siglas.py <video>`. Dibuja cada "PSA" y avisa si la "a" no se oye o hay un corte. Regenera las que avise **antes del montaje**;
+  - **después de generar**, en cada escena con siglas busca pausas a mitad de frase: `ffmpeg -i es/<escena>.mp3 -af silencedetect=n=-40dB:d=0.25 -f null - 2>&1 | grep silence_`. Una pausa de más de 0,3 s que no cae en un punto o una coma del texto es un corte: regenera esa escena **antes del montaje** (en #003, 6.12 tenía una pausa de 0,37 s justo tras "pe ese á");
   - los símbolos se leen en palabras: "809.943$" → "ochocientos nueve mil novecientos cuarenta y tres dólares".
   - Hazlo a mano: `num2words` no se instala en este entorno.
 - **EN**: las cifras pueden ir en dígitos, salvo los precios grandes, que van escritos en palabras para que los lea bien ("eight hundred nine thousand…").
@@ -38,7 +38,7 @@ Referencia completa: `videos/001-bulbasaur/audio/` (README, `textos.json`, `dura
 - Guarda el `flow_id` en `audio/sesiones.json`.
 - Antes de generar, **estima** el coste (`estimate_only: true` en música y efectos) y comprueba el saldo con `account_get_usage`.
 - Referencias del plan Creator (131.000 créditos al mes):
-  - voz: 1 crédito por carácter, unos 9.000 por idioma y vídeo de 9 min (18.000 los dos);
+  - voz: unos 9.000 créditos por idioma y vídeo de 9 min;
   - música: unos 900 créditos por pista;
   - efectos: unos 17 créditos cada uno.
 - **No compres créditos ni cambies de plan.** Si no llegan, avisa a Vicente.

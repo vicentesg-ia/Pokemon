@@ -165,7 +165,6 @@ Si es lo que más llama la atención de ese Pokémon, se abre el vídeo con uno 
 - **Las dos voces son masculinas y maduras** (35-45 años): cálidas, como un fan veterano.
 - **No es la misma persona** en los dos idiomas. Se elige la mejor voz para cada uno.
 - Modelo: `eleven_v4`.
-- **La voz ES no dice siglas (desde #006):** «PSA» sonó mal en #002, #003, #005 y #006. Se dice «un diez» o «la nota máxima»; «PSA 10» va en pantalla. En inglés, Dan sí dice «PSA».
 - **Voz elegida ES: Mario – Animated and chatty** (`voice_id: tomkxGQGz4b1kE0EM722`), latino. La eligió Vicente tras escuchar el primer vídeo; sustituye a Jose (`C12mZePhNoo0RoTXhSFV`). Es más joven y animada que el criterio inicial de "voz madura".
 - **Voz elegida EN:** Dan – Friendly, Relaxed & Real (`voice_id: XA3P1cj7XJexe6Zq0ATX`), desde #003. Se usa en su registro natural, sin etiquetas de energía añadidas. (Christian, `KMLpM4tgKxYUlv81Ue0p`, se usó en #001-#002 y se descartó por plano.) El 18-12-2026 se probó Mike (`cBTYF7NiJbR8Bvmdeuse`, 163 créditos, `assets/audio/pruebas-voz/`) y Vicente prefirió seguir con Dan.
 
