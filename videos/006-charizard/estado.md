@@ -6,11 +6,11 @@
 |---|---|---|---|
 | 1. Ficha | ✅ Aprobada | 2027-01-01 | Top 7 aprobado por Vicente; "Disco" fuera |
 | 2. Guion | ✅ Aprobado | 2027-01-01 | v2; `comprobar-guion.py` sin avisos y revisor aplicado |
-| 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2027-01-01 | 3 títulos y 3 miniaturas ES/EN con fotos reales, 0 créditos |
+| 3. Títulos y miniaturas | ✅ T1 y M1 elegidos | 2027-01-02 | 3 miniaturas ES/EN con fotos reales, 0 créditos; subir las 3 a "Probar y comparar" |
 | 4. Ilustraciones | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
 | 5. Clips realistas | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
-| 6. Audio | ⏳ Voz aprobada (2-1-2027) | 2027-01-01 | ES 9:25, EN 9:28. Música y efectos aprobados |
-| 7. Montaje | | | |
+| 6. Audio | ✅ Aprobado | 2027-01-02 | ES 9:25, EN 9:28. Música y efectos aprobados |
+| 7. Montaje | ⏳ Render en curso | 2027-01-02 | 28 escenas, 76 planos. ES 9:38, EN 9:41 |
 | 8. Revisión | | | |
 | 9. Publicado | | | |
 
@@ -18,6 +18,9 @@
 | Fase | Higgsfield | ElevenLabs |
 |---|---|---|
 | 6. Audio (voz) | 0 | 18.205 |
+| 6. Audio (pruebas y arreglo de PSA) | 0 | 2.935 |
+| 6. Audio (música y efectos) | 0 | 1.868 |
+| 7. Montaje | 0 | 0 |
 
 ## Notas
 - 1-1: Vicente pide un vídeo muy cuidado (título, miniatura e investigación): puede ser el punto de inflexión del canal.
