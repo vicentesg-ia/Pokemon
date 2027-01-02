@@ -46,7 +46,7 @@ const Papeles: React.FC<{lista?: Papelito[]; lang: Lang}> = ({lista = [], lang})
 	const {f, s} = useS(lang);
 	return (
 		<>
-			{lista.map((p, i) => (p.fin && f > s(p.fin) ? null : (
+			{lista.map((p, i) => (!p[lang] || (p.fin && f > s(p.fin)) ? null : (
 				<Sale key={i} ini={s(p.s)} style={{position: 'absolute', left: p.x, top: p.y, ...(p.centro ? {translate: '-50% 0'} : {})}}>
 					<div style={{background: PAPEL, padding: '12px 38px 18px', filter: 'url(#rough)', boxShadow: '8px 10px 0 rgba(0,0,0,0.32)', transform: `rotate(${p.giro ?? -1.2}deg)`, ...grande, fontSize: p.tam ?? 72, color: col(p.color), whiteSpace: 'pre', textAlign: 'center'}}>{p[lang]}</div>
 				</Sale>
@@ -71,7 +71,7 @@ const Circulos: React.FC<{lista?: Circulo[]; lang: Lang; grosor?: number}> = ({l
 
 // ---------- Carta con cámara: recorre varios detalles al ritmo de la voz ----------
 type Nota = {s: T2; es: string; en: string; color?: Color; grande?: boolean};
-export type TarjetaDef = {src: string; ratio: number; alto?: number; camara?: {s: T2; foco: [number, number]; zoom: number}[]; circulos?: Circulo[]; notas?: Nota[]; etiqueta?: Txt; brillo?: boolean; pantalla?: boolean; velo?: boolean; papeles?: Papelito[]};
+export type TarjetaDef = {src: string; ratio: number; alto?: number; camara?: {s: T2; foco: [number, number]; zoom: number}[]; circulos?: Circulo[]; notas?: Nota[]; etiqueta?: Txt; brillo?: boolean; pantalla?: boolean; velo?: boolean; tinte?: {s: T2; color: string; fin: T2}; papeles?: Papelito[]};
 export const Tarjeta: React.FC<{q: TarjetaDef; lang: Lang; raiz: string}> = ({q, lang, raiz}) => {
 	const {f, fps, s, d} = useS(lang);
 	const alto = q.alto ?? 880;
@@ -108,12 +108,13 @@ export const Tarjeta: React.FC<{q: TarjetaDef; lang: Lang; raiz: string}> = ({q,
 					<Circulos lista={q.circulos} lang={lang} />
 				</div>
 				{q.brillo ? <div style={{position: 'absolute', inset: 0, background: `linear-gradient(110deg, transparent ${bx}%, rgba(255,255,255,0.4) ${bx + 8}%, rgba(255,140,255,0.22) ${bx + 12}%, transparent ${bx + 20}%)`, mixBlendMode: 'screen'}} /> : null}
-				{q.velo ? <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 34% 26% at 50% 50%, transparent 55%, rgba(12,3,1,0.93) 100%)'}} /> : null}
+				{q.tinte ? <div style={{position: 'absolute', inset: 0, background: q.tinte.color, opacity: interpolate(f, [0, s(q.tinte.s), s(q.tinte.fin)], [1, 0.85, 0], clamp)}} /> : null}
+				{q.velo ? <div style={{position: 'absolute', inset: 0, background: `radial-gradient(ellipse ${q.papeles ? '62% 62%' : '34% 26%'} at 50% 50%, transparent 55%, rgba(12,3,1,0.93) 100%)`}} /> : null}
 			</div>
 			{q.etiqueta ? <Sale ini={8} style={{position: 'absolute', left: 60, top: 26}}><div style={{background: PAPEL, padding: '8px 30px 12px', filter: 'url(#rough)', transform: 'rotate(-0.8deg)', ...mano, fontSize: 40, whiteSpace: 'nowrap', boxShadow: '8px 10px 0 rgba(0,0,0,0.35)'}}>{q.etiqueta[lang]}</div></Sale> : null}
 			{conNotas ? (
 				<div style={{position: 'absolute', left: 200 + W + 80, right: 30, top: 60, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 36}}>
-					{q.notas!.map((n, i) => (
+					{q.notas!.filter((n) => n[lang]).map((n, i) => (
 						<Sale key={i} ini={s(n.s)} style={{alignSelf: 'flex-start'}}>
 							<div style={{background: PAPEL, padding: n.grande ? '14px 40px 20px' : '10px 32px 14px', filter: 'url(#rough)', transform: `rotate(${i % 2 ? 1 : -1}deg)`, boxShadow: '8px 10px 0 rgba(0,0,0,0.35)', ...(n.grande ? grande : mano), fontSize: n.grande ? 86 : 60, color: col(n.color), whiteSpace: 'pre'}}>{n[lang]}</div>
 						</Sale>
@@ -262,7 +263,7 @@ export const Puntos: React.FC<{q: PuntosDef; lang: Lang; raiz: string}> = ({q, l
 				}
 				return (
 					<React.Fragment key={gi}>
-						{g.src && uno ? <div style={{position: 'absolute', left: 90, top: 130, height: 800, transform: 'rotate(-2.5deg)', filter: 'drop-shadow(10px 14px 0 rgba(0,0,0,0.3))'}}><Img src={staticFile(`${raiz}/${g.src}`)} style={{height: '100%', borderRadius: 14}} /></div> : null}
+						{g.src && uno ? <div style={{position: 'absolute', left: 80, top: 190, height: 700, transform: 'rotate(-2.5deg)', filter: 'drop-shadow(10px 14px 0 rgba(0,0,0,0.3))'}}><Img src={staticFile(`${raiz}/${g.src}`)} style={{height: '100%', borderRadius: 14}} /></div> : null}
 						{g.src && !uno ? <Img src={staticFile(`${raiz}/${g.src}`)} style={{position: 'absolute', left: X, top: 50, height: 230, borderRadius: 8, boxShadow: '0 10px 24px rgba(0,0,0,0.35)'}} /> : null}
 						<div style={{position: 'absolute', left: uno ? X : X + 200, top: uno ? 90 : 60}}>
 							<Sale ini={s(g.s_total)}><div style={{...mano, fontSize: 60, whiteSpace: 'nowrap'}}>{g.total_txt[lang]}</div></Sale>
@@ -287,12 +288,12 @@ export const Puntos: React.FC<{q: PuntosDef; lang: Lang; raiz: string}> = ({q, l
 };
 
 // ---------- Dos barras: la segunda se sale del marco ----------
-export type BarrasDef = {a: {s: T2; fecha: Txt; precio: Txt}; b: {s: T2; fecha: Txt; precio: Txt; nota?: Txt}; tituloA: T2; tituloB: T2; carta?: string};
+export type BarrasDef = {nitida?: boolean; ha?: number; hb?: number; a: {s: T2; fecha: Txt; precio: Txt; nota?: Txt}; b: {s: T2; fecha: Txt; precio: Txt; nota?: Txt}; tituloA: T2; tituloB: T2; carta?: string};
 export const Barras: React.FC<{q: BarrasDef; lang: Lang; raiz: string}> = ({q, lang, raiz}) => {
 	const {f, fps, s, d} = useS(lang);
-	const ha = interpolate(f, [s(q.a.s) - 8, s(q.a.s) + 6], [0, 26], {...clamp, easing: Easing.out(Easing.cubic)});
-	const hb = interpolate(f, [s(q.b.s) - 4, s(q.b.s) + Math.round(1.3 * fps)], [0, 1500], {...clamp, easing: Easing.in(Easing.quad)});
-	const temblor = hb > 700 && hb < 1500 ? Math.sin(f * 2.4) * 9 : 0;
+	const ha = interpolate(f, [s(q.a.s) - 8, s(q.a.s) + 6], [0, q.ha ?? 26], {...clamp, easing: Easing.out(Easing.cubic)});
+	const hb = interpolate(f, [s(q.b.s) - 4, s(q.b.s) + Math.round(1.3 * fps)], [0, q.hb ?? 1500], {...clamp, easing: Easing.in(Easing.quad)});
+	const temblor = !q.hb && hb > 700 && hb < 1500 ? Math.sin(f * 2.4) * 9 : 0;
 	const llena = interpolate(f, [s(q.b.s) + Math.round(0.9 * fps), s(q.b.s) + Math.round(1.4 * fps)], [0, 1], clamp);
 	const k = interpolate(f, [0, d], [1, 1.05]);
 	const etiqueta = (x: number, fecha: string, ini: number) => <Sale ini={ini} style={{position: 'absolute', left: x, top: 945, width: 700, textAlign: 'center'}}><span style={{...mano, fontSize: 54, whiteSpace: 'nowrap'}}>{fecha}</span></Sale>;
@@ -307,11 +308,11 @@ export const Barras: React.FC<{q: BarrasDef; lang: Lang; raiz: string}> = ({q, l
 				{q.carta ? (() => {
 					const p = interpolate(f, [s(q.a.s) - 24, s(q.a.s) - 6], [0, 1], {...clamp, easing: Easing.inOut(Easing.cubic)});
 					const e = spring({frame: f, fps, config: {damping: 14, mass: 0.7}});
-					return <Img src={staticFile(`${raiz}/${q.carta}`)} style={{position: 'absolute', left: 690 + (380 - 690) * p, top: 60 + (1 - e) * 500, height: 820 - 210 * p, borderRadius: 14, filter: 'blur(13px)', transform: `rotate(${-3 + Math.sin(f / 30)}deg)`, boxShadow: '12px 16px 0 rgba(0,0,0,0.28)'}} />;
+					return <Img src={staticFile(`${raiz}/${q.carta}`)} style={{position: 'absolute', left: 690 + ((q.nitida ? 250 : 380) - 690) * p, top: 50 + (1 - e) * 500, height: 820 - (q.nitida ? 300 : 210) * p, borderRadius: 14, filter: q.nitida ? undefined : 'blur(13px)', transform: `rotate(${-3 + Math.sin(f / 30)}deg)`, boxShadow: '12px 16px 0 rgba(0,0,0,0.28)'}} />;
 				})() : null}
 				{etiqueta(190, q.a.fecha[lang], s(q.tituloA))}
 				{etiqueta(970, q.b.fecha[lang], s(q.tituloB))}
-				<Sale ini={s(q.a.s)} style={{position: 'absolute', left: 240, top: 740, width: 600, textAlign: 'center'}}><span style={{...grande, fontSize: 130, whiteSpace: 'nowrap'}}>{q.a.precio[lang]}</span></Sale>
+				<Sale ini={s(q.a.s)} style={{position: 'absolute', left: 240, top: 766 - (q.ha ?? 26) - (q.a.nota?.[lang] ? 56 : 0), width: 600, textAlign: 'center'}}><div style={{...grande, fontSize: q.a.nota ? 104 : 130, whiteSpace: 'nowrap'}}>{q.a.precio[lang]}</div>{q.a.nota?.[lang] ? <div style={{...mano, fontSize: 52, whiteSpace: 'nowrap'}}>{q.a.nota[lang]}</div> : null}</Sale>
 				{llena > 0 ? (
 					<div style={{position: 'absolute', left: 1320, top: 330, translate: '-50% 0', transform: `rotate(-3deg) scale(${1.5 - 0.5 * llena})`, opacity: llena, background: PAPEL, padding: '16px 54px 26px', filter: 'url(#rough)', boxShadow: '12px 16px 0 rgba(0,0,0,0.35)', textAlign: 'center'}}>
 						{q.b.nota?.[lang] ? <div style={{...mano, fontSize: 62, whiteSpace: 'nowrap'}}>{q.b.nota[lang]}</div> : null}
@@ -354,7 +355,7 @@ export const Detalles: React.FC<{q: DetallesDef; lang: Lang; raiz: string}> = ({
 				const e = spring({frame: f - s(it.s), fps, config: {damping: 14, mass: 0.6}});
 				const h = it.ancho / it.ratio;
 				return (
-					<div key={i} style={{position: 'absolute', left: 110 + i * 590, top: 190, opacity: f < s(it.s) ? 0 : 1, transform: `scale(${0.6 + 0.4 * e})`}}>
+					<div key={i} style={{position: 'absolute', left: 960 - (q.items.length * 590 - 70) / 2 + i * 590, top: 190, opacity: f < s(it.s) ? 0 : 1, transform: `scale(${0.6 + 0.4 * e})`}}>
 						<div style={{position: 'relative', width: L, height: L, overflow: 'hidden', borderRadius: 26, border: `8px solid ${tema().acento2}`, boxShadow: '0 20px 50px rgba(0,0,0,0.7)', background: '#111'}}>
 							<div style={{position: 'absolute', left: L / 2 - (it.foco[0] / 100) * it.ancho, top: L / 2 - (it.foco[1] / 100) * h, width: it.ancho, height: h}}>
 								<Img src={staticFile(`${raiz}/${it.src}`)} style={{width: '100%', height: '100%'}} />
@@ -365,6 +366,40 @@ export const Detalles: React.FC<{q: DetallesDef; lang: Lang; raiz: string}> = ({
 					</div>
 				);
 			})}
+			<Papeles lista={q.papeles} lang={lang} />
+		</AbsoluteFill>
+	);
+};
+
+// ---------- Dos franjas de datos, una encima de otra (desde #006) ----------
+export type FranjasDef = {items: {src: string; ratio: number; s: T2; titulo: Txt; circulos?: Circulo[]; notas?: {s: T2; x: number; es: string; en: string; color?: Color}[]}[]; papeles?: Papelito[]};
+export const Franjas: React.FC<{q: FranjasDef; lang: Lang; raiz: string}> = ({q, lang, raiz}) => {
+	const {f, fps, s, d} = useS(lang);
+	const W = 1700;
+	return (
+		<AbsoluteFill>
+			<FondoTema />
+			<AbsoluteFill style={{transform: `scale(${interpolate(f, [0, d], [1, 1.04])})`}}>
+				{q.items.map((it, i) => {
+					const e = spring({frame: f - s(it.s), fps, config: {damping: 16, mass: 0.7}});
+					const H = W / it.ratio;
+					const top = 130 + i * 480;
+					return (
+						<div key={i} style={{position: 'absolute', left: 110, top, width: W, opacity: f < s(it.s) ? 0 : Math.min(1, e), transform: `translateX(${(i ? 1 : -1) * (1 - e) * 300}px)`}}>
+							<div style={{...grande, fontSize: 58, color: '#fff', textShadow: '0 4px 0 #000', marginBottom: 14, whiteSpace: 'nowrap'}}>{it.titulo[lang]}</div>
+							<div style={{position: 'relative', width: W, height: H, borderRadius: 16, border: `6px solid ${tema().acento2}`, boxSizing: 'border-box', boxShadow: '0 20px 50px rgba(0,0,0,0.7)'}}>
+								<Img src={staticFile(`${raiz}/${it.src}`)} style={{width: '100%', height: '100%', borderRadius: 10}} />
+								<Circulos lista={it.circulos} lang={lang} />
+							</div>
+							{(it.notas ?? []).map((n, j) => (
+								<Sale key={j} ini={s(n.s)} style={{position: 'absolute', left: `${n.x}%`, top: 92 + H + 6, translate: '-50% 0'}}>
+									<div style={{background: PAPEL, padding: '6px 30px 12px', filter: 'url(#rough)', boxShadow: '7px 9px 0 rgba(0,0,0,0.35)', ...grande, fontSize: 60, color: col(n.color), whiteSpace: 'nowrap'}}>{n[lang]}</div>
+								</Sale>
+							))}
+						</div>
+					);
+				})}
+			</AbsoluteFill>
 			<Papeles lista={q.papeles} lang={lang} />
 		</AbsoluteFill>
 	);

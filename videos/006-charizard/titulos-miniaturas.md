@@ -1,6 +1,6 @@
 # Títulos y miniaturas · #006 Charizard
 
-> Estado: pendiente de que Vicente elija (rehechas el 2-1-2027). Scripts: `herramientas/fondos-lava.py` y `herramientas/miniaturas-006.js`. 0 créditos.
+> Estado: ✅ T1 y M1 elegidos por Vicente el 2-1-2027. Scripts: `herramientas/fondos-lava.py` y `herramientas/miniaturas-006.js`. 0 créditos.
 
 | # | ES | EN |
 |---|---|---|

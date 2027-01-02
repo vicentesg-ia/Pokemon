@@ -9,7 +9,7 @@
 | 3. Títulos y miniaturas | ⏳ Pendiente de elegir | 2027-01-01 | 3 títulos y 3 miniaturas ES/EN con fotos reales, 0 créditos |
 | 4. Ilustraciones | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
 | 5. Clips realistas | ✅ No lleva | 2027-01-01 | Solo cartas reales (Vicente) |
-| 6. Audio | ⏳ Voz aprobada (2-1-2027) | 2027-01-01 | ES 9:25, EN 9:28. Música y efectos hechos, pendientes de aprobar |
+| 6. Audio | ⏳ Voz aprobada (2-1-2027) | 2027-01-01 | ES 9:25, EN 9:28. Música y efectos aprobados |
 | 7. Montaje | | | |
 | 8. Revisión | | | |
 | 9. Publicado | | | |

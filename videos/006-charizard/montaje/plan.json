@@ -1,0 +1,5430 @@
+{
+ "video": "006-charizard",
+ "fps": 30,
+ "padding": 0.45,
+ "tema": "lava",
+ "ranking": "006",
+ "notas": "Tiempos anclados a las palabras de la voz (audio/palabras.json). Componentes en remotion/src/sincro.tsx.",
+ "escenas": [
+  {
+   "id": "1.1",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "alto": 790,
+      "arriba": 50,
+      "gap": 260,
+      "items": [
+       {
+        "src": "cartas/c-shadowless.jpg",
+        "ratio": 0.7181,
+        "s": {
+         "es": 0,
+         "en": 0
+        }
+       },
+       {
+        "src": "cartas/c-base-1ed.jpg",
+        "ratio": 0.7149,
+        "s": {
+         "es": 0,
+         "en": 0
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 3.88,
+         "en": 3.44
+        },
+        "es": "US$264.000",
+        "en": "$264,000",
+        "x": 546,
+        "y": 850,
+        "centro": true,
+        "tam": 84
+       },
+       {
+        "s": {
+         "es": 4.48,
+         "en": 4.04
+        },
+        "es": "≈ 249.000€",
+        "en": "PSA 10",
+        "x": 546,
+        "y": 985,
+        "centro": true,
+        "tam": 40
+       },
+       {
+        "s": {
+         "es": 7.1,
+         "en": 7.18
+        },
+        "es": "US$1.???.???",
+        "en": "$1,???,???",
+        "x": 1374,
+        "y": 850,
+        "centro": true,
+        "color": "rojo",
+        "tam": 92
+       },
+       {
+        "s": {
+         "es": 8.62,
+         "en": 8.7
+        },
+        "es": "¿?",
+        "en": "?",
+        "x": 960,
+        "y": 330,
+        "centro": true,
+        "color": "rojo",
+        "tam": 130
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 9.94,
+      "en": 9.94
+     },
+     "modo": "cae"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/clic-funda.mp3",
+     "at": {
+      "es": 0.15,
+      "en": 0.15
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/clic-funda.mp3",
+     "at": {
+      "es": 0.4,
+      "en": 0.4
+     },
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": {
+      "es": 3.68,
+      "en": 3.24
+     },
+     "vol": 0.35
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 7.1,
+      "en": 7.18
+     },
+     "vol": 0.9
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 10.19,
+      "en": 10.19
+     },
+     "vol": 0.6
+    }
+   ],
+   "epica_desde": 0
+  },
+  {
+   "id": "2.1",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/c-gs-en.jpg",
+      "ratio": 0.7175,
+      "pantalla": true,
+      "velo": true,
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         20,
+         22
+        ],
+        "zoom": 5.4
+       },
+       {
+        "s": {
+         "es": 3.1,
+         "en": 3.66
+        },
+        "foco": [
+         57,
+         20
+        ],
+        "zoom": 5.2
+       },
+       {
+        "s": {
+         "es": 4.14,
+         "en": 4.7
+        },
+        "foco": [
+         84,
+         17
+        ],
+        "zoom": 4.6
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0.5,
+         "en": 0.5
+        },
+        "es": "Nº 7",
+        "en": "No. 7",
+        "x": 90,
+        "y": 70,
+        "color": "rojo",
+        "tam": 130
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 5.58,
+      "en": 6.06
+     },
+     "q": {
+      "src": "cartas/c-gs-en.jpg",
+      "ratio": 0.7175,
+      "brillo": true,
+      "camara": [
+       {
+        "s": {
+         "es": 5.64,
+         "en": 5.72
+        },
+        "foco": [
+         92,
+         8
+        ],
+        "zoom": 3.2
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 6.34,
+         "en": 6.42
+        },
+        "x": 91.3,
+        "y": 6,
+        "w": 10,
+        "h": 7
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 0.66,
+         "en": 0.54
+        },
+        "es": "Variocolor",
+        "en": "Shiny",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 5.64,
+         "en": 5.72
+        },
+        "es": "No es de tipo Fuego",
+        "en": "Isn't a Fire type"
+       },
+       {
+        "s": {
+         "es": 7.34,
+         "en": 7.54
+        },
+        "es": "Tipo Oscuro",
+        "en": "Darkness type",
+        "grande": true
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/llamas.mp3",
+     "at": {
+      "es": 0.1,
+      "en": 0.1
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": {
+      "es": 4.14,
+      "en": 4.7
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 5.58,
+      "en": 6.06
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 11.92,
+      "en": 12.48
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 12.92,
+      "en": 13.6
+     },
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "2.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/c-gs-jp1ed.jpg",
+      "ratio": 0.7123,
+      "camara": [
+       {
+        "s": {
+         "es": 0.1,
+         "en": 0.1
+        },
+        "foco": [
+         38,
+         7
+        ],
+        "zoom": 3.3
+       },
+       {
+        "s": {
+         "es": 4.46,
+         "en": 4.17
+        },
+        "foco": [
+         50,
+         50
+        ],
+        "zoom": 1
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 1,
+         "en": 1
+        },
+        "x": 39,
+        "y": 5.9,
+        "w": 9,
+        "h": 7
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 2.46,
+         "en": 2.17
+        },
+        "es": "Gold Star",
+        "en": "Gold Star",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 6.48,
+         "en": 7.2
+        },
+        "es": "1 cada 2 cajas de sobres",
+        "en": "1 in every 2 booster boxes"
+       },
+       {
+        "s": {
+         "es": 8.36,
+         "en": 9.6
+        },
+        "es": "(de media, según Goldin)",
+        "en": "(on average, per Goldin)"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 9.18,
+      "en": 10.46
+     },
+     "modo": "rev7"
+    },
+    {
+     "tipo": "detalles",
+     "ini": {
+      "es": 13.3,
+      "en": 15.22
+     },
+     "q": {
+      "items": [
+       {
+        "src": "cartas/esquina-gs-jp1ed.jpg",
+        "ratio": 1.5129,
+        "foco": [
+         30,
+         62
+        ],
+        "ancho": 1100,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "1ª edición",
+        "en": "1st Edition",
+        "circulo": {
+         "x": 23.4,
+         "y": 69.5,
+         "w": 15,
+         "h": 25
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 1.0,
+         "en": 1.0
+        },
+        "es": "Negro sobre negro",
+        "en": "Black on black",
+        "x": 1280,
+        "y": 330,
+        "color": "rojo",
+        "tam": 62
+       },
+       {
+        "s": {
+         "es": 1.4,
+         "en": 1.4
+        },
+        "es": "(foto aclarada)",
+        "en": "(photo brightened)",
+        "x": 1320,
+        "y": 460,
+        "tam": 44
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "puntos",
+     "ini": {
+      "es": 16.42,
+      "en": 17.78
+     },
+     "q": {
+      "grupos": [
+       {
+        "total": 886,
+        "n": 82,
+        "s_total": {
+         "es": 0,
+         "en": 0
+        },
+        "s_n": {
+         "es": 3.58,
+         "en": 3.26
+        },
+        "total_txt": {
+         "es": "PSA ha revisado 886",
+         "en": "PSA has graded 886"
+        },
+        "n_txt": {
+         "es": "82 con un PSA 10",
+         "en": "82 are a PSA 10"
+        },
+        "src": "cartas/c-gs-jp1ed.jpg"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 22.51,
+      "en": 23.34
+     },
+     "q": {
+      "src": "cartas/c-gs-jp1ed.jpg",
+      "ratio": 0.7123,
+      "brillo": true,
+      "etiqueta": {
+       "es": "Nº 7 · Gold Star japonesa (2006) · 052/068 · 1ª edición · Ilustración: Masakazu Fukuda",
+       "en": "No. 7 · Japanese Gold Star (2006) · 052/068 · 1st Edition · Art: Masakazu Fukuda"
+      },
+      "notas": [
+       {
+        "s": {
+         "es": 0.7,
+         "en": 0.66
+        },
+        "es": "Goldin · nov. 2026",
+        "en": "Goldin · Nov 2026"
+       },
+       {
+        "s": {
+         "es": 2.66,
+         "en": 2.66
+        },
+        "es": "US$268.400",
+        "en": "$268,400",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 3.01,
+         "en": 3.01
+        },
+        "es": "≈ 254.000€",
+        "en": ""
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": {
+      "es": 0.9,
+      "en": 0.9
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 9.68,
+      "en": 10.96
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 13.6,
+      "en": 15.52
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 20.0,
+      "en": 21.04
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": {
+      "es": 24.87,
+      "en": 25.7
+     },
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "3.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "modo": "rev6"
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 2.1,
+      "en": 2.46
+     },
+     "q": {
+      "alto": 820,
+      "gap": 240,
+      "arriba": 90,
+      "items": [
+       {
+        "src": "cartas/c-gs-jp1ed.jpg",
+        "ratio": 0.7123,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "Nº 7",
+         "en": "No. 7"
+        }
+       },
+       {
+        "src": "cartas/c-gs-jp.jpg",
+        "ratio": 0.7143,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "Nº 6",
+         "en": "No. 6"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "detalles",
+     "ini": {
+      "es": 4.94,
+      "en": 5.18
+     },
+     "q": {
+      "items": [
+       {
+        "src": "cartas/esquina-gs-jp1ed.jpg",
+        "ratio": 1.5129,
+        "foco": [
+         33,
+         50
+        ],
+        "ancho": 790,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Con sello",
+        "en": "Stamp",
+        "circulo": {
+         "x": 23.4,
+         "y": 69.5,
+         "w": 15,
+         "h": 25
+        }
+       },
+       {
+        "src": "cartas/esquina-gs-jp.jpg",
+        "ratio": 1.5221,
+        "foco": [
+         33,
+         50
+        ],
+        "ancho": 790,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Sin sello",
+        "en": "No stamp",
+        "circulo": {
+         "x": 23.4,
+         "y": 70.5,
+         "w": 15,
+         "h": 25
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 2.0,
+         "en": 2.24
+        },
+        "es": "¿Costará menos?",
+        "en": "Worth less?",
+        "x": 960,
+        "y": 60,
+        "centro": true,
+        "color": "rojo",
+        "tam": 72
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 9.84,
+      "en": 10.04
+     },
+     "q": {
+      "src": "cartas/c-gs-jp.jpg",
+      "ratio": 0.7143,
+      "brillo": true,
+      "etiqueta": {
+       "es": "Nº 6 · Gold Star japonesa · sin sello de 1ª edición",
+       "en": "No. 6 · Japanese Gold Star · no 1st Edition stamp"
+      },
+      "notas": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Goldin · oct. 2026",
+        "en": "Goldin · Oct 2026"
+       },
+       {
+        "s": {
+         "es": 1.52,
+         "en": 1.4
+        },
+        "es": "91 pujas",
+        "en": "91 bids"
+       },
+       {
+        "s": {
+         "es": 4.0,
+         "en": 3.76
+        },
+        "es": "US$329.400",
+        "en": "$329,400",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 4.35,
+         "en": 4.11
+        },
+        "es": "≈ 311.000€",
+        "en": ""
+       },
+       {
+        "s": {
+         "es": 6.92,
+         "en": 7.08
+        },
+        "es": "61.000 dólares más",
+        "en": "$61,000 more",
+        "color": "verde",
+        "grande": true
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 0.6,
+      "en": 0.6
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 5.24,
+      "en": 5.48
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/redoble.mp3",
+     "at": {
+      "es": 11.84,
+      "en": 11.8
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 13.84,
+      "en": 13.8
+     },
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "id": "3.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "puntos",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "grupos": [
+       {
+        "total": 886,
+        "n": 82,
+        "s_total": {
+         "es": 0,
+         "en": 0
+        },
+        "s_n": {
+         "es": 0.5,
+         "en": 0.5
+        },
+        "total_txt": {
+         "es": "Con sello: 886",
+         "en": "Stamped: 886"
+        },
+        "n_txt": {
+         "es": "82 dieces",
+         "en": "82 tens"
+        },
+        "src": "cartas/c-gs-jp1ed.jpg"
+       },
+       {
+        "total": 660,
+        "n": 31,
+        "s_total": {
+         "es": 2.16,
+         "en": 1.88
+        },
+        "s_n": {
+         "es": 4.56,
+         "en": 2.8
+        },
+        "total_txt": {
+         "es": "Sin sello: 660",
+         "en": "Unstamped: 660"
+        },
+        "n_txt": {
+         "es": "31 dieces",
+         "en": "31 tens"
+        },
+        "src": "cartas/c-gs-jp.jpg"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 9.07,
+      "en": 8.86
+     },
+     "q": {
+      "alto": 700,
+      "gap": 240,
+      "arriba": 90,
+      "items": [
+       {
+        "src": "cartas/c-gs-jp1ed.jpg",
+        "ratio": 0.7123,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "US$268.400 · ≈ 254.000€",
+         "en": "$268,400"
+        }
+       },
+       {
+        "src": "cartas/c-gs-jp.jpg",
+        "ratio": 0.7143,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "US$329.400 · ≈ 311.000€",
+         "en": "$329,400"
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0.3,
+         "en": 0.3
+        },
+        "es": "Dos subastas, no una regla",
+        "en": "Two auctions, not a rule",
+        "x": 960,
+        "y": 950,
+        "centro": true,
+        "color": "rojo",
+        "tam": 64,
+        "fin": {
+         "es": 3.78,
+         "en": 3.94
+        }
+       },
+       {
+        "s": {
+         "es": 3.78,
+         "en": 3.94
+        },
+        "es": "Recuérdalo para la nº 1…",
+        "en": "Remember this at No. 1…",
+        "x": 960,
+        "y": 950,
+        "centro": true,
+        "tam": 64
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 0.5,
+      "en": 0.5
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 5.06,
+      "en": 6.26
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 9.07,
+      "en": 8.86
+     },
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "4.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "modo": "rev5"
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 2.3,
+      "en": 2.3
+     },
+     "q": {
+      "src": "cartas/c-gs-en.jpg",
+      "ratio": 0.7175,
+      "brillo": true,
+      "etiqueta": {
+       "es": "Nº 5 · EX Dragon Frontiers (2006) · 100/101 · Gold Star · Ilustración: Masakazu Fukuda",
+       "en": "No. 5 · EX Dragon Frontiers (2006) · 100/101 · Gold Star · Art: Masakazu Fukuda"
+      },
+      "notas": [
+       {
+        "s": {
+         "es": 0.18,
+         "en": 0.58
+        },
+        "es": "Ahora en inglés",
+        "en": "Now in English",
+        "color": "rojo",
+        "grande": true
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "puntos",
+     "ini": {
+      "es": 6.64,
+      "en": 6.48
+     },
+     "q": {
+      "grupos": [
+       {
+        "total": 5806,
+        "n": 98,
+        "s_total": {
+         "es": 0,
+         "en": 0
+        },
+        "s_n": {
+         "es": 3.54,
+         "en": 3.36
+        },
+        "total_txt": {
+         "es": "PSA ha revisado 5.806",
+         "en": "PSA has graded 5,806"
+        },
+        "n_txt": {
+         "es": "98 con un PSA 10",
+         "en": "98 are a PSA 10"
+        },
+        "src": "cartas/c-gs-en.jpg"
+       }
+      ],
+      "pie": {
+       "s": {
+        "es": 6.26,
+        "en": 5.92
+       },
+       "es": "ni 2 de cada 100",
+       "en": "fewer than 2 in 100"
+      }
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 0.6,
+      "en": 0.6
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/clic-funda.mp3",
+     "at": {
+      "es": 2.3,
+      "en": 2.3
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 10.18,
+      "en": 9.84
+     },
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "4.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "lineas",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "titulo": {
+       "es": "Gold Star inglesa 100/101 · PSA 10",
+       "en": "English Gold Star 100/101 · PSA 10"
+      },
+      "carta": "cartas/c-gs-en.jpg",
+      "cartaPos": {
+       "left": 790,
+       "top": 515,
+       "alto": 385,
+       "giro": 4
+      },
+      "pts": [
+       {
+        "s": {
+         "es": 2.8,
+         "en": 2.92
+        },
+        "x": 350,
+        "y": 773,
+        "fecha": {
+         "es": "feb. 2026",
+         "en": "Feb 2026"
+        },
+        "nota": {
+         "es": "≈ 94.000€",
+         "en": ""
+        },
+        "dx": -100,
+        "tam": 58,
+        "precio": {
+         "es": "US$100.000",
+         "en": "$100,000"
+        }
+       },
+       {
+        "s": {
+         "es": 7.04,
+         "en": 5.92
+        },
+        "x": 690,
+        "y": 440,
+        "fecha": {
+         "es": "sept. 2026",
+         "en": "Sept 2026"
+        },
+        "nota": {
+         "es": "≈ 363.000€",
+         "en": ""
+        },
+        "dx": -130,
+        "precio": {
+         "es": "US$384.000",
+         "en": "$384,000"
+        }
+       },
+       {
+        "s": {
+         "es": 11.44,
+         "en": 11.0
+        },
+        "x": 1080,
+        "y": 300,
+        "fecha": {
+         "es": "26 oct. · Fanatics · 44 pujas",
+         "en": "Oct 26 · Fanatics · 44 bids"
+        },
+        "nota": {
+         "es": "≈ 476.000€",
+         "en": ""
+        },
+        "tam": 104,
+        "precio": {
+         "es": "US$504.000",
+         "en": "$504,000"
+        }
+       },
+       {
+        "s": {
+         "es": 17.8,
+         "en": 15.04
+        },
+        "x": 1380,
+        "y": 412,
+        "fecha": {
+         "es": "2 nov.",
+         "en": "Nov 2"
+        },
+        "nota": {
+         "es": "≈ 385.000€",
+         "en": ""
+        },
+        "abajo": true,
+        "dx": 90,
+        "precio": {
+         "es": "US$408.000",
+         "en": "$408,000"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 19.34,
+      "en": 16.82
+     },
+     "q": {
+      "src": "cartas/c-gs-en.jpg",
+      "ratio": 0.7175,
+      "camara": [
+       {
+        "s": {
+         "es": 4.6,
+         "en": 4.04
+        },
+        "foco": [
+         22,
+         22
+        ],
+        "zoom": 2.4
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 2.18,
+         "en": 1.74
+        },
+        "es": "No es un consejo",
+        "en": "This isn't",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 3.18,
+         "en": 2.54
+        },
+        "es": "de inversión",
+        "en": "investment advice",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 6.9,
+         "en": 6.1
+        },
+        "es": "…y también se quema",
+        "en": "…and it also burns",
+        "color": "rojo"
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 2.8,
+      "en": 2.92
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 7.04,
+      "en": 5.92
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/nota-sube.mp3",
+     "at": {
+      "es": 10.64,
+      "en": 10.2
+     },
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 11.44,
+      "en": 11.0
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/nota-baja.mp3",
+     "at": {
+      "es": 17.8,
+      "en": 15.04
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/llamas.mp3",
+     "at": {
+      "es": 23.94,
+      "en": 20.86
+     },
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "4.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "modo": "hasta5"
+    },
+    {
+     "tipo": "siluetas",
+     "ini": {
+      "es": 4.1,
+      "en": 4.42
+     },
+     "q": {
+      "s": [
+       {
+        "es": 0,
+        "en": 0
+       },
+       {
+        "es": 0.25,
+        "en": 0.25
+       },
+       {
+        "es": 0.5,
+        "en": 0.5
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 4.1,
+      "en": 4.42
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 4.35,
+      "en": 4.67
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 4.6,
+      "en": 4.92
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 7.88,
+      "en": 8.0
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 8.6,
+      "en": 8.44
+     },
+     "vol": 0.6
+    }
+   ],
+   "rotulo": {
+    "tipo": "dato",
+    "at": {
+     "es": 7.88,
+     "en": 8.0
+    },
+    "es": [
+     "Dale alas a este canal",
+     "Me gusta · Suscríbete"
+    ],
+    "en": [
+     "Help this channel grow its wings",
+     "Like · Subscribe"
+    ],
+    "lado": "der"
+   }
+  },
+  {
+   "id": "5.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "modo": "rev4"
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 1.9,
+      "en": 2.5
+     },
+     "q": {
+      "src": "cartas/c-jp-estrella.jpg",
+      "ratio": 0.7192,
+      "brillo": true,
+      "etiqueta": {
+       "es": "Nº 4 · Base Set japonés (1996) · con símbolo de rareza ★ · Ilustración: Mitsuhiro Arita",
+       "en": "No. 4 · Japanese Base Set (1996) · with rarity symbol ★ · Art: Mitsuhiro Arita"
+      },
+      "camara": [
+       {
+        "s": {
+         "es": 8.88,
+         "en": 8.76
+        },
+        "foco": [
+         93,
+         96
+        ],
+        "zoom": 4.6
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 10.38,
+         "en": 9.94
+        },
+        "x": 93.8,
+        "y": 96.3,
+        "w": 6.5,
+        "h": 4.2
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 3.34,
+         "en": 3.34
+        },
+        "es": "Dibujo: Mitsuhiro Arita",
+        "en": "Art: Mitsuhiro Arita",
+        "color": "verde"
+       },
+       {
+        "s": {
+         "es": 5.98,
+         "en": 6.34
+        },
+        "es": "Japón, 1996",
+        "en": "Japan, 1996",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 10.38,
+         "en": 9.94
+        },
+        "es": "Una estrella negra",
+        "en": "A black star",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 12.98,
+         "en": 13.1
+        },
+        "es": "No es un adorno",
+        "en": "It's not decoration"
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 0.6,
+      "en": 0.6
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": {
+      "es": 1.9,
+      "en": 2.5
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 12.28,
+      "en": 12.44
+     },
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "id": "5.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/c-jp-estrella.jpg",
+      "ratio": 0.7192,
+      "brillo": true,
+      "notas": [
+       {
+        "s": {
+         "es": 0.2,
+         "en": 0.2
+        },
+        "es": "Con un PSA 10",
+        "en": "With a PSA 10",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 3.41,
+         "en": 2.4
+        },
+        "es": "sept. 2026",
+        "en": "Sept 2026"
+       },
+       {
+        "s": {
+         "es": 4.22,
+         "en": 3.56
+        },
+        "es": "US$40.800",
+        "en": "$40,800",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 4.57,
+         "en": 3.91
+        },
+        "es": "≈ 39.000€",
+        "en": ""
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 6.27,
+      "en": 5.94
+     },
+     "q": {
+      "src": "cartas/japonesa-bgs10bl-0016854421.jpg",
+      "ratio": 0.6377,
+      "pantalla": true,
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         52,
+         10
+        ],
+        "zoom": 3.6
+       },
+       {
+        "s": {
+         "es": 2.9,
+         "en": 2.9
+        },
+        "foco": [
+         52,
+         13.5
+        ],
+        "zoom": 5.2
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 2.9,
+         "en": 2.9
+        },
+        "x": 34.5,
+        "y": 12.8,
+        "w": 21,
+        "h": 2.3
+       },
+       {
+        "s": {
+         "es": 4.18,
+         "en": 4.3
+        },
+        "x": 59,
+        "y": 13.0,
+        "w": 18,
+        "h": 2.3
+       },
+       {
+        "s": {
+         "es": 5.26,
+         "en": 5.54
+        },
+        "x": 34.5,
+        "y": 15.1,
+        "w": 21,
+        "h": 2.3
+       },
+       {
+        "s": {
+         "es": 6.3,
+         "en": 7.18
+        },
+        "x": 59,
+        "y": 15.1,
+        "w": 18,
+        "h": 2.3
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0.98,
+         "en": 1.58
+        },
+        "es": "Black Label de Beckett",
+        "en": "Beckett's Black Label",
+        "x": 960,
+        "y": 860,
+        "centro": true,
+        "color": "rojo",
+        "tam": 92
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 13.71,
+      "en": 14.26
+     },
+     "q": {
+      "src": "cartas/japonesa-bgs10bl-0016854421.jpg",
+      "ratio": 0.6377,
+      "brillo": true,
+      "notas": [
+       {
+        "s": {
+         "es": 1.7,
+         "en": 1.82
+        },
+        "es": "Más de 1.780 revisadas",
+        "en": "Over 1,780 graded"
+       },
+       {
+        "s": {
+         "es": 4.34,
+         "en": 4.46
+        },
+        "es": "Solo 3 la tenían",
+        "en": "Just 3 had it",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 4.94,
+         "en": 5.06
+        },
+        "es": "(según Goldin)",
+        "en": "(per Goldin)"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "barras",
+     "ini": {
+      "es": 19.63,
+      "en": 20.14
+     },
+     "q": {
+      "nitida": true,
+      "ha": 62,
+      "hb": 788,
+      "carta": "cartas/c-jp-estrella.jpg",
+      "tituloA": {
+       "es": 0,
+       "en": 0
+      },
+      "tituloB": {
+       "es": 0,
+       "en": 0
+      },
+      "a": {
+       "s": {
+        "es": 1.0,
+        "en": 1.0
+       },
+       "fecha": {
+        "es": "PSA 10 · sept. 2026",
+        "en": "PSA 10 · Sept 2026"
+       },
+       "precio": {
+        "es": "US$40.800",
+        "en": "$40,800"
+       },
+       "nota": {
+        "es": "≈ 39.000€",
+        "en": ""
+       }
+      },
+      "b": {
+       "s": {
+        "es": 1.74,
+        "en": 1.94
+       },
+       "fecha": {
+        "es": "Black Label · Goldin, ago. 2026",
+        "en": "Black Label · Goldin, Aug 2026"
+       },
+       "precio": {
+        "es": "US$518.500",
+        "en": "$518,500"
+       },
+       "nota": {
+        "es": "≈ 490.000€",
+        "en": ""
+       }
+      }
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/contador.mp3",
+     "at": {
+      "es": 4.02,
+      "en": 3.36
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 6.27,
+      "en": 5.94
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 9.17,
+      "en": 8.84
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 10.45,
+      "en": 10.24
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 11.53,
+      "en": 11.48
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 12.57,
+      "en": 13.12
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/nota-sube.mp3",
+     "at": {
+      "es": 21.47,
+      "en": 22.18
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 22.67,
+      "en": 23.38
+     },
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "id": "6.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "modo": "rev3"
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 2.26,
+      "en": 2.46
+     },
+     "q": {
+      "src": "cartas/c-legendary.jpg",
+      "ratio": 0.7134,
+      "etiqueta": {
+       "es": "Nº 3 · Legendary Collection (2002) · reverse holo · Ilustración: Mitsuhiro Arita",
+       "en": "No. 3 · Legendary Collection (2002) · reverse holo · Art: Mitsuhiro Arita"
+      },
+      "notas": [
+       {
+        "s": {
+         "es": 1.54,
+         "en": 2.1
+        },
+        "es": "Legendary Collection",
+        "en": "Legendary Collection",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 6.02,
+         "en": 6.26
+        },
+        "es": "Se vendió mal",
+        "en": "Didn't sell well",
+        "color": "rojo",
+        "grande": true
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 9.04,
+      "en": 9.82
+     },
+     "q": {
+      "src": "cartas/c-legendary.jpg",
+      "ratio": 0.7134,
+      "brillo": true,
+      "etiqueta": {
+       "es": "Nº 3 · Legendary Collection (2002) · reverse holo · Ilustración: Mitsuhiro Arita",
+       "en": "No. 3 · Legendary Collection (2002) · reverse holo · Art: Mitsuhiro Arita"
+      },
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         50,
+         78
+        ],
+        "zoom": 2.4
+       },
+       {
+        "s": {
+         "es": 3.34,
+         "en": 4.38
+        },
+        "foco": [
+         50,
+         33
+        ],
+        "zoom": 1.5
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 1.94,
+         "en": 2.82
+        },
+        "es": "Un estallido de brillo",
+        "en": "A burst of shine",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 3.94,
+         "en": 4.98
+        },
+        "es": "menos en el dibujo",
+        "en": "except on the artwork"
+       },
+       {
+        "s": {
+         "es": 5.26,
+         "en": 6.38
+        },
+        "es": "Reverse holo",
+        "en": "Reverse holo",
+        "color": "verde",
+        "grande": true
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "puntos",
+     "ini": {
+      "es": 16.16,
+      "en": 18.08
+     },
+     "q": {
+      "grupos": [
+       {
+        "total": 4964,
+        "n": 86,
+        "s_total": {
+         "es": 0,
+         "en": 0
+        },
+        "s_n": {
+         "es": 3.6,
+         "en": 3.52
+        },
+        "total_txt": {
+         "es": "PSA ha revisado 4.964",
+         "en": "PSA has graded 4,964"
+        },
+        "n_txt": {
+         "es": "86 con un PSA 10",
+         "en": "86 are a PSA 10"
+        },
+        "src": "cartas/c-legendary.jpg"
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 0.6,
+      "en": 0.6
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/nota-baja.mp3",
+     "at": {
+      "es": 8.28,
+      "en": 8.72
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/fuegos-artificiales.mp3",
+     "at": {
+      "es": 10.68,
+      "en": 12.34
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": {
+      "es": 9.04,
+      "en": 9.82
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 19.76,
+      "en": 21.6
+     },
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "6.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "lineas",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "titulo": {
+       "es": "Legendary Collection reverse · PSA 10",
+       "en": "Legendary Collection reverse · PSA 10"
+      },
+      "carta": "cartas/c-legendary.jpg",
+      "cartaPos": {
+       "left": 120,
+       "top": 50,
+       "alto": 470,
+       "giro": -4
+      },
+      "pts": [
+       {
+        "s": {
+         "es": 2.32,
+         "en": 2.48
+        },
+        "x": 230,
+        "y": 880,
+        "fecha": {
+         "es": "jun. 2022",
+         "en": "Jun 2022"
+        },
+        "nota": {
+         "es": "≈ 9.600€",
+         "en": ""
+        },
+        "tam": 62,
+        "precio": {
+         "es": "US$10.200",
+         "en": "$10,200"
+        }
+       },
+       {
+        "s": {
+         "es": 8.04,
+         "en": 6.72
+        },
+        "x": 690,
+        "y": 856,
+        "fecha": {
+         "es": "abr. 2025",
+         "en": "Apr 2025"
+        },
+        "nota": {
+         "es": "≈ 33.000€",
+         "en": ""
+        },
+        "tam": 62,
+        "dx": -120,
+        "precio": {
+         "es": "US$34.800",
+         "en": "$34,800"
+        }
+       },
+       {
+        "s": {
+         "es": 12.36,
+         "en": 11.68
+        },
+        "x": 1040,
+        "y": 300,
+        "fecha": {
+         "es": "12 oct. 2026 · Fanatics",
+         "en": "Oct 12, 2026 · Fanatics"
+        },
+        "nota": {
+         "es": "≈ 567.000€",
+         "en": ""
+        },
+        "tam": 104,
+        "dx": -230,
+        "precio": {
+         "es": "US$600.000",
+         "en": "$600,000"
+        }
+       },
+       {
+        "s": {
+         "es": 21.12,
+         "en": 18.8
+        },
+        "x": 1220,
+        "y": 324,
+        "fecha": {
+         "es": "19 oct.",
+         "en": "Oct 19"
+        },
+        "nota": {
+         "es": "≈ 544.000€",
+         "en": ""
+        },
+        "tam": 62,
+        "dx": 60,
+        "precio": {
+         "es": "US$576.000",
+         "en": "$576,000"
+        }
+       },
+       {
+        "s": {
+         "es": 21.62,
+         "en": 19.3
+        },
+        "x": 1420,
+        "y": 430,
+        "fecha": {
+         "es": "23 oct.",
+         "en": "Oct 23"
+        },
+        "nota": {
+         "es": "≈ 442.000€",
+         "en": ""
+        },
+        "tam": 62,
+        "abajo": true,
+        "precio": {
+         "es": "US$468.000",
+         "en": "$468,000"
+        }
+       },
+       {
+        "s": {
+         "es": 22.12,
+         "en": 19.8
+        },
+        "x": 1620,
+        "y": 398,
+        "fecha": {
+         "es": "7 dic. · Goldin",
+         "en": "Dec 7 · Goldin"
+        },
+        "nota": {
+         "es": "≈ 473.000€",
+         "en": ""
+        },
+        "tam": 62,
+        "precio": {
+         "es": "US$500.200",
+         "en": "$500,200"
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 16.72,
+         "en": 14.24
+        },
+        "es": "Casi ×60 en 4 años",
+        "en": "Almost 60× in 4 years",
+        "x": 1080,
+        "y": 740,
+        "color": "verde",
+        "tam": 70
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/reloj.mp3",
+     "at": {
+      "es": 0.1,
+      "en": 0.1
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 2.32,
+      "en": 2.48
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 8.04,
+      "en": 6.72
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/nota-sube.mp3",
+     "at": {
+      "es": 11.46,
+      "en": 10.78
+     },
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 12.36,
+      "en": 11.68
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 12.36,
+      "en": 11.68
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 21.12,
+      "en": 18.8
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 21.62,
+      "en": 19.3
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 22.12,
+      "en": 19.8
+     },
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "7.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "detalles",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "items": [
+       {
+        "src": "cartas/c-jp-estrella.jpg",
+        "ratio": 0.7192,
+        "foco": [
+         88,
+         92
+        ],
+        "ancho": 2100,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Nº 4 · con ★",
+        "en": "No. 4 · with ★",
+        "circulo": {
+         "x": 93.8,
+         "y": 96.3,
+         "w": 6.5,
+         "h": 4.2
+        }
+       },
+       {
+        "src": "cartas/c-jp-sin.jpg",
+        "ratio": 0.7131,
+        "foco": [
+         88,
+         92
+        ],
+        "ancho": 2100,
+        "s": {
+         "es": 1.74,
+         "en": 1.58
+        },
+        "es": "Nº 2 · sin ★",
+        "en": "No. 2 · no ★",
+        "circulo": {
+         "x": 93.8,
+         "y": 96.3,
+         "w": 6.5,
+         "h": 4.2
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 4.03,
+      "en": 3.42
+     },
+     "modo": "rev2x"
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 9.59,
+      "en": 8.58
+     },
+     "q": {
+      "alto": 720,
+      "gap": 260,
+      "arriba": 90,
+      "items": [
+       {
+        "src": "cartas/c-jp-sin.jpg",
+        "ratio": 0.7131,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "Sin ★: 1.260 revisadas",
+         "en": "No ★: 1,260 graded"
+        }
+       },
+       {
+        "src": "cartas/c-jp-estrella.jpg",
+        "ratio": 0.7192,
+        "s": {
+         "es": 3.08,
+         "en": 3.16
+        },
+        "pie": {
+         "es": "Con ★: más de 24.000",
+         "en": "With ★: over 24,000"
+        }
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 14.83,
+      "en": 14.46
+     },
+     "q": {
+      "alto": 900,
+      "gap": 180,
+      "arriba": 90,
+      "items": [
+       {
+        "src": "cartas/c-jp-estrella.jpg",
+        "ratio": 0.7192,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "circulos": [
+         {
+          "s": {
+           "es": 3.84,
+           "en": 5.12
+          },
+          "x": 50,
+          "y": 57,
+          "w": 76,
+          "h": 6
+         }
+        ]
+       },
+       {
+        "src": "cartas/c-jp-sin.jpg",
+        "ratio": 0.7131,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "circulos": [
+         {
+          "s": {
+           "es": 4.14,
+           "en": 5.42
+          },
+          "x": 50,
+          "y": 57,
+          "w": 76,
+          "h": 6
+         }
+        ]
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 3.84,
+         "en": 5.12
+        },
+        "es": "Mira\naquí",
+        "en": "Look\nhere",
+        "x": 960,
+        "y": 470,
+        "centro": true,
+        "color": "rojo",
+        "tam": 60
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 0.4,
+      "en": 0.4
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 2.14,
+      "en": 1.98
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 4.53,
+      "en": 3.92
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/reloj.mp3",
+     "at": {
+      "es": 14.83,
+      "en": 14.46
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 18.67,
+      "en": 19.58
+     },
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "id": "7.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "franjas",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "items": [
+       {
+        "src": "cartas/franja-jp-estrella.jpg",
+        "ratio": 9.0909,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "titulo": {
+         "es": "Nº 4 · con estrella",
+         "en": "No. 4 · with the star"
+        },
+        "circulos": [
+         {
+          "s": {
+           "es": 2.08,
+           "en": 1.92
+          },
+          "x": 29.5,
+          "y": 47,
+          "w": 26,
+          "h": 62
+         },
+         {
+          "s": {
+           "es": 2.8,
+           "en": 3.12
+          },
+          "x": 51.7,
+          "y": 47,
+          "w": 15,
+          "h": 62
+         },
+         {
+          "s": {
+           "es": 3.96,
+           "en": 4.64
+          },
+          "x": 73.5,
+          "y": 47,
+          "w": 22,
+          "h": 62
+         }
+        ],
+        "notas": [
+         {
+          "s": {
+           "es": 2.08,
+           "en": 1.92
+          },
+          "es": "Pokémon Llama",
+          "en": "Flame Pokémon",
+          "color": "verde",
+          "x": 20
+         },
+         {
+          "s": {
+           "es": 2.8,
+           "en": 3.12
+          },
+          "es": "1,7 m",
+          "en": "1.7 m",
+          "color": "verde",
+          "x": 53
+         },
+         {
+          "s": {
+           "es": 3.96,
+           "en": 4.64
+          },
+          "es": "90,5 kg",
+          "en": "90.5 kg",
+          "color": "verde",
+          "x": 82
+         }
+        ]
+       },
+       {
+        "src": "cartas/franja-jp-sin.jpg",
+        "ratio": 8.8889,
+        "s": {
+         "es": 7.66,
+         "en": 8.46
+        },
+        "titulo": {
+         "es": "Nº 2 · sin estrella",
+         "en": "No. 2 · no star"
+        },
+        "circulos": [
+         {
+          "s": {
+           "es": 9.44,
+           "en": 9.92
+          },
+          "x": 29.5,
+          "y": 47,
+          "w": 30,
+          "h": 62
+         },
+         {
+          "s": {
+           "es": 10.44,
+           "en": 11.44
+          },
+          "x": 54,
+          "y": 47,
+          "w": 16,
+          "h": 62
+         },
+         {
+          "s": {
+           "es": 11.72,
+           "en": 12.8
+          },
+          "x": 75.5,
+          "y": 47,
+          "w": 21,
+          "h": 62
+         }
+        ],
+        "notas": [
+         {
+          "s": {
+           "es": 9.44,
+           "en": 9.92
+          },
+          "es": "Pokémon Superpoder",
+          "en": "Superpower Pokémon",
+          "color": "rojo",
+          "x": 20
+         },
+         {
+          "s": {
+           "es": 10.44,
+           "en": 11.44
+          },
+          "es": "1,5 m",
+          "en": "1.5 m",
+          "color": "rojo",
+          "x": 53
+         },
+         {
+          "s": {
+           "es": 11.72,
+           "en": 12.8
+          },
+          "es": "70,5 kg",
+          "en": "70.5 kg",
+          "color": "rojo",
+          "x": 82
+         }
+        ]
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 6.4,
+         "en": 7.2
+        },
+        "es": "✓ Charizard",
+        "en": "✓ Charizard",
+        "x": 1420,
+        "y": 90,
+        "color": "verde",
+        "tam": 64
+       },
+       {
+        "s": {
+         "es": 13.32,
+         "en": 14.64
+        },
+        "es": "¿Charizard?",
+        "en": "Charizard?",
+        "x": 1420,
+        "y": 570,
+        "color": "rojo",
+        "tam": 64
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 14.94,
+      "en": 16.38
+     },
+     "q": {
+      "src": "cartas/ref-base1-34.png",
+      "ratio": 0.7273,
+      "pantalla": true,
+      "tinte": {
+       "s": {
+        "es": 2.7,
+        "en": 2.93
+       },
+       "color": "#050102",
+       "fin": {
+        "es": 3.25,
+        "en": 3.48
+       }
+      },
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         53,
+         20
+        ],
+        "zoom": 3.3
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 3.15,
+         "en": 3.38
+        },
+        "es": "Machoke",
+        "en": "Machoke",
+        "x": 960,
+        "y": 820,
+        "centro": true,
+        "color": "rojo",
+        "tam": 170
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 2.08,
+      "en": 1.92
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 2.8,
+      "en": 3.12
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 3.96,
+      "en": 4.64
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 9.44,
+      "en": 9.92
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 10.44,
+      "en": 11.44
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 11.72,
+      "en": 12.8
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/reloj.mp3",
+     "at": {
+      "es": 14.94,
+      "en": 16.38
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 17.94,
+      "en": 19.61
+     },
+     "vol": 0.9
+    }
+   ]
+  },
+  {
+   "id": "7.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/ref-base1-34.png",
+      "ratio": 0.7273,
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         53,
+         37
+        ],
+        "zoom": 2.8
+       },
+       {
+        "s": {
+         "es": 2.08,
+         "en": 1.92
+        },
+        "foco": [
+         50,
+         52
+        ],
+        "zoom": 1.25
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 0.7,
+         "en": 0.7
+        },
+        "x": 53.5,
+        "y": 37.3,
+        "w": 19,
+        "h": 7,
+        "fin": {
+         "es": 2.38,
+         "en": 2.22
+        }
+       },
+       {
+        "s": {
+         "es": 4.24,
+         "en": 3.68
+        },
+        "x": 50,
+        "y": 55.4,
+        "w": 76,
+        "h": 5
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 0.7,
+         "en": 0.7
+        },
+        "es": "El del cinturón",
+        "en": "The belt guy",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 4.24,
+         "en": 3.68
+        },
+        "es": "Machoke: 1,5 m · 70,5 kg",
+        "en": "Machoke: 1.5 m · 70.5 kg"
+       },
+       {
+        "s": {
+         "es": 4.74,
+         "en": 4.18
+        },
+        "es": "(en su carta: 4'11\" · 155 lbs)",
+        "en": "(on the card: 4'11\" · 155 lbs)"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 8.62,
+      "en": 7.58
+     },
+     "q": {
+      "alto": 760,
+      "gap": 260,
+      "arriba": 70,
+      "items": [
+       {
+        "src": "cartas/c-jp-sin.jpg",
+        "ratio": 0.7131,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "Su dibujo…",
+         "en": "His artwork…"
+        }
+       },
+       {
+        "src": "cartas/ref-base1-34.png",
+        "ratio": 0.7273,
+        "s": {
+         "es": 0.5,
+         "en": 0.5
+        },
+        "pie": {
+         "es": "…los datos de otro",
+         "en": "…someone else's stats"
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0.6,
+         "en": 0.6
+        },
+        "es": "¿Cómo?",
+        "en": "How?",
+        "x": 960,
+        "y": 380,
+        "centro": true,
+        "color": "rojo",
+        "tam": 90,
+        "fin": {
+         "es": 1.44,
+         "en": 1.6
+        }
+       },
+       {
+        "s": {
+         "es": 1.44,
+         "en": 1.6
+        },
+        "es": "Un\nmisterio",
+        "en": "A\nmystery",
+        "x": 960,
+        "y": 340,
+        "centro": true,
+        "color": "rojo",
+        "tam": 78
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/golpe-suelo.mp3",
+     "at": {
+      "es": 0.3,
+      "en": 0.3
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 4.24,
+      "en": 3.68
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 10.06,
+      "en": 9.18
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 8.62,
+      "en": 7.58
+     },
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "7.4",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "puntos",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "grupos": [
+       {
+        "total": 1260,
+        "n": 10,
+        "s_total": {
+         "es": 0.2,
+         "en": 0.2
+        },
+        "s_n": {
+         "es": 2.16,
+         "en": 2.8
+        },
+        "total_txt": {
+         "es": "PSA ha revisado 1.260",
+         "en": "PSA has graded 1,260"
+        },
+        "n_txt": {
+         "es": "solo 10 con un PSA 10",
+         "en": "just 10 are a PSA 10"
+        },
+        "src": "cartas/c-jp-sin.jpg"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 4.42,
+      "en": 5.18
+     },
+     "q": {
+      "src": "cartas/norarity-psa10-24909560.jpg",
+      "ratio": 0.5945,
+      "brillo": true,
+      "camara": [
+       {
+        "s": {
+         "es": 8.08,
+         "en": 8.68
+        },
+        "foco": [
+         50,
+         70
+        ],
+        "zoom": 1.25
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 8.68,
+         "en": 9.28
+        },
+        "x": 50.5,
+        "y": 70.5,
+        "w": 82,
+        "h": 8
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Goldin · mar. 2026",
+        "en": "Goldin · Mar 2026"
+       },
+       {
+        "s": {
+         "es": 3.78,
+         "en": 3.46
+        },
+        "es": "US$1.232.200",
+        "en": "$1,232,200",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 4.13,
+         "en": 3.81
+        },
+        "es": "≈ 1.164.000€",
+        "en": ""
+       },
+       {
+        "s": {
+         "es": 8.68,
+         "en": 9.28
+        },
+        "es": "Firma de Arita, en la funda",
+        "en": "Arita's signature, on the case",
+        "color": "verde"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 16.1,
+      "en": 17.58
+     },
+     "q": {
+      "src": "cartas/c-jp-sin.jpg",
+      "ratio": 0.7131,
+      "brillo": true,
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         50,
+         30
+        ],
+        "zoom": 1.75
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Otra, sin firma",
+        "en": "Another, unsigned",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 0.9,
+         "en": 0.9
+        },
+        "es": "sept. 2025",
+        "en": "Sept 2025"
+       },
+       {
+        "s": {
+         "es": 2.58,
+         "en": 2.18
+        },
+        "es": "US$641.721",
+        "en": "$641,721",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 2.93,
+         "en": 2.53
+        },
+        "es": "≈ 606.000€",
+        "en": ""
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 2.16,
+      "en": 2.8
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/clic-funda.mp3",
+     "at": {
+      "es": 4.42,
+      "en": 5.18
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 8.2,
+      "en": 8.64
+     },
+     "vol": 0.9
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 8.5,
+      "en": 8.94
+     },
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 13.1,
+      "en": 14.46
+     },
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "8.1",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/c-expedition.jpg",
+      "ratio": 0.7112,
+      "pantalla": true,
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         72,
+         38
+        ],
+        "zoom": 4.6
+       },
+       {
+        "s": {
+         "es": 0.6,
+         "en": 0.6
+        },
+        "foco": [
+         46,
+         34
+        ],
+        "zoom": 3.15
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0.2,
+         "en": 0.2
+        },
+        "es": "«Escupe un fuego tan caliente\nque funde las rocas…",
+        "en": "“Spits fire that is hot enough\nto melt boulders…",
+        "x": 960,
+        "y": 830,
+        "centro": true,
+        "tam": 68
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 3.34,
+      "en": 3.42
+     },
+     "q": {
+      "src": "cartas/c-base-1ed.jpg",
+      "ratio": 0.7149,
+      "pantalla": true,
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         50,
+         62
+        ],
+        "zoom": 3.2
+       },
+       {
+        "s": {
+         "es": 0.1,
+         "en": 0.1
+        },
+        "foco": [
+         50,
+         90.5
+        ],
+        "zoom": 3.2
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 1.0,
+         "en": 1.0
+        },
+        "x": 49,
+        "y": 91,
+        "w": 88,
+        "h": 8
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0.2,
+         "en": 0.2
+        },
+        "es": "…Provoca incendios forestales sin querer».",
+        "en": "…Known to unintentionally cause forest fires.”",
+        "x": 960,
+        "y": 90,
+        "centro": true,
+        "tam": 64,
+        "fin": {
+         "es": 2.64,
+         "en": 3.2
+        }
+       },
+       {
+        "s": {
+         "es": 2.64,
+         "en": 3.2
+        },
+        "es": "La carta número uno",
+        "en": "Card number one",
+        "x": 960,
+        "y": 90,
+        "centro": true,
+        "color": "rojo",
+        "tam": 92
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/lava.mp3",
+     "at": {
+      "es": 0,
+      "en": 0
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/llamas.mp3",
+     "at": {
+      "es": 0.3,
+      "en": 0.3
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 3.34,
+      "en": 3.42
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 4.34,
+      "en": 4.42
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 5.98,
+      "en": 6.62
+     },
+     "vol": 0.6
+    }
+   ],
+   "epica_desde": 20
+  },
+  {
+   "id": "8.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "alto": 800,
+      "gap": 240,
+      "arriba": 140,
+      "items": [
+       {
+        "src": "cartas/c-shadowless.jpg",
+        "ratio": 0.7181,
+        "s": {
+         "es": 0,
+         "en": 0
+        }
+       },
+       {
+        "src": "cartas/c-base-1ed.jpg",
+        "ratio": 0.7149,
+        "s": {
+         "es": 0,
+         "en": 0
+        }
+       }
+      ],
+      "etiqueta": {
+       "es": "Nº 1 · Base Set (1999) · 4/102 · 1ª edición · Ilustración: Mitsuhiro Arita",
+       "en": "No. 1 · Base Set (1999) · 4/102 · 1st Edition · Art: Mitsuhiro Arita"
+      },
+      "papeles": [
+       {
+        "s": {
+         "es": 5.76,
+         "en": 5.68
+        },
+        "es": "¿La\nviste?",
+        "en": "Found\nit?",
+        "x": 960,
+        "y": 400,
+        "centro": true,
+        "color": "rojo",
+        "tam": 76
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "detalles",
+     "ini": {
+      "es": 7.26,
+      "en": 7.02
+     },
+     "q": {
+      "items": [
+       {
+        "src": "cartas/c-shadowless.jpg",
+        "ratio": 0.7181,
+        "foco": [
+         14,
+         55
+        ],
+        "ancho": 2200,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Nada",
+        "en": "Nothing",
+        "circulo": {
+         "x": 10.3,
+         "y": 55.1,
+         "w": 9,
+         "h": 6.4
+        }
+       },
+       {
+        "src": "cartas/c-base-1ed.jpg",
+        "ratio": 0.7149,
+        "foco": [
+         14,
+         55
+        ],
+        "ancho": 2200,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Edition 1",
+        "en": "Edition 1",
+        "circulo": {
+         "x": 10.3,
+         "y": 55.1,
+         "w": 9,
+         "h": 6.4
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 2.5,
+         "en": 2.38
+        },
+        "es": "El sello de 1ª edición",
+        "en": "The 1st Edition stamp",
+        "x": 960,
+        "y": 50,
+        "centro": true,
+        "color": "rojo",
+        "tam": 76
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 13.7,
+      "en": 12.94
+     },
+     "q": {
+      "alto": 740,
+      "gap": 260,
+      "arriba": 70,
+      "items": [
+       {
+        "src": "cartas/c-shadowless.jpg",
+        "ratio": 0.7181,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "Nº 8 · US$264.000 (≈ 249.000€)",
+         "en": "No. 8 · $264,000"
+        }
+       },
+       {
+        "src": "cartas/c-base-1ed.jpg",
+        "ratio": 0.7149,
+        "s": {
+         "es": 3.84,
+         "en": 3.08
+        },
+        "pie": {
+         "es": "Nº 1",
+         "en": "No. 1"
+        }
+       }
+      ],
+      "tamPie": 52
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 0.1,
+      "en": 0.1
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 7.56,
+      "en": 7.32
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 9.76,
+      "en": 9.4
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 17.54,
+      "en": 16.02
+     },
+     "vol": 0.7
+    }
+   ]
+  },
+  {
+   "id": "8.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/c-base-1ed.jpg",
+      "ratio": 0.7149,
+      "brillo": true,
+      "alto": 940
+     }
+    },
+    {
+     "tipo": "lineas",
+     "ini": {
+      "es": 1.83,
+      "en": 2.27
+     },
+     "q": {
+      "titulo": {
+       "es": "Charizard 1ª edición · PSA 10",
+       "en": "1st Edition Charizard · PSA 10"
+      },
+      "carta": "cartas/c-base-1ed.jpg",
+      "cartaPos": {
+       "left": 130,
+       "top": 60,
+       "alto": 500,
+       "giro": -4
+      },
+      "pts": [
+       {
+        "s": {
+         "es": 6.69,
+         "en": 5.01
+        },
+        "x": 640,
+        "y": 802,
+        "fecha": {
+         "es": "oct. 2020 · Logan Paul la compra",
+         "en": "Oct 2020 · Logan Paul buys it"
+        },
+        "nota": {
+         "es": "≈ 142.000€",
+         "en": ""
+        },
+        "tam": 88,
+        "dx": -120,
+        "precio": {
+         "es": "US$150.000",
+         "en": "$150,000"
+        }
+       },
+       {
+        "s": {
+         "es": 13.13,
+         "en": 12.07
+        },
+        "x": 1380,
+        "y": 300,
+        "fecha": {
+         "es": "jun. 2021 · contra Mayweather",
+         "en": "Jun 2021 · vs. Mayweather"
+        },
+        "nota": {
+         "es": "≈ 945.000€",
+         "en": ""
+        },
+        "tam": 104,
+        "gris": true,
+        "precio": {
+         "es": "US$1.000.000",
+         "en": "$1,000,000"
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 13.93,
+         "en": 12.87
+        },
+        "es": "«Vale un millón» (según él)",
+        "en": "“Worth a million” (he says)",
+        "x": 1000,
+        "y": 720,
+        "color": "rojo",
+        "tam": 54
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/campana-ring.mp3",
+     "at": {
+      "es": 0.62,
+      "en": 0.86
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 8.52,
+      "en": 7.28
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/campana-ring.mp3",
+     "at": {
+      "es": 10.66,
+      "en": 10.0
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/nota-sube.mp3",
+     "at": {
+      "es": 15.16,
+      "en": 14.54
+     },
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "8.4",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "lineas",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "titulo": {
+       "es": "Base Set, 1ª edición · PSA 10 · foto de otra copia",
+       "en": "Base Set, 1st Edition · PSA 10 · photo of another copy"
+      },
+      "carta": "cartas/c-base-1ed.jpg",
+      "cartaPos": {
+       "left": 130,
+       "top": 50,
+       "alto": 460,
+       "giro": -4
+      },
+      "pts": [
+       {
+        "s": {
+         "es": 7.32,
+         "en": 7.6
+        },
+        "x": 290,
+        "y": 776,
+        "fecha": {
+         "es": "ene. 2024",
+         "en": "Jan 2024"
+        },
+        "nota": {
+         "es": "≈ 181.000€",
+         "en": ""
+        },
+        "tam": 62,
+        "precio": {
+         "es": "US$192.000",
+         "en": "$192,000"
+        }
+       },
+       {
+        "s": {
+         "es": 13.48,
+         "en": 12.08
+        },
+        "x": 680,
+        "y": 733,
+        "fecha": {
+         "es": "jul. 2025",
+         "en": "Jul 2025"
+        },
+        "nota": {
+         "es": "≈ 249.000€",
+         "en": ""
+        },
+        "tam": 62,
+        "precio": {
+         "es": "US$264.000",
+         "en": "$264,000"
+        }
+       },
+       {
+        "s": {
+         "es": 17.04,
+         "en": 16.08
+        },
+        "x": 1060,
+        "y": 590,
+        "fecha": {
+         "es": "may. 2026",
+         "en": "May 2026"
+        },
+        "nota": {
+         "es": "≈ 476.000€",
+         "en": ""
+        },
+        "tam": 80,
+        "dx": -120,
+        "precio": {
+         "es": "US$504.000",
+         "en": "$504,000"
+        }
+       },
+       {
+        "s": {
+         "es": 19.44,
+         "en": 19.12
+        },
+        "x": 1450,
+        "y": 300,
+        "fecha": {
+         "es": "nov. 2026",
+         "en": "Nov 2026"
+        },
+        "nota": {
+         "es": "≈ 935.000€",
+         "en": ""
+        },
+        "tam": 108,
+        "precio": {
+         "es": "US$990.000",
+         "en": "$990,000"
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 3.44,
+         "en": 3.76
+        },
+        "es": "Certificado\n21501377",
+        "en": "Cert\n21501377",
+        "x": 560,
+        "y": 90,
+        "tam": 60
+       },
+       {
+        "s": {
+         "es": 24.32,
+         "en": 21.92
+        },
+        "es": "4 ventas, el mismo cartón",
+        "en": "4 sales, same cardboard",
+        "x": 1040,
+        "y": 760,
+        "color": "verde",
+        "tam": 60
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 7.32,
+      "en": 7.6
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 13.48,
+      "en": 12.08
+     },
+     "vol": 0.65
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 17.04,
+      "en": 16.08
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 19.44,
+      "en": 19.12
+     },
+     "vol": 1
+    },
+    {
+     "src": "sfx/nota-sube.mp3",
+     "at": {
+      "es": 18.54,
+      "en": 18.22
+     },
+     "vol": 0.6
+    }
+   ],
+   "epica_desde": 0
+  },
+  {
+   "id": "8.5",
+   "musica": "epica",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/base-1ed-psa10-21506649.jpg",
+      "ratio": 0.5959,
+      "brillo": true,
+      "alto": 960,
+      "notas": [
+       {
+        "s": {
+         "es": 2.06,
+         "en": 2.06
+        },
+        "es": "Fanatics · 23 oct. 2026",
+        "en": "Fanatics · Oct 23, 2026"
+       },
+       {
+        "s": {
+         "es": 6.32,
+         "en": 6.44
+        },
+        "es": "44 pujas",
+        "en": "44 bids"
+       },
+       {
+        "s": {
+         "es": 9.52,
+         "en": 9.2
+        },
+        "es": "US$1.380.000",
+        "en": "$1,380,000",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 12.88,
+         "en": 9.8
+        },
+        "es": "≈ 1.304.000€",
+        "en": ""
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 14.7,
+      "en": 12.54
+     },
+     "q": {
+      "src": "cartas/c-base-1ed.jpg",
+      "ratio": 0.7149,
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         47,
+         30
+        ],
+        "zoom": 1.6
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "¿Se pagó de verdad?",
+        "en": "Was it ever paid for?"
+       },
+       {
+        "s": {
+         "es": 3.78,
+         "en": 4.74
+        },
+        "es": "Consta como vendida",
+        "en": "Still listed as sold",
+        "color": "verde",
+        "grande": true
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 19.42,
+      "en": 18.18
+     },
+     "modo": "rev1"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/clic-funda.mp3",
+     "at": {
+      "es": 0.2,
+      "en": 0.2
+     },
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/redoble.mp3",
+     "at": {
+      "es": 7.32,
+      "en": 7.0
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/martillo.mp3",
+     "at": {
+      "es": 9.52,
+      "en": 9.2
+     },
+     "vol": 1.0
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 9.62,
+      "en": 9.3
+     },
+     "vol": 1.0
+    },
+    {
+     "src": "sfx/impacto.mp3",
+     "at": {
+      "es": 20.12,
+      "en": 18.88
+     },
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": {
+      "es": 20.32,
+      "en": 19.08
+     },
+     "vol": 0.6
+    }
+   ]
+  },
+  {
+   "id": "8.6",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "puntos",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "grupos": [
+       {
+        "total": 123,
+        "n": 123,
+        "s_total": {
+         "es": 2.24,
+         "en": 2.54
+        },
+        "s_n": {
+         "es": 3.14,
+         "en": 3.44
+        },
+        "total_txt": {
+         "es": "Nº 1 · PSA 10",
+         "en": "No. 1 · PSA 10"
+        },
+        "n_txt": {
+         "es": "123 copias",
+         "en": "123 copies"
+        },
+        "src": "cartas/c-base-1ed.jpg"
+       },
+       {
+        "total": 10,
+        "n": 10,
+        "s_total": {
+         "es": 8.72,
+         "en": 8.62
+        },
+        "s_n": {
+         "es": 10.02,
+         "en": 9.92
+        },
+        "total_txt": {
+         "es": "Nº 2 · PSA 10",
+         "en": "No. 2 · PSA 10"
+        },
+        "n_txt": {
+         "es": "10 copias",
+         "en": "10 copies"
+        },
+        "src": "cartas/c-jp-sin.jpg"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 10.99,
+      "en": 11.34
+     },
+     "q": {
+      "src": "cartas/c-base-1ed.jpg",
+      "ratio": 0.7149,
+      "camara": [
+       {
+        "s": {
+         "es": 3.36,
+         "en": 2.92
+        },
+        "foco": [
+         40,
+         31
+        ],
+        "zoom": 2.3
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "¿Por qué vale más?",
+        "en": "Why is it worth more?",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 2.14,
+         "en": 1.78
+        },
+        "es": "Mi opinión:",
+        "en": "My take:"
+       },
+       {
+        "s": {
+         "es": 4.54,
+         "en": 5.18
+        },
+        "es": "es la que soñábamos",
+        "en": "it's the one we",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 5.7,
+         "en": 5.58
+        },
+        "es": "con encontrar",
+        "en": "dreamed of pulling",
+        "color": "rojo",
+        "grande": true
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 3.14,
+      "en": 3.44
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 10.02,
+      "en": 9.92
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/brasas.mp3",
+     "at": {
+      "es": 10.99,
+      "en": 11.34
+     },
+     "vol": 1.0
+    }
+   ]
+  },
+  {
+   "id": "9.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ilu",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "src": "ilustraciones/desvan-cajas-sobres.jpg",
+     "mov": "in",
+     "particulas": true
+    },
+    {
+     "tipo": "siluetas",
+     "ini": {
+      "es": 7.54,
+      "en": 7.42
+     },
+     "q": {
+      "s": [
+       {
+        "es": 0,
+        "en": 0
+       },
+       {
+        "es": 0.25,
+        "en": 0.25
+       },
+       {
+        "es": 0.5,
+        "en": 0.5
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0.6,
+         "en": 0.6
+        },
+        "es": "3 cartas que podrías tener en casa",
+        "en": "3 cards you might have at home",
+        "x": 960,
+        "y": 60,
+        "centro": true,
+        "tam": 72
+       },
+       {
+        "s": {
+         "es": 3.34,
+         "en": 3.26
+        },
+        "es": "No es una recomendación de inversión",
+        "en": "Not investment advice",
+        "x": 960,
+        "y": 850,
+        "centro": true,
+        "color": "rojo",
+        "tam": 72
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/cajon.mp3",
+     "at": {
+      "es": 0.2,
+      "en": 0.2
+     },
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 7.54,
+      "en": 7.42
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 7.79,
+      "en": 7.67
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 8.04,
+      "en": 7.92
+     },
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "9.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/c-baseset2.jpg",
+      "ratio": 0.7132,
+      "etiqueta": {
+       "es": "1 · Base Set 2 (2000) · 4/130",
+       "en": "1 · Base Set 2 (2000) · 4/130"
+      },
+      "camara": [
+       {
+        "s": {
+         "es": 3.46,
+         "en": 3.14
+        },
+        "foco": [
+         88,
+         57.5
+        ],
+        "zoom": 3.8
+       },
+       {
+        "s": {
+         "es": 7.02,
+         "en": 6.46
+        },
+        "foco": [
+         50,
+         50
+        ],
+        "zoom": 1
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 4.36,
+         "en": 4.04
+        },
+        "x": 90.8,
+        "y": 57.3,
+        "w": 12,
+        "h": 9
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 5.28,
+         "en": 4.88
+        },
+        "es": "Un 2 con una Poké Ball",
+        "en": "A 2 with a Poké Ball",
+        "color": "rojo"
+       },
+       {
+        "s": {
+         "es": 7.02,
+         "en": 6.46
+        },
+        "es": "Sin graduar",
+        "en": "Ungraded",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 8.44,
+         "en": 7.92
+        },
+        "es": "≈ US$241 (≈ 228€)",
+        "en": "~$241"
+       },
+       {
+        "s": {
+         "es": 8.94,
+         "en": 8.42
+        },
+        "es": "dic. 2026",
+        "en": "Dec 2026"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "puntos",
+     "ini": {
+      "es": 10.09,
+      "en": 9.58
+     },
+     "q": {
+      "grupos": [
+       {
+        "total": 70,
+        "n": 70,
+        "s_total": {
+         "es": 2.56,
+         "en": 3.18
+        },
+        "s_n": {
+         "es": 3.56,
+         "en": 4.18
+        },
+        "total_txt": {
+         "es": "De 25.983 revisadas",
+         "en": "Of 25,983 graded"
+        },
+        "n_txt": {
+         "es": "70 dieces",
+         "en": "70 tens"
+        },
+        "src": "cartas/c-baseset2.jpg"
+       },
+       {
+        "total": 123,
+        "n": 123,
+        "s_total": {
+         "es": 6.71,
+         "en": 6.74
+        },
+        "s_n": {
+         "es": 7.11,
+         "en": 7.14
+        },
+        "total_txt": {
+         "es": "Nº 1 del top",
+         "en": "No. 1 on the list"
+        },
+        "n_txt": {
+         "es": "123 dieces",
+         "en": "123 tens"
+        },
+        "src": "cartas/c-base-1ed.jpg"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 18.3,
+      "en": 18.1
+     },
+     "q": {
+      "src": "cartas/baseset2-psa10-27122194.jpg",
+      "ratio": 0.5976,
+      "brillo": true,
+      "notas": [
+       {
+        "s": {
+         "es": 1.82,
+         "en": 1.98
+        },
+        "es": "Fanatics · 21 dic. 2026",
+        "en": "Fanatics · Dec 21, 2026"
+       },
+       {
+        "s": {
+         "es": 4.31,
+         "en": 4.54
+        },
+        "es": "US$96.000",
+        "en": "$96,000",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 4.66,
+         "en": 4.89
+        },
+        "es": "≈ 91.000€",
+        "en": ""
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/pagina.mp3",
+     "at": {
+      "es": 0.1,
+      "en": 0.1
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 4.36,
+      "en": 4.04
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 13.65,
+      "en": 13.76
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 16.8,
+      "en": 16.32
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/clic-funda.mp3",
+     "at": {
+      "es": 18.3,
+      "en": 18.1
+     },
+     "vol": 0.8
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": {
+      "es": 22.41,
+      "en": 22.44
+     },
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "9.3",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "src": "cartas/evolutions-normal-tcgplayer.jpg",
+      "ratio": 0.717,
+      "brillo": true,
+      "etiqueta": {
+       "es": "2 · Evolutions (2016) · 11/108",
+       "en": "2 · Evolutions (2016) · 11/108"
+      },
+      "notas": [
+       {
+        "s": {
+         "es": 1.04,
+         "en": 0.8
+        },
+        "es": "Evolutions, 2016",
+        "en": "Evolutions, 2016",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 3.8,
+         "en": 3.52
+        },
+        "es": "homenaje a la de 1999",
+        "en": "an homage to the 1999 one"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 6.3,
+      "en": 5.86
+     },
+     "q": {
+      "alto": 780,
+      "gap": 240,
+      "arriba": 90,
+      "items": [
+       {
+        "src": "cartas/evolutions-normal-tcgplayer.jpg",
+        "ratio": 0.717,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "2016: 150 HP",
+         "en": "2016: 150 HP"
+        },
+        "circulos": [
+         {
+          "s": {
+           "es": 2.02,
+           "en": 1.98
+          },
+          "x": 73,
+          "y": 9.5,
+          "w": 24,
+          "h": 7
+         }
+        ]
+       },
+       {
+        "src": "cartas/c-base-1ed.jpg",
+        "ratio": 0.7149,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "1999: 120 HP",
+         "en": "1999: 120 HP"
+        },
+        "circulos": [
+         {
+          "s": {
+           "es": 4.7,
+           "en": 4.42
+          },
+          "x": 74,
+          "y": 9.3,
+          "w": 24,
+          "h": 7
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 11.98,
+      "en": 11.34
+     },
+     "q": {
+      "src": "cartas/evolutions-normal-tcgplayer.jpg",
+      "ratio": 0.717,
+      "etiqueta": {
+       "es": "2 · Evolutions (2016) · 11/108",
+       "en": "2 · Evolutions (2016) · 11/108"
+      },
+      "notas": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Sin graduar",
+        "en": "Ungraded",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 0.98,
+         "en": 1.14
+        },
+        "es": "≈ US$57-105 (≈ 54-99€)",
+        "en": "~$57-$105"
+       },
+       {
+        "s": {
+         "es": 2.34,
+         "en": 2.66
+        },
+        "es": "según el estado",
+        "en": "depending on condition"
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 15.49,
+      "en": 15.46
+     },
+     "q": {
+      "src": "cartas/evolutions-normal-tcgplayer.jpg",
+      "ratio": 0.717,
+      "brillo": true,
+      "etiqueta": {
+       "es": "2 · Evolutions (2016) · 11/108",
+       "en": "2 · Evolutions (2016) · 11/108"
+      },
+      "notas": [
+       {
+        "s": {
+         "es": 2.36,
+         "en": 0.1
+        },
+        "es": "PSA 10: 600",
+        "en": "PSA 10: 600",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 3.75,
+         "en": 2.94
+        },
+        "es": "de 54.682 revisadas",
+        "en": "out of 54,682 graded"
+       },
+       {
+        "s": {
+         "es": 6.67,
+         "en": 6.3
+        },
+        "es": "eBay · 23 dic. 2026",
+        "en": "eBay · Dec 23, 2026"
+       },
+       {
+        "s": {
+         "es": 9.27,
+         "en": 8.86
+        },
+        "es": "US$9.150",
+        "en": "$9,150",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 9.62,
+         "en": 9.21
+        },
+        "es": "≈ 8.600€",
+        "en": ""
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 27.12,
+      "en": 26.97
+     },
+     "q": {
+      "src": "cartas/ref-xy12-11-PRERELEASE.png",
+      "ratio": 0.7168,
+      "camara": [
+       {
+        "s": {
+         "es": 0.68,
+         "en": 0.59
+        },
+        "foco": [
+         62,
+         46
+        ],
+        "zoom": 2
+       }
+      ],
+      "circulos": [
+       {
+        "s": {
+         "es": 1.58,
+         "en": 1.49
+        },
+        "x": 66.5,
+        "y": 48.8,
+        "w": 42,
+        "h": 10
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 0.68,
+         "en": 0.59
+        },
+        "es": "¿Logo estampado?",
+        "en": "Stamped logo?",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 4.8,
+         "en": 4.15
+        },
+        "es": "Es la prerelease",
+        "en": "That's the prerelease",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 8.0,
+         "en": 7.35
+        },
+        "es": "suele costar más",
+        "en": "usually costs more"
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/pagina.mp3",
+     "at": {
+      "es": 0.1,
+      "en": 0.1
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 8.32,
+      "en": 7.84
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 11.0,
+      "en": 10.28
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/contador.mp3",
+     "at": {
+      "es": 24.56,
+      "en": 24.12
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/crayon.mp3",
+     "at": {
+      "es": 28.7,
+      "en": 28.46
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 31.92,
+      "en": 31.12
+     },
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "9.4",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "q": {
+      "alto": 740,
+      "gap": 70,
+      "arriba": 150,
+      "tamPie": 52,
+      "items": [
+       {
+        "src": "cartas/sv3pt5-168.png",
+        "ratio": 0.7158,
+        "s": {
+         "es": 0.1,
+         "en": 0.1
+        }
+       },
+       {
+        "src": "cartas/sv3pt5-169.png",
+        "ratio": 0.7158,
+        "s": {
+         "es": 0.3,
+         "en": 0.3
+        }
+       },
+       {
+        "ratio": 0.716,
+        "hueco": true,
+        "s": {
+         "es": 0.5,
+         "en": 0.5
+        },
+        "pie": null
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0.88,
+         "en": 1.12
+        },
+        "es": "Se la debíamos",
+        "en": "We owed you this one",
+        "x": 960,
+        "y": 24,
+        "centro": true,
+        "color": "rojo",
+        "tam": 64
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 9.1,
+      "en": 10.3
+     },
+     "q": {
+      "alto": 740,
+      "gap": 70,
+      "arriba": 150,
+      "tamPie": 52,
+      "items": [
+       {
+        "src": "cartas/sv3pt5-168.png",
+        "ratio": 0.7158,
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "pie": {
+         "es": "Mira al cielo",
+         "en": "Looks up"
+        }
+       },
+       {
+        "src": "cartas/sv3pt5-169.png",
+        "ratio": 0.7158,
+        "s": {
+         "es": 1.84,
+         "en": 2.32
+        },
+        "pie": {
+         "es": "Se asoma",
+         "en": "Peers over"
+        }
+       },
+       {
+        "src": "cartas/ref-sv3pt5-199.png",
+        "ratio": 0.7158,
+        "s": {
+         "es": 4.16,
+         "en": 5.44
+        },
+        "pie": {
+         "es": "Vuela",
+         "en": "Flies"
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "Una historia en 3 cartas",
+        "en": "One story, three cards",
+        "x": 960,
+        "y": 24,
+        "centro": true,
+        "color": "verde",
+        "tam": 60
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 16.3,
+      "en": 18.86
+     },
+     "q": {
+      "src": "cartas/ref-sv3pt5-199.png",
+      "ratio": 0.7158,
+      "brillo": true,
+      "etiqueta": {
+       "es": "3 · 151 (2023) · Charizard ex 199/165 · Ilustración: miki kudo",
+       "en": "3 · 151 (2023) · Charizard ex 199/165 · Art: miki kudo"
+      },
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         70,
+         32
+        ],
+        "zoom": 1.9
+       },
+       {
+        "s": {
+         "es": 0.8,
+         "en": 0.8
+        },
+        "foco": [
+         50,
+         50
+        ],
+        "zoom": 1
+       }
+      ],
+      "notas": [
+       {
+        "s": {
+         "es": 1.3,
+         "en": 1.3
+        },
+        "es": "Sin graduar ≈ US$255",
+        "en": "Ungraded ~$255",
+        "color": "rojo"
+       },
+       {
+        "s": {
+         "es": 1.7,
+         "en": 1.7
+        },
+        "es": "≈ 241€ · dic. 2026",
+        "en": "Dec 2026"
+       },
+       {
+        "s": {
+         "es": 2.5,
+         "en": 2.5
+        },
+        "es": "PSA 10 ≈ US$1.176",
+        "en": "PSA 10 ~$1,176"
+       },
+       {
+        "s": {
+         "es": 2.8,
+         "en": 2.8
+        },
+        "es": "≈ 1.111€",
+        "en": ""
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 20.51,
+      "en": 23.1
+     },
+     "q": {
+      "src": "cartas/ref-sv3pt5-199.png",
+      "ratio": 0.7158,
+      "notas": [
+       {
+        "s": {
+         "es": 2.18,
+         "en": 1.94
+        },
+        "es": "29.271 dieces",
+        "en": "29,271 tens",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 3.18,
+         "en": 2.94
+        },
+        "es": "de 108.924 revisadas",
+        "en": "out of 108,924 graded"
+       },
+       {
+        "s": {
+         "es": 6.26,
+         "en": 5.38
+        },
+        "es": "más de 1 de cada 4",
+        "en": "more than 1 in 4"
+       },
+       {
+        "s": {
+         "es": 9.49,
+         "en": 8.58
+        },
+        "es": "Preciosa. No rara.",
+        "en": "Gorgeous. Not rare.",
+        "color": "verde",
+        "grande": true
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": {
+      "es": 6.22,
+      "en": 6.86
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 9.1,
+      "en": 10.3
+     },
+     "vol": 0.4
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 10.94,
+      "en": 12.62
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": {
+      "es": 13.26,
+      "en": 15.74
+     },
+     "vol": 0.6
+    },
+    {
+     "src": "sfx/viento-montana.mp3",
+     "at": {
+      "es": 14.5,
+      "en": 17.34
+     },
+     "vol": 0.7
+    },
+    {
+     "src": "sfx/nota-baja.mp3",
+     "at": {
+      "es": 22.69,
+      "en": 25.04
+     },
+     "vol": 0.5
+    }
+   ]
+  },
+  {
+   "id": "10.1",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "modo": "full",
+     "luces": [
+      {
+       "n": 1,
+       "s": {
+        "es": 1.14,
+        "en": 1.54
+       }
+      },
+      {
+       "n": 2,
+       "s": {
+        "es": 1.26,
+        "en": 1.66
+       }
+      },
+      {
+       "n": 3,
+       "s": {
+        "es": 1.38,
+        "en": 1.78
+       }
+      },
+      {
+       "n": 4,
+       "s": {
+        "es": 1.5,
+        "en": 1.9
+       }
+      },
+      {
+       "n": 5,
+       "s": {
+        "es": 2.12,
+        "en": 2.52
+       },
+       "color": "200,20,30"
+      },
+      {
+       "n": 6,
+       "s": {
+        "es": 2.24,
+        "en": 2.64
+       },
+       "color": "200,20,30"
+      },
+      {
+       "n": 7,
+       "s": {
+        "es": 2.36,
+        "en": 2.76
+       },
+       "color": "200,20,30"
+      }
+     ]
+    },
+    {
+     "tipo": "fila",
+     "ini": {
+      "es": 9.42,
+      "en": 10.3
+     },
+     "q": {
+      "alto": 760,
+      "gap": 90,
+      "arriba": 230,
+      "items": [
+       {
+        "src": "cartas/c-baseset2.jpg",
+        "ratio": 0.7132,
+        "s": {
+         "es": 0,
+         "en": 0
+        }
+       },
+       {
+        "src": "cartas/evolutions-normal-tcgplayer.jpg",
+        "ratio": 0.717,
+        "s": {
+         "es": 0.15,
+         "en": 0.15
+        }
+       },
+       {
+        "src": "cartas/ref-sv3pt5-199.png",
+        "ratio": 0.7158,
+        "s": {
+         "es": 0.3,
+         "en": 0.3
+        }
+       }
+      ],
+      "papeles": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "¿Qué pasó con la tuya?",
+        "en": "What happened to yours?",
+        "x": 960,
+        "y": 50,
+        "centro": true,
+        "color": "rojo",
+        "tam": 104
+       }
+      ]
+     }
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 1.22,
+      "en": 1.62
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/tintineo.mp3",
+     "at": {
+      "es": 2.02,
+      "en": 2.42
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 9.42,
+      "en": 10.3
+     },
+     "vol": 0.4
+    }
+   ]
+  },
+  {
+   "id": "10.2",
+   "musica": "ambiental",
+   "shots": [
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 0,
+      "en": 0
+     },
+     "tema": "agua",
+     "q": {
+      "src": "cartas/ref-base1-63.png",
+      "ratio": 0.7273,
+      "pantalla": true,
+      "tinte": {
+       "s": {
+        "es": 1.6,
+        "en": 2.0
+       },
+       "color": "radial-gradient(circle at 50% 70%, #ff6a00 0%, #7a1500 45%, #120302 100%)",
+       "fin": {
+        "es": 2.94,
+        "en": 3.1
+       }
+      },
+      "camara": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "foco": [
+         20,
+         17
+        ],
+        "zoom": 4.6
+       },
+       {
+        "s": {
+         "es": 3.58,
+         "en": 3.98
+        },
+        "foco": [
+         50,
+         24
+        ],
+        "zoom": 3.15
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "tarjeta",
+     "ini": {
+      "es": 5.34,
+      "en": 5.58
+     },
+     "tema": "agua",
+     "q": {
+      "src": "cartas/ref-base1-63.png",
+      "ratio": 0.7273,
+      "brillo": true,
+      "notas": [
+       {
+        "s": {
+         "es": 0,
+         "en": 0
+        },
+        "es": "¿Por cuánto?",
+        "en": "How much?",
+        "color": "rojo",
+        "grande": true
+       },
+       {
+        "s": {
+         "es": 1.26,
+         "en": 0.9
+        },
+        "es": "la Squirtle más cara",
+        "en": "Squirtle's top card"
+       },
+       {
+        "s": {
+         "es": 3.36,
+         "en": 3.2
+        },
+        "es": "Apunta tu cifra",
+        "en": "Write down your guess",
+        "color": "verde",
+        "grande": true
+       }
+      ]
+     }
+    },
+    {
+     "tipo": "ranking",
+     "ini": {
+      "es": 10.1,
+      "en": 10.26
+     },
+     "modo": "next",
+     "tema": "agua"
+    }
+   ],
+   "sfx": [
+    {
+     "src": "sfx/brasas.mp3",
+     "at": {
+      "es": 0,
+      "en": 0
+     },
+     "vol": 1.0
+    },
+    {
+     "src": "sfx/gota-brasa.mp3",
+     "at": {
+      "es": 1.6,
+      "en": 2.0
+     },
+     "vol": 1.0
+    },
+    {
+     "src": "sfx/shimmer.mp3",
+     "at": {
+      "es": 3.58,
+      "en": 3.98
+     },
+     "vol": 0.5
+    },
+    {
+     "src": "sfx/whoosh.mp3",
+     "at": {
+      "es": 5.34,
+      "en": 5.58
+     },
+     "vol": 0.4
+    }
+   ]
+  }
+ ]
+}

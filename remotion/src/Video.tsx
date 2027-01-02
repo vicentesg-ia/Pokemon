@@ -3,10 +3,10 @@ import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame,
 import {FiltrosCrayon, FuentesCrayon} from './estilo';
 import {Blanco, Clip, EscenaCarta, FondoCartas, EscenaRecord, Grafico, Ilustracion, Lang, Rotulo} from './componentes';
 import {Grafico004, LineaPrecio, Ranking, TEMA_ACTUAL, ZoomCarta} from './ranking';
-import {Barras, Detalles, Fila, LineaSinc, Puntos, Siluetas, T2, Tarjeta} from './sincro';
+import {Barras, Detalles, Fila, Franjas, LineaSinc, Puntos, Siluetas, T2, Tarjeta} from './sincro';
 
 // ---------- Tipos del plan (videos/<NNN>/montaje/plan.json + duraciones) ----------
-type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number | T2; precio_at?: number; modo?: string; foco?: [number, number]; zoom?: number; zoom_at?: [number, number]; notas?: any[]; circulo?: any; dorso?: string; dorso_at?: number; dorso_fin?: number; ratio?: number; alto_carta?: number; ini?: T2; q?: any; luces?: {n: number; s: T2}[]};
+type Shot = {tipo: string; src?: string; desde?: number; dur?: number; peso?: number; mov?: string; particulas?: boolean; grafico?: string; cartas?: string[]; carta?: string; precio?: any; precio_izq?: any; etiqueta?: any; brillo?: boolean; ventas?: any; marcas?: number[]; alto?: number; vel?: number | T2; precio_at?: number; modo?: string; foco?: [number, number]; zoom?: number; zoom_at?: [number, number]; notas?: any[]; circulo?: any; dorso?: string; dorso_at?: number; dorso_fin?: number; ratio?: number; alto_carta?: number; ini?: T2; q?: any; luces?: {n: number; s: T2; color?: string}[]; tema?: string};
 type Escena = {id: string; musica: string; bloque?: boolean; shots: Shot[]; rotulo?: {tipo: string; at: number | T2; relativo?: boolean; lado?: string; fin?: T2; es: string[]; en: string[]}; epica_desde?: number; sfx?: {src: string; at: number | T2; relativo?: boolean; vol: number}[]; voz: Record<Lang, {src: string; dur: number}>};
 export type Plan = {raiz: string; fps: number; padding: number; escenas: Escena[]; tema?: string; ranking?: string};
 
@@ -46,6 +46,8 @@ const repartirShots = (shots: Shot[], total: number, fps: number, lang: Lang) =>
 };
 
 const RenderShot: React.FC<{s: Shot; lang: Lang}> = ({s, lang}) => {
+	TEMA_ACTUAL.v = s.tema ?? RAIZ.tema; // un plano puede cambiar de tema (p. ej. agua al anunciar a Squirtle)
+	if (s.tipo === 'franjas') return <Franjas q={s.q} lang={lang} raiz={RAIZ.v} />;
 	if (s.tipo === 'ilu') return <Ilustracion src={`${RAIZ.v}/${s.src}`} mov={s.mov} particulas={s.particulas} />;
 	if (s.tipo === 'clip') return <Clip src={`${RAIZ.v}/${s.src}`} desde={s.desde} vel={typeof s.vel === 'object' ? s.vel[lang] : s.vel} />;
 	if (s.tipo === 'blanco') return <Blanco />;
@@ -67,7 +69,7 @@ const RenderShot: React.FC<{s: Shot; lang: Lang}> = ({s, lang}) => {
 	return null;
 };
 
-const RAIZ = {v: '', ranking: ''};
+const RAIZ = {v: '', ranking: '', tema: 'planta'};
 
 // Zoom muy lento para que los gráficos no se queden quietos
 const ZoomLento: React.FC<{children: React.ReactNode}> = ({children}) => {
@@ -82,7 +84,8 @@ export const EscenaVisual: React.FC<{plan: Plan; lang: Lang; id: string}> = ({pl
 	const {fps} = useVideoConfig();
 	RAIZ.v = plan.raiz;
 	RAIZ.ranking = plan.ranking ?? '';
-	TEMA_ACTUAL.v = plan.tema ?? 'planta';
+	RAIZ.tema = plan.tema ?? 'planta';
+	TEMA_ACTUAL.v = RAIZ.tema;
 	const e = plan.escenas.find((x) => x.id === id)!;
 	const dur = duracionEscena(e, lang, plan);
 	return (
@@ -102,7 +105,8 @@ export const VideoCronica: React.FC<{plan: Plan; lang: Lang}> = ({plan, lang}) =
 	const {fps} = useVideoConfig();
 	RAIZ.v = plan.raiz;
 	RAIZ.ranking = plan.ranking ?? '';
-	TEMA_ACTUAL.v = plan.tema ?? 'planta';
+	RAIZ.tema = plan.tema ?? 'planta';
+	TEMA_ACTUAL.v = RAIZ.tema;
 	const total = duracionTotal(plan, lang);
 	let cursor = 0;
 	const tramos = plan.escenas.map((e) => {

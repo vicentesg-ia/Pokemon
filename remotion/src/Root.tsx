@@ -6,6 +6,7 @@ import plan002 from './data/002-ivysaur.json';
 import plan003 from './data/003-venusaur.json';
 import plan004 from './data/004-charmander.json';
 import plan005 from './data/005-charmeleon.json';
+import plan006 from './data/006-charizard.json';
 import {ShortVertical, ShortData, duracionShort} from './Short';
 import short0031 from './data/short-003-1.json';
 import {ShortBanda, ShortBandaData, duracionShortBanda} from './ShortBanda';
@@ -17,7 +18,7 @@ import short0051 from './data/short-005-1.json';
 import short0052 from './data/short-005-2.json';
 
 // Un vídeo = dos composiciones (ES y EN) con las mismas imágenes y distinta voz/rótulos.
-const videos: Record<string, Plan> = {'001': plan001 as unknown as Plan, '002': plan002 as unknown as Plan, '003': plan003 as unknown as Plan, '004': plan004 as unknown as Plan, '005': plan005 as unknown as Plan};
+const videos: Record<string, Plan> = {'001': plan001 as unknown as Plan, '002': plan002 as unknown as Plan, '003': plan003 as unknown as Plan, '004': plan004 as unknown as Plan, '005': plan005 as unknown as Plan, '006': plan006 as unknown as Plan};
 
 export const RemotionRoot: React.FC = () => (
 	<>

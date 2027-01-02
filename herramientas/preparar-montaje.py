@@ -63,7 +63,8 @@ def main(video: str) -> None:
         dst = os.path.join(pub, c.replace('audio/', ''))
         if os.path.isdir(dst):
             shutil.rmtree(dst)
-        shutil.copytree(src, dst)
+        if os.path.isdir(src):  # un vídeo puede no llevar clips (#006)
+            shutil.copytree(src, dst)
     igualar_voces(pub)
     alargar_ambiental(pub)
 

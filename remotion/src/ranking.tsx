@@ -8,9 +8,12 @@ import type {Lang} from './componentes';
 // precio con tramos verdes (sube) y rojos (baja), y gráficos por vídeo.
 // =====================================================================
 
-export type Tema = {fondo: string; brillo: string; acento: string; acento2: string; borde: string; cabecera: string; texto: string};
+export type Tema = {img?: {pared: string; suelo: string}; particula?: string; halo?: string; fondo: string; brillo: string; acento: string; acento2: string; borde: string; cabecera: string; texto: string};
 export const TEMAS: Record<string, Tema> = {
 	fuego: {fondo: 'radial-gradient(ellipse at 50% 60%, #4a1405 0%, #230803 50%, #0a0302 100%)', brillo: 'rgba(255,120,20,0.35)', acento: '#ff6a00', acento2: '#ffb000', borde: 'rgba(255,140,40,0.9)', cabecera: '#ff6a00', texto: '#fff4e0'},
+	// #006: pared de llamas y suelo de lava propios (herramientas/fondos-lava.py), en la carpeta del vídeo
+	lava: {img: {pared: '006-charizard/ilustraciones/fuego.jpg', suelo: '006-charizard/ilustraciones/lava.webp'}, fondo: '#0a0302', brillo: 'rgba(255,120,20,0.30)', acento: '#ff6a00', acento2: '#ffb000', borde: 'rgba(255,140,40,0.9)', cabecera: '#e85500', texto: '#fff4e0'},
+	agua: {particula: '#bfe9ff', halo: '#3aa0ff', fondo: 'radial-gradient(ellipse at 50% 60%, #0c4a7a 0%, #06243f 50%, #020b16 100%)', brillo: 'rgba(60,170,255,0.35)', acento: '#1f8fe0', acento2: '#7fd4ff', borde: 'rgba(110,200,255,0.9)', cabecera: '#1f78c0', texto: '#eaf7ff'},
 	planta: {fondo: 'radial-gradient(ellipse at 50% 45%, #2c4a33 0%, #142218 55%, #070d09 100%)', brillo: 'rgba(242,181,28,0.30)', acento: '#3b8a3e', acento2: '#9ad46b', borde: 'rgba(120,200,110,0.9)', cabecera: '#3b8a3e', texto: '#f3ffe9'},
 };
 export const TEMA_ACTUAL = {v: 'planta'};
@@ -24,9 +27,16 @@ export const FondoTema: React.FC = () => {
 	const f = useCurrentFrame();
 	const T = tema();
 	return (
-		<AbsoluteFill style={{background: T.fondo}}>
+		<AbsoluteFill style={{background: T.fondo, overflow: 'hidden'}}>
+			{T.img ? (
+				<>
+					<Img src={staticFile(T.img.pared)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.5, transform: `scale(${1.08 + 0.05 * Math.sin(f / 90)}) translateY(${Math.sin(f / 60) * 12}px)`}} />
+					<AbsoluteFill style={{background: 'radial-gradient(75% 85% at 50% 45%, rgba(8,1,2,0.35) 20%, rgba(8,1,2,0.85) 100%)'}} />
+					<Img src={staticFile(T.img.suelo)} style={{position: 'absolute', left: -60 + Math.sin(f / 80) * 25, top: 790, width: 2040, height: 420, opacity: 0.8 + 0.15 * Math.sin(f / 22)}} />
+				</>
+			) : null}
 			<AbsoluteFill style={{background: `radial-gradient(circle at 70% 75%, ${T.brillo}, transparent 50%)`}} />
-			{TEMA_ACTUAL.v === 'fuego'
+			{TEMA_ACTUAL.v !== 'planta'
 				? new Array(34).fill(0).map((_, i) => {
 						const x0 = random(`bx${i}`) * 1920;
 						const v = 0.6 + random(`bv${i}`) * 1.4;
@@ -34,7 +44,7 @@ export const FondoTema: React.FC = () => {
 						const x = x0 + Math.sin((f + i * 30) / 35) * 18;
 						const s = 3 + random(`bs${i}`) * 5;
 						const o = 0.25 + 0.55 * Math.abs(Math.sin((f + i * 11) / 25));
-						return <div key={i} style={{position: 'absolute', left: x, top: y, width: s, height: s, borderRadius: s, background: '#ffb347', opacity: o, boxShadow: '0 0 10px #ff7a00', filter: 'blur(0.5px)'}} />;
+						return <div key={i} style={{position: 'absolute', left: x, top: y, width: s, height: s, borderRadius: s, background: T.particula ?? '#ffb347', opacity: o, boxShadow: `0 0 10px ${T.halo ?? '#ff7a00'}`, filter: 'blur(0.5px)'}} />;
 					})
 				: null}
 		</AbsoluteFill>
@@ -75,13 +85,28 @@ export const RANKINGS: Record<string, {titulo: Record<Lang, string>; sub: Record
 			{n: 7, carta: 'cartas/dragon99-psa10-42563277.jpg', nombre: {es: 'EX Dragon 99/97 (2003) · PSA 10', en: 'EX Dragon 99/97 (2003) · PSA 10'}, precio: {es: '≈7.500€', en: '$8,000'}, usd: 8000},
 		],
 	},
+	'006': {
+		titulo: {es: 'Las 7 cartas de Charizard más caras', en: "Charizard's 7 highest-selling cards"},
+		sub: {es: 'Solo TCG · Ventas al 1-1-2027', en: 'TCG only · Sales as of Jan. 1, 2027'},
+		siguiente: {es: 'Siguiente: Nº 007 Squirtle', en: 'Up next: No. 007 Squirtle'},
+		lineal: true,
+		filas: [
+			{n: 1, carta: 'cartas/c-base-1ed.jpg', nombre: {es: 'Base Set, 1ª edición (1999) · PSA 10', en: 'Base Set, 1st Edition (1999) · PSA 10'}, precio: {es: 'US$1.380.000', en: '$1,380,000'}, eur: '≈ 1.304.000€', usd: 1380000},
+			{n: 2, carta: 'cartas/c-jp-sin.jpg', nombre: {es: 'Japonesa sin símbolo de rareza (1996) · PSA 10', en: 'Japanese No Rarity Symbol (1996) · PSA 10'}, precio: {es: 'US$1.232.200', en: '$1,232,200'}, eur: '≈ 1.164.000€', usd: 1232200},
+			{n: 3, carta: 'cartas/c-legendary.jpg', nombre: {es: 'Legendary Collection reverse (2002) · PSA 10', en: 'Legendary Collection reverse (2002) · PSA 10'}, precio: {es: 'US$600.000', en: '$600,000'}, eur: '≈ 567.000€', usd: 600000},
+			{n: 4, carta: 'cartas/c-jp-estrella.jpg', nombre: {es: 'Base Set japonés (1996) · Beckett 10 Black Label', en: 'Japanese Base Set (1996) · Beckett 10 Black Label'}, precio: {es: 'US$518.500', en: '$518,500'}, eur: '≈ 490.000€', usd: 518500},
+			{n: 5, carta: 'cartas/c-gs-en.jpg', nombre: {es: 'Gold Star, EX Dragon Frontiers (2006) · PSA 10', en: 'Gold Star, EX Dragon Frontiers (2006) · PSA 10'}, precio: {es: 'US$504.000', en: '$504,000'}, eur: '≈ 476.000€', usd: 504000},
+			{n: 6, carta: 'cartas/c-gs-jp.jpg', nombre: {es: 'Gold Star japonesa, sin sello (2006) · PSA 10', en: 'Japanese Gold Star, no stamp (2006) · PSA 10'}, precio: {es: 'US$329.400', en: '$329,400'}, eur: '≈ 311.000€', usd: 329400},
+			{n: 7, carta: 'cartas/c-gs-jp1ed.jpg', nombre: {es: 'Gold Star japonesa, 1ª edición (2006) · PSA 10', en: 'Japanese Gold Star, 1st Edition (2006) · PSA 10'}, precio: {es: 'US$268.400', en: '$268,400'}, eur: '≈ 254.000€', usd: 268400},
+		],
+	},
 };
 
 // Ancho de la barra: escala logarítmica (de 200 $ a 400.000 $ = ancho completo). La del nº 1 se sale del marco.
 const anchoBarra = (usd: number, max: number, tope?: number) => (tope ? (max * usd) / tope : max * Math.max(0.05, (Math.log10(usd) - 2.3) / (5.6 - 2.3))); // desde #005 (tope): proporcional al precio, como pide la BIBLIA §4
 
 // modo: intro | rev<N> (desvela la fila N) | hasta<N> (filas N..7 desveladas, quieto) | full | next
-export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: string; luces?: {n: number; s: Record<Lang, number>}[]}> = ({video, modo, lang, raiz, luces}) => {
+export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: string; luces?: {n: number; s: Record<Lang, number>; color?: string}[]}> = ({video, modo, lang, raiz, luces}) => {
 	const f = useCurrentFrame();
 	const {durationInFrames: d, fps} = useVideoConfig();
 	const R = RANKINGS[video];
@@ -90,6 +115,7 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 
 	const rev = modo.startsWith('rev') ? parseInt(modo.slice(3), 10) : null;
 	const hasta = modo.startsWith('hasta') ? parseInt(modo.slice(5), 10) : null;
+	const tapa = modo.endsWith('x'); // rev2x: se ve la carta, pero su precio sigue tapado
 	const todo = modo === 'full' || modo === 'next';
 	const intro = modo === 'intro';
 	// fila n visible (0 = difuminada, 1 = nítida)
@@ -165,7 +191,7 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 				const brilloLuz = luz ? interpolate(f, [Math.round(luz.s[lang] * fps), Math.round(luz.s[lang] * fps) + 8], [0, 1.5], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
 				const brilloRev = luz ? brilloLuz : rev === n ? interpolate(f, [Math.round(0.5 * fps), Math.round(0.9 * fps), Math.round(2.2 * fps)], [0, 1, 0.25], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'}) : 0;
 				return (
-					<div key={n} style={{position: 'absolute', left: 0, top: y, width: ANCHO - 10, height: FILA - 8, background: brilloRev > 0 ? `rgba(255,170,40,${0.28 * brilloRev})` : 'transparent', borderRadius: 14}}>
+					<div key={n} style={{position: 'absolute', left: 0, top: y, width: ANCHO - 10, height: FILA - 8, background: brilloRev > 0 ? `rgba(${luz?.color ?? '255,170,40'},${0.28 * brilloRev})` : 'transparent', borderRadius: 14}}>
 						<div style={{position: 'absolute', left: 22, top: 6, width: 80, textAlign: 'center', fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: uno ? 92 : 76, color: uno ? '#ffd21f' : T.texto, lineHeight: 1.15, textShadow: '0 3px 0 #000'}}>{n}</div>
 						{escondida ? (
 							<div style={{position: 'absolute', left: 122, top: 4, width: 74, height: 106, border: `4px dashed ${T.acento2}`, borderRadius: 8, background: '#0a0503', color: '#ffd21f', fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 64, textAlign: 'center', lineHeight: '100px'}}>?</div>
@@ -175,7 +201,7 @@ export const Ranking: React.FC<{video: string; modo: string; lang: Lang; raiz: s
 						<div style={{position: 'absolute', left: BX, top: 4, fontFamily: FUENTE_MANO, fontSize: 38, color: T.texto, whiteSpace: 'nowrap', filter: `blur(${9 * borr}px)`, opacity: 0.4 + 0.6 * nit}}>{fila.nombre[lang]}</div>
 						<div style={{position: 'absolute', left: BX, top: 58, height: 42, width: uno ? Math.min(w, 2400) : w, borderRadius: 12, background: `linear-gradient(90deg, ${T.acento}, ${T.acento2} 75%, #fff3a0)`, filter: `blur(${3 * borr}px)`, boxShadow: uno ? `0 0 30px ${T.acento2}` : 'none'}} />
 						{!uno ? (
-							<div style={{position: 'absolute', left: BX + w + 24, top: 46, fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 58, color: '#fff', whiteSpace: 'nowrap', filter: `blur(${12 * borr}px)`, textShadow: '0 3px 0 #000'}}>{fila.precio[lang]}{eur}</div>
+							<div style={{position: 'absolute', left: BX + w + 24, top: 46, fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 58, color: '#fff', whiteSpace: 'nowrap', filter: `blur(${12 * borr}px)`, textShadow: '0 3px 0 #000'}}>{tapa && n === rev ? '?????' : <>{fila.precio[lang]}{eur}</>}</div>
 						) : (
 							<div style={{position: 'absolute', right: 40, top: -6, fontFamily: FUENTE_CRAYON, fontWeight: 700, fontSize: 66, color: '#fff', whiteSpace: 'nowrap', filter: `blur(${14 * borr}px)`, textShadow: '0 0 6px #000, 0 4px 0 #000', opacity: escondida ? 0.8 : 1}}>{escondida ? '?????' : <>{fila.precio[lang]}{eur}</>}</div>
 						)}
