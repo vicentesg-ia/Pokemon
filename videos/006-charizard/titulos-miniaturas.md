@@ -1,6 +1,6 @@
 # Títulos y miniaturas · #006 Charizard
 
-> Estado: pendiente de que Vicente elija (1-1-2027). Script: `herramientas/miniaturas-006.js`. 0 créditos.
+> Estado: pendiente de que Vicente elija (rehechas el 2-1-2027). Scripts: `herramientas/fondos-lava.py` y `herramientas/miniaturas-006.js`. 0 créditos.
 
 | # | ES | EN |
 |---|---|---|
@@ -10,8 +10,8 @@
 
 | # | Miniatura | Texto ES / EN | Archivos |
 |---|---|---|---|
-| ⭐ M1 | Las gemelas y el sello ampliado | ¿VES EL SELLO? / SEE THE STAMP? | `sello_*.jpg` |
-| M2 | La japonesa y la franja de datos ampliada | ESTE DATO ESTÁ MAL / THIS PART IS WRONG | `dato_*.jpg` |
-| M3 | Cuatro veces la misma 1ª edición | LA MISMA, 4 VENTAS / SAME CARD, SOLD 4× | `cuatro_*.jpg` |
+| ⭐ M1 | Las gemelas separadas por una grieta de lava; brilla la que lleva sello | ¿CUÁL ES? / WHICH ONE? | `gemelas_*.jpg` |
+| M2 | La 1ª edición en la lava y su sello ampliado al rojo | TODO POR ESTO / ALL FOR THIS | `sello_*.jpg` |
+| M3 | La 1ª edición saliendo de la lava | MÍRALA BIEN / LOOK CLOSER | `lava_*.jpg` |
 
-Fotos reales de los lotes y fondo propio. No se generan Pokémon (personajes con copyright), así que no hay versión realista ni mixta. En M3 la foto es de otra copia de la misma carta (cert. 21506649), sin etiqueta visible.
+Las tres encajan con T1, así que sirven para "Probar y comparar". Fotos reales de los lotes (certs. 42821018 y 21506649) y fuego propio hecho con código. Los borradores del 1-1 están en el historial de git.
