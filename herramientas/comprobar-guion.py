@@ -131,10 +131,10 @@ def main(video: str) -> int:
     if os.path.exists(textos):
         import json
         for o in json.load(open(textos, encoding='utf-8')):
-            if re.search(r'pe ese á', o['es']):
-                avisos.append((o['escena'], 'PRONUNCIACIÓN', 'textos.json ES: «pe ese á» con tilde (o con coma) corta la frase; escribe «peeseá»'))
-            for x in re.finditer(r'(?:pe ese a|peeseá|\bPSA) h?[aáeéiíoóuú]\w*', o['es'], re.I):
-                avisos.append((o['escena'], 'PRONUNCIACIÓN', f'textos.json ES: «{x.group(0)}»: la «a» de PSA se funde con la vocal siguiente y suena «PS»; pon detrás una consonante («peeseá lleva revisadas»)'))
+            if int(video[:3]) >= 6 and re.search(r'pe ese [aá]|peese[aá]|\bPSA\b', o['es'], re.I):
+                avisos.append((o['escena'], 'PRONUNCIACIÓN', 'textos.json ES: PSA se escribe «pe-ese-á» (elegido el 2-1-2027; «peeseá» sonaba «piseá»)'))
+            for x in re.finditer(r'(?:pe ese a|peeseá|pe-ese-á|\bPSA) h?[aáeéiíoóuú]\w*', o['es'], re.I):
+                avisos.append((o['escena'], 'PRONUNCIACIÓN', f'textos.json ES: «{x.group(0)}»: la «a» de PSA se funde con la vocal siguiente y suena «PS»; pon detrás una consonante («pe-ese-á lleva revisadas»)'))
             if usd_es:
                 avisos += [(o['escena'], k, 'textos.json ES: ' + m_) for k, m_ in moneda_es(o['es'])]
             for x in [] if usd_es else re.finditer(r'\bdólares?\b', o['es']):

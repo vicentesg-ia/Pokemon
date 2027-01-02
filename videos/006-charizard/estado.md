@@ -27,3 +27,4 @@
 - 1-1: Vicente aprueba añadir a la red del entorno 2 direcciones de Goldin (datos y fotos de lotes). Los lotes de Goldin ya se abren con Playwright.
 - 1-1: la segunda respuesta de Muse cambia el top: entran las dos Gold Star japonesas (6 y 7) y Shadowless pasa al 8.
 - 1-1: **Vicente: no gastar en clips ni ilustraciones sin Pokémon.** Nada generado, 0 créditos. Miniaturas: se rehacen el 2-1 ("super top y visual"). Las escenas 2.1, 7.3, 8.1, 8.3 y 10.2 van con cartas reales.
+- **2-1-2027 · PSA en la voz ES:** Vicente oyó «piseá» en la 4.1 y pide que se diga «PE-ESE-Á» (no quitar la sigla). Las 16 menciones medían 0,28-0,44 s. Grafía nueva «pe-ese-á» en `textos.json`; `comprobar-siglas.py` mide ahora duración y «pe» (aprueba #005, suspende las 16). Muestra: `audio/pruebas/ES-4.1-corregida.mp3`, pendiente de su visto bueno. Pruebas: 1.424 créditos de ElevenLabs.
